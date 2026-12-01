@@ -29,9 +29,11 @@ def limits():
 def sandbox(pdf, tool, arguments):
     if tool not in ('pdfinfo', 'pdfimages', 'pdftotext'):
         raise ValueError('unknown tool')
+    # Mirror the host loader path (/lib64 may point outside /usr/lib on newer
+    # Ubuntu images); a missing loader looks like a missing tool to execvp.
     command = ['bwrap', '--unshare-all', '--die-with-parent', '--new-session',
-               '--tmpfs', '/', '--ro-bind', '/usr', '/usr', '--symlink', 'usr/lib', '/lib',
-               '--symlink', 'usr/lib', '/lib64', '--symlink', 'usr/bin', '/bin',
+               '--tmpfs', '/', '--ro-bind', '/usr', '/usr', '--ro-bind', '/lib64', '/lib64',
+               '--symlink', 'usr/lib', '/lib', '--symlink', 'usr/bin', '/bin',
                '--proc', '/proc', '--dev', '/dev', '--ro-bind', str(pdf), '/input.pdf',
                '/usr/bin/' + tool, *arguments]
     with tempfile.TemporaryFile() as output, tempfile.TemporaryFile() as errors:

@@ -2,6 +2,7 @@
 """Exercise the locked research schedule without making network requests."""
 import json
 import os
+import sys
 from pathlib import Path
 import subprocess
 import tempfile
@@ -10,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 def main():
+    print('research-schedule test interpreter:', sys.executable, sys.version.split()[0], flush=True)
     # Bubblewrap's unshare-net setup uses NETLINK_ROUTE on Ubuntu; denying
     # AF_NETLINK at the service boundary prevents even sandbox startup.
     unit = (ROOT / 'deploy/selfhost/panopticon-research.service').read_text()
@@ -49,6 +51,10 @@ raise SystemExit(1 if sys.argv[4] == os.environ.get('PNUL_TEST_FAIL') else 0)
         def run():
             result = subprocess.run(['bash', str(script)], env=environment, stdout=subprocess.PIPE,
                                     stderr=subprocess.PIPE, text=True, timeout=30)
+            if not log.exists():
+                raise AssertionError(
+                    'research schedule produced no calls: '
+                    f'exit={result.returncode}, stdout={result.stdout!r}, stderr={result.stderr!r}')
             calls = [json.loads(line) for line in log.read_text().splitlines()]
             return result, calls
 
