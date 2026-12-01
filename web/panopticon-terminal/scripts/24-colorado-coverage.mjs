@@ -603,11 +603,26 @@ export function installColoradoCoverage({ getSnapshot }) {
   function renderResearchBlock(record, view) {
     const research = researchFor(record);
     if (view.state === "released") {
-      if (!research || !research.active) return null;
+      const attempt = research?.attempt;
+      if (!researchIndex.available && !attempt) return null;
       const block = element("div", "coverage-detail__block");
-      block.append(element("h4", "", "Also indexed as preliminary references"));
-      block.append(element("p", "coverage-detail__unknown",
-        `${research.active} preliminary source reference${research.active === 1 ? "" : "s"} mention this place in addition to the released decision. References are leads; they are not part of the released finding.`));
+      block.append(element("h4", "", "Preliminary source checks"));
+      if (research?.active) {
+        block.append(element("p", "coverage-detail__unknown",
+          `${research.active} preliminary source reference${research.active === 1 ? "" : "s"} mention this place in addition to the released decision. References are leads; they are not part of the released finding.`));
+      }
+      if (attempt) {
+        block.append(element("p", "coverage-detail__meta",
+          `Directory screening recorded ${isoDate(attempt.checked_at) ?? "an unrecorded date"}: ` +
+          `${attempt.website_check === "site_checked" ? "the site was reached" : "the site was unavailable"} · ` +
+          `${count(attempt.documents_screened)} documents with verified coverage · ${count(attempt.documents_failed)} incomplete · ` +
+          `${count(attempt.documents_redirected)} redirected · ${count(attempt.documents_queued)} queued · lookback period not established.`));
+      } else {
+        block.append(element("p", "coverage-detail__meta", "No directory website search attempt is recorded for this place in the preliminary snapshot."));
+      }
+      if (researchIndex.generatedAt) block.append(element("p", "coverage-detail__meta", `Preliminary snapshot generated ${researchIndex.generatedAt}; it is not a live source check.`));
+      block.append(element("p", "coverage-detail__caveat",
+        "Preliminary screening is partial: failed, queued, redirected, and OCR-revalidated documents remain uninspected. The date range covered is not established."));
       return block;
     }
     if (view.state === "preliminary_only") {
