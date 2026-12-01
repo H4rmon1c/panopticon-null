@@ -1,0 +1,22 @@
+{
+ "source": "https://dora.colorado.gov/dora-divisions-programs-boards",
+ "retrieved_at": "2026-12-01T19:36:00Z",
+ "note": "Named subset only. DORA confirms these boards/commissions exist; it is not an enumeration of all state boards.",
+ "boards": [
+  {
+   "name": "Public Utilities Commission",
+   "parent": "Department of Regulatory Agencies",
+   "locator": "DORA Divisions, Programs, & Boards: Public Utilities Commission"
+  },
+  {
+   "name": "Colorado Civil Rights Commission",
+   "parent": "Department of Regulatory Agencies",
+   "locator": "DORA Divisions, Programs, & Boards: Colorado Civil Rights Commission"
+  },
+  {
+   "name": "Conservation Easement Oversight Commission",
+   "parent": "Department of Regulatory Agencies",
+   "locator": "DORA Divisions, Programs, & Boards: Conservation Easement Oversight Commission"
+  }
+ ]
+}

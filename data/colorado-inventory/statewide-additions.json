@@ -1,0 +1,1010 @@
+{
+ "schema_version": "pnull-statewide-additions-v1",
+ "generated_from": {
+  "manifest": {
+   "path": "fixtures/co-inventory/statewide/manifest.json",
+   "sha256": "sha256:795a0c69c0d33c739b8801fa437b0e71a333998624bf98d84c128123d872968d"
+  },
+  "judicial_districts": {
+   "path": "fixtures/co-inventory/statewide/judicial-districts.json",
+   "sha256": "sha256:51a9d54f5c3c6a6cecaafbb3a0ba52459a6aa1521aff88d026f6d4b6f114b8b4"
+  },
+  "committees": {
+   "path": "fixtures/co-inventory/statewide/committees.json",
+   "sha256": "sha256:2e8f357dd921b00da2b00e17505b22f64478fbc0cebe20665c100108e31ee035"
+  },
+  "dola_exceptions": {
+   "path": "fixtures/co-inventory/statewide/dola-exceptions.json",
+   "sha256": "sha256:3854384693be8cdc0f24ab337a6b7b6fa7196882947367c689b99e4d3c3f034a"
+  }
+ },
+ "registers": [
+  {
+   "register_id": "colo_const_art_iv",
+   "class": "executive_office",
+   "publisher": "State of Colorado",
+   "source_url": "https://www.colorado.gov/governor/",
+   "version": "Colo. Const. art. IV (current); homepages retrieved 2026-12-01",
+   "raw_input_rows": 2,
+   "in_scope_rows": 2,
+   "matched": 2,
+   "excluded": 0,
+   "unresolved": 0,
+   "exclusion_reasons": {},
+   "note": "The Governor and Lieutenant Governor are elected executive offices, not principal departments. The Secretary of State, Treasurer, and Attorney General are already represented as departments under C.R.S. 24-1-110."
+  },
+  {
+   "register_id": "leg_committees",
+   "class": "legislative_body",
+   "publisher": "Colorado General Assembly",
+   "source_url": "https://leg.colorado.gov/committees",
+   "version": "committees page retrieved 2026-12-01",
+   "raw_input_rows": 79,
+   "in_scope_rows": 63,
+   "matched": 45,
+   "excluded": 16,
+   "unresolved": 18,
+   "exclusion_reasons": {
+    "other_committees": "16 internal caucus, leadership-election, workplace-harassment and ethics entries; internal chamber governance, not a surveillance-technology decision body at launch"
+   },
+   "note": "The page's own 'Show all (N)' controls indicate 18 committees whose names are not present in the static response; they stay unresolved, not guessed."
+  },
+  {
+   "register_id": "crs_title_13",
+   "class": "judicial_body",
+   "publisher": "Colorado General Assembly, Office of Legislative Legal Services",
+   "source_url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-13.pdf",
+   "version": "C.R.S. 2024 (uncertified printout)",
+   "raw_input_rows": 26,
+   "in_scope_rows": 26,
+   "matched": 26,
+   "excluded": 0,
+   "unresolved": 0,
+   "exclusion_reasons": {},
+   "note": "C.R.S. 13-5-101 divides the state into 23 judicial districts; the 23rd (Douglas, Elbert, Lincoln) is effective January 7, 2025. County courts, water courts, probate and juvenile courts are subunits and are not separately counted."
+  },
+  {
+   "register_id": "dora_boards",
+   "class": "subdepartment_board",
+   "publisher": "Colorado Department of Regulatory Agencies",
+   "source_url": "https://dora.colorado.gov/dora-divisions-programs-boards",
+   "version": "retrieved 2026-12-01",
+   "raw_input_rows": 3,
+   "in_scope_rows": 3,
+   "matched": 3,
+   "excluded": 0,
+   "unresolved": null,
+   "denominator": null,
+   "exclusion_reasons": {},
+   "note": "Named subset only. No reliable statewide denominator: boards are created across departments and titles, and no single current register enumerates them."
+  },
+  {
+   "register_id": "authorities_intergovernmental",
+   "class": "authority_or_intergovernmental",
+   "publisher": null,
+   "source_url": null,
+   "version": null,
+   "raw_input_rows": 0,
+   "in_scope_rows": 0,
+   "matched": 0,
+   "excluded": 0,
+   "unresolved": null,
+   "denominator": null,
+   "exclusion_reasons": {},
+   "note": "No authoritative exhaustive register found. Subsets that could be closed later: DOLA special-district type classes once lgtype_id definitions are sourced; councils of governments from an official membership list; statutory authorities enumerated by enabling act."
+  }
+ ],
+ "summary_by_class": {
+  "executive_office": {
+   "denominator": 2,
+   "added": 2,
+   "unresolved": 0
+  },
+  "legislative_body": {
+   "denominator": 63,
+   "added": 45,
+   "unresolved": 18
+  },
+  "legislative_committee": {
+   "denominator": 60,
+   "added": 42,
+   "unresolved": 18
+  },
+  "judicial_body": {
+   "denominator": 26,
+   "added": 26,
+   "unresolved": 0
+  },
+  "subdepartment_board": {
+   "denominator": null,
+   "added": 3,
+   "unresolved": null,
+   "note": "named subset; no reliable denominator"
+  },
+  "authority_or_intergovernmental": {
+   "denominator": null,
+   "added": 0,
+   "unresolved": null,
+   "note": "no reliable denominator"
+  }
+ },
+ "totals": {
+  "bodies_added": 76,
+  "by_class": {
+   "executive_office": 2,
+   "judicial_body": 26,
+   "legislative_body": 3,
+   "legislative_committee": 42,
+   "subdepartment_board": 3
+  },
+  "committees_named": 42,
+  "committees_unresolved": 18,
+  "classes_with_reliable_denominator": 3,
+  "classes_without_reliable_denominator": 2
+ },
+ "overlap_with_geography": {
+  "institutional_bodies_with_geography_id": 0,
+  "geography_rows_with_institutional_id": 0,
+  "note": "Institutional bodies are state-level and carry no Census/DOLA GEOID. The single `us-co` geography row is a statewide selector, not an agency. Counts are additive: 34 prior institutional bodies + these additions, separate from 4,111 geography rows."
+ },
+ "authority_examples": [
+  {
+   "id": "us-co-authority-rtd",
+   "name": "Regional Transportation District",
+   "homepage": "https://www.rtd-denver.com/"
+  },
+  {
+   "id": "us-co-authority-drcog",
+   "name": "Denver Regional Council of Governments",
+   "homepage": "https://www.drcog.org/"
+  },
+  {
+   "id": "us-co-authority-sipa",
+   "name": "Statewide Internet Portal Authority",
+   "homepage": "https://www.cosipa.gov/"
+  },
+  {
+   "id": "us-co-authority-cneid",
+   "name": "Colorado New Energy Improvement District",
+   "homepage": "https://cneid.org/"
+  }
+ ],
+ "bodies": [
+  {
+   "id": "us-co-exec-governor",
+   "name": "Office of the Governor",
+   "class": "executive_office",
+   "parent_id": null,
+   "homepage": "https://www.colorado.gov/governor/",
+   "status": "active",
+   "source_id": "colo_const_art_iv",
+   "source_locator": "Colo. Const. art. IV, \u00a7 1; official homepage",
+   "note": ""
+  },
+  {
+   "id": "us-co-exec-lieutenant-governor",
+   "name": "Office of the Lieutenant Governor",
+   "class": "executive_office",
+   "parent_id": null,
+   "homepage": "https://ltgovernor.colorado.gov/",
+   "status": "active",
+   "source_id": "colo_const_art_iv",
+   "source_locator": "Colo. Const. art. IV, \u00a7 1; official homepage",
+   "note": ""
+  },
+  {
+   "id": "us-co-jud-court-of-appeals",
+   "name": "Colorado Court of Appeals",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "Colo. Const. art. VI, \u00a7 5; C.R.S. 13-3-101",
+   "note": ""
+  },
+  {
+   "id": "us-co-jud-branch",
+   "name": "Colorado Judicial Branch",
+   "class": "judicial_body",
+   "parent_id": null,
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. Title 13; Colo. Const. art. VI",
+   "note": ""
+  },
+  {
+   "id": "us-co-jud-supreme-court",
+   "name": "Colorado Supreme Court",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "Colo. Const. art. VI, \u00a7 2; C.R.S. 13-2-101",
+   "note": ""
+  },
+  {
+   "id": "us-co-jud-district-18",
+   "name": "Eighteenth Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-119",
+   "note": "Counties: Arapahoe"
+  },
+  {
+   "id": "us-co-jud-district-08",
+   "name": "Eighth Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-109",
+   "note": "Counties: Larimer and Jackson"
+  },
+  {
+   "id": "us-co-jud-district-11",
+   "name": "Eleventh Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-112",
+   "note": "Counties: Chaffee, Custer, Fremont, and Park"
+  },
+  {
+   "id": "us-co-jud-district-15",
+   "name": "Fifteenth Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-116",
+   "note": "Counties: Baca, Cheyenne, Kiowa, and Prowers"
+  },
+  {
+   "id": "us-co-jud-district-05",
+   "name": "Fifth Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-106",
+   "note": "Counties: Clear Creek, Eagle, Lake, and Summit"
+  },
+  {
+   "id": "us-co-jud-district-01",
+   "name": "First Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-102",
+   "note": "Counties: Gilpin and Jefferson"
+  },
+  {
+   "id": "us-co-jud-district-14",
+   "name": "Fourteenth Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-115",
+   "note": "Counties: Grand, Moffat, and Routt"
+  },
+  {
+   "id": "us-co-jud-district-04",
+   "name": "Fourth Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-105",
+   "note": "Counties: El Paso and Teller"
+  },
+  {
+   "id": "us-co-jud-district-19",
+   "name": "Nineteenth Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-120",
+   "note": "Counties: Weld"
+  },
+  {
+   "id": "us-co-jud-district-09",
+   "name": "Ninth Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-110",
+   "note": "Counties: Garfield, Pitkin, and Rio Blanco"
+  },
+  {
+   "id": "us-co-jud-district-02",
+   "name": "Second Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-103",
+   "note": "Counties: Denver (city and county)"
+  },
+  {
+   "id": "us-co-jud-district-17",
+   "name": "Seventeenth Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-118",
+   "note": "Counties: Adams and Broomfield"
+  },
+  {
+   "id": "us-co-jud-district-07",
+   "name": "Seventh Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-108",
+   "note": "Counties: Delta, Gunnison, Hinsdale, Montrose, Ouray, and San Miguel"
+  },
+  {
+   "id": "us-co-jud-district-16",
+   "name": "Sixteenth Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-117",
+   "note": "Counties: Bent, Crowley, and Otero"
+  },
+  {
+   "id": "us-co-jud-district-06",
+   "name": "Sixth Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-107",
+   "note": "Counties: Archuleta, La Plata, and San Juan"
+  },
+  {
+   "id": "us-co-jud-district-10",
+   "name": "Tenth Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-111",
+   "note": "Counties: Pueblo"
+  },
+  {
+   "id": "us-co-jud-district-03",
+   "name": "Third Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-104",
+   "note": "Counties: Las Animas and Huerfano"
+  },
+  {
+   "id": "us-co-jud-district-13",
+   "name": "Thirteenth Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-114",
+   "note": "Counties: Kit Carson, Logan, Morgan, Phillips, Sedgwick, Washington, and Yuma"
+  },
+  {
+   "id": "us-co-jud-district-12",
+   "name": "Twelfth Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-113",
+   "note": "Counties: Alamosa, Conejos, Costilla, Mineral, Rio Grande, and Saguache"
+  },
+  {
+   "id": "us-co-jud-district-20",
+   "name": "Twentieth Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-121",
+   "note": "Counties: Boulder"
+  },
+  {
+   "id": "us-co-jud-district-21",
+   "name": "Twenty-first Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-122",
+   "note": "Counties: Mesa"
+  },
+  {
+   "id": "us-co-jud-district-22",
+   "name": "Twenty-second Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-123",
+   "note": "Counties: Dolores and Montezuma"
+  },
+  {
+   "id": "us-co-jud-district-23",
+   "name": "Twenty-third Judicial District",
+   "class": "judicial_body",
+   "parent_id": "us-co-jud-branch",
+   "homepage": "https://www.courts.state.co.us/",
+   "status": "active",
+   "source_id": "crs_title_13",
+   "source_locator": "C.R.S. 13-5-123.1",
+   "note": "Counties: Douglas, Elbert, and Lincoln"
+  },
+  {
+   "id": "us-co-leg-general-assembly",
+   "name": "Colorado General Assembly",
+   "class": "legislative_body",
+   "parent_id": null,
+   "homepage": "https://leg.colorado.gov/",
+   "status": "active",
+   "source_id": "colo_const_art_v",
+   "source_locator": "Colo. Const. art. V, \u00a7 1",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-house",
+   "name": "Colorado House of Representatives",
+   "class": "legislative_body",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/",
+   "status": "active",
+   "source_id": "colo_const_art_v",
+   "source_locator": "Colo. Const. art. V, \u00a7\u00a7 1, 3",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-senate",
+   "name": "Colorado Senate",
+   "class": "legislative_body",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/",
+   "status": "active",
+   "source_id": "colo_const_art_v",
+   "source_locator": "Colo. Const. art. V, \u00a7\u00a7 1, 2",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-senate-agriculture-natural-resources",
+   "name": "Agriculture & Natural Resources",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-senate",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Senate Committees of Reference: Agriculture & Natural Resources",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-house-agriculture-water-natural-resources",
+   "name": "Agriculture, Water & Natural Resources",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-house",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "House Committees of Reference: Agriculture, Water & Natural Resources",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-house-appropriations",
+   "name": "Appropriations",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-house",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "House Committees of Reference: Appropriations",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-senate-appropriations",
+   "name": "Appropriations",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-senate",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Senate Committees of Reference: Appropriations",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-interim-artificial-intelligence-impact-task-force",
+   "name": "Artificial Intelligence Impact Task Force",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Interim Committees: Artificial Intelligence Impact Task Force",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-year-round-black-coloradan-racial-equity-study-commission",
+   "name": "Black Coloradan Racial Equity Study Commission",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Year-Round Committees: Black Coloradan Racial Equity Study Commission",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-house-business-affairs-labor",
+   "name": "Business Affairs & Labor",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-house",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "House Committees of Reference: Business Affairs & Labor",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-senate-business-labor-technology",
+   "name": "Business, Labor, & Technology",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-senate",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Senate Committees of Reference: Business, Labor, & Technology",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-year-round-capital-development-committee",
+   "name": "Capital Development Committee",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Year-Round Committees: Capital Development Committee",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-year-round-capitol-building-advisory-committee",
+   "name": "Capitol Building Advisory Committee",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Year-Round Committees: Capitol Building Advisory Committee",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-year-round-colorado-commission-on-uniform-state-laws",
+   "name": "Colorado Commission on Uniform State Laws",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Year-Round Committees: Colorado Commission on Uniform State Laws",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-year-round-colorado-health-insurance-exchange-oversight-committee",
+   "name": "Colorado Health Insurance Exchange Oversight Committee",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Year-Round Committees: Colorado Health Insurance Exchange Oversight Committee",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-interim-colorado-youth-advisory-council-committee",
+   "name": "Colorado Youth Advisory Council Committee",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Interim Committees: Colorado Youth Advisory Council Committee",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-interim-commission-on-medicaid",
+   "name": "Commission on Medicaid",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Interim Committees: Commission on Medicaid",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-year-round-committee-on-legal-services",
+   "name": "Committee on Legal Services",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Year-Round Committees: Committee on Legal Services",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-house-education",
+   "name": "Education",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-house",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "House Committees of Reference: Education",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-senate-education",
+   "name": "Education",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-senate",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Senate Committees of Reference: Education",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-house-energy-environment",
+   "name": "Energy & Environment",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-house",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "House Committees of Reference: Energy & Environment",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-year-round-executive-committee-of-the-legislative-council",
+   "name": "Executive Committee of the Legislative Council",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Year-Round Committees: Executive Committee of the Legislative Council",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-house-finance",
+   "name": "Finance",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-house",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "House Committees of Reference: Finance",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-senate-finance",
+   "name": "Finance",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-senate",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Senate Committees of Reference: Finance",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-house-health-human-services",
+   "name": "Health & Human Services",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-house",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "House Committees of Reference: Health & Human Services",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-senate-health-human-services",
+   "name": "Health & Human Services",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-senate",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Senate Committees of Reference: Health & Human Services",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-year-round-joint-budget-committee",
+   "name": "Joint Budget Committee",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Year-Round Committees: Joint Budget Committee",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-year-round-joint-technology-committee",
+   "name": "Joint Technology Committee",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Year-Round Committees: Joint Technology Committee",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-house-judiciary",
+   "name": "Judiciary",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-house",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "House Committees of Reference: Judiciary",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-senate-judiciary",
+   "name": "Judiciary",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-senate",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Senate Committees of Reference: Judiciary",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-year-round-legislative-audit-committee",
+   "name": "Legislative Audit Committee",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Year-Round Committees: Legislative Audit Committee",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-year-round-legislative-council",
+   "name": "Legislative Council",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Year-Round Committees: Legislative Council",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-interim-legislative-oversight-committee-concerning-colorado-jail-standards",
+   "name": "Legislative Oversight Committee Concerning Colorado Jail Standards",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Interim Committees: Legislative Oversight Committee Concerning Colorado Jail Standards",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-interim-legislative-oversight-committee-concerning-tax-policy-task-force",
+   "name": "Legislative Oversight Committee Concerning Tax Policy & Task Force",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Interim Committees: Legislative Oversight Committee Concerning Tax Policy & Task Force",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-senate-local-government-housing",
+   "name": "Local Government & Housing",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-senate",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Senate Committees of Reference: Local Government & Housing",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-interim-pension-review-commission",
+   "name": "Pension Review Commission",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Interim Committees: Pension Review Commission",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-interim-pension-review-subcommittee",
+   "name": "Pension Review Subcommittee",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Interim Committees: Pension Review Subcommittee",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-house-state-civic-military-veterans-affairs",
+   "name": "State, Civic, Military, & Veterans Affairs",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-house",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "House Committees of Reference: State, Civic, Military, & Veterans Affairs",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-senate-state-veterans-military-affairs",
+   "name": "State, Veterans, & Military Affairs",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-senate",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Senate Committees of Reference: State, Veterans, & Military Affairs",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-year-round-statutory-revision-committee",
+   "name": "Statutory Revision Committee",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Year-Round Committees: Statutory Revision Committee",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-senate-transportation-energy",
+   "name": "Transportation & Energy",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-senate",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Senate Committees of Reference: Transportation & Energy",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-interim-transportation-legislation-review-committee",
+   "name": "Transportation Legislation Review Committee",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Interim Committees: Transportation Legislation Review Committee",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-house-transportation-housing-local-government",
+   "name": "Transportation, Housing & Local Government",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-house",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "House Committees of Reference: Transportation, Housing & Local Government",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-interim-treatment-of-persons-with-behavioral-health-disorders-in-the-criminal-and-juvenile-justice-systems",
+   "name": "Treatment of Persons with Behavioral Health Disorders in the Criminal and Juvenile Justice Systems",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Interim Committees: Treatment of Persons with Behavioral Health Disorders in the Criminal and Juvenile Justice Systems",
+   "note": ""
+  },
+  {
+   "id": "us-co-leg-committee-year-round-water-resources-and-agriculture-review-committee",
+   "name": "Water Resources and Agriculture Review Committee",
+   "class": "legislative_committee",
+   "parent_id": "us-co-leg-general-assembly",
+   "homepage": "https://leg.colorado.gov/committees",
+   "status": "active",
+   "source_id": "leg_committees",
+   "source_locator": "Year-Round Committees: Water Resources and Agriculture Review Committee",
+   "note": ""
+  },
+  {
+   "id": "us-co-board-colorado-civil-rights-commission",
+   "name": "Colorado Civil Rights Commission",
+   "class": "subdepartment_board",
+   "parent_id": "us-co-state-regulatory-agencies",
+   "homepage": "https://dora.colorado.gov/dora-divisions-programs-boards",
+   "status": "active",
+   "source_id": "dora_boards",
+   "source_locator": "DORA Divisions, Programs, & Boards: Colorado Civil Rights Commission",
+   "note": "Named subset of DORA boards; the state has no single exhaustive register in this dataset."
+  },
+  {
+   "id": "us-co-board-conservation-easement-oversight-commission",
+   "name": "Conservation Easement Oversight Commission",
+   "class": "subdepartment_board",
+   "parent_id": "us-co-state-regulatory-agencies",
+   "homepage": "https://dora.colorado.gov/dora-divisions-programs-boards",
+   "status": "active",
+   "source_id": "dora_boards",
+   "source_locator": "DORA Divisions, Programs, & Boards: Conservation Easement Oversight Commission",
+   "note": "Named subset of DORA boards; the state has no single exhaustive register in this dataset."
+  },
+  {
+   "id": "us-co-board-public-utilities-commission",
+   "name": "Public Utilities Commission",
+   "class": "subdepartment_board",
+   "parent_id": "us-co-state-regulatory-agencies",
+   "homepage": "https://dora.colorado.gov/dora-divisions-programs-boards",
+   "status": "active",
+   "source_id": "dora_boards",
+   "source_locator": "DORA Divisions, Programs, & Boards: Public Utilities Commission",
+   "note": "Named subset of DORA boards; the state has no single exhaustive register in this dataset."
+  }
+ ]
+}
