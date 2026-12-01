@@ -250,7 +250,10 @@ try {
     `${report.coverage.ocr_revalidation_pending.toLocaleString()} legacy OCR mappings awaiting recheck`;
   const activeReferences = report.records.filter((item) => item.context_state !== 'withdrawn').length;
   const withdrawnContexts = report.records.length - activeReferences;
-  summary.textContent = `${activeReferences.toLocaleString()} preliminary references${withdrawnContexts ? ` · ${withdrawnContexts} withdrawn context${withdrawnContexts === 1 ? '' : 's'}` : ''} · ${report.coverage.jurisdictions_with_mentions} jurisdictions with linked references · ${(report.coverage.recorded_vote_entries ?? 0).toLocaleString()} recorded vote entries · ${ocrStatus} · complete search coverage is not established`;
+  const generated = Number.isFinite(Date.parse(report.generated_at)) ? report.generated_at.slice(0, 10) : 'date not recorded';
+  const screeningErrors = report.coverage.document_screening?.error ?? 0;
+  const screeningRedirects = report.coverage.document_screening?.redirected ?? 0;
+  summary.textContent = `${activeReferences.toLocaleString()} preliminary references (leads, not released decisions)${withdrawnContexts ? ` · ${withdrawnContexts} withdrawn context${withdrawnContexts === 1 ? '' : 's'}` : ''} · ${report.coverage.jurisdictions_with_mentions} jurisdictions with linked references · ${(report.coverage.recorded_actions ?? 0).toLocaleString()} recorded actions · ${(report.coverage.recorded_vote_entries ?? 0).toLocaleString()} recorded vote entries · snapshot generated ${generated} (not live) · ${screeningErrors.toLocaleString()} document checks incomplete · ${screeningRedirects.toLocaleString()} source redirects · ${ocrStatus} · lookback period not established · complete search coverage is not established`;
   if (jurisdiction) {
     const attempt = report.coverage.search_attempts?.find((item) => item.jurisdiction_ref === jurisdiction);
     scope.hidden = false;
@@ -261,7 +264,7 @@ try {
         `${attempt.historical_index_pages_checked === undefined ? 'historical index checks not recorded' : `${attempt.historical_index_pages_checked} historical index pages checked`} · ` +
         `${attempt.historical_index_errors === undefined ? 'historical index failures not recorded' : `${attempt.historical_index_errors} historical index checks failed`} · ` +
         `${attempt.agenda_meeting_pages_screened} agenda-platform meeting pages screened. ` +
-        'Documents count as incomplete while image, page, and document-part coverage is unverified. OCR can also miss content. These are partial source checks; the dates covered are not established.' :
+        'Documents count as incomplete while image, page, and document-part coverage is unverified. OCR can also miss content. These are partial source checks; the dates covered and the lookback period are not established.' :
       'No website discovery attempt is recorded for this jurisdiction. Its search coverage is not established.';
   }
   search.addEventListener('input', () => render(report));

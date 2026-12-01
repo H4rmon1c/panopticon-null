@@ -288,3 +288,93 @@
     max-height: 220px;
   }
 }
+
+/* Published-artifact totals. They keep directory entries, released decisions,
+   preliminary references, and motion records visibly separate. */
+.coverage-totals {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.coverage-total {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  padding: 8px 9px;
+  border: 1px solid rgba(111, 225, 241, .22);
+  background: rgba(4, 18, 24, .55);
+}
+
+.coverage-total__label {
+  color: #9fb7c0;
+  font-size: 8px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.coverage-total__value {
+  color: #f4fbfa;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.coverage-total__note {
+  color: #8da7b5;
+  font-size: 8px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.coverage-totals__dates,
+.coverage-totals__caveat {
+  margin: 8px 0 0;
+  color: #a9bbc3;
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.coverage-totals__caveat { margin-top: 5px; color: #c0cbd0; }
+
+.coverage-detail__state {
+  display: inline-block;
+  margin: 6px 0;
+  padding: 4px 8px;
+  border: 1px solid #4a9c91;
+  border-radius: 999px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.coverage-detail__state.is-released { color: #a3e9dc; border-color: #4a9c91; }
+.coverage-detail__state.is-preliminary-only { color: #f3c979; border-color: #b08a44; }
+.coverage-detail__state.is-records-not-indexed { color: #d4b9a6; border-color: #8a6d5e; }
+
+.coverage-detail__block {
+  margin: 10px 0;
+  padding: 8px 10px;
+  border-left: 2px solid rgba(111, 225, 241, .35);
+  background: rgba(111, 225, 241, .04);
+}
+
+.coverage-detail__block h4 {
+  margin: 0 0 4px;
+  color: #d8eef1;
+  font: 700 10px var(--mono);
+  letter-spacing: .05em;
+}
+
+.coverage-detail__links { display: flex; flex-wrap: wrap; }
+.coverage-result span.coverage-result__preliminary { color: #f3c979; }
+.coverage-result span.coverage-result__not-indexed { color: #cbb39f; }
+
+@media (max-width: 800px) {
+  .coverage-totals { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 520px) {
+  .coverage-totals { grid-template-columns: 1fr; }
+}
