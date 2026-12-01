@@ -2,7 +2,6 @@
 """Exercise the locked research schedule without making network requests."""
 import json
 import os
-import sys
 from pathlib import Path
 import subprocess
 import tempfile
@@ -11,7 +10,6 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 def main():
-    print('research-schedule test interpreter:', sys.executable, sys.version.split()[0], flush=True)
     # Bubblewrap's unshare-net setup uses NETLINK_ROUTE on Ubuntu; denying
     # AF_NETLINK at the service boundary prevents even sandbox startup.
     unit = (ROOT / 'deploy/selfhost/panopticon-research.service').read_text()
@@ -39,8 +37,13 @@ raise SystemExit(1 if sys.argv[4] == os.environ.get('PNUL_TEST_FAIL') else 0)
         data = base / 'private'
         data.mkdir()
         log = base / 'calls.jsonl'
+        # research.sh refuses symlinked binaries. /usr/bin/true is a symlink on
+        # newer merged-/usr images, so use a regular executable stub instead.
+        stub = base / 'pnull-stub'
+        stub.write_text('#!/bin/sh\nexit 0\n')
+        stub.chmod(0o755)
         environment = {**os.environ, 'PATH': f'{base}:/usr/bin:/bin', 'PNUL_REPO_DIR': str(ROOT),
-                       'PNUL_DATA_DIR': str(data), 'PNUL_BIN': '/usr/bin/true', 'PNUL_TEST_LOG': str(log)}
+                       'PNUL_DATA_DIR': str(data), 'PNUL_BIN': str(stub), 'PNUL_TEST_LOG': str(log)}
         environment.pop('PNUL_HELD_LOCKS', None)
         environment.pop('PNUL_TEST_FAIL', None)
         environment.pop('PNUL_ALLOW_TOWNCLOUD_PUBLIC', None)
