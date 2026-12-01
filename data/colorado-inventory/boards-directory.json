@@ -151,11 +151,11 @@
   "parent_linked": 75,
   "parent_not_established": 160,
   "records_endpoints_verified": 0,
-  "records_pages_audited": 50,
-  "records_index_candidates": 36,
-  "records_pages_unreachable": 1,
-  "records_pages_skipped_robots": 4,
-  "records_pages_not_audited": 185
+  "records_pages_audited": 110,
+  "records_index_candidates": 56,
+  "records_pages_unreachable": 6,
+  "records_pages_skipped_robots": 30,
+  "records_pages_not_audited": 125
  },
  "bodies": [
   {
@@ -1286,11 +1286,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://cci.colorado.gov/about",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Correctional Industries Advisory Committee",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-state-board-of-licensed-professional-counselor-examiners",
@@ -1301,11 +1304,14 @@
    "parent_link_state": "official_link_host",
    "homepage": "https://dpo.colorado.gov/ProfessionalCounselor",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Counselor Examiners, State Board of Licensed Professional",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-court-security-cash-fund-commission",
@@ -1316,11 +1322,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.coloradojudicial.gov/financial-services/court-security-cash-fund-commission-grant-program",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "official_page_only",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Court Security Cash Fund Commission",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-colorado-creative-industries-council",
@@ -1331,11 +1340,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://oedit.colorado.gov/colorado-creative-industries-advisory-council",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Creative Industries Council, Colorado",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-cumbres-toltec-scenic-railroad-commission",
@@ -1346,11 +1358,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://cumbrestoltec.com/about-us-2/",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Cumbres & Toltec Scenic Railroad Commission",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-board-of-trustees-for-the-colorado-school-for-the-deaf-and-blind",
@@ -1361,11 +1376,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://csdb.colorado.gov/board-of-trustees",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "official_page_only",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Deaf and Blind, Board of Trustees for the Colorado School for the",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": "403"
   },
   {
    "id": "us-co-board-colorado-commission-for-the-deaf-and-hard-of-hearing",
@@ -1376,11 +1394,16 @@
    "parent_link_state": "not_established",
    "homepage": "https://ccdhhdb.colorado.gov/",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Deaf and Hard of Hearing, Colorado Commission for the",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 1,
+   "records_link_sample": [
+    "https://sensecolorado.gov/coehdi/"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-colorado-dental-board",
@@ -1391,11 +1414,14 @@
    "parent_link_state": "official_link_host",
    "homepage": "https://dpo.colorado.gov/Dental",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Dental Board, Colorado",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-developmental-disabilities-council",
@@ -1406,11 +1432,17 @@
    "parent_link_state": "not_established",
    "homepage": "http://www.coddc.org/",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Developmental Disabilities Council",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 3,
+   "records_link_sample": [
+    "https://coddc.org/events/executive-committee-meeting-21-373-943-793-453-453-764-409-191-193-620-332-106/",
+    "https://coddc.org/events/membership-committee-meeting-19-477-447-579-129-787-143-246-342-753-823-579-381/"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-colorado-disability-funding-committee",
@@ -1421,11 +1453,16 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.colorado.gov/dfc",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Disability Funding Committee, Colorado",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 1,
+   "records_link_sample": [
+    "https://www.colorado.gov/agendas-and-minutes"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-early-childhood-leadership-commission",
@@ -1436,11 +1473,17 @@
    "parent_link_state": "not_established",
    "homepage": "http://www.earlychildhoodcolorado.org/",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Early Childhood Leadership Commission",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 2,
+   "records_link_sample": [
+    "http://www.earlychildhoodcolorado.org/meetings-calendar",
+    "http://www.earlychildhoodcolorado.org/eclc-meeting-information"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-economic-development-commission",
@@ -1451,11 +1494,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://oedit.colorado.gov/about/colorado-economic-development-commission",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Economic Development Commission",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-colorado-educational-and-cultural-facilities-authority-board-of-directors",
@@ -1466,11 +1512,17 @@
    "parent_link_state": "not_established",
    "homepage": "http://www.cecfa.org/",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Educational and Cultural Facilities Authority Board of Directors, Colorado",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 2,
+   "records_link_sample": [
+    "https://www.cecfa.org/calendar/",
+    "http://www.cecfa.org/"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-educator-safety-task-force",
@@ -1481,11 +1533,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://oss.colorado.gov/educator-safety-task-force",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Educator Safety Task Force",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-ehealth-commission",
@@ -1496,11 +1551,16 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.colorado.gov/OeHI",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: eHealth Commission",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 1,
+   "records_link_sample": [
+    "https://us02web.zoom.us/j/81793509959?pwd=UljwFWy36R9MgIxRZKFrxNL39tK2LO.1"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-electric-transmission-authority",
@@ -1511,11 +1571,16 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.cotransmissionauthority.com/",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Electric Transmission Authority",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 1,
+   "records_link_sample": [
+    "https://www.cotransmissionauthority.com/meetings"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-state-electrical-board",
@@ -1526,11 +1591,14 @@
    "parent_link_state": "official_link_host",
    "homepage": "https://dpo.colorado.gov/Electrical",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Electrical Board, State",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-electronic-recording-technology-board",
@@ -1541,11 +1609,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.ertb.org/",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "official_page_only",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Electronic Recording Technology Board",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-state-semtac-emergency-medical-and-trauma-services-advisory-council",
@@ -1556,11 +1627,17 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.colorado.gov/pacific/cdphe/semtac",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Emergency Medical and Trauma Services Advisory Council, State (SEMTAC)",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 3,
+   "records_link_sample": [
+    "https://www.colorado.gov/emergency-care/engage-with-us/ems-and-trauma-councils-task-forces-and-meetings",
+    "https://drive.google.com/drive/folders/0B0tmPQ67k3NVYjV1ZmZ1dFZtZW8?resourcekey=0-_ErloGDhJWqWIgLbmL7K2g&amp;usp=sharing"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-emergency-medical-practice-advisory-council",
@@ -1571,11 +1648,17 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.colorado.gov/cdphe/empac",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Emergency Medical Practice Advisory Council",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 4,
+   "records_link_sample": [
+    "https://www.colorado.gov/emergency-care/engage-with-us/ems-and-trauma-councils-task-forces-and-meetings",
+    "https://drive.google.com/drive/folders/0B0tmPQ67k3NVcmdPZjBDV09NSTQ?resourcekey=0-JmEtB3XzYf2i4sXe2T94AQ&amp;usp=drive_link"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-employee-ownership-commission",
@@ -1586,11 +1669,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://oedit.colorado.gov/colorado-employee-ownership-commission",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Employee Ownership Commission",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-energy-impact-assistance-state-advisory-committee",
@@ -1601,11 +1687,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://dlg.colorado.gov/eiaf-advisory-committee",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Energy Impact Assistance State Advisory Committee",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-colorado-energy-research-authority",
@@ -1631,11 +1720,14 @@
    "parent_link_state": "official_link_host",
    "homepage": "https://cdphe.colorado.gov/ej/advisory-board",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Environmental Justice Advisory Board",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-state-board-of-equalization",
@@ -1646,11 +1738,14 @@
    "parent_link_state": "official_link_host",
    "homepage": "https://cdola.colorado.gov/state-board-of-equalization",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Equalization, State Board of",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-independent-ethics-commission",
@@ -1661,11 +1756,17 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.colorado.gov/iec",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Ethics Commission, Independent",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 8,
+   "records_link_sample": [
+    "https://www.colorado.gov/agendas",
+    "https://www.colorado.gov/minutes"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-governor-s-board-of-ethics",
@@ -1706,11 +1807,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://hcpf.colorado.gov/facility-provider-fee-enterprise-support-board#:~:text=The%20Facility%20Provider%20Fee%20Enterprise,Nursing%20and%20Intermediate%20Care%20facilities.",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Facility Provider Fee Enterprise Support Board",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-colorado-commission-on-family-medicine",
@@ -1721,11 +1825,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.cofmr.org/commission-on-family-medicine#:~:text=Established%20in%201977%20by%20the,underserved%20areas%20of%20the%20state.",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Family Medicine, Colorado Commission on",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-financial-services-board",
@@ -1736,11 +1843,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://financialservices.colorado.gov/",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Financial Services Board",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-fire-and-police-pension-association-board-of-directors",
@@ -1751,11 +1861,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.fppaco.org/board-of-directors",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Fire and Police Pension Association Board of Directors",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-fire-service-training-and-certification-advisory-board",
@@ -1766,11 +1879,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://dfpc.colorado.gov/fire-service-training-and-certification-advisory-board",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Fire Service Training and Certification Advisory Board",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-food-systems-advisory-council",
@@ -1781,11 +1897,14 @@
    "parent_link_state": "not_established",
    "homepage": "http://www.cofoodsystemscouncil.org/",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "official_page_only",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Food Systems Advisory Council",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": "000"
   },
   {
    "id": "us-co-board-denver-metropolitan-football-stadium-district-board-of-directors",
@@ -1796,11 +1915,14 @@
    "parent_link_state": "not_established",
    "homepage": "http://mfsd.com/#board",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Football Stadium District Board of Directors , Denver Metropolitan",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-forest-health-advisory-council",
@@ -1811,11 +1933,14 @@
    "parent_link_state": "official_link_host",
    "homepage": "https://dnr.colorado.gov/divisions/forestry/colorado-forest-health-council",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Forest Health Advisory Council",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-board-of-directors-front-range-passenger-rail-district",
@@ -1826,11 +1951,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.ridethefrontrange.com/about-the-district",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "official_page_only",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Front Range Passenger Rail District, Board of Directors",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": "403"
   },
   {
    "id": "us-co-board-colorado-limited-gaming-control-commission",
@@ -1841,11 +1969,17 @@
    "parent_link_state": "not_established",
    "homepage": "https://sbg.colorado.gov/limited-gaming-control-commission",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Gaming Control Commission, Colorado Limited",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 17,
+   "records_link_sample": [
+    "https://sbg.colorado.gov/sites/sbg/files/documents/1-15-26Publicminutes_0.pdf",
+    "https://sbg.colorado.gov/sites/sbg/files/documents/2-19-26Publicminutes_0.pdf"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-geologic-storage-stewardship-enterprise",
@@ -1886,11 +2020,17 @@
    "parent_link_state": "not_established",
    "homepage": "http://www.goco.org/board",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Great Outdoors Colorado Trust Fund Board",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 2,
+   "records_link_sample": [
+    "http://www.goco.org/sites/default/files/2026%20GOCO%20Meeting%20Dates.1.pdf",
+    "http://www.goco.org/about/board/board-minutes-upcoming-events"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-ground-water-commission",
@@ -1901,11 +2041,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://openei.org/wiki/Colorado_Ground_Water_Commission",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "official_page_only",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Ground Water Commission",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-health-benefits-exchange-board",
@@ -1916,11 +2059,16 @@
    "parent_link_state": "not_established",
    "homepage": "https://connectforhealthco.com/",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Health Benefits Exchange Board",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 1,
+   "records_link_sample": [
+    "https://connectforhealthco.com/all-upcoming-meetings/"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-colorado-health-facilities-authority-board-of-directors",
@@ -1931,11 +2079,14 @@
    "parent_link_state": "not_established",
    "homepage": "http://www.cohfa.org/",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "official_page_only",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Health Facilities Authority Board of Directors, Colorado",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-health-insurance-affordability-enterprise-board",
@@ -1946,11 +2097,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://doi.colorado.gov/insurance-products/health-insurance/health-insurance-legislation/health-insurance-affordability",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Health Insurance Affordability Enterprise Board",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-colorado-health-service-corps-advisory-council",
@@ -1961,11 +2115,17 @@
    "parent_link_state": "not_established",
    "homepage": "https://leg.colorado.gov/bills/sb17-137",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Health Service Corps Advisory Council, Colorado",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 6,
+   "records_link_sample": [
+    "https://leg.colorado.gov/committee_meeting_hearing_items/21372/votes/27850",
+    "https://leg.colorado.gov/committee_meeting_hearing_summary/21372"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-state-board-of-health",
@@ -1976,11 +2136,14 @@
    "parent_link_state": "official_link_host",
    "homepage": "https://cdphe.colorado.gov/board-of-health",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Health, State Board of",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-healthcare-affordability-and-sustainability-enterprise",
@@ -1991,11 +2154,17 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.colorado.gov/pacific/hcpf/colorado-healthcare-affordability-and-sustainability-enterprise-chase-board",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Healthcare Affordability and Sustainability Enterprise",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 33,
+   "records_link_sample": [
+    "https://hcpf.colorado.gov/sites/g/files/lrnvjt4251/files/CHASE%20Board%20Agenda%20-%20November%2017%2C%202026.pdf",
+    "https://hcpf.colorado.gov/sites/g/files/lrnvjt4251/files/November%2017%202026%20CHASE%20Board%20meeting.pdf"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-higher-education-competitive-research-advisory-board-of-directors",
@@ -2006,11 +2175,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.colorado.edu/controller/policies/colorado-higher-education-competitive-research-authority-checra",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "official_page_only",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Higher Education Competitive Research Advisory Board of Directors",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-colorado-commission-on-higher-education",
@@ -2021,11 +2193,14 @@
    "parent_link_state": "official_link_host",
    "homepage": "https://cdhe.colorado.gov/about-us/about-cche/general-information/commissioners",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Higher Education, Colorado Commission on",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-colorado-historic-preservation-review-board",
@@ -2036,11 +2211,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.historycolorado.org/colorado-historic-preservation-and-state-register-review-boards#:~:text=The%20purpose%20of%20the%20Colorado,National%20Register%20in%20Washington%2C%20DC",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "official_page_only",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Historic Preservation Review Board, Colorado",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-colorado-historical-records-advisory-board",
@@ -2051,11 +2229,17 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.colorado.gov/pacific/archives/CHRAB",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Historical Records Advisory Board, Colorado",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 2,
+   "records_link_sample": [
+    "https://www.colorado.gov/chrab/meetings-minutes",
+    "https://dpa.colorado.gov/public-notice-to-all-dpa-vendors-contractors"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-and-civil-government-in-education-commission-history-culture-social-contributions",
@@ -2066,11 +2250,14 @@
    "parent_link_state": "official_link_host",
    "homepage": "https://www.cde.state.co.us/standardsandinstruction/1192commission",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: History, Culture, Social Contributions, and Civil Government in Education Commission",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-colorado-hiv-alliance-for-prevention-care-and-treatment",
@@ -2081,11 +2268,16 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.colorado.gov/pacific/cdphe/colorado-hiv-alliance-prevention-care-and-treatment",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: HIV Alliance for Prevention, Care and Treatment, Colorado",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 1,
+   "records_link_sample": [
+    "https://drive.google.com/open?id=1vxycPWjaRBRfOF3rOy5bExlgMedlBvuo"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-colorado-housing-and-finance-authority-board-of-directors",
@@ -2096,11 +2288,14 @@
    "parent_link_state": "not_established",
    "homepage": "http://www.chfainfo.com/",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "official_page_only",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Housing and Finance Authority Board of Directors, Colorado",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": "403"
   },
   {
    "id": "us-co-board-state-housing-board",
@@ -2111,11 +2306,14 @@
    "parent_link_state": "official_link_host",
    "homepage": "https://cdola.colorado.gov/state-housing-board",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Housing Board, State",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-state-board-of-human-services",
@@ -2126,11 +2324,17 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.colorado.gov/pacific/cdhs-boards-committees-collaboration/state-board-human-services",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Human Services, State Board of",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 2,
+   "records_link_sample": [
+    "https://ccdhhdb.colorado.gov/",
+    "https://www.colorado.gov/our-partners/boards-and-commissions/public-meeting-calendar"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-colorado-human-trafficking-council",
@@ -2141,11 +2345,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://dcj.colorado.gov/dcj-offices/ovp/human-trafficking-council",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Human Trafficking Council, Colorado",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-identity-theft-and-financial-fraud-board",
@@ -2156,11 +2363,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.colorado.gov/pacific/cbi/identity-theft-fraud-and-cyber-crimes-victim-support",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "official_page_only",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Identity Theft and Financial Fraud Board",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-independent-judicial-discipline-adjudicative-board",
@@ -2186,11 +2396,14 @@
    "parent_link_state": "not_established",
    "homepage": "http://coloradosilc.org/",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "official_page_only",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Independent Living Council, Statewide",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": "403"
   },
   {
    "id": "us-co-board-independent-state-elected-official-pay-commission",
@@ -2216,11 +2429,17 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.colorado.gov/ccia",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Indian Affairs, Colorado Commission on",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 6,
+   "records_link_sample": [
+    "https://www.colorado.gov/ccia-meetings/quarterly-meetings",
+    "https://www.colorado.gov/ccia-meetings/health-and-wellness-committee-meetings"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-institute-of-cannabis-research-governing-board",
@@ -2231,11 +2450,16 @@
    "parent_link_state": "not_established",
    "homepage": "https://www.instituteofcannabisresearchcolorado.org/",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "index_candidate",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Institute of Cannabis Research Governing Board",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 1,
+   "records_link_sample": [
+    "https://www.instituteofcannabisresearchcolorado.org/meetings/"
+   ],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-state-inter-agency-coordinating-council",
@@ -2246,11 +2470,14 @@
    "parent_link_state": "not_established",
    "homepage": "https://ectacenter.org/topics/intercoord/intercoord.asp",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "official_page_only",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Inter-agency Coordinating Council, State",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-interbasin-compact-committee",
@@ -2261,11 +2488,14 @@
    "parent_link_state": "official_link_host",
    "homepage": "https://cwcb.colorado.gov/about-us/interbasin-compact-committee",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "skipped_robots",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Interbasin Compact Committee",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": null
   },
   {
    "id": "us-co-board-statewide-internet-portal-authority",
@@ -2276,11 +2506,14 @@
    "parent_link_state": "not_established",
    "homepage": "http://www.colorado.gov/sipa",
    "homepage_state": "listed",
-   "records_endpoint_state": "not_audited",
+   "records_endpoint_state": "official_page_only",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Internet Portal Authority, Statewide",
-   "note": "Department/parent linkage is not established by this register; the official link is the directory entry."
+   "note": "Department/parent linkage is not established by this register; the official link is the directory entry.",
+   "records_link_count": 0,
+   "records_link_sample": [],
+   "records_audit_http": "200"
   },
   {
    "id": "us-co-board-commission-on-judicial-discipline",
