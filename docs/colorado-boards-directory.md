@@ -26,10 +26,11 @@ Office of the Governor, retrieved **2026-12-01**, page SHA-256
 | Parent department linked by official link host | 75 |
 | Parent department not established | 160 |
 | Records indexes verified | 0 |
-| Verified single meeting/record pages | 3 |
-| Candidate meeting/records links (unverified) | 39 |
-| Pages skipped by robots | 55 |
-| Linked pages not audited | 79 |
+| Verified single meeting/record pages | 4 |
+| Candidate meeting/records links (unverified) | 42 |
+| Document candidates (not indexes) | 1 |
+| Pages skipped by robots | 112 |
+| Linked pages not audited | 0 |
 
 The register is not a legal enumeration. It lists boards and commissions
 requiring **gubernatorial appointment**, so elected boards are outside it:
@@ -85,12 +86,14 @@ DNR, DOLA, Treasury, Law, Agriculture, Public Safety); and a clear residual gap.
   page, not a verified agenda/minutes index;
 - that any board has a met or screened records window.
 
-## Bounded records-index audit (133 pages, 39 candidates verified)
+## Bounded records-index audit (212 pages, all linked pages audited)
 
-Bounded batches have fetched 133 official board pages, one request each after a
-robots check. Result: **39 pages expose at least one meeting/agenda/minutes
-link** (candidate index), **36 expose no such link or a non-HTML document**, and
-**55 were skipped by robots policy**, with **79 linked pages not audited**.
+Bounded batches fetched all **212 linked official board pages**, one request each
+after a robots check. Result: **42 pages expose at least one
+meeting/agenda/minutes link** (candidate index), **1 exposes only a meeting
+document**, **53 expose no such link or were unreachable/non-HTML**, and
+**112 were skipped by robots policy**. **0 linked pages remain unaudited**; 23
+bodies have no official link in the register.
 
 Each candidate was verified with one strongest official `.gov`/`.us` destination
 fetch under the same robots, rate, and byte limits (64 MiB total, 1.5 MiB per
@@ -99,29 +102,32 @@ page, one second per host).
 | Verification outcome | Count |
 | --- | ---: |
 | Verified meeting/records index | **0** |
-| Verified single meeting/record page | **3** |
-| Candidate could not be verified | **39** |
+| Verified single meeting/record page | **4** |
+| Document candidate (meeting agenda PDF, not an index) | **1** |
+| Index candidate could not be verified | **42** |
 | — blocked by robots (fail closed) | 20 |
 | — no official `.gov`/`.us` destination | 10 |
 | — destination returned HTTP 403 | 4 |
-| — page fetched but only keyword context | 5 |
+| — page fetched but only keyword context | 8 |
 
 Verified pages: the Colorado Aeronautical Board
 [meeting minutes](https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board/cab-meeting-minutes-1),
 the Colorado Transportation Investment Office
-[board agenda](https://www.codot.gov/programs/ctio/board-meetings/agenda), and the
+[board agenda](https://www.codot.gov/programs/ctio/board-meetings/agenda), the
 Colorado Natural Areas Council
-[meeting page](https://cpw.state.co.us/committees/colorado-natural-areas-council/meetings/colorado-natural-areas-council-meeting-0)
-(HTTP 200, official HTML, dated/named meeting records). They are single-record
-pages, not complete indexes, so no date-window traversal is claimed.
+[meeting page](https://cpw.state.co.us/committees/colorado-natural-areas-council/meetings/colorado-natural-areas-council-meeting-0),
+and the Colorado Transportation Commission
+[meeting materials](https://www.codot.gov/about/transportation-commission/meeting-agenda)
+(HTTP 200, official HTML). They are single-record pages, not complete indexes, so
+no date-window traversal is claimed.
 
-The dominant blocker is robots policy: 55 of the 133 pages and 20 of the 39
+The dominant blocker is robots policy: **112 of the 212** pages and 20 of the 42
 candidate destinations returned a robots response the collector must not
 override (mostly 403 to the collector's user agent, plus explicit disallow
 rules). Those bodies currently have **no permitted automated records endpoint**
 from this register; this is a source access limitation, not a no-record finding.
-Eighteen audited homepages were unreachable, one returned 404, and four
-candidate destinations returned HTTP 403; five fetched pages were keyword-only.
+Twenty-six audited homepages were unreachable, two returned 404, and four
+candidate destinations returned HTTP 403; eight fetched pages were keyword-only.
 
 A keyword link is a **candidate**, not a verified endpoint. No page was archived,
 no source policy was recorded for a collector run, and no meeting was screened.
@@ -132,10 +138,10 @@ in [`fixtures/co-inventory/statewide/records-audit.json`](../fixtures/co-invento
 
 1. **Department linkage:** 75 are linked by official host; the remaining 160 need
    a departmental source (enabling act or department board list).
-2. **Remaining records endpoints:** audit the remaining **79 linked pages** in
-   bounded batches and verify any new candidates. Where robots policy blocks the
-   collector, record the block and leave the endpoint not established rather than
-   bypassing it. 23 bodies have no official link in this register and cannot be
+2. **Records endpoints:** every linked page is now audited; no permitted
+   automated index was verified. Where robots policy blocks the collector, the
+   block is recorded and the endpoint is left not established rather than
+   bypassed. 23 bodies have no official link in this register and cannot be
    audited until a sourced link exists.
 3. **Legislative hidden committees:** resolve the 18 names the committees page
    hides behind “Show all”, using an official per-session source.
