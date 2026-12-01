@@ -19,7 +19,7 @@
    "sha256": "47a417579d611d2ba33a40c3636687cd63cfbb08be28b389d059ceab897afb08",
    "generated_at": "2026-11-11T23:05:18.081259+00:00"
   },
-  "collection_coverage_present": false
+  "collection_coverage_present": true
  },
  "target_lookback": null,
  "search_coverage_state": "not_established",
