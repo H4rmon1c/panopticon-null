@@ -1,0 +1,118 @@
+{
+ "schema_version": "pnull-collection-coverage-v1",
+ "bound_artifact": {
+  "path": "web/panopticon-terminal/public/research-signals.json",
+  "sha256": "sha256:47a417579d611d2ba33a40c3636687cd63cfbb08be28b389d059ceab897afb08",
+  "generated_at": "2026-11-11T23:05:18.081259+00:00",
+  "state": "preliminary"
+ },
+ "target_lookback": {
+  "months": 24,
+  "start": "2024-12-01",
+  "end": "2026-12-01",
+  "basis": "two annual meeting cycles before the launch date; chosen by the lead, not measured from a run",
+  "achieved_bodies": 0,
+  "achieved_intervals": 0,
+  "note": "Every search attempt reports lookback_period: null. The target is an aspiration, not coverage."
+ },
+ "achieved_coverage": {
+  "state": "not_established",
+  "bodies_with_measured_interval": 0,
+  "bodies_with_complete_screening": 0,
+  "bodies_with_partial_screen": null,
+  "note": "Documents_screened is 0 on all 1,580 attempts while 28,884 failed screens remain. The historical 545 partial-screen measure cannot be recomputed from public data."
+ },
+ "totals": {
+  "roster_rows": 4111,
+  "attempts": 1580,
+  "website_reached": 967,
+  "website_unavailable": 613,
+  "portal_or_agenda_page": 7,
+  "documents_failed": 28884,
+  "attempts_with_failures": 558,
+  "documents_redirected": 1836,
+  "attempts_with_redirects": 10,
+  "documents_screened": 0,
+  "attempts_with_screened_documents": 0,
+  "documents_queued": 0,
+  "attempts_with_queued_documents": 0,
+  "attempts_failed_and_redirected": 10,
+  "preliminary_references": 289,
+  "jurisdictions_with_references": 61,
+  "bodies_with_complete_screening": 0,
+  "bodies_with_measured_interval": 0
+ },
+ "roster_by_kind": {
+  "county": 64,
+  "district_provisional": 3595,
+  "municipality": 273,
+  "school_district": 178,
+  "state": 1
+ },
+ "references": {
+  "by_kind": {
+   "matter_reference": 57,
+   "meeting_document": 226,
+   "official_page_context": 6
+  },
+  "by_source_family": {
+   "direct_government": 74,
+   "legistar": 57,
+   "municipal_or_other": 136,
+   "revize": 21,
+   "towncloud": 1
+  },
+  "by_jurisdiction_kind": {
+   "county": 12,
+   "district_provisional": 13,
+   "municipality": 36
+  }
+ },
+ "backlog": {
+  "by_cause": {
+   "website_unavailable": 613,
+   "documents_failed_incomplete_or_parser": 28884,
+   "documents_redirected": 1836,
+   "portal_or_agenda_retrieved": 7,
+   "documents_queued_reported": 0
+  },
+  "overlap": {
+   "failed_and_redirected_attempts": 10,
+   "note": "All redirected attempts also carry failed-screen counts, so redirect and failure totals must not be added as disjoint work."
+  },
+  "largest_verifiable_group": {
+   "group": "documents_failed (incomplete page/part or parser failure)",
+   "count": 28884,
+   "share_of_attempts_with_any_screen": 0.9402,
+   "repairability": "blocked: the private capture store, OCR/Tesseract sandbox, and bwrap are absent in this checkout"
+  }
+ },
+ "discrepancies": [
+  {
+   "against": "docs/colorado-coverage-metrics-2026-11-11.md",
+   "issue": "545 partial screens at 21:47Z cannot be recomputed; documents_screened is 0 in the checked-in export",
+   "scope": "public snapshot only"
+  },
+  {
+   "against": "docs/colorado-coverage-metrics-2026-11-11.md",
+   "issue": "table preliminary-reference column sums to 56; the checked-in snapshot has 61 jurisdictions (municipalities 36, not 31)",
+   "scope": "distinct jurisdictions with references"
+  },
+  {
+   "against": "docs/colorado-coverage-metrics-2026-11-11.md",
+   "issue": "289/61 is attributed to a private 2026-11-12T01:33Z snapshot; the public artifact is generated_at 2026-11-11T23:05:18Z",
+   "scope": "artifact dating"
+  }
+ ],
+ "operator_rerun": [
+  "python3 scripts/colorado-research.py --data-dir /private/panopticon-research screen-documents --pnull-bin /absolute/path/to/pnull --retry-errors --ocr --limit 300",
+  "python3 scripts/colorado-research.py --data-dir /private/panopticon-research ocr-saved --pnull-bin /absolute/path/to/pnull --limit 30 --workers 2",
+  "python3 scripts/colorado-research.py --data-dir /private/panopticon-research export --output /absolute/staging/public/research-signals.json --assets-dir /absolute/staging/research-portraits"
+ ],
+ "notes": [
+  "A website reached is not a search. A submitted query is not a complete lookback.",
+  "A complete no-match requires complete screening; 0 bodies have it.",
+  "Failures are preserved as errors, never counted as no-match results.",
+  "The existing dated public snapshot is preserved; no new collection run is claimed."
+ ]
+}
