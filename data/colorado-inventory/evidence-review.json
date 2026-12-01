@@ -1,0 +1,480 @@
+{
+ "schema_version": "pnull-evidence-review-v1",
+ "generated_from": {
+  "sidecar_glob": "*-motion-v1.json",
+  "sidecar_digests": {
+   "buenavista-motion-v1.json": "sha256:fdb52e34055d79865e89bae69e0aee288d54f1d170268081131cc39ded3f3193",
+   "clearcreek-motion-v1.json": "sha256:781d16d03a691022d055faf62ecee483981a899c070376a81813875e762b7e0c",
+   "columbine-motion-v1.json": "sha256:c20449400f8f06e7d4c8fb1d8fe81f82805b71f152d45d2cc670c92b60b49bc3",
+   "cortez-motion-v1.json": "sha256:14f7416261c5712d1fd9d294d14b00dd32a72713c01917bb118a515f0a6d51fb",
+   "garden-city-motion-v1.json": "sha256:b012e04f0d0ad4c54865b2ca715626ce27fb22b212289b9e90a99d85fce5edf8",
+   "georgetown-motion-v1.json": "sha256:6da4103969b33320e38d541efc8aa191c2707792717eb4cb9a3a8421c272143d",
+   "gunnison-motion-v1.json": "sha256:1792b81cc26044f4093329d183b77b32263bc9585c1d9175b14146084c4f203f",
+   "hudson-motion-v1.json": "sha256:12a488927c51054390bc87ad82a941308592dbaf79f1fc02d0c1b4684e705fc8",
+   "keenesburg-motion-v1.json": "sha256:b961e537e57e2a39de9e6bf8ac16b049f73242a52d2b520f897779682763deae",
+   "ouray-motion-v1.json": "sha256:98d43357cca42b466c35547ab24ad8a35cec4f94cb05081de81b6e03ba23f592",
+   "yuma-motion-v1.json": "sha256:99036da2228d4130ff8839e5fe28640d51d51aa246bec5fff2cf77f5b8cca94c"
+  },
+  "snapshot_decisions": 5,
+  "research_records": 289
+ },
+ "gate_path_to_promote": [
+  "add a fixtures/atlas/cases/<case>.v2.json manifest citing this sidecar's exact source and locator",
+  "record a current source-policy review for the exact endpoint",
+  "preserve a private HTTPS fetch receipt whose SHA-256 matches the cited bytes",
+  "run `cargo run --locked -p pnull-cli -- atlas requirements` to get the case-level release binding",
+  "record the release decision / atlas_release allowlist entry",
+  "export with `cargo run --locked -p pnull-cli -- --site-url \"$PNUL_SITE_URL\" atlas export`"
+ ],
+ "sidecars": [
+  {
+   "file": "buenavista-motion-v1.json",
+   "schema_version": "pnull-buenavista-motion-v1",
+   "state": "available",
+   "jurisdiction_ref": "us-co-place-0810105",
+   "jurisdiction": "Buena Vista",
+   "body": "Board of Trustees",
+   "meeting_date": "2025-01-28",
+   "motion": "Direct staff to evaluate a Chaffee County partnership concerning Flock cameras and return an MOU for consideration",
+   "outcome": "Carried; four AYES, two NYES",
+   "vote_record_state": "direct",
+   "direct_vote_rows": 6,
+   "consent_block_roll_call_rows": 0,
+   "positions_without_individual_vote": [],
+   "unrecorded_vote": null,
+   "corrections": [],
+   "source": {
+    "url": "https://www.buenavistaco.gov/AgendaCenter/ViewFile/Minutes/_01282025-1883",
+    "sha256": "4af96edb75e01a5447b372128f379ad14416e7a23ec8a7b36f3f91096364353c",
+    "text_sha256": "48f4e437621dbec0089da4a5347e9097637b8862975b3b1b47d9a9f83dfc6174",
+    "locator": "OCR page 7",
+    "receipt_sha256": "444d3793d4333d77fca457312134090e3fe25e1f10c31956b75d104a35c94c2b",
+    "captured_at": "2026-11-11T12:31:37.095159+00:00"
+   },
+   "authorization_vs_execution": {
+    "authorization": "not established",
+    "execution": "not stated",
+    "payment": "not stated",
+    "deployment": "not established",
+    "source_note": "Sidecar notice is authoritative for these gaps."
+   },
+   "gate_decision": "standalone_sidecar_only",
+   "gate_reason": "public research exhibit with source locator and digest; no case manifest, case-level release binding, or atlas_release allowlist entry, so it is not an atlas decision",
+   "atlas_release_candidate": false,
+   "atlas_release_blocker": "no case manifest + case-level release binding + atlas_release allowlist entry"
+  },
+  {
+   "file": "clearcreek-motion-v1.json",
+   "schema_version": "pnull-clearcreek-motion-v1",
+   "state": "available",
+   "jurisdiction_ref": "us-co-county-08019",
+   "jurisdiction": "Clear Creek County",
+   "body": "Board of County Commissioners",
+   "meeting_date": "2025-12-16",
+   "motion": "Consent agenda including an Axon quote and master services agreement for body-worn cameras, in-car video, TASER devices, digital evidence storage and software licensing",
+   "outcome": "Consent agenda passed unanimously",
+   "vote_record_state": "consent_block",
+   "direct_vote_rows": 0,
+   "consent_block_roll_call_rows": 0,
+   "positions_without_individual_vote": [
+    "George Marlin",
+    "Jodie Hartman Ball",
+    "Rebecca Lloyd"
+   ],
+   "unrecorded_vote": null,
+   "corrections": [],
+   "source": {
+    "url": "https://www.clearcreekcounty.us/AgendaCenter/ViewFile/Minutes/_12162025-901",
+    "sha256": "3029fdaa63306a107060a576a155347e2aee2e93f8aef4d9a347988275d2100c",
+    "text_sha256": "a24269216b3fc283d8f9b9b3e2eb6449f4678a95d6ae78ada406cd590036f7a8",
+    "locator": "extracted lines 38\u201357",
+    "receipt_sha256": "2415f9f8ff995f71a2025f8889fb78cc77cf42dd86cad03788cfd1ca6a36ebc8",
+    "captured_at": "2026-11-11T12:33:14.980652+00:00"
+   },
+   "authorization_vs_execution": {
+    "authorization": "not established",
+    "execution": "not established",
+    "payment": "not established",
+    "deployment": "not established",
+    "source_note": "Sidecar notice is authoritative for these gaps."
+   },
+   "gate_decision": "standalone_sidecar_only",
+   "gate_reason": "public research exhibit with source locator and digest; no case manifest, case-level release binding, or atlas_release allowlist entry, so it is not an atlas decision",
+   "atlas_release_candidate": false,
+   "atlas_release_blocker": "no case manifest + case-level release binding + atlas_release allowlist entry"
+  },
+  {
+   "file": "columbine-motion-v1.json",
+   "schema_version": "pnull-columbine-motion-v1",
+   "state": "available",
+   "jurisdiction_ref": "us-co-place-0816385",
+   "jurisdiction": "Columbine Valley",
+   "body": "Board of Trustees",
+   "meeting_date": "2025-05-20",
+   "motion": "Approve a Littleton license agreement described as allowing the town to place a Flock camera in Littleton right-of-way",
+   "outcome": "Motion passed unanimously",
+   "vote_record_state": "not_established",
+   "direct_vote_rows": 0,
+   "consent_block_roll_call_rows": 0,
+   "positions_without_individual_vote": [
+    "Bill Dotson",
+    "Mike Giesen",
+    "Dave Huelskamp",
+    "Ed Icenogle",
+    "Betsy McCain",
+    "Al Timothy"
+   ],
+   "unrecorded_vote": null,
+   "corrections": [],
+   "source": {
+    "url": "https://columbinevalley.org/wp-content/uploads/2025/06/05-20-25-Board-of-Trustee-Minutes.pdf",
+    "sha256": "4616214c06fe1a10fc859c987a4ff5ec83091fb09aae3e23c6c5bacc85841c48",
+    "text_sha256": "67f5f0e649eea711ad08794b89a2ae0e75dc1008beba4e11e7c88c4d8f85df7b",
+    "locator": "extracted lines 45\u201349",
+    "receipt_sha256": "18f662ef561ef45de1e917c69a702e3fdea2386b13c03935d723a81eb942986a",
+    "captured_at": "2026-11-11T09:32:36.393042+00:00"
+   },
+   "authorization_vs_execution": {
+    "authorization": "recorded",
+    "execution": "not stated",
+    "payment": "not stated",
+    "deployment": "not established",
+    "source_note": "Sidecar notice is authoritative for these gaps."
+   },
+   "gate_decision": "standalone_sidecar_only",
+   "gate_reason": "public research exhibit with source locator and digest; no case manifest, case-level release binding, or atlas_release allowlist entry, so it is not an atlas decision",
+   "atlas_release_candidate": false,
+   "atlas_release_blocker": "no case manifest + case-level release binding + atlas_release allowlist entry"
+  },
+  {
+   "file": "cortez-motion-v1.json",
+   "schema_version": "pnull-cortez-motion-v1",
+   "state": "available",
+   "jurisdiction_ref": "us-co-place-0817375",
+   "jurisdiction": "Cortez",
+   "body": "City Council",
+   "meeting_date": "2021-03-23",
+   "motion": "Final reading of Ordinance 1286 approving purchase of items from Axon Enterprise, Inc.",
+   "outcome": "Seven yes votes",
+   "vote_record_state": "direct",
+   "direct_vote_rows": 7,
+   "consent_block_roll_call_rows": 0,
+   "positions_without_individual_vote": [],
+   "unrecorded_vote": null,
+   "corrections": [],
+   "source": {
+    "url": "https://www.cortezco.gov/AgendaCenter/ViewFile/Minutes/_03232021-768",
+    "sha256": "9a9a750885280e7cad5226d573ace94713cfa50d547e26b55eba96aebb72d67a",
+    "text_sha256": "f1c88cdb6bfc865458f9e627f3c1c175efce24deefaf82fa99dd54bf0b32aa32",
+    "locator": "extracted lines 70\u201380",
+    "receipt_sha256": "0d57870e4cc60e4b4c557ae31068cd63a6ac242a2e8b5fc7bdfe2b526f805f12",
+    "captured_at": "2026-11-11T14:20:26.054596+00:00"
+   },
+   "authorization_vs_execution": {
+    "authorization": "not established",
+    "execution": "not established",
+    "payment": "not stated",
+    "deployment": "not established",
+    "source_note": "Sidecar notice is authoritative for these gaps."
+   },
+   "gate_decision": "standalone_sidecar_only",
+   "gate_reason": "public research exhibit with source locator and digest; no case manifest, case-level release binding, or atlas_release allowlist entry, so it is not an atlas decision",
+   "atlas_release_candidate": false,
+   "atlas_release_blocker": "no case manifest + case-level release binding + atlas_release allowlist entry"
+  },
+  {
+   "file": "garden-city-motion-v1.json",
+   "schema_version": "pnull-garden-city-motion-v1",
+   "state": "available",
+   "jurisdiction_ref": "us-co-place-0829185",
+   "jurisdiction": "Garden City",
+   "body": "Board of Trustees",
+   "meeting_date": "2026-08-03",
+   "motion": "Motion to approve a five-year agreement with Axon Enterprise, Inc.",
+   "outcome": "Motion carried",
+   "vote_record_state": "direct",
+   "direct_vote_rows": 6,
+   "consent_block_roll_call_rows": 0,
+   "positions_without_individual_vote": [],
+   "unrecorded_vote": null,
+   "corrections": [],
+   "source": {
+    "url": "https://www.townofgardencity.com/files/415f86adc/Board+Packet+8.18.26+Amended.pdf",
+    "sha256": "a6470690665a246b48a279bccde538eb3c1b6a108793bee55dae249df981c5c7",
+    "text_sha256": "becbea24e7b1d83b25644c4c3a55381fe52cd1d9a8837f898aeeecea5f0ac9c5",
+    "locator": "extracted lines 203\u2013213",
+    "receipt_sha256": "4a5c8e08d97d27fcb1c96f92c9e3ed4a192668977d35d335094ab0e20be09ea5",
+    "captured_at": "2026-11-11T09:30:16.422490+00:00"
+   },
+   "authorization_vs_execution": {
+    "authorization": "recorded",
+    "execution": "not established",
+    "payment": "not established",
+    "deployment": "not stated",
+    "source_note": "Sidecar notice is authoritative for these gaps."
+   },
+   "gate_decision": "standalone_sidecar_only",
+   "gate_reason": "public research exhibit with source locator and digest; no case manifest, case-level release binding, or atlas_release allowlist entry, so it is not an atlas decision",
+   "atlas_release_candidate": false,
+   "atlas_release_blocker": "no case manifest + case-level release binding + atlas_release allowlist entry"
+  },
+  {
+   "file": "georgetown-motion-v1.json",
+   "schema_version": "pnull-georgetown-motion-v1",
+   "state": "available",
+   "jurisdiction_ref": "us-co-place-0829735",
+   "jurisdiction": "Georgetown",
+   "body": "Board of Selectmen",
+   "meeting_date": "2026-09-22",
+   "motion": "Table the Flock contract renewal and direct staff to gather privacy and security information",
+   "outcome": "Motion carried after a 3\u20133 tie and the Police Judge\u2019s aye",
+   "vote_record_state": "direct",
+   "direct_vote_rows": 7,
+   "consent_block_roll_call_rows": 0,
+   "positions_without_individual_vote": [],
+   "unrecorded_vote": null,
+   "corrections": [],
+   "source": {
+    "url": "https://cms7files.revize.com/georgetownco/BOS 26.09.22 Minutes.pdf",
+    "sha256": "450cf7773ab1ac3142995d2d2fcbe772f65b6a5037f04211b65eaf97c63419dd",
+    "text_sha256": "2f0b3b39e0e2d4e97bdece77f7b608cee42a924ae51bc95c457d43bd38cdb046",
+    "locator": "OCR page 5",
+    "receipt_sha256": "4cca59c93c83f6624f46500f4df1d1c8ea9d698d36f69f4345acc8f3bc21752e",
+    "captured_at": "2026-11-11T15:20:57.962261+00:00"
+   },
+   "authorization_vs_execution": {
+    "authorization": "not established",
+    "execution": "not established",
+    "payment": "not established",
+    "deployment": "not stated",
+    "source_note": "Sidecar notice is authoritative for these gaps."
+   },
+   "gate_decision": "standalone_sidecar_only",
+   "gate_reason": "public research exhibit with source locator and digest; no case manifest, case-level release binding, or atlas_release allowlist entry, so it is not an atlas decision",
+   "atlas_release_candidate": false,
+   "atlas_release_blocker": "no case manifest + case-level release binding + atlas_release allowlist entry"
+  },
+  {
+   "file": "gunnison-motion-v1.json",
+   "schema_version": "pnull-gunnison-motion-v1",
+   "state": "available",
+   "jurisdiction_ref": "us-co-county-08051",
+   "jurisdiction": "Gunnison County",
+   "body": "Board of County Commissioners",
+   "meeting_date": "2026-09-15",
+   "motion": "Approve a written notice of nonrenewal with Flock Group and authorize the chair\u2019s signature",
+   "outcome": "Motion passed unanimously",
+   "vote_record_state": "not_established",
+   "direct_vote_rows": 0,
+   "consent_block_roll_call_rows": 0,
+   "positions_without_individual_vote": [
+    "Laura Puckett Daniels",
+    "Elizabeth Smith",
+    "Jonathan Houck"
+   ],
+   "unrecorded_vote": null,
+   "corrections": [],
+   "source": {
+    "url": "https://gunnisoncounty.org/AgendaCenter/ViewFile/Minutes/_09152026-1205",
+    "sha256": "79d3616ac6091c551f2be7d8f548c02becc0fbfff243e22ae664f231943a786f",
+    "text_sha256": "5480cfe5639a8a028f556569c93b0066eb059bbfbbdb58559d83f7da336a3b37",
+    "locator": "extracted lines 127\u2013129 and 147\u2013156",
+    "receipt_sha256": "2ff9d246990406fe0de3a60e15d572b396b66c1de6e7aa2b29648cfcb9fcfe8b",
+    "captured_at": "2026-11-11T08:48:37.300310+00:00"
+   },
+   "authorization_vs_execution": {
+    "authorization": "recorded",
+    "execution": "not stated",
+    "payment": "not stated",
+    "deployment": "not established",
+    "source_note": "Sidecar notice is authoritative for these gaps."
+   },
+   "gate_decision": "standalone_sidecar_only",
+   "gate_reason": "public research exhibit with source locator and digest; no case manifest, case-level release binding, or atlas_release allowlist entry, so it is not an atlas decision",
+   "atlas_release_candidate": false,
+   "atlas_release_blocker": "no case manifest + case-level release binding + atlas_release allowlist entry"
+  },
+  {
+   "file": "hudson-motion-v1.json",
+   "schema_version": "pnull-hudson-motion-v1",
+   "state": "available",
+   "jurisdiction_ref": "us-co-place-0837820",
+   "jurisdiction": "Hudson",
+   "body": "Town Council",
+   "meeting_date": "2026-09-16",
+   "motion": "Approve Resolution 26-51 directing nonrenewal of Flock automatic license-plate-detection services",
+   "outcome": "Motion carried; six recorded ayes, no nays",
+   "vote_record_state": "direct",
+   "direct_vote_rows": 6,
+   "consent_block_roll_call_rows": 0,
+   "positions_without_individual_vote": [],
+   "unrecorded_vote": "Councilmember Zach Reyes was present at roll call; his vote on this motion is not recorded in these minutes.",
+   "corrections": [],
+   "source": {
+    "url": "https://hudsonco.gov/AgendaCenter/ViewFile/Minutes/_09162026-780",
+    "sha256": "7cdad6608a7efa105bec154ee97487046b274f731a070e858bfffb554b185ef7",
+    "text_sha256": "e1c15a02b078b5b4f5bc6d86dfe8d6c410f3567818b4efcfbb31dd852c2a6953",
+    "locator": "OCR page 4",
+    "receipt_sha256": "421fdf73316eb84f9b887ff2f6cff8265a4f8026c471be45493f1dc533b28305",
+    "captured_at": "2026-11-11T13:59:00.346080+00:00"
+   },
+   "authorization_vs_execution": {
+    "authorization": "recorded",
+    "execution": "not established",
+    "payment": "not stated",
+    "deployment": "not established",
+    "source_note": "Sidecar notice is authoritative for these gaps."
+   },
+   "gate_decision": "standalone_sidecar_only",
+   "gate_reason": "public research exhibit with source locator and digest; no case manifest, case-level release binding, or atlas_release allowlist entry, so it is not an atlas decision",
+   "atlas_release_candidate": false,
+   "atlas_release_blocker": "no case manifest + case-level release binding + atlas_release allowlist entry"
+  },
+  {
+   "file": "keenesburg-motion-v1.json",
+   "schema_version": "pnull-keenesburg-motion-v1",
+   "state": "available",
+   "jurisdiction_ref": "us-co-place-0840185",
+   "jurisdiction": "Keenesburg",
+   "body": "Board of Trustees",
+   "meeting_date": "2022-04-04",
+   "motion": "Resolution 2022-19: approve a Flock Group services agreement for license plate detection hardware and software",
+   "outcome": "Motion carried 7\u20130",
+   "vote_record_state": "direct",
+   "direct_vote_rows": 7,
+   "consent_block_roll_call_rows": 0,
+   "positions_without_individual_vote": [],
+   "unrecorded_vote": null,
+   "corrections": [],
+   "source": {
+    "url": "https://webgen1files1.revize.com/townofkeenesburgco/Documents/  Government/Agendas and Minutes/Signed Minutes/2022/04042022.pdf",
+    "sha256": "9a2ff611f5ad837f0462a0959415544ac0d67148e198d54df993f4fa87d39d71",
+    "text_sha256": "c5680b2637d5c795f15fb6bed4e623b80fc59c920978b3b6f34daf8a67b70983",
+    "locator": "page 2",
+    "receipt_sha256": "46400446dc8cd0c2fa8342ff280007406071c523fccf429b0bf95e8031fe5e6b",
+    "captured_at": "2026-11-11T13:43:51.524914+00:00"
+   },
+   "authorization_vs_execution": {
+    "authorization": "recorded",
+    "execution": "not established",
+    "payment": "not stated",
+    "deployment": "not established",
+    "source_note": "Sidecar notice is authoritative for these gaps."
+   },
+   "gate_decision": "standalone_sidecar_only",
+   "gate_reason": "public research exhibit with source locator and digest; no case manifest, case-level release binding, or atlas_release allowlist entry, so it is not an atlas decision",
+   "atlas_release_candidate": false,
+   "atlas_release_blocker": "no case manifest + case-level release binding + atlas_release allowlist entry"
+  },
+  {
+   "file": "ouray-motion-v1.json",
+   "schema_version": "pnull-ouray-motion-v1",
+   "state": "available",
+   "jurisdiction_ref": "us-co-county-08091",
+   "jurisdiction": "Ouray County",
+   "body": "Board of County Commissioners",
+   "meeting_date": "2024-11-19",
+   "motion": "Approve and authorize the chair\u2019s signature on an Axon quotation and fiscal impact form for taser and camera software and services",
+   "outcome": "Motion passed unanimously",
+   "vote_record_state": "not_established",
+   "direct_vote_rows": 0,
+   "consent_block_roll_call_rows": 0,
+   "positions_without_individual_vote": [
+    "Michelle Nauer",
+    "Lynn Padgett",
+    "Jake Niece"
+   ],
+   "unrecorded_vote": null,
+   "corrections": [],
+   "source": {
+    "url": "https://ouraycountyco.gov/AgendaCenter/ViewFile/Minutes/_11192024-928",
+    "sha256": "b32eeec9d0467253693983f5f459675715a48f3d76be227239778a3f8a8bd10b",
+    "text_sha256": "c2ca5c366e9d6b31d249deedd9e165401570709c777f967f7bf27c0438553a40",
+    "locator": "extracted lines 127\u2013132",
+    "receipt_sha256": "15c0fbc83c17c2a1fedb3467716277fdaa6a55fe6c23dff809c3ec176f8c2682",
+    "captured_at": "2026-11-11T12:46:54.446464+00:00"
+   },
+   "authorization_vs_execution": {
+    "authorization": "recorded",
+    "execution": "not established",
+    "payment": "not established",
+    "deployment": "not established",
+    "source_note": "Sidecar notice is authoritative for these gaps."
+   },
+   "gate_decision": "standalone_sidecar_only",
+   "gate_reason": "public research exhibit with source locator and digest; no case manifest, case-level release binding, or atlas_release allowlist entry, so it is not an atlas decision",
+   "atlas_release_candidate": false,
+   "atlas_release_blocker": "no case manifest + case-level release binding + atlas_release allowlist entry"
+  },
+  {
+   "file": "yuma-motion-v1.json",
+   "schema_version": "pnull-yuma-motion-v1",
+   "state": "available",
+   "jurisdiction_ref": "us-co-county-08125",
+   "jurisdiction": "Yuma County",
+   "body": "Board of County Commissioners",
+   "meeting_date": "2025-06-30",
+   "motion": "Approve a body-worn-camera contract with Axon",
+   "outcome": "Motion passed unanimously",
+   "vote_record_state": "not_established",
+   "direct_vote_rows": 0,
+   "consent_block_roll_call_rows": 0,
+   "positions_without_individual_vote": [
+    "Adam Gates",
+    "Scott Weaver",
+    "Mike Leerar"
+   ],
+   "unrecorded_vote": null,
+   "corrections": [],
+   "source": {
+    "url": "https://yumacounty.net/wp-content/uploads/2025/08/Minutes2025.06.30_r.pdf",
+    "sha256": "3da13c5d09feb8704be698ec20228ff6370b49df61aa47e96d0ed16ea91c81a3",
+    "text_sha256": "ae8c0d74a145996a6f8baa2bd105ea67c823814238e005d8325d07aae852b7c9",
+    "locator": "extracted lines 65\u201374",
+    "receipt_sha256": "42e4627c10f043788c221c13e40bc6832e7774adc875c944ace43b7cea4307ea",
+    "captured_at": "2026-11-11T09:27:20.114204+00:00"
+   },
+   "authorization_vs_execution": {
+    "authorization": "recorded",
+    "execution": "not established",
+    "payment": "not established",
+    "deployment": "not established",
+    "source_note": "Sidecar notice is authoritative for these gaps."
+   },
+   "gate_decision": "standalone_sidecar_only",
+   "gate_reason": "public research exhibit with source locator and digest; no case manifest, case-level release binding, or atlas_release allowlist entry, so it is not an atlas decision",
+   "atlas_release_candidate": false,
+   "atlas_release_blocker": "no case manifest + case-level release binding + atlas_release allowlist entry"
+  }
+ ],
+ "totals": {
+  "sidecars": 11,
+  "available": 11,
+  "vote_record_state": {
+   "direct": 6,
+   "consent_block": 1,
+   "not_established": 4
+  },
+  "direct_vote_rows": 39,
+  "atlas_release_candidates": 0,
+  "standalone_sidecar_only": 11,
+  "withheld": 0,
+  "needs_review": 0
+ },
+ "preliminary_references": {
+  "records": 289,
+  "by_kind": {
+   "matter_reference": 57,
+   "meeting_document": 226,
+   "official_page_context": 6
+  },
+  "publication_gate": "A preliminary reference is never a decision. Promotion requires a case manifest, exact locator, digest-verified bytes, a current source-policy review, and the atlas release gates.",
+  "promoted_this_review": 0
+ },
+ "notes": [
+  "A consent-block roll call is context for the block motion and is never attributed to an individual consent item.",
+  "A unanimous voice vote with no named positions stays not_established; the sidecars preserve this.",
+  "Authorization is not execution, payment, or deployment; each sidecar notice states its own gaps.",
+  "Nothing in this review changes the checked-in public snapshot or research snapshot."
+ ]
+}
