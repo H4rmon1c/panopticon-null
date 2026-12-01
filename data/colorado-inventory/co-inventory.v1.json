@@ -33,6 +33,16 @@
    "bytes": 22510,
    "sha256": "sha256:fa8d97b8cbceab5b7f01d401e228b9fd2fa2f00a19bba7bd70f782334fdc422e"
   },
+  "boards_directory": {
+   "path": "data/colorado-inventory/boards-directory.json",
+   "bytes": 148182,
+   "sha256": "sha256:e90bf18ccd87405e38f6f7c4a32487d254ee18404ed14ed1409d8514ba351b54"
+  },
+  "statewide_additions": {
+   "path": "data/colorado-inventory/statewide-additions.json",
+   "bytes": 35453,
+   "sha256": "sha256:835a8491b2c71bca788b37b2ecfd41ccf0ec1b896ef25b85dba828456825b725"
+  },
   "public_snapshot": {
    "path": "web/panopticon-terminal/public/public-snapshot.json",
    "bytes": 315500,
@@ -51,8 +61,11 @@
  },
  "totals": {
   "roster_entries": 4111,
-  "institutional_bodies": 34,
-  "registered_classes_with_denominator": 7,
+  "institutional_bodies": 345,
+  "statewide_additions": 76,
+  "boards_directory_rows": 258,
+  "boards_directory_new": 235,
+  "registered_classes_with_denominator": 8,
   "classes_without_denominator": 1,
   "published_decisions": 5,
   "jurisdictions_with_published_records": 4,
@@ -75,6 +88,18 @@
    "unresolved": null,
    "artifact": "institutional-bodies.json",
    "note": "no reliable denominator; examples listed but not counted"
+  },
+  {
+   "class": "board_or_commission",
+   "register": "governor_boards_directory",
+   "publisher": "Office of the Governor, State of Colorado",
+   "version": "2026-12-01T21:35:00Z",
+   "denominator": 249,
+   "represented": 249,
+   "excluded": 6,
+   "unresolved": 0,
+   "artifact": "boards-directory.json",
+   "note": "14 directory entries are already represented in other classes; 235 are new records in this class."
   },
   {
    "class": "county",
@@ -170,6 +195,14 @@
   "attempts": 1580,
   "website_reached": 967,
   "portal_or_agenda_page": 7
+ },
+ "boards_directory": {
+  "register": "governor_boards_directory",
+  "raw_rows": 258,
+  "new_bodies": 235,
+  "matched_existing": 14,
+  "excluded": 6,
+  "unresolved": 0
  },
  "known_gaps": [
   "authorities/intergovernmental bodies have no authoritative exhaustive register",

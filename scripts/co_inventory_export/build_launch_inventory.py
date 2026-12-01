@@ -28,6 +28,8 @@ ARTIFACTS = {
     "atlas_coverage": "data/colorado-inventory/atlas-coverage.v1.json",
     "collection_coverage": "data/colorado-inventory/collection-coverage.json",
     "evidence_review": "data/colorado-inventory/evidence-review.json",
+    "boards_directory": "data/colorado-inventory/boards-directory.json",
+    "statewide_additions": "data/colorado-inventory/statewide-additions.json",
     "public_snapshot": "web/panopticon-terminal/public/public-snapshot.json",
     "research_signals": "web/panopticon-terminal/public/research-signals.json",
     "geography": "web/panopticon-terminal/geography/colorado-jurisdictions.json",
@@ -53,6 +55,8 @@ def build() -> dict:
     coverage = loaded["atlas_coverage"]
     collection = loaded["collection_coverage"]
     evidence = loaded["evidence_review"]
+    boards = loaded["boards_directory"]
+    statewide = loaded["statewide_additions"]
 
     classes = []
     for register in registers:
@@ -87,6 +91,20 @@ def build() -> dict:
         )
     classes.append(
         {
+            "class": "board_or_commission",
+            "register": "governor_boards_directory",
+            "publisher": boards["register"]["publisher"],
+            "version": boards["register"]["retrieved_at"],
+            "denominator": boards["register"]["in_scope_rows"],
+            "represented": boards["totals"]["new_bodies"] + boards["totals"]["matched_existing"],
+            "excluded": boards["totals"]["excluded"],
+            "unresolved": boards["register"]["unresolved_rows"],
+            "artifact": "boards-directory.json",
+            "note": "14 directory entries are already represented in other classes; 235 are new records in this class.",
+        }
+    )
+    classes.append(
+        {
             "class": "authority_or_intergovernmental",
             "register": None,
             "publisher": None,
@@ -112,8 +130,11 @@ def build() -> dict:
         "artifacts": artifacts,
         "totals": {
             "roster_entries": coverage["totals"]["geography_entries"],
-            "institutional_bodies": institutions["totals"]["bodies"],
-            "registered_classes_with_denominator": 7,
+            "institutional_bodies": institutions["totals"]["bodies"] + statewide["totals"]["bodies_added"] + boards["totals"]["new_bodies"],
+            "statewide_additions": statewide["totals"]["bodies_added"],
+            "boards_directory_rows": boards["totals"]["listed_rows"],
+            "boards_directory_new": boards["totals"]["new_bodies"],
+            "registered_classes_with_denominator": 8,
             "classes_without_denominator": 1,
             "published_decisions": coverage["totals"]["published_decisions"],
             "jurisdictions_with_published_records": coverage["totals"]["bodies_with_published_records"],
@@ -133,6 +154,14 @@ def build() -> dict:
             "attempts": collection["totals"]["attempts"],
             "website_reached": collection["totals"]["website_reached"],
             "portal_or_agenda_page": collection["totals"]["portal_or_agenda_page"],
+        },
+        "boards_directory": {
+            "register": boards["register"]["register_id"],
+            "raw_rows": boards["totals"]["listed_rows"],
+            "new_bodies": boards["totals"]["new_bodies"],
+            "matched_existing": boards["totals"]["matched_existing"],
+            "excluded": boards["totals"]["excluded"],
+            "unresolved": boards["register"]["unresolved_rows"],
         },
         "known_gaps": [
             "authorities/intergovernmental bodies have no authoritative exhaustive register",

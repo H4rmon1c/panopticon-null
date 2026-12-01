@@ -1,0 +1,112 @@
+{
+ "schema_version": "pnull-work-queue-v1",
+ "updated_at": "2026-12-01T21:40:00Z",
+ "batches": [
+  {
+   "id": "baseline-reproduction",
+   "status": "complete",
+   "register": "none; checked-in artifacts",
+   "bodies_added": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "notes": "4,111 roster rows, 5 decisions, 289 references reproduced; six discrepancies recorded."
+  },
+  {
+   "id": "core-registers",
+   "status": "complete",
+   "register": "Census counties/places/schools; DOLA special districts",
+   "bodies_added": 0,
+   "duplicates_flagged": 15,
+   "inactive_statuses": 10,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "notes": "4,110 register rows matched, 0 unresolved; 4,111 geography rows preserved."
+  },
+  {
+   "id": "institutional-bodies",
+   "status": "complete",
+   "register": "C.R.S. 24-1-110; C.R.S. 23-5-124 + 23-71-301; official tribal sites",
+   "bodies_added": 34,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "notes": "20 departments, 12 higher-ed boards, 2 tribal governments."
+  },
+  {
+   "id": "statewide-executive-legislative-judicial",
+   "status": "complete",
+   "register": "Colo. Const. art. IV/V; leg.colorado.gov/committees; C.R.S. Title 13",
+   "bodies_added": 76,
+   "committees_unresolved": 18,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 24,
+   "notes": "2 executive offices, 45 legislative bodies/committees, 26 judicial bodies, 3 DORA boards; 23 judicial districts incl. the HB 20-1026 23rd."
+  },
+  {
+   "id": "district-exceptions",
+   "status": "complete",
+   "register": "DOLA 7rar-v5z8 richer fields",
+   "bodies_added": 0,
+   "statuses_resolved": 9,
+   "statuses_unresolved": 1,
+   "identity_groups_resolved": 2,
+   "identity_groups_provisional": 13,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 1,
+   "notes": "9 dissolved from dateDisso; Twin Mesa status unresolved; 1 rename, 1 succession, 1 possible duplicate, 12 distinct-provisional."
+  },
+  {
+   "id": "boards-commissions-directory",
+   "status": "complete",
+   "register": "Governor's Boards and Commissions Directory 2026-12-01",
+   "bodies_added": 235,
+   "matched_existing": 14,
+   "excluded": 6,
+   "duplicate_rows": 3,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "notes": "258 listed rows; 249 in scope; 235 new; 212 with official page links; 8 interstate."
+  }
+ ],
+ "next_batch": {
+  "id": "board-parent-and-records-endpoints",
+  "status": "ready",
+  "objective": "Map the 235 new boards to parent departments and bind only verified official meeting/records indexes; record records_endpoint:not_established otherwise.",
+  "inputs": ["data/colorado-inventory/boards-directory.json", "data/colorado-inventory/institutional-bodies.json"],
+  "blocked_by": [],
+  "notes": "No private store needed; public official pages are sufficient for linkage, not for screening."
+ },
+ "blocked": [
+  {
+   "group": "private-store screening replay",
+   "blocker": "private capture store, OCR/Tesseract sandbox, and owner-reviewed source policies are absent",
+   "operator_action": "run screen-documents --retry-errors --ocr and ocr-saved with PNUL_TESSDATA_DIR; collect before/after"
+  },
+  {
+   "group": "decision promotion",
+   "blocker": "private fetch receipts + atlas_release allowlist; exporter cannot be run from a bare clone",
+   "operator_action": "run the Rust exporter with the private store and reviewed manifests"
+  },
+  {
+   "group": "live host verification",
+   "blocker": "VPS/DNS/TLS/firewall/backup restore not available",
+   "operator_action": "commission the host and run the production checks"
+  },
+  {
+   "group": "source-review renewal",
+   "blocker": "private review store; reviews expire 2026-12-09T22:30:23Z",
+   "operator_action": "renew the 12 endpoint reviews before the expiry"
+  }
+ ]
+}
