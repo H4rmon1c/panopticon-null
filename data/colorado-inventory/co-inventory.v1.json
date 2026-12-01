@@ -25,8 +25,8 @@
   },
   "collection_coverage": {
    "path": "data/colorado-inventory/collection-coverage.json",
-   "bytes": 4441,
-   "sha256": "sha256:78347b17e9c61cc961fa928e4cf4f32e1ba63b06255edc114a8f4e04b2c92ab9"
+   "bytes": 4489,
+   "sha256": "sha256:a227221a53b26050a34571b252365244731a8245ef3e013b38c4aae841566f96"
   },
   "evidence_review": {
    "path": "data/colorado-inventory/evidence-review.json",
