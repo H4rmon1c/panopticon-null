@@ -3,6 +3,12 @@
 Owner: Chat 2 (public UI / API / staging). Integration lead: Chat 1.
 Coordination issue: `H4rmon1c/panopticon-null#67` — *Colorado launch coordination*.
 
+> **Correction (2026-12-01, lead):** known gap 6 below (stale four-case
+> `docs/atlas-export.md`) has been corrected, along with the same stale claim in
+> `web/panopticon-terminal/README.md` and dated correction banners in the
+> historical four-case records. Test results in this report are unchanged; the
+> candidate advanced by a docs-only commit after this report was written.
+
 ## Verdict
 
 - **Exact integration artifact `ae3044976b82b83a13c08c2e795cd22d18bdb2ef`: PASS with caveats.**
@@ -228,13 +234,15 @@ release directory until the new one is verified; keep the append-only review/wit
    state.
 4. **Review expiry:** selected 12-endpoint release matrix records expiry
    `2026-12-09T22:30:23Z`; current validity cannot be checked without the private review store.
-5. **No live production verification:** VPS, DNS, TLS/HTTPS, firewall, systemd sandbox,
-   Bubblewrap/Poppler, live collection, alert delivery and off-site backup restore are untested
-   here. Rocket/`bwrap`-dependent tests cannot run in this checkout.
-6. `docs/atlas-export.md` still describes the historical four-case release; the artifact is five
-   cases (lead already noted this).
-7. The pre-existing `scripts/test-proposal-bridge.mjs` failure is present on the baseline SHA
-   and is not part of the public-terminal CI workflow.
+5. **No live production verification:** VPS, DNS, TLS/HTTPS, firewall, systemd sandbox, live
+   collection, alert delivery and off-site backup restore are untested. `bwrap`-dependent Rust
+   tests pass in `ci.yml` on the candidate (run 46723240769, step “Real sandbox extraction
+   (Bubblewrap + Poppler)”); this checkout still cannot run them locally because `bwrap` is absent.
+6. **Corrected 2026-12-01:** `docs/atlas-export.md` and `web/panopticon-terminal/README.md` now
+   describe the five-case release; the historical four-case records carry dated correction banners.
+7. **Corrected 2026-12-01:** the apparent `scripts/test-proposal-bridge.mjs` failure was `cargo`
+   not being on `PATH`; with `~/.cargo/bin` on `PATH` it passes (173/173 JS tests). It is also in
+   CI.
 
 ## Checks to rerun if the export changes
 

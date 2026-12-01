@@ -1,5 +1,11 @@
 # Colorado four-case source capture (2026-11-10)
 
+> **Correction (2026-12-01):** this records the 2026-11-10 four-case capture.
+> Castle Rock's detail revision was subsequently reconciled (only ASP.NET state
+> and resource timestamps differ), and Castle Rock is in the current five-case
+> release. The 12 recorded reviews still expire **2026-12-09T22:30:23Z**.
+
+
 The reviewer **h4rmon1c** attested to the exact 12 release-cited URLs in the
 [source-policy packet](colorado-source-review-pending.md). The
 [batch gate](colorado-source-review-batch.md) recorded 12 endpoint-level
