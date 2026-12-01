@@ -1,0 +1,186 @@
+{
+ "schema_version": "pnull-co-inventory-v1",
+ "generated_at": "2026-12-01T18:55:00Z",
+ "baseline": {
+  "main": "ddadf89c926b3390123976c6c74d040eae3aa00c",
+  "inventory_branch": "co-inventory",
+  "atlas_branch": "co-launch",
+  "integration_branch": "co-launch-integration"
+ },
+ "artifacts": {
+  "register_reconciliation": {
+   "path": "data/colorado-inventory/register-reconciliation.json",
+   "bytes": 2107570,
+   "sha256": "sha256:efce74a20061087cb1390e23786cd8a66426fe9ef1bfc4f6abee7e2ddd7eb71e"
+  },
+  "institutional_bodies": {
+   "path": "data/colorado-inventory/institutional-bodies.json",
+   "bytes": 22966,
+   "sha256": "sha256:6171a9df36c066d90a0edc1562edfd491f49533c71b47bd338011f6ef1c0e15e"
+  },
+  "atlas_coverage": {
+   "path": "data/colorado-inventory/atlas-coverage.v1.json",
+   "bytes": 4136516,
+   "sha256": "sha256:26013a46943fd7c2694851d3bf58247a73d65c42c925c5de96058e004e4d2c68"
+  },
+  "collection_coverage": {
+   "path": "data/colorado-inventory/collection-coverage.json",
+   "bytes": 4441,
+   "sha256": "sha256:78347b17e9c61cc961fa928e4cf4f32e1ba63b06255edc114a8f4e04b2c92ab9"
+  },
+  "evidence_review": {
+   "path": "data/colorado-inventory/evidence-review.json",
+   "bytes": 22510,
+   "sha256": "sha256:fa8d97b8cbceab5b7f01d401e228b9fd2fa2f00a19bba7bd70f782334fdc422e"
+  },
+  "public_snapshot": {
+   "path": "web/panopticon-terminal/public/public-snapshot.json",
+   "bytes": 315500,
+   "sha256": "sha256:6a38088516f23c9b57e949caeca6b52140bd679d2e9a76e4daeab015b07b2fd5"
+  },
+  "research_signals": {
+   "path": "web/panopticon-terminal/public/research-signals.json",
+   "bytes": 1092225,
+   "sha256": "sha256:47a417579d611d2ba33a40c3636687cd63cfbb08be28b389d059ceab897afb08"
+  },
+  "geography": {
+   "path": "web/panopticon-terminal/geography/colorado-jurisdictions.json",
+   "bytes": 1481901,
+   "sha256": "sha256:cc662d4d6fa62039a9c84942a75837a2b7b40aa94deab293163e8ed8789bebc3"
+  }
+ },
+ "totals": {
+  "roster_entries": 4111,
+  "institutional_bodies": 34,
+  "registered_classes_with_denominator": 7,
+  "classes_without_denominator": 1,
+  "published_decisions": 5,
+  "jurisdictions_with_published_records": 4,
+  "direct_vote_rows": 47,
+  "preliminary_references": 289,
+  "jurisdictions_with_preliminary_references": 61,
+  "bodies_with_complete_screening": 0,
+  "motion_sidecars": 11,
+  "motion_sidecars_release_candidates": 0
+ },
+ "classes": [
+  {
+   "class": "authority_or_intergovernmental",
+   "register": null,
+   "publisher": null,
+   "version": null,
+   "denominator": null,
+   "represented": 0,
+   "excluded": 0,
+   "unresolved": null,
+   "artifact": "institutional-bodies.json",
+   "note": "no reliable denominator; examples listed but not counted"
+  },
+  {
+   "class": "county",
+   "register": "census_counties",
+   "publisher": "U.S. Census Bureau",
+   "version": "2025-01-01",
+   "denominator": 64,
+   "represented": 64,
+   "excluded": 3171,
+   "unresolved": 0,
+   "artifact": "register-reconciliation.json"
+  },
+  {
+   "class": "district_provisional",
+   "register": "dola_districts",
+   "publisher": "Colorado Department of Local Affairs (data.colorado.gov 7rar-v5z8)",
+   "version": "2026-11-10",
+   "denominator": 3595,
+   "represented": 3595,
+   "excluded": 218,
+   "unresolved": 0,
+   "artifact": "register-reconciliation.json"
+  },
+  {
+   "class": "higher_education_governing_board",
+   "register": "crs_23_5_124",
+   "publisher": "Colorado General Assembly, Office of Legislative Legal Services",
+   "version": "C.R.S. 2024 (uncertified printout)",
+   "denominator": 12,
+   "represented": 12,
+   "excluded": 1,
+   "unresolved": 0,
+   "artifact": "institutional-bodies.json"
+  },
+  {
+   "class": "municipality",
+   "register": "census_places",
+   "publisher": "U.S. Census Bureau",
+   "version": "2025-01-01",
+   "denominator": 273,
+   "represented": 273,
+   "excluded": 209,
+   "unresolved": 0,
+   "artifact": "register-reconciliation.json"
+  },
+  {
+   "class": "school_district",
+   "register": "census_schools",
+   "publisher": "U.S. Census Bureau",
+   "version": "2025-01-01",
+   "denominator": 178,
+   "represented": 178,
+   "excluded": 0,
+   "unresolved": 0,
+   "artifact": "register-reconciliation.json"
+  },
+  {
+   "class": "state_agency",
+   "register": "crs_24_1_110",
+   "publisher": "Colorado General Assembly, Office of Legislative Legal Services",
+   "version": "C.R.S. 2024 (uncertified printout)",
+   "denominator": 20,
+   "represented": 20,
+   "excluded": 5,
+   "unresolved": 0,
+   "artifact": "institutional-bodies.json"
+  },
+  {
+   "class": "tribal_government",
+   "register": "tribal_official_sites",
+   "publisher": "official tribal governments",
+   "version": "official homepages retrieved 2026-12-01",
+   "denominator": 2,
+   "represented": 2,
+   "excluded": 0,
+   "unresolved": 0,
+   "artifact": "institutional-bodies.json"
+  }
+ ],
+ "search_coverage": {
+  "state": "not_established",
+  "target_lookback": {
+   "months": 24,
+   "start": "2024-12-01",
+   "end": "2026-12-01",
+   "basis": "two annual meeting cycles before the launch date; chosen by the lead, not measured from a run",
+   "achieved_bodies": 0,
+   "achieved_intervals": 0,
+   "note": "Every search attempt reports lookback_period: null. The target is an aspiration, not coverage."
+  },
+  "bodies_with_measured_interval": 0,
+  "bodies_with_complete_screening": 0,
+  "attempts": 1580,
+  "website_reached": 967,
+  "portal_or_agenda_page": 7
+ },
+ "known_gaps": [
+  "authorities/intergovernmental bodies have no authoritative exhaustive register",
+  "Governor/Lieutenant Governor offices, General Assembly, and Judicial Branch are outside the state-department register",
+  "boards, commissions, and divisions inside the 20 principal departments are not separate rows",
+  "3,595 DOLA district rows are provisional; 10 carry a non-active source status",
+  "no body has a complete screened date window; no lookback is established",
+  "0 of 11 motion sidecars is a released atlas decision",
+  "private capture store, OCR sandbox, and bwrap are absent in this checkout; no live collection or OCR repair was run",
+  "two C.R.S. PDFs were hashed but not committed (size); section extracts are committed",
+  "the December 9, 2026 22:30:23 UTC source-review expiry cannot be verified without the private review store"
+ ],
+ "launch_claim": "partial_atlas_only"
+}
