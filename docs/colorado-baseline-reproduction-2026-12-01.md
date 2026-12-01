@@ -86,6 +86,14 @@ consistency, not in the headline totals.
    no published decision*; 4,099 is *worklist rows at `not_started`*. They are
    different measures with different scopes and must be labeled separately.
 
+6. **`docs/atlas-export.md` is stale about the released set.** It says Castle
+   Rock "remains outside the public snapshot" and describes a four-case release.
+   The checked-in `public-snapshot.json` contains **five** `case_releases`,
+   including `co-castle-rock-res-2025-071-2025-06-03` with
+   `state: SOURCE_VERIFIED`. The five-case description in
+   `docs/colorado-production-release.md` is the current one. Consumer and test
+   work must follow the artifact, not the four-case paragraph.
+
 ## Public export contract (shared format)
 
 - Published decisions: `web/panopticon-terminal/public/public-snapshot.json`,
