@@ -62,13 +62,22 @@ for (const src of classicScripts) {
 }
 
 installColoradoCoverage({
-  getSnapshot: () => ({ mode: window.client?.mode, entities: window.client?.snapshot?.entities ?? [] }),
+  getSnapshot: () => ({
+    mode: window.client?.mode,
+    entities: window.client?.snapshot?.entities ?? [],
+    sources: window.client?.snapshot?.sources ?? [],
+    evidence: window.client?.snapshot?.evidence ?? [],
+    case_releases: window.client?.snapshot?.case_releases ?? [],
+    status: window.client?.snapshot?.status ?? {},
+  }),
 });
 
 const params = new URLSearchParams(location.search);
 window.client = new PanopticonClient({ demo: params.get("demo") === "1", preview: params.get("preview") === "1" });
 
-window.boot().then(() => startSnapshotRefresh(window.client, { onError: () => {
+window.boot().then(() => {
+  window.dispatchEvent(new CustomEvent("pnull:snapshot-ready"));
+  return startSnapshotRefresh(window.client, { onError: () => {
   const label = document.querySelector("#system-state-label");
   if (label) label.textContent = "UPDATE CHECK FAILED // SHOWING LOADED SNAPSHOT";
   const notice = document.querySelector("#records-mode-notice");
@@ -76,7 +85,8 @@ window.boot().then(() => startSnapshotRefresh(window.client, { onError: () => {
     notice.hidden = false;
     notice.textContent = "The update check failed. Showing the last loaded records.";
   }
-} })).catch((error) => {
+} });
+}).catch((error) => {
   console.error(error);
   document.querySelector("#system-state")?.classList.add("is-stale");
   const label = document.querySelector("#system-state-label");

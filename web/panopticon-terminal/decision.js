@@ -1,6 +1,6 @@
 import { PanopticonClient, startSnapshotRefresh } from "./api.js";
 import { portraitForRecordedVote } from "./portraits/portraits.js";
-import { displayVote } from "./scripts/25-decision-cards.mjs";
+import { displayVote, outcomeLabel } from "./scripts/25-decision-cards.mjs";
 
 const params = new URLSearchParams(location.search);
 const casePath = /\/decisions\/([a-z0-9-]+)\.html$/.exec(location.pathname ?? "");
@@ -37,6 +37,16 @@ function section(title) {
   const panel = node("section", "panel");
   panel.append(node("h2", "", title));
   return panel;
+}
+
+function latestCheckDate(values) {
+  let latest = null;
+  for (const value of values) {
+    if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}/.test(value)) continue;
+    const date = value.slice(0, 10);
+    if (!latest || date > latest) latest = date;
+  }
+  return latest;
 }
 
 function publicLink(url, label) {
@@ -328,6 +338,8 @@ function renderEvidence(model, mode) {
     const verificationLabel = mode === "demo" ? "SYNTHETIC DEMO" : item.review_state === "SOURCE_VERIFIED" ? "SOURCE VERIFIED" : "PENDING CASE RELEASE";
     card.append(node("p", "review", `${verificationLabel} · ${source?.authority ?? item.authority ?? "SOURCE"}`));
     card.append(node("p", "locator", `${source?.title ?? item.source_id} · ${item.locator}`));
+    const evidenceChecked = latestCheckDate([item.checked_at, source?.checked_at]);
+    if (evidenceChecked) card.append(node("p", "checked", `Source checked: ${evidenceChecked}`));
     card.append(node("p", "digest", `Preserved SHA-256: ${item.sha256} · Verification binding: ${item.verification_digest}`));
     if (source && mode !== "demo") card.append(publicLink(source.canonical_url, "Open original public source ↗"));
     if (mode === "demo") card.append(node("p", "empty", "Synthetic source · demonstration only"));
@@ -370,8 +382,19 @@ function renderDecision(model, snapshot, mode) {
   const caseRelease = snapshot.case_releases?.find((item) => item.case_id === model.decision.slug)?.release ?? snapshot.release_review;
   addMeta(meta, `Case release: ${mode === "preview" ? "PENDING" : mode === "demo" ? "SYNTHETIC DEMO" : caseRelease?.state === "SOURCE_VERIFIED" ? "SOURCE VERIFIED" : "APPROVED"}`);
   if (mode === "public") addMeta(meta, "Sources: VERIFIED");
+  const outcome = outcomeLabel(model.decision);
+  if (outcome !== "Outcome not established") addMeta(meta, `Recorded outcome: ${outcome}`);
   const date = model.decision.date ?? model.decision.timeline?.[0]?.date;
   if (date) addMeta(meta, `Decision date: ${date}`);
+  // Source-check dates are a separate fact from the decision date. The public
+  // snapshot does not publish them today; when the exporter adds a sanitized
+  // checked_at field this line shows it instead of inventing a date.
+  const checked = mode === "public" ? latestCheckDate([
+    caseRelease?.checked_at,
+    ...model.sources.map((source) => source.checked_at),
+    snapshot.status?.last_publish,
+  ]) : null;
+  if (mode === "public") addMeta(meta, checked ? `Sources last checked: ${checked}` : "Source check date: not published in this release");
   if (snapshot.status?.last_publish) addMeta(meta, `Snapshot: ${snapshot.status.last_publish}`);
   page.append(meta);
   const jump = node("nav", "decision-jump");
