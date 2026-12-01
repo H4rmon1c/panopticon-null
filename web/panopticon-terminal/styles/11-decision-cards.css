@@ -132,3 +132,5 @@ body[data-atlas-view="records"] .coverage-detail__block h4 { font:700 12px syste
 @media (max-width:420px) { .records-totals { grid-template-columns:1fr; } }
 .records-index { margin-top:26px; }
 .records-index .records-eyebrow { margin-bottom:10px; }
+.records-total:focus-visible { outline:2px solid #78dbe4; outline-offset:3px; }
+.records-totals a:focus-visible { outline:2px solid #78dbe4; outline-offset:3px; border-radius:3px; }

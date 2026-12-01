@@ -378,3 +378,4 @@
 @media (max-width: 520px) {
   .coverage-totals { grid-template-columns: 1fr; }
 }
+.coverage-empty { margin: 0; padding: 14px 12px; color: #c0cbd0; font-size: 10px; line-height: 1.5; }

@@ -40,3 +40,4 @@ input { width: 100%; padding: 14px; border: 1px solid #4d737e; background: #081a
 .garden-vote__details { min-width: 0; font-size: 13px; overflow-wrap: anywhere; }
 .garden-vote__details p { margin: 5px 0; }
 @media (max-width: 600px) { .garden-votes { grid-template-columns: 1fr; } }
+.empty { padding: 22px; border: 1px solid var(--line, #29434d); background: #0d2029; color: #c2d1d2; line-height: 1.6; }
