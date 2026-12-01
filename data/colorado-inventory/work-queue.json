@@ -1,6 +1,6 @@
 {
  "schema_version": "pnull-work-queue-v1",
- "updated_at": "2026-12-01T22:00:00Z",
+ "updated_at": "2026-12-01T22:10:00Z",
  "batches": [
   {
    "id": "baseline-reproduction",
@@ -76,19 +76,20 @@
    "lookback_intervals": 0,
    "decisions_promoted": 0,
    "held": 0,
-   "notes": "258 listed rows; 249 in scope; 235 new; 212 official links; 75 parent links; 8 interstate; 10 pages audited, 9 index candidates, 0 verified.",
+   "notes": "258 listed rows; 249 in scope; 235 new; 212 official links; 75 parent links; 8 interstate; 50 pages audited, 36 index candidates, 0 verified.",
    "parent_linked": 75,
    "parent_not_established": 160,
    "records_endpoints_verified": 0,
-   "records_pages_audited": 10,
-   "records_index_candidates": 9,
-   "records_pages_unreachable": 1
+   "records_pages_audited": 50,
+   "records_index_candidates": 36,
+   "records_pages_unreachable": 1,
+   "records_pages_skipped_robots": 4
   }
  ],
  "next_batch": {
-  "id": "records-endpoint-audit-remaining-212",
+  "id": "records-endpoint-audit-remaining-185",
   "status": "ready",
-  "objective": "Audit the remaining 212 linked board pages in bounded batches; verify candidate meeting/records indexes and bind exact URLs with tenant-safe policies; leave not_established otherwise.",
+  "objective": "Audit the remaining 185 linked board pages in bounded batches; verify candidate meeting/records indexes and bind exact URLs with tenant-safe policies; leave not_established otherwise.",
   "inputs": [
    "data/colorado-inventory/boards-directory.json"
   ],

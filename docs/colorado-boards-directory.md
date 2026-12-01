@@ -81,13 +81,13 @@ DNR, DOLA, Treasury, Law, Agriculture, Public Safety); and a clear residual gap.
   page, not a verified agenda/minutes index;
 - that any board has a met or screened records window.
 
-## Bounded records-index audit (10 pages)
+## Bounded records-index audit (50 pages)
 
-A first bounded sample fetched 10 official pages under a single request each with
-a robots check. Result: **9 pages expose at least one meeting/agenda/minutes
-link** (candidate index), **1 was unreachable** (Agricultural Development
-Authority, HTTP 000), **0 are verified records indexes**, and **225 new bodies
-are not audited**.
+Two bounded batches fetched 50 official pages, one request each after a robots
+check. Result: **36 pages expose at least one meeting/agenda/minutes link**
+(candidate index), **10 expose no such link** (one of them unreachable, HTTP 000),
+**4 were skipped by robots**, **0 are verified records indexes**, and **185 new
+bodies are not audited**.
 
 A keyword link is a **candidate**, not a verified endpoint. No page was archived,
 no source policy was recorded for a collector run, and no meeting was screened.

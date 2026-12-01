@@ -1,7 +1,7 @@
 {
  "schema_version": "pnull-records-audit-v1",
- "retrieved_at": "2026-12-01T21:55:00Z",
- "note": "Bounded sample of 10 official board pages. A meeting/records link is a candidate, not a verified index; no page was archived.",
+ "retrieved_at": "2026-12-01T22:05:00Z",
+ "note": "Bounded sample of 50 official board pages in two batches. A meeting/records link is a candidate, not a verified index; no page was archived.",
  "rows": [
   {
    "id": "us-co-board-250-150-commission",
@@ -98,6 +98,32 @@
    "state": "index_candidate",
    "page_sha256": "sha256:84150c04f56ec1c785cdd2a6ab16e86ec9f46dbd3c5a313561e239aadc8d3656",
    "retrieved_at": "2026-12-01T21:55:00Z"
+  },
+  {
+   "id": "us-co-board-state-board-of-addiction-counselor-examiners",
+   "name": "Addiction Counselor Examiners, State Board of",
+   "url": "https://dpo.colorado.gov/AddictionCounselor",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Colorado Addiction Counselor Homepage | Divisions of Professions and Occupations",
+   "records_link_count": 5,
+   "records_links": [
+    [
+     "https://dpo.colorado.gov/AddictionCounselor#tab-38396-2",
+     "Public Notices"
+    ],
+    [
+     "https://dpo.colorado.gov/AddictionCounselor#tab-38396-3",
+     "Meeting Minutes"
+    ],
+    [
+     "https://drive.google.com/file/d/1EkIc6kVpxD_Am0CxHg3kgdb28oDilqbg/view?usp=drive_link",
+     "July 2, 2026, Addiction Counselor Board Meeting Minutes"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:2224222061d88eb70a49f4da8d74d1f531e5abcd8af16f937b0b9e30fc362ff8",
+   "retrieved_at": "2026-12-01T22:05:00Z"
   },
   {
    "id": "us-co-board-colorado-aeronautical-board",
@@ -217,6 +243,58 @@
    "retrieved_at": "2026-12-01T21:55:00Z"
   },
   {
+   "id": "us-co-board-air-quality-enterprise-board",
+   "name": "Air Quality Enterprise Board",
+   "url": "https://cdphe.colorado.gov/enterprise-boards/air-quality-enterprise",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Air Quality Enterprise | Colorado Department of Public Health and Environment",
+   "records_link_count": 23,
+   "records_links": [
+    [
+     "https://cdphe.colorado.gov/rulemaking-boards-and-commissions/air-quality-control-commission/aqcc-hearing-notices",
+     "Hearing notices"
+    ],
+    [
+     "https://cdphe.colorado.gov/aqcc-meeting-information-and-commission-calendar",
+     "Hearing folders - 2025, 2026, 2027"
+    ],
+    [
+     "https://cdphe.colorado.gov/aqcc-public-participation-and-hearing-guidance",
+     "Public participation and hearing guidance"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:46f3a52cdff2c94e07a4cf0ce20b5847130f34a0804a157cc5f6fe992d784462",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-state-board-of-licensure-for-architects-professional-engineers-and-professional-land-surveyors",
+   "name": "Architects, Professional Engineers and Professional Land Surveyors, State Board of Licensure for",
+   "url": "https://dpo.colorado.gov/AES",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Colorado AES Homepage | Divisions of Professions and Occupations",
+   "records_link_count": 5,
+   "records_links": [
+    [
+     "https://dpo.colorado.gov/AES#tab-36066-2",
+     "Public Notices"
+    ],
+    [
+     "https://dpo.colorado.gov/AES#tab-36066-3",
+     "Meeting Minutes"
+    ],
+    [
+     "https://drive.google.com/file/d/1Pc3pEa-U6oe2OEHxTA8HqztKvAPAUthB/view?usp=drive_link",
+     "October 16, 2026, AES Board Meeting Minutes"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:60595d53f2414b7b3b7465b8d51b494921b4e9cad4854316b37b73759ed0b108",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
    "id": "us-co-board-arkansas-river-compact-administration",
    "name": "Arkansas River Compact Administration",
    "url": "https://co-ks-arkansasrivercompactadmin.org/",
@@ -237,6 +315,691 @@
    "state": "index_candidate",
    "page_sha256": "sha256:b2c4509996ddfbecf7cd7f28451faaa61224e5ad63d9de0fabcb7080a5b526b5",
    "retrieved_at": "2026-12-01T21:55:00Z"
+  },
+  {
+   "id": "us-co-board-board-of-assessment-appeals",
+   "name": "Assessment Appeals, Board of",
+   "url": "https://cdola.colorado.gov/assessment-appeals",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": "Home | Board of Assessment Appeals",
+   "records_link_count": 5,
+   "records_links": [
+    [
+     "https://docs.google.com/document/d/1N0OxZDaV5kuU3UgQybBOTLFWksBf1xa9E50f3AMj8pQ/edit?usp=sharing",
+     "Board Meetings"
+    ],
+    [
+     "https://cdola.colorado.gov/prepare-for-a-hearing",
+     "Prepare for a Hearing"
+    ],
+    [
+     "https://cdola.colorado.gov/file-exhibits-for-a-hearing",
+     "File Exhibits for a Hearing"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:4b0c6a73bcd65cfe801df51b4c76cf82b4c24440552e4770a0e4b0766b50ada0",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-board-of-directors-of-the-auraria-higher-education-center",
+   "name": "Auraria Higher Education Center, Board of Directors of the",
+   "url": "https://www.ahec.edu/auraria/board",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": "Auraria Board of Directors - Auraria Campus",
+   "records_link_count": 2,
+   "records_links": [
+    [
+     "https://aurariacampus.edu/auraria/board/abod-meetings/",
+     "Board Meeting Schedule"
+    ],
+    [
+     "https://www.ahec.edu/auraria/board/abod-meetings/",
+     "Board Meetings"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:609344695bde092513c325b072535ddcad641f4993b8b5dc59f919977aba7650",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-automobile-theft-prevention-board",
+   "name": "Automobile Theft Prevention Board",
+   "url": "https://csp.colorado.gov/services-we-provide/colorado-auto-theft-prevention-authority",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Colorado Auto Theft Prevention Authority | Colorado State Patrol",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "official_page_only",
+   "page_sha256": "sha256:aa9190676ee294126f6e711bc4e5a629ddc40dd4707dde4019918bf9190c0a35",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-colorado-banking-board",
+   "name": "Banking Board, Colorado",
+   "url": "https://banking.colorado.gov/banking-home/about-us/state-banking-board",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": "State Banking Board | DORA Division of Banking",
+   "records_link_count": 1,
+   "records_links": [
+    [
+     "https://banking.colorado.gov/public-notices",
+     "Public Notices"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:ad0001d311ce44bd2dcc582bd30e9505a2788c54147d614420263462542e11af",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-colorado-beef-council-authority-board-of-directors",
+   "name": "Beef Council Authority Board of Directors, Colorado",
+   "url": "https://www.cobeef.com",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Colorado Beef Council",
+   "records_link_count": 1,
+   "records_links": [
+    [
+     "https://www.cobeef.com/recipes/collection/10009/30-minutes-or-less",
+     ""
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:924f8f8b53b9bab5cae9e0866128921888cb144cd48cb884cbfa015e47ae54a0",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-ombudsman-behavioral-health-access-to-care",
+   "name": "Behavioral Health Access to Care, Ombudsman",
+   "url": "https://behavioralhealthombudsman.colorado.gov/",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Home | Behavioral Health Ombudsman",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "official_page_only",
+   "page_sha256": "sha256:c59a3db6ae5ffbe1d27919d2ae971b8e4dedf73f8bf53672248af65605613504",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-colorado-traumatic-brain-injury-board",
+   "name": "Brain Injury Board, Colorado Traumatic",
+   "url": "https://cdhs.colorado.gov/mindsource-brain-injury-network-colorado-brain-injury-advisory-board",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Colorado Brain Injury Advisory Board | Colorado Department of Human Services",
+   "records_link_count": 2,
+   "records_links": [
+    [
+     "https://ccdhhdb.colorado.gov/",
+     "Colorado Commission for the Deaf, Hard of Hearing, and Deafblind"
+    ],
+    [
+     "https://cdhs.colorado.gov/our-partners/boards-and-commissions/public-meeting-calendar",
+     "Public meeting calendar"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:133c344302ca6c20d9b992e6e7e35bbabd1c97101f24e4d44cefa7a8fb4b8854",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-broadband-deployment-board",
+   "name": "Broadband Deployment Board",
+   "url": "https://broadband.colorado.gov/broadband-deployment-board-fund",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Broadband Deployment Board & Fund | Colorado Broadband Office",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "official_page_only",
+   "page_sha256": "sha256:c7547d9c94048f03d2bdee0891740be45db25782997af38b69bc719bca795e83",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-building-decarbonization-enterprise",
+   "name": "Building Decarbonization Enterprise",
+   "url": "https://energyoffice.colorado.gov/building-decarbonization-enterprise-fund",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Building Decarbonization Enterprise Fund | Colorado Energy Office",
+   "records_link_count": 2,
+   "records_links": [
+    [
+     "https://us02web.zoom.us/webinar/register/WN_HPnrdwqCRWai5HHqyBAHkg",
+     "Register for the November meeting"
+    ],
+    [
+     "https://drive.google.com/drive/folders/1XcaqyxNuDDpOoYBSQCzFnyh2BLh1S1aZ",
+     "View board directory and meeting materials"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:05e581214491dd1763c0acc121a0bb2b7cb34a457b3693e761e8a7a00aeb40eb",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-building-urgent-infrastructure-and-leveraging-dollars-build-authority",
+   "name": "Building Urgent Infrastructure and Leveraging Dollars (BUILD) Authority",
+   "url": "https://treasury.colorado.gov/build-program-board",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "BUILD Program Board | Treasury",
+   "records_link_count": 18,
+   "records_links": [
+    [
+     "https://treasury.colorado.gov/about-the-treasury/legislative-agenda",
+     "Legislative Agenda"
+    ],
+    [
+     "https://drive.google.com/file/d/105cuOYRLV-b_tiQSQN02j7LVtruP-KYn/view?usp=sharing",
+     "September Meeting Agenda"
+    ],
+    [
+     "https://drive.google.com/file/d/10cJWcgtiY3GxgPk3E3mGCg0BoxbXg5e_/view?usp=sharing",
+     "August Meeting Agenda"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:41689071a863b51e17794250cc0b7b89f71b55f865bbc233511ad744d50fd82e",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-charter-school-institute-board",
+   "name": "Charter School Institute Board",
+   "url": "https://www.csi.state.co.us/our-board/",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": "Our Board - Colorado Charter School Institute: State Charter Authorizer",
+   "records_link_count": 1,
+   "records_links": [
+    [
+     "https://drive.google.com/drive/folders/17kIupZgUUITIY6dM3-ydF5EXcVgerJz-?usp=sharing",
+     "Board Meetings & Materials"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:448b26ea5354a006dec3a30ea3a68dd9ff966b25ee6b40abf45a7f5c77f20262",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-chemical-demilitarization-citizens-advisory-commission",
+   "name": "Chemical Demilitarization Citizens Advisory Commission",
+   "url": "https://www.colorado.gov/pacific/cdphe/cocac",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Colorado Chemical Demilitarization Citizens' Advisory Commission (CAC) | Colorado Department of Public Health and Environment",
+   "records_link_count": 8,
+   "records_links": [
+    [
+     "https://oitco.hylandcloud.com/cdphermpop/docpop/docpop.aspx?docid=66959126",
+     "Meeting minutes Feb. 25, 2026"
+    ],
+    [
+     "https://oitco.hylandcloud.com/cdphermpop/docpop/docpop.aspx?docid=45208841",
+     "Meeting minutes April 30, 2025"
+    ],
+    [
+     "https://oitco.hylandcloud.com/CDPHERMPop/docpop/docpop.aspx?clienttype=html&amp;docid=https://oitco.hylandcloud.com/CDPHERMPop/docpop/docpop.aspx?clienttype=html&amp;docid=53401405",
+     "Meeting minutes June 25, 2025"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:6ef7f4a8eebb6f1f969e7d34e2de776d32009bed07b76a73e3d081a9bbd3112f",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-cherry-creek-basin-water-quality-authority",
+   "name": "Cherry Creek Basin Water Quality Authority",
+   "url": "http://www.cherrycreekbasin.org/",
+   "state": "skipped_robots",
+   "http": null,
+   "records_link_count": 0
+  },
+  {
+   "id": "us-co-board-colorado-child-abuse-prevention-trust-fund",
+   "name": "Child Abuse Prevention Trust Fund, Colorado",
+   "url": "https://www.coloradoofficeofearlychildhood.com/OEC_Resources?p=Resources&s=Boards-Commissions-Committees&lang=en",
+   "http": "200",
+   "content_type": "text/html;charset=UTF-8",
+   "title": "Colorado Office of Early Childhood | Oec_resources | Resources",
+   "records_link_count": 16,
+   "records_links": [
+    [
+     "https://www.coloradoofficeofearlychildhood.com/OEC_Resources?p=Resources&amp;s=Meetings-Training-Conferences&amp;lang=en",
+     "Calendar"
+    ],
+    [
+     "https://www.coloradoofficeofearlychildhood.com/OEC_Resources?p=Resources&amp;s=Public-Notice-Information&amp;lang=en",
+     "Public Notice Information"
+    ],
+    [
+     "https://drive.google.com/file/d/1Mg16d323k7Q67JqwTpuFQfCich3iSChB/view?usp=sharing",
+     "Agenda"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:6da4bc2a0abea8f312ed2bdc735481aa52c9aa5d2a0c57929a94ea10375b39bd",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-colorado-state-child-fatality-prevention-review-team",
+   "name": "Child Fatality Prevention Review Team, Colorado State",
+   "url": "https://cdphe.colorado.gov/prevention-and-wellness/maternal-and-child-health/child-fatality-prevention-system#:~:text=CFPS%20and%20CDHS,welfare%20system%20within%20three%20years.",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Child Fatality Prevention System | Colorado Department of Public Health and Environment",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "official_page_only",
+   "page_sha256": "sha256:cc896b77e07f1fa71d1c7f514127b3c7aff43f859690e13d18dcfb8315192970",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-child-protection-ombudsman-advisory-work-group",
+   "name": "Child Protection Ombudsman Advisory Work Group",
+   "url": "https://coloradocpo.org/",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": "Home - Child Protection Ombudsman of Colorado",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "official_page_only",
+   "page_sha256": "sha256:04732317f06e2f46addaf5cc2f74398d6c880f1a18202a57f5dc6614b95256b3",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-child-protection-ombudsman-board",
+   "name": "Child Protection Ombudsman Board",
+   "url": "https://coloradocpo.org/",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": "Home - Child Protection Ombudsman of Colorado",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "official_page_only",
+   "page_sha256": "sha256:2bc32d1c9dae1b600d52892134274d5385b71f5daf75b88e7d6e8a875260dec7",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-child-support-commission",
+   "name": "Child Support Commission",
+   "url": "https://www.colorado.gov/pacific/cdhs-boards-committees-collaboration/child-support-commission",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "CDHS boards and commissions | Colorado Department of Human Services",
+   "records_link_count": 2,
+   "records_links": [
+    [
+     "https://ccdhhdb.colorado.gov/",
+     "Colorado Commission for the Deaf, Hard of Hearing, and Deafblind"
+    ],
+    [
+     "https://www.colorado.gov/our-partners/boards-and-commissions/public-meeting-calendar",
+     "Public meeting calendar"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:22daa97dc1ad5b293ce1af4735dd255bee735874ddffa294067d65a75b3d829b",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-state-board-of-chiropractic-examiners",
+   "name": "Chiropractic Examiners, State Board of",
+   "url": "https://dpo.colorado.gov/Chiropractic",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Colorado Chiropractic Homepage | Divisions of Professions and Occupations",
+   "records_link_count": 9,
+   "records_links": [
+    [
+     "https://dpo.colorado.gov/Chiropractic#tab-34596-2",
+     "Public Notices"
+    ],
+    [
+     "https://dpo.colorado.gov/Chiropractic#tab-34596-3",
+     "Meeting Minutes"
+    ],
+    [
+     "https://drive.google.com/file/d/1OgTa_3YvmKdN2Pryx24YXgawHqTYyLkL/view?usp=sharing",
+     "Stakeholder Meeting Notice"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:712f007abeee83f729ffa0be52bc6cefc192191a98626d550872a15b3db89efd",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-executive-clemency-advisory-board",
+   "name": "Clemency Advisory Board, Executive",
+   "url": "https://www.coloradojudicial.gov/sites/default/files/2024-06/C_J_E_A_B_%20Ad_%20Op_%202022-04.pdf",
+   "http": "200",
+   "content_type": "application/pdf",
+   "title": null,
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "official_page_only",
+   "page_sha256": "sha256:b3d4b40573d30774944dca0f2a95848603e9febd3b29b2eb8a5c5ebbc087586a",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-coal-mine-board-of-examiners",
+   "name": "Coal Mine Board of Examiners",
+   "url": "https://drms.colorado.gov/boards/coal-mine-board-of-examiners",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Coal Mine Board of Examiners | Colorado Division of Reclamation, Mining and Safety",
+   "records_link_count": 1,
+   "records_links": [
+    [
+     "https://drive.google.com/file/d/1Pqc_QfTYK-8dyTlbrbQAzxtVEAwa4DSw/view?usp=drive_link",
+     "Current Meeting Notice (pdf)"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:a12b5c424b2a63611bd11c60928c5c7734fbb76245783ef7562fd6c7a4d8901a",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-cold-case-oversight-task-force",
+   "name": "Cold Case Oversight Task Force",
+   "url": "https://www.colorado.gov/pacific/publicsafety/cold-case-task-force",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Cold Case Task Force | Department of Public Safety",
+   "records_link_count": 40,
+   "records_links": [
+    [
+     "https://docs.google.com/document/d/1-QnbhVfASjYB96XEkOQw3BszJLsjd_p2/edit?usp=sharing&amp;ouid=101731178062553298556&amp;rtpof=true&amp;sd=true",
+     "Feb. 4, 2026 Agenda"
+    ],
+    [
+     "https://docs.google.com/document/d/1RUO67vbSXaqp_8Q4_duhwKdtHZBjsLT1/edit?usp=sharing&amp;ouid=108843927450747955039&amp;rtpof=true&amp;sd=true",
+     "Feb 5, 2021 Minutes"
+    ],
+    [
+     "https://docs.google.com/document/d/1N_4SBAGjaFrK6XyyGIS7wOnkZiJpje7R/edit?usp=sharing&amp;ouid=105979443402293071662&amp;rtpof=true&amp;sd=true",
+     "May 7, 2021 Minutes"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:756ed8ecb7a3c51b8e5b61361e4bdf0d7164c4f15f43e30d77a689953a128637",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-collegeinvest-board-of-directors",
+   "name": "CollegeInvest Board of Directors",
+   "url": "https://www.collegeinvest.org/about-us/board-of-directors",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": "CollegeInvest Board of Directors | Colorado 529 Savings Plans",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "official_page_only",
+   "page_sha256": "sha256:c582963f96be7bfed5d826910b083e41bf4b28d5be902507ed76ac3b88fea28c",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-colorado-charitable-gaming-board",
+   "name": "Colorado Charitable Gaming Board",
+   "url": "https://www.coloradosos.gov/pubs/bingo_raffles/advisoryBoard.html",
+   "state": "skipped_robots",
+   "http": null,
+   "records_link_count": 0
+  },
+  {
+   "id": "us-co-board-colorado-energy-and-carbon-management-commission",
+   "name": "Colorado Energy and Carbon Management Commission",
+   "url": "https://ecmc.state.co.us/#/home",
+   "http": "200",
+   "content_type": "text/html",
+   "title": "ECMC Home",
+   "records_link_count": 2,
+   "records_links": [
+    [
+     "https://ecmc.state.co.us/documents/reg/Hearings",
+     "Regulation - Hearings"
+    ],
+    [
+     "https://ecmc.state.co.us/app/reg/hearingSchedule.html",
+     "Regulation - Hearings"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:523cd18bda39b1fe8116222f2edc11da5ac2de2ee4b411195d725f212de13e17",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-colorado-secure-savings-program-board",
+   "name": "Colorado Secure Savings Program Board",
+   "url": "https://treasury.colorado.gov/about-the-treasury/boards-and-committees/colorado-securesavings-program-board",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Colorado SecureSavings Program Board | Treasury",
+   "records_link_count": 35,
+   "records_links": [
+    [
+     "https://treasury.colorado.gov/about-the-treasury/legislative-agenda",
+     "Legislative Agenda"
+    ],
+    [
+     "https://treasury.colorado.gov/secure-savings-board-meeting-agenda-november-17-2026",
+     "November Meeting Agenda"
+    ],
+    [
+     "https://treasury.colorado.gov/secure-savings-board-meeting-agenda-august-18-2026",
+     "August Meeting Agenda"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:afe208d64f4418baa137bcfd81db10d3a7ba6c0d09d59deff6083233919db200",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-colorado-statewide-longitudinal-data-system-governing-board",
+   "name": "Colorado Statewide Longitudinal Data System Governing Board",
+   "url": "https://oit.colorado.gov/statewide-longitudinal-data-system-slds",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": "Home | Statewide Longitudinal Data System",
+   "records_link_count": 1,
+   "records_links": [
+    [
+     "https://oit.colorado.gov/about/board-meetings-agendas",
+     "Board, Meetings & Agendas"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:bdf7a89f2da81ac30e313992458f589b6ea5755ac7f3426abf49e345f56b31e6",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-board-of-directors-colorado-transportation-investment-office",
+   "name": "Colorado Transportation Investment Office, Board of Directors",
+   "url": "https://www.codot.gov/programs/ctio/board-meetings",
+   "http": "200",
+   "content_type": "text/html;charset=utf-8",
+   "title": "CTIO Board of Directors Meetings \u2014 Colorado Department of Transportation",
+   "records_link_count": 1,
+   "records_links": [
+    [
+     "https://www.codot.gov/programs/ctio/board-meetings/agenda",
+     "CTIO Board"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:7f0790568d452ed610761f8134dce24ad9cbfb8a471424188e595dbf3323e868",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-colorado-voter-access-modernized-elections-commission",
+   "name": "Colorado Voter Access Modernized Elections Commission",
+   "url": "https://aclu-co.org/legislation/hb13-1303-voter-access-modernized-elections-act/",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": "HB13-1303: Voter Access & Modernized Elections Act - ACLU of Colorado",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "official_page_only",
+   "page_sha256": "sha256:03abc19aedbbac999b292a2d717fe14ccd44ef7c6f3774bcba659ce562ee6175",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-combative-sports-commission",
+   "name": "Combative Sports Commission",
+   "url": "https://www.colorado.gov/pacific/dora/Combative_Sports",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Colorado Combative Sports Homepage | Divisions of Professions and Occupations",
+   "records_link_count": 9,
+   "records_links": [
+    [
+     "https://www.colorado.gov/pacific/dora/Combative_Sports#tab-49721-2",
+     "Public Notices"
+    ],
+    [
+     "https://www.colorado.gov/pacific/dora/Combative_Sports#tab-49721-3",
+     "Meeting Minutes"
+    ],
+    [
+     "https://drive.google.com/file/d/1l6DsPrZfPI658TnxTuqYcDywGE9XyDgf/view?usp=sharing",
+     "Permanent Rulemaking Hearing Notice"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:b8742b92a03d355d2a280db716040a023641d97e0766fc53d83926ac00ca530d",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-communication-services-for-people-with-disabilities-enterprise",
+   "name": "Communication Services for People with Disabilities Enterprise",
+   "url": "https://cdhs.colorado.gov/communication-services-for-people-with-disabilities-enterprise",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Communication Services for People with Disabilities Enterprise | Colorado Department of Human Services",
+   "records_link_count": 2,
+   "records_links": [
+    [
+     "https://ccdhhdb.colorado.gov/",
+     "Colorado Commission for the Deaf, Hard of Hearing, and Deafblind"
+    ],
+    [
+     "https://cdhs.colorado.gov/our-partners/boards-and-commissions/public-meeting-calendar",
+     "Public meeting calendar"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:aef4912782fd1f5bb00ddf8b2a44451ad04a6eb2eca9960e4a4c2bedcb8d8412",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-community-corrections-advisory-council",
+   "name": "Community Corrections Advisory Council",
+   "url": "https://dcj.colorado.gov/boards-commissions/governors-community-corrections-advisory-council",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": "OCC: Standards & Regulations | Division of Criminal Justice",
+   "records_link_count": 14,
+   "records_links": [
+    [
+     "https://dcj.colorado.gov/sites/g/files/lrnvjt1441/files/documents/01.30.26---GAC-Meeting-Minutes.pdf",
+     "January 30, 2026 Meeting Minutes"
+    ],
+    [
+     "https://dcj.colorado.gov/sites/g/files/lrnvjt1441/files/documents/03.27.26---GAC-Meeting-Minutes.pdf",
+     "March 27, 2026 Meeting Minutes"
+    ],
+    [
+     "https://dcj.colorado.gov/sites/g/files/lrnvjt1441/files/documents/05.29.26---GAC-Meeting-Minutes-%281%29.pdf",
+     "May 29, 2026 Meeting Minutes"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:502438727ef8e0678ad9af87262115c805a74651d991ea6cb5be982a5eaf62ec",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-governor-s-commission-on-community-service",
+   "name": "Community Service, Governor's Commission On",
+   "url": "https://servecolorado.colorado.gov/about-us/the-governors-commission-on-community-service",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": "The Governor's Commission on Community Service | Serve Colorado",
+   "records_link_count": 1,
+   "records_links": [
+    [
+     "https://servecolorado.colorado.gov/commission-meeting-minutes-and-agendas",
+     "View meeting agendas and minutes."
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:d5b62a7c8d63b32b5c43de9e82b86be5d89480f7813e58e9f18fb0f975da43da",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-concurrent-enrollment-advisory-board",
+   "name": "Concurrent Enrollment Advisory Board",
+   "url": "https://www.cde.state.co.us/postsecondary/ce_advisoryboard",
+   "state": "skipped_robots",
+   "http": null,
+   "records_link_count": 0
+  },
+  {
+   "id": "us-co-board-state-conservation-board",
+   "name": "Conservation Board, State",
+   "url": "https://www.colorado.gov/pacific/agconservation/conservationboard",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Colorado State Conservation Board | Department of Agriculture",
+   "records_link_count": 1,
+   "records_links": [
+    [
+     "https://www.colorado.gov/home/legislation-laws-regulations-and-rule-hearings",
+     "Legislation, Laws, Regulations and Rule Hearings"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:c742abde40f1110fe6854c438e6682c337f34405ba3587683c3cfee927b8c848",
+   "retrieved_at": "2026-12-01T22:05:00Z"
+  },
+  {
+   "id": "us-co-board-council-of-advisors-on-consumer-credit",
+   "name": "Consumer Credit, Council of Advisors on",
+   "url": "https://coag.gov/office-sections/consumer-protection/consumer-credit-unit/uniform-consumer-credit-code/general-information/",
+   "state": "skipped_robots",
+   "http": null,
+   "records_link_count": 0
+  },
+  {
+   "id": "us-co-board-colorado-coroners-standards-and-training-board",
+   "name": "Coroners Standards and Training Board, Colorado",
+   "url": "https://ccstboard.colorado.gov/",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": "Home | Colorado Coroners Standards and Training Board",
+   "records_link_count": 43,
+   "records_links": [
+    [
+     "https://ccstboard.colorado.gov/sites/g/files/lrnvjt1321/files/documents/CCSTB-July-2026-Meeting-Minutes.pdf",
+     "July 2, 2026 Meeting Minutes"
+    ],
+    [
+     "https://ccstboard.colorado.gov/sites/g/files/lrnvjt1321/files/documents/CCSTB-April-2026-Meeting-Mintues.pdf",
+     "April 2, 2026 Meeting Minutes"
+    ],
+    [
+     "https://ccstboard.colorado.gov/sites/g/files/lrnvjt1321/files/documents/CCSTB-February-2026-Meeting-Minutes.pdf",
+     "February 5, 2026 Meeting Minutes"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:3052abf964b03c9e01ba95c898537151ed8af48387f426d7ca7b923b77b27c52",
+   "retrieved_at": "2026-12-01T22:05:00Z"
   }
  ]
 }
