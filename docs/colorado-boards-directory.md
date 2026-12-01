@@ -81,26 +81,34 @@ DNR, DOLA, Treasury, Law, Agriculture, Public Safety); and a clear residual gap.
   page, not a verified agenda/minutes index;
 - that any board has a met or screened records window.
 
-## Bounded records-index audit (110 pages)
+## Records-index audit (all 212 linked pages)
 
-Three bounded batches fetched 110 official pages, one request each after a robots
-check. Result: **56 pages expose at least one meeting/agenda/minutes link**
-(candidate index), **24 expose no such link** (6 unreachable or blocked),
-**30 were skipped by robots**, **0 are verified records indexes**, and **102
-linked pages plus 23 unlinked bodies are not audited**.
+Four bounded batches fetched all 212 linked board pages, one request each after a
+per-user-agent robots check:
 
-A keyword link is a **candidate**, not a verified endpoint. No page was archived,
-no source policy was recorded for a collector run, and no meeting was screened.
-The audit rows are in
+| Result | Count |
+|---|---:|
+| Linked pages audited | 212 |
+| Pages with meeting/agenda/minutes link **candidates** | **82** |
+| Pages with no such link (13 unreachable/blocked) | 42 |
+| Pages skipped by robots (`Disallow: /` for `*`) | **88** |
+| **Verified records indexes** | **0** |
+| Unlinked bodies still without any page | 23 |
+
+The robots result is itself a finding: **88 of 212 official board pages disallow
+crawling for the general user agent**, so they cannot be screened automatically
+without an owner/legal decision. Candidate links are not verified indexes: no
+page was archived, no source policy was recorded for a collector run, and no
+meeting was screened. Audit rows:
 [`fixtures/co-inventory/statewide/records-audit.json`](../fixtures/co-inventory/statewide/records-audit.json).
 
 ## Next executable batch
 
 1. **Department linkage:** 75 are linked by official host; the remaining 160 need
    a departmental source (enabling act or department board list).
-2. **Records endpoints:** audit the remaining 212 linked pages in bounded
-   batches; verify candidate indexes, then bind the exact index URL with a
-   tenant-safe policy; record `records_endpoint: not_established` otherwise.
+2. **Records endpoints:** verify the 82 candidate indexes under a source-policy
+   review; bind exact tenant-safe URLs; decide the 88 robots-blocked pages with
+   the owner; find sources for the 23 unlinked bodies.
 3. **Legislative hidden committees:** resolve the 18 names the committees page
    hides behind “Show all”, using an official per-session source.
 4. **Authorities subset:** close DOLA `lgTypeId` classes once a code table is
