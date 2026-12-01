@@ -151,11 +151,12 @@
   "parent_linked": 75,
   "parent_not_established": 160,
   "records_endpoints_verified": 0,
+  "records_meeting_pages_verified": 2,
   "records_pages_audited": 50,
-  "records_index_candidates": 36,
+  "records_index_candidates": 34,
   "records_pages_unreachable": 1,
   "records_pages_skipped_robots": 4,
-  "records_pages_not_audited": 185
+  "records_pages_not_audited": 162
  },
  "bodies": [
   {
@@ -286,7 +287,7 @@
    "parent_link_state": "official_link_host",
    "homepage": "https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board",
    "homepage_state": "listed",
-   "records_endpoint_state": "index_candidate",
+   "records_endpoint_state": "verified_record_page",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Aeronautical Board, Colorado",
@@ -296,7 +297,13 @@
     "https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board/cab-meeting-minutes-1",
     "https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board/cab-meeting-video-playlist-1"
    ],
-   "records_audit_http": "200"
+   "records_audit_http": "200",
+   "records_endpoint_url": "https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board/cab-meeting-minutes-1",
+   "records_endpoint_title": "CAB Meeting Minutes \u2014 Colorado Department of Transportation",
+   "records_endpoint_http": "200",
+   "records_endpoint_sha256": "sha256:3c78a75e8790d0a53e899a1b0b993b7e58e90b27d04f9689405e21152e333386",
+   "records_endpoint_kind": "single_meeting_record",
+   "records_endpoint_dates_in_window": 0
   },
   {
    "id": "us-co-board-colorado-commission-on-the-aging",
@@ -1043,7 +1050,7 @@
    "parent_link_state": "official_link_host",
    "homepage": "https://www.codot.gov/programs/ctio/board-meetings",
    "homepage_state": "listed",
-   "records_endpoint_state": "index_candidate",
+   "records_endpoint_state": "verified_record_page",
    "status": "active",
    "source_id": "governor_boards_directory",
    "source_locator": "Governor's Boards and Commissions Directory: Colorado Transportation Investment Office, Board of Directors",
@@ -1052,7 +1059,13 @@
    "records_link_sample": [
     "https://www.codot.gov/programs/ctio/board-meetings/agenda"
    ],
-   "records_audit_http": "200"
+   "records_audit_http": "200",
+   "records_endpoint_url": "https://www.codot.gov/programs/ctio/board-meetings/agenda",
+   "records_endpoint_title": "CTIO Board Materials \u2014 Colorado Department of Transportation",
+   "records_endpoint_http": "200",
+   "records_endpoint_sha256": "sha256:5456a10ad7c127237eb55dbe20637e6225b403dad48337a740895ed1b5b6826d",
+   "records_endpoint_kind": "single_meeting_record",
+   "records_endpoint_dates_in_window": 0
   },
   {
    "id": "us-co-board-colorado-voter-access-modernized-elections-commission",

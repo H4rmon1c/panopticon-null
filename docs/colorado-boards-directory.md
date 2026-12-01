@@ -25,7 +25,11 @@ Office of the Governor, retrieved **2026-12-01**, page SHA-256
 | Interstate/regional bodies | 8 |
 | Parent department linked by official link host | 75 |
 | Parent department not established | 160 |
-| Records endpoints verified | 0 |
+| Records indexes verified | 0 |
+| Verified single meeting/record pages | 2 |
+| Candidate meeting/records links (unverified) | 34 |
+| Pages skipped by robots | 4 |
+| Linked pages not audited | 162 |
 
 The register is not a legal enumeration. It lists boards and commissions
 requiring **gubernatorial appointment**, so elected boards are outside it:
@@ -81,26 +85,56 @@ DNR, DOLA, Treasury, Law, Agriculture, Public Safety); and a clear residual gap.
   page, not a verified agenda/minutes index;
 - that any board has a met or screened records window.
 
-## Bounded records-index audit (50 pages)
+## Bounded records-index audit (50 pages, 36 candidates verified)
 
 Two bounded batches fetched 50 official pages, one request each after a robots
 check. Result: **36 pages expose at least one meeting/agenda/minutes link**
 (candidate index), **10 expose no such link** (one of them unreachable, HTTP 000),
-**4 were skipped by robots**, **0 are verified records indexes**, and **185 new
-bodies are not audited**.
+**4 were skipped by robots**, and **185 new bodies are not audited**.
+
+A third bounded batch then attempted to verify the 36 candidates: for each, one
+strongest official `.gov` destination was fetched under the same robots, rate,
+and byte limits (64 MiB total, 1.5 MiB per page, one second per host).
+
+| Verification outcome | Count |
+| --- | ---: |
+| Verified meeting/records index | **0** |
+| Verified single meeting/record page | **2** |
+| Candidate could not be verified | **34** |
+| — blocked by robots (fail closed) | 20 |
+| — no official `.gov`/`.us` destination | 10 |
+| — destination returned HTTP 403 | 3 |
+| — page fetched but only keyword context | 1 |
+
+Verified pages: the Colorado Aeronautical Board
+[meeting minutes](https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board/cab-meeting-minutes-1)
+and the Colorado Transportation Investment Office
+[board agenda](https://www.codot.gov/programs/ctio/board-meetings/agenda)
+(HTTP 200, official HTML, 26 and 15 meeting/agenda/minutes terms respectively).
+They are single-record pages, not complete indexes, so no date-window traversal
+is claimed.
+
+The dominant blocker is robots policy: 20 of 36 candidate destinations return a
+robots response the collector must not override (mostly 403 to the collector's
+user agent, plus explicit disallow rules). Those bodies currently have **no
+permitted automated records endpoint** from this register; this is a source
+access limitation, not a no-record finding. One reachable page listed no dated
+meetings in static HTML and one was keyword-only.
 
 A keyword link is a **candidate**, not a verified endpoint. No page was archived,
 no source policy was recorded for a collector run, and no meeting was screened.
-The audit rows are in
-[`fixtures/co-inventory/statewide/records-audit.json`](../fixtures/co-inventory/statewide/records-audit.json).
+The audit rows, endpoint URLs, HTTP results, page digests and redirect chains are
+in [`fixtures/co-inventory/statewide/records-audit.json`](../fixtures/co-inventory/statewide/records-audit.json).
 
 ## Next executable batch
 
 1. **Department linkage:** 75 are linked by official host; the remaining 160 need
    a departmental source (enabling act or department board list).
-2. **Records endpoints:** audit the remaining 212 linked pages in bounded
-   batches; verify candidate indexes, then bind the exact index URL with a
-   tenant-safe policy; record `records_endpoint: not_established` otherwise.
+2. **Remaining records endpoints:** audit the remaining **162 linked pages** in
+   bounded batches and verify any new candidates. Where robots policy blocks the
+   collector, record the block and leave the endpoint not established rather than
+   bypassing it. 23 bodies have no official link in this register and cannot be
+   audited until a sourced link exists.
 3. **Legislative hidden committees:** resolve the 18 names the committees page
    hides behind “Show all”, using an official per-session source.
 4. **Authorities subset:** close DOLA `lgTypeId` classes once a code table is

@@ -184,6 +184,14 @@ def build() -> dict:
             item["records_link_count"] = row["records_link_count"]
             item["records_link_sample"] = [link for link, _text in row.get("records_links", [])[:2]]
             item["records_audit_http"] = row.get("http")
+            endpoint = row.get("endpoint")
+            if endpoint and row.get("state") in ("verified_index", "verified_record_page"):
+                item["records_endpoint_url"] = endpoint.get("url")
+                item["records_endpoint_title"] = endpoint.get("title", "")
+                item["records_endpoint_http"] = endpoint.get("http")
+                item["records_endpoint_sha256"] = endpoint.get("sha256")
+                item["records_endpoint_kind"] = endpoint.get("index_kind", "")
+                item["records_endpoint_dates_in_window"] = endpoint.get("dates_in_window", 0)
         else:
             item["records_endpoint_state"] = "not_audited"
 
@@ -228,12 +236,13 @@ def build() -> dict:
             "interstate_bodies": sum(1 for body in new_bodies if body["scope"] == "interstate"),
             "parent_linked": sum(1 for body in new_bodies if body["parent_id"]),
             "parent_not_established": sum(1 for body in new_bodies if not body["parent_id"]),
-            "records_endpoints_verified": 0,
+            "records_endpoints_verified": sum(1 for row in audit.values() if row["state"] == "verified_index"),
+            "records_meeting_pages_verified": sum(1 for row in audit.values() if row["state"] == "verified_record_page"),
             "records_pages_audited": len(audit),
-            "records_index_candidates": sum(1 for row in audit.values() if row["state"] == "index_candidate"),
-            "records_pages_unreachable": sum(1 for row in audit.values() if row.get("http") not in ("200",) and row.get("state") != "skipped_robots"),
+            "records_index_candidates": sum(1 for row in audit.values() if row["state"] in ("index_candidate", "document_candidate")),
+            "records_pages_unreachable": sum(1 for row in audit.values() if row.get("http") not in ("200",) and row.get("state") not in ("skipped_robots",)),
             "records_pages_skipped_robots": sum(1 for row in audit.values() if row.get("state") == "skipped_robots"),
-            "records_pages_not_audited": len(new_bodies) - len(audit),
+            "records_pages_not_audited": sum(1 for body in new_bodies if body.get("homepage") and body["id"] not in audit),
         },
         "bodies": new_bodies,
     }

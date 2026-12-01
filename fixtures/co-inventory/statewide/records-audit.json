@@ -1,7 +1,7 @@
 {
  "schema_version": "pnull-records-audit-v1",
- "retrieved_at": "2026-12-01T22:05:00Z",
- "note": "Bounded sample of 50 official board pages in two batches. A meeting/records link is a candidate, not a verified index; no page was archived.",
+ "retrieved_at": "2026-12-01T21:57:26+00:00",
+ "note": "Bounded audit of 50 official board pages. A meeting/records link is a candidate; verified_index means the official HTML page was fetched and is a meeting/records index. No page was archived and no screening or search coverage is asserted.",
  "rows": [
   {
    "id": "us-co-board-250-150-commission",
@@ -27,7 +27,23 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:f4acc7b685fb9796165790767db70d825f8f2160fbacef2b940e80fe3e51f3bc",
-   "retrieved_at": "2026-12-01T21:55:00Z"
+   "retrieved_at": "2026-12-01T21:55:00Z",
+   "endpoint": {
+    "url": "https://leg.colorado.gov/committee_meeting_hearing_items/10284/votes/12971",
+    "text": "Vote summary",
+    "http": "200",
+    "content_type": "text/html; charset=utf-8",
+    "final_url": "https://leg.colorado.gov/committee_meeting_hearing_items/10284/votes/12971",
+    "sha256": "sha256:6e864279396f8ed501ea5efd2d0894a440d53f627772dabaaa62bba78b72f9ba",
+    "bytes": 44805,
+    "redirects": [],
+    "title": "SB22-011 Vote Summary | Colorado General Assembly",
+    "meeting_terms": 1,
+    "dates_observed": [],
+    "dates_in_window": 0,
+    "index_kind": null
+   },
+   "endpoint_error": "keywords_only"
   },
   {
    "id": "us-co-board-988-crisis-hotline-enterprise-board-of-directors",
@@ -53,7 +69,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:ea6c546bc15e38f3bad2ae8a328b7dff150a505d521d02d5508c91ba2e01ac57",
-   "retrieved_at": "2026-12-01T21:55:00Z"
+   "retrieved_at": "2026-12-01T21:55:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-colorado-access-to-justice-commission",
@@ -71,7 +88,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:de6f0699d0511dfdb9fe3e5784b41e03ddadd0330b326487024f79f8e33feb0f",
-   "retrieved_at": "2026-12-01T21:55:00Z"
+   "retrieved_at": "2026-12-01T21:55:00Z",
+   "endpoint_error": "no_official_candidate"
   },
   {
    "id": "us-co-board-state-board-of-accountancy",
@@ -97,7 +115,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:84150c04f56ec1c785cdd2a6ab16e86ec9f46dbd3c5a313561e239aadc8d3656",
-   "retrieved_at": "2026-12-01T21:55:00Z"
+   "retrieved_at": "2026-12-01T21:55:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-state-board-of-addiction-counselor-examiners",
@@ -123,7 +142,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:2224222061d88eb70a49f4da8d74d1f531e5abcd8af16f937b0b9e30fc362ff8",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-colorado-aeronautical-board",
@@ -147,9 +167,25 @@
      "CAB Meeting Calendar"
     ]
    ],
-   "state": "index_candidate",
+   "state": "verified_record_page",
    "page_sha256": "sha256:6babcbd7e5ba594e88a61c5d01057d01bb15986ac39ea8c40022d3ff83bf05cb",
-   "retrieved_at": "2026-12-01T21:55:00Z"
+   "retrieved_at": "2026-12-01T21:55:00Z",
+   "endpoint": {
+    "url": "https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board/cab-meeting-minutes-1",
+    "text": "CAB Meeting Minutes",
+    "http": "200",
+    "content_type": "text/html;charset=utf-8",
+    "final_url": "https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board/cab-meeting-minutes-1",
+    "sha256": "sha256:3c78a75e8790d0a53e899a1b0b993b7e58e90b27d04f9689405e21152e333386",
+    "bytes": 57057,
+    "redirects": [],
+    "title": "CAB Meeting Minutes \u2014 Colorado Department of Transportation",
+    "meeting_terms": 26,
+    "dates_observed": [],
+    "dates_in_window": 0,
+    "index_kind": "single_meeting_record"
+   },
+   "verified_at": "2026-12-01T21:57:21+00:00"
   },
   {
    "id": "us-co-board-colorado-commission-on-the-aging",
@@ -175,7 +211,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:9d0625d1c8a038da0d880c63afdcbbf6639507ef2c6d5968bcf2bc4581c2eb06",
-   "retrieved_at": "2026-12-01T21:55:00Z"
+   "retrieved_at": "2026-12-01T21:55:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-state-agricultural-commission",
@@ -201,7 +238,23 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:df821161cc03af370be7539ad11553e196da3475d9692ff90c710015e67d2919",
-   "retrieved_at": "2026-12-01T21:55:00Z"
+   "retrieved_at": "2026-12-01T21:55:00Z",
+   "endpoint": {
+    "url": "https://www.colorado.gov/events/ag-behavioral-health-work-group-meeting-december-2026",
+    "text": "Ag Behavioral Health Work Group Meeting - December 2026",
+    "http": "403",
+    "content_type": "text/html; charset=UTF-8",
+    "final_url": "https://www.colorado.gov/events/ag-behavioral-health-work-group-meeting-december-2026",
+    "sha256": "sha256:cb2d0bd413ffb5b863d92bcb35af807f113971abd381daeb77b88a7efa0c1620",
+    "bytes": 919,
+    "redirects": [],
+    "title": "ERROR: The request could not be satisfied",
+    "meeting_terms": 0,
+    "dates_observed": [],
+    "dates_in_window": 0,
+    "index_kind": null
+   },
+   "endpoint_error": "http_403"
   },
   {
    "id": "us-co-board-colorado-agricultural-development-authority",
@@ -240,7 +293,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:792ddd2274b9e62c82df3685771c087c1e45400c30ae45a79be91b538cf0bcbc",
-   "retrieved_at": "2026-12-01T21:55:00Z"
+   "retrieved_at": "2026-12-01T21:55:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-air-quality-enterprise-board",
@@ -266,7 +320,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:46f3a52cdff2c94e07a4cf0ce20b5847130f34a0804a157cc5f6fe992d784462",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-state-board-of-licensure-for-architects-professional-engineers-and-professional-land-surveyors",
@@ -292,7 +347,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:60595d53f2414b7b3b7465b8d51b494921b4e9cad4854316b37b73759ed0b108",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-arkansas-river-compact-administration",
@@ -314,7 +370,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:b2c4509996ddfbecf7cd7f28451faaa61224e5ad63d9de0fabcb7080a5b526b5",
-   "retrieved_at": "2026-12-01T21:55:00Z"
+   "retrieved_at": "2026-12-01T21:55:00Z",
+   "endpoint_error": "no_official_candidate"
   },
   {
    "id": "us-co-board-board-of-assessment-appeals",
@@ -340,7 +397,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:4b0c6a73bcd65cfe801df51b4c76cf82b4c24440552e4770a0e4b0766b50ada0",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-board-of-directors-of-the-auraria-higher-education-center",
@@ -362,7 +420,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:609344695bde092513c325b072535ddcad641f4993b8b5dc59f919977aba7650",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "no_official_candidate"
   },
   {
    "id": "us-co-board-automobile-theft-prevention-board",
@@ -393,7 +452,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:ad0001d311ce44bd2dcc582bd30e9505a2788c54147d614420263462542e11af",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-colorado-beef-council-authority-board-of-directors",
@@ -411,7 +471,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:924f8f8b53b9bab5cae9e0866128921888cb144cd48cb884cbfa015e47ae54a0",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "no_official_candidate"
   },
   {
    "id": "us-co-board-ombudsman-behavioral-health-access-to-care",
@@ -446,7 +507,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:133c344302ca6c20d9b992e6e7e35bbabd1c97101f24e4d44cefa7a8fb4b8854",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-broadband-deployment-board",
@@ -481,7 +543,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:05e581214491dd1763c0acc121a0bb2b7cb34a457b3693e761e8a7a00aeb40eb",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "no_official_candidate"
   },
   {
    "id": "us-co-board-building-urgent-infrastructure-and-leveraging-dollars-build-authority",
@@ -507,7 +570,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:41689071a863b51e17794250cc0b7b89f71b55f865bbc233511ad744d50fd82e",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-charter-school-institute-board",
@@ -525,7 +589,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:448b26ea5354a006dec3a30ea3a68dd9ff966b25ee6b40abf45a7f5c77f20262",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "no_official_candidate"
   },
   {
    "id": "us-co-board-chemical-demilitarization-citizens-advisory-commission",
@@ -551,7 +616,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:6ef7f4a8eebb6f1f969e7d34e2de776d32009bed07b76a73e3d081a9bbd3112f",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "no_official_candidate"
   },
   {
    "id": "us-co-board-cherry-creek-basin-water-quality-authority",
@@ -585,7 +651,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:6da4bc2a0abea8f312ed2bdc735481aa52c9aa5d2a0c57929a94ea10375b39bd",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "no_official_candidate"
   },
   {
    "id": "us-co-board-colorado-state-child-fatality-prevention-review-team",
@@ -646,7 +713,23 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:22daa97dc1ad5b293ce1af4735dd255bee735874ddffa294067d65a75b3d829b",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint": {
+    "url": "https://www.colorado.gov/our-partners/boards-and-commissions/public-meeting-calendar",
+    "text": "Public meeting calendar",
+    "http": "403",
+    "content_type": "text/html; charset=UTF-8",
+    "final_url": "https://www.colorado.gov/our-partners/boards-and-commissions/public-meeting-calendar",
+    "sha256": "sha256:4481b9d9f9d415440655b890fc1d7bf3e7cdd962b3ad7fa7fff9cb903a6c4693",
+    "bytes": 919,
+    "redirects": [],
+    "title": "ERROR: The request could not be satisfied",
+    "meeting_terms": 0,
+    "dates_observed": [],
+    "dates_in_window": 0,
+    "index_kind": null
+   },
+   "endpoint_error": "http_403"
   },
   {
    "id": "us-co-board-state-board-of-chiropractic-examiners",
@@ -672,7 +755,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:712f007abeee83f729ffa0be52bc6cefc192191a98626d550872a15b3db89efd",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-executive-clemency-advisory-board",
@@ -703,7 +787,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:a12b5c424b2a63611bd11c60928c5c7734fbb76245783ef7562fd6c7a4d8901a",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "no_official_candidate"
   },
   {
    "id": "us-co-board-cold-case-oversight-task-force",
@@ -729,7 +814,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:756ed8ecb7a3c51b8e5b61361e4bdf0d7164c4f15f43e30d77a689953a128637",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "no_official_candidate"
   },
   {
    "id": "us-co-board-collegeinvest-board-of-directors",
@@ -772,7 +858,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:523cd18bda39b1fe8116222f2edc11da5ac2de2ee4b411195d725f212de13e17",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-colorado-secure-savings-program-board",
@@ -798,7 +885,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:afe208d64f4418baa137bcfd81db10d3a7ba6c0d09d59deff6083233919db200",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-colorado-statewide-longitudinal-data-system-governing-board",
@@ -816,7 +904,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:bdf7a89f2da81ac30e313992458f589b6ea5755ac7f3426abf49e345f56b31e6",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-board-of-directors-colorado-transportation-investment-office",
@@ -832,9 +921,25 @@
      "CTIO Board"
     ]
    ],
-   "state": "index_candidate",
+   "state": "verified_record_page",
    "page_sha256": "sha256:7f0790568d452ed610761f8134dce24ad9cbfb8a471424188e595dbf3323e868",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint": {
+    "url": "https://www.codot.gov/programs/ctio/board-meetings/agenda",
+    "text": "CTIO Board",
+    "http": "200",
+    "content_type": "text/html;charset=utf-8",
+    "final_url": "https://www.codot.gov/programs/ctio/board-meetings/agenda",
+    "sha256": "sha256:5456a10ad7c127237eb55dbe20637e6225b403dad48337a740895ed1b5b6826d",
+    "bytes": 47972,
+    "redirects": [],
+    "title": "CTIO Board Materials \u2014 Colorado Department of Transportation",
+    "meeting_terms": 15,
+    "dates_observed": [],
+    "dates_in_window": 0,
+    "index_kind": "single_meeting_record"
+   },
+   "verified_at": "2026-12-01T21:57:25+00:00"
   },
   {
    "id": "us-co-board-colorado-voter-access-modernized-elections-commission",
@@ -873,7 +978,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:b8742b92a03d355d2a280db716040a023641d97e0766fc53d83926ac00ca530d",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-communication-services-for-people-with-disabilities-enterprise",
@@ -895,7 +1001,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:aef4912782fd1f5bb00ddf8b2a44451ad04a6eb2eca9960e4a4c2bedcb8d8412",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-community-corrections-advisory-council",
@@ -921,7 +1028,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:502438727ef8e0678ad9af87262115c805a74651d991ea6cb5be982a5eaf62ec",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-governor-s-commission-on-community-service",
@@ -939,7 +1047,8 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:d5b62a7c8d63b32b5c43de9e82b86be5d89480f7813e58e9f18fb0f975da43da",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "robots_denied"
   },
   {
    "id": "us-co-board-concurrent-enrollment-advisory-board",
@@ -965,7 +1074,23 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:c742abde40f1110fe6854c438e6682c337f34405ba3587683c3cfee927b8c848",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint": {
+    "url": "https://www.colorado.gov/home/legislation-laws-regulations-and-rule-hearings",
+    "text": "Legislation, Laws, Regulations and Rule Hearings",
+    "http": "403",
+    "content_type": "text/html; charset=UTF-8",
+    "final_url": "https://www.colorado.gov/home/legislation-laws-regulations-and-rule-hearings",
+    "sha256": "sha256:737d402f16c7effbb316709749d83ce653d9dd4baeddab54af611293ad80b1ab",
+    "bytes": 919,
+    "redirects": [],
+    "title": "ERROR: The request could not be satisfied",
+    "meeting_terms": 0,
+    "dates_observed": [],
+    "dates_in_window": 0,
+    "index_kind": null
+   },
+   "endpoint_error": "http_403"
   },
   {
    "id": "us-co-board-council-of-advisors-on-consumer-credit",
@@ -999,7 +1124,28 @@
    ],
    "state": "index_candidate",
    "page_sha256": "sha256:3052abf964b03c9e01ba95c898537151ed8af48387f426d7ca7b923b77b27c52",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "endpoint_error": "robots_denied"
   }
- ]
+ ],
+ "verification": {
+  "verified_at": "2026-12-01T21:57:26+00:00",
+  "attempts": 36,
+  "newly_verified": 2,
+  "totals": {
+   "pages_audited": 50,
+   "verified_indexes": 0,
+   "verified_meeting_pages": 2,
+   "index_candidates": 34,
+   "official_page_only": 10,
+   "skipped_robots": 4,
+   "unreachable_or_not_html": 0,
+   "states": {
+    "index_candidate": 34,
+    "verified_record_page": 2,
+    "official_page_only": 10,
+    "skipped_robots": 4
+   }
+  }
+ }
 }
