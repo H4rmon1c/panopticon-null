@@ -1,0 +1,42 @@
+{
+ "retrieved_at": "2026-12-01T18:52:00Z",
+ "note": "Raw C.R.S. PDFs (25 MB and 4 MB) were fetched and hashed but are not committed; the exact section extracts are committed. State CMS page is committed as an extract list, not raw HTML.",
+ "sources": {
+  "crs_24_1_110": {
+   "url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
+   "publisher": "Colorado General Assembly, Office of Legislative Legal Services",
+   "bytes": 25427802,
+   "sha256": "e4d2ee11b9b9092b80b6d04c83247a9806a5e67e737eadf38329dfbd1a86ee10",
+   "extract": "crs24-1-110-extract.txt",
+   "locator": "C.R.S. 24-1-110"
+  },
+  "crs_23_5_124": {
+   "url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-23.pdf",
+   "publisher": "Colorado General Assembly, Office of Legislative Legal Services",
+   "bytes": 4425919,
+   "sha256": "7feed62bd7a50e3e89af0fdad134e52a17cc7cd5aa52167464e83fd628f137a1",
+   "extract": "crs23-5-124-extract.txt",
+   "locator": "C.R.S. 23-5-124(6)(c); C.R.S. 23-71-301"
+  },
+  "cms_all_sites": {
+   "url": "https://cms.colorado.gov/all-colorado-content-management-solution-sites",
+   "publisher": "State of Colorado Content Management System",
+   "bytes": 62479,
+   "sha256": "dd201dc1b972278348c79c1cba50d977d1623ba0b84f48f4edbadcdbfc07eb8a",
+   "extract": "cms-state-agencies-extract.json",
+   "locator": "State Agencies section"
+  },
+  "tribal_southern_ute": {
+   "url": "https://www.southernute-nsn.gov/",
+   "publisher": "Southern Ute Indian Tribe",
+   "sha256": "c5603c8ed23207b81c951f7b1c780ee7c942b2b3313c0a93b18f0b191abbda8a",
+   "locator": "official homepage"
+  },
+  "tribal_ute_mountain_ute": {
+   "url": "https://www.utemountainute.com/",
+   "publisher": "Ute Mountain Ute Tribe",
+   "sha256": "fbae87aec5f367dfd41f098497efc05b1730ae8e82cf5a464a00a0280c6cf6e5",
+   "locator": "official homepage"
+  }
+ }
+}

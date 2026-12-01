@@ -1,0 +1,595 @@
+{
+ "schema_version": "pnull-institutional-bodies-v1",
+ "generated_from": {
+  "bodies": {
+   "path": "fixtures/co-inventory/institutions/bodies.json",
+   "sha256": "sha256:7bad1ca3085e1c34c5e8005714baff8be8d45ec51e0246c53215463551ac6e14"
+  },
+  "manifest": {
+   "path": "fixtures/co-inventory/institutions/manifest.json",
+   "sha256": "sha256:705e3c9c34f86a2d51bcbd3969fca24a48d7e742e384983434f7cfd9baf85509"
+  }
+ },
+ "registers": [
+  {
+   "register_id": "crs_24_1_110",
+   "class": "state_agency",
+   "publisher": "Colorado General Assembly, Office of Legislative Legal Services",
+   "source_url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
+   "version": "C.R.S. 2024 (uncertified printout)",
+   "retrieved_at": "2026-12-01T18:52:00Z",
+   "capture_sha256": "sha256:e4d2ee11b9b9092b80b6d04c83247a9806a5e67e737eadf38329dfbd1a86ee10",
+   "extract": "crs24-1-110-extract.txt",
+   "denominator": 20,
+   "denominator_scope": "principal executive departments created by C.R.S. 24-1-110(1)",
+   "clauses_in_register": 25,
+   "dispositions": {
+    "matched": 20,
+    "excluded": 5,
+    "unresolved": 0
+   },
+   "excluded_reasons": {
+    "repealed_or_deleted_clauses": [
+     "24-1-110(1)(f) repealed",
+     "24-1-110(1)(h) deleted by amendment",
+     "24-1-110(1)(j) deleted by amendment",
+     "24-1-110(1)(p) deleted by amendment",
+     "24-1-110(1)(s) repealed"
+    ]
+   },
+   "not_in_register": [
+    "Office of the Governor",
+    "Office of the Lieutenant Governor",
+    "Colorado General Assembly",
+    "Colorado Judicial Branch",
+    "boards, commissions and divisions inside a principal department"
+   ]
+  },
+  {
+   "register_id": "crs_23_5_124",
+   "class": "higher_education_governing_board",
+   "publisher": "Colorado General Assembly, Office of Legislative Legal Services",
+   "source_url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-23.pdf",
+   "version": "C.R.S. 2024 (uncertified printout)",
+   "retrieved_at": "2026-12-01T18:52:00Z",
+   "capture_sha256": "sha256:7feed62bd7a50e3e89af0fdad134e52a17cc7cd5aa52167464e83fd628f137a1",
+   "extract": "crs23-5-124-extract.txt",
+   "denominator": 12,
+   "denominator_scope": "governing boards of state-supported institutions plus the two named local college district boards",
+   "clauses_in_register": 12,
+   "dispositions": {
+    "matched": 12,
+    "excluded": 1,
+    "unresolved": 0
+   },
+   "excluded_reasons": {
+    "deleted_clause": [
+     "23-5-124(6)(c)(V) deleted by amendment, L. 2003"
+    ]
+   },
+   "derivation": "10 named boards in 23-5-124(6)(c) + clause (VII) 'board of any local college district' resolved to Aims Community College and Colorado Mountain College by 23-71-301(1)",
+   "not_in_register": [
+    "Colorado Department of Higher Education (coordinating department, not a governing board)",
+    "individual campuses, which are governed by their board",
+    "private institutions"
+   ]
+  },
+  {
+   "register_id": "tribal_official_sites",
+   "class": "tribal_government",
+   "publisher": "official tribal governments",
+   "source_url": "https://www.southernute-nsn.gov/ ; https://www.utemountainute.com/",
+   "version": "official homepages retrieved 2026-12-01",
+   "retrieved_at": "2026-12-01T18:52:00Z",
+   "capture_sha256": {
+    "southern_ute": "sha256:c5603c8ed23207b81c951f7b1c780ee7c942b2b3313c0a93b18f0b191abbda8a",
+    "ute_mountain_ute": "sha256:fbae87aec5f367dfd41f098497efc05b1730ae8e82cf5a464a00a0280c6cf6e5"
+   },
+   "denominator": 2,
+   "denominator_scope": "sovereign tribal governments with a reservation in Colorado",
+   "dispositions": {
+    "matched": 2,
+    "excluded": 0,
+    "unresolved": 0
+   },
+   "note": "Sovereignty means state and local public-record regimes do not govern these bodies; records requests must follow tribal law."
+  },
+  {
+   "register_id": "authorities_intergovernmental",
+   "class": "authority_or_intergovernmental",
+   "publisher": null,
+   "source_url": null,
+   "denominator": null,
+   "denominator_scope": "no authoritative exhaustive register was found",
+   "dispositions": {
+    "matched": 0,
+    "excluded": 0,
+    "unresolved": null
+   },
+   "examples_not_counted": [
+    {
+     "id": "us-co-authority-rtd",
+     "name": "Regional Transportation District",
+     "class": "authority_or_intergovernmental",
+     "homepage": "https://www.rtd-denver.com/",
+     "source": "https://www.rtd-denver.com/",
+     "note": "Example only; not counted in any denominator."
+    },
+    {
+     "id": "us-co-authority-drcog",
+     "name": "Denver Regional Council of Governments",
+     "class": "authority_or_intergovernmental",
+     "homepage": "https://www.drcog.org/",
+     "source": "https://www.drcog.org/",
+     "note": "Example only; not counted in any denominator."
+    },
+    {
+     "id": "us-co-authority-sipa",
+     "name": "Statewide Internet Portal Authority",
+     "class": "authority_or_intergovernmental",
+     "homepage": "https://www.cosipa.gov/",
+     "source": "https://cms.colorado.gov/all-colorado-content-management-solution-sites",
+     "note": "Example only; not counted in any denominator."
+    },
+    {
+     "id": "us-co-authority-cneid",
+     "name": "Colorado New Energy Improvement District",
+     "class": "authority_or_intergovernmental",
+     "homepage": "https://cneid.org/",
+     "source": "https://cms.colorado.gov/all-colorado-content-management-solution-sites",
+     "note": "Example only; not counted in any denominator."
+    }
+   ],
+   "note": "Examples are listed for orientation only. They are not a denominator and must not be used to claim completeness."
+  }
+ ],
+ "summary_by_class": {
+  "state_agency": {
+   "register": "C.R.S. 24-1-110",
+   "denominator": 20,
+   "represented": 20,
+   "unresolved": 0
+  },
+  "higher_education_governing_board": {
+   "register": "C.R.S. 23-5-124(6)(c) + 23-71-301",
+   "denominator": 12,
+   "represented": 12,
+   "unresolved": 0
+  },
+  "tribal_government": {
+   "register": "official tribal sites",
+   "denominator": 2,
+   "represented": 2,
+   "unresolved": 0
+  },
+  "authority_or_intergovernmental": {
+   "register": null,
+   "denominator": null,
+   "represented": 0,
+   "unresolved": null,
+   "note": "no reliable denominator"
+  }
+ },
+ "totals": {
+  "bodies": 34,
+  "by_class": {
+   "higher_education_governing_board": 12,
+   "state_agency": 20,
+   "tribal_government": 2
+  },
+  "classes_with_reliable_denominator": 3,
+  "classes_without_reliable_denominator": 1,
+  "unresolved": 0,
+  "examples_not_counted": 4
+ },
+ "bodies": [
+  {
+   "id": "us-co-hied-csu-board-of-governors",
+   "name": "Board of Governors of the Colorado State University System",
+   "class": "higher_education_governing_board",
+   "parent_id": null,
+   "homepage": "https://csusystem.edu/board-of-governors/",
+   "status": "active",
+   "source_id": "crs_23_5_124",
+   "source_locator": "C.R.S. 23-5-124(6)(c)(I)",
+   "homepage_verification": "verified_200",
+   "note": "Governing board enumerated in C.R.S. 23-5-124(6)(c); campuses are not separate boards."
+  },
+  {
+   "id": "us-co-hied-cu-regents",
+   "name": "Board of Regents of the University of Colorado",
+   "class": "higher_education_governing_board",
+   "parent_id": null,
+   "homepage": "https://www.cu.edu/regents",
+   "status": "active",
+   "source_id": "crs_23_5_124",
+   "source_locator": "C.R.S. 23-5-124(6)(c)(II)",
+   "homepage_verification": "verified_200",
+   "note": "Governing board enumerated in C.R.S. 23-5-124(6)(c); campuses are not separate boards."
+  },
+  {
+   "id": "us-co-hied-adams-state-trustees",
+   "name": "Board of Trustees of Adams State University",
+   "class": "higher_education_governing_board",
+   "parent_id": null,
+   "homepage": "https://www.adams.edu/about/leadership/board-of-trustees/",
+   "status": "active",
+   "source_id": "crs_23_5_124",
+   "source_locator": "C.R.S. 23-5-124(6)(c)(VIII)",
+   "homepage_verification": "verified_200",
+   "note": "Governing board enumerated in C.R.S. 23-5-124(6)(c); campuses are not separate boards."
+  },
+  {
+   "id": "us-co-hied-aims-district-trustees",
+   "name": "Board of Trustees of Aims Community College (local college district)",
+   "class": "higher_education_governing_board",
+   "parent_id": null,
+   "homepage": "https://www.aims.edu/departments/office-president/board-trustees",
+   "status": "active",
+   "source_id": "crs_23_5_124",
+   "source_locator": "C.R.S. 23-5-124(6)(c)(VII); C.R.S. 23-71-301(1)",
+   "homepage_verification": "verified_200",
+   "note": "Governing board enumerated in C.R.S. 23-5-124(6)(c); campuses are not separate boards."
+  },
+  {
+   "id": "us-co-hied-colorado-mesa-trustees",
+   "name": "Board of Trustees of Colorado Mesa University",
+   "class": "higher_education_governing_board",
+   "parent_id": null,
+   "homepage": "https://www.coloradomesa.edu/trustees/",
+   "status": "active",
+   "source_id": "crs_23_5_124",
+   "source_locator": "C.R.S. 23-5-124(6)(c)(IX)",
+   "homepage_verification": "verified_200",
+   "note": "Governing board enumerated in C.R.S. 23-5-124(6)(c); campuses are not separate boards."
+  },
+  {
+   "id": "us-co-hied-cmc-district-trustees",
+   "name": "Board of Trustees of Colorado Mountain College (local college district)",
+   "class": "higher_education_governing_board",
+   "parent_id": null,
+   "homepage": "https://coloradomtn.edu/about/board-of-trustees/",
+   "status": "active",
+   "source_id": "crs_23_5_124",
+   "source_locator": "C.R.S. 23-5-124(6)(c)(VII); C.R.S. 23-71-301(1)",
+   "homepage_verification": "verified_200",
+   "note": "Governing board enumerated in C.R.S. 23-5-124(6)(c); campuses are not separate boards."
+  },
+  {
+   "id": "us-co-hied-fort-lewis-trustees",
+   "name": "Board of Trustees of Fort Lewis College",
+   "class": "higher_education_governing_board",
+   "parent_id": null,
+   "homepage": "https://www.fortlewis.edu/",
+   "status": "active",
+   "source_id": "crs_23_5_124",
+   "source_locator": "C.R.S. 23-5-124(6)(c)(XI)",
+   "homepage_verification": "institution_homepage_verified_200",
+   "note": "Board page path was not resolved; institution homepage verified instead."
+  },
+  {
+   "id": "us-co-hied-msu-denver-trustees",
+   "name": "Board of Trustees of Metropolitan State University of Denver",
+   "class": "higher_education_governing_board",
+   "parent_id": null,
+   "homepage": "https://www.msudenver.edu/trustees/",
+   "status": "active",
+   "source_id": "crs_23_5_124",
+   "source_locator": "C.R.S. 23-5-124(6)(c)(XII)",
+   "homepage_verification": "verified_200",
+   "note": "Governing board enumerated in C.R.S. 23-5-124(6)(c); campuses are not separate boards."
+  },
+  {
+   "id": "us-co-hied-western-colorado-trustees",
+   "name": "Board of Trustees of Western Colorado University",
+   "class": "higher_education_governing_board",
+   "parent_id": null,
+   "homepage": "https://www.western.edu/about/leadership/board-of-trustees",
+   "status": "active",
+   "source_id": "crs_23_5_124",
+   "source_locator": "C.R.S. 23-5-124(6)(c)(X)",
+   "homepage_verification": "verified_200",
+   "note": "Governing board enumerated in C.R.S. 23-5-124(6)(c); campuses are not separate boards."
+  },
+  {
+   "id": "us-co-hied-mines-trustees",
+   "name": "Board of Trustees of the Colorado School of Mines",
+   "class": "higher_education_governing_board",
+   "parent_id": null,
+   "homepage": "https://www.mines.edu/",
+   "status": "active",
+   "source_id": "crs_23_5_124",
+   "source_locator": "C.R.S. 23-5-124(6)(c)(III)",
+   "homepage_verification": "institution_homepage_verified_200",
+   "note": "Board page path was not resolved; institution homepage verified instead."
+  },
+  {
+   "id": "us-co-hied-unc-trustees",
+   "name": "Board of Trustees of the University of Northern Colorado",
+   "class": "higher_education_governing_board",
+   "parent_id": null,
+   "homepage": "https://www.unco.edu/trustees/",
+   "status": "active",
+   "source_id": "crs_23_5_124",
+   "source_locator": "C.R.S. 23-5-124(6)(c)(IV)",
+   "homepage_verification": "verified_200",
+   "note": "Governing board enumerated in C.R.S. 23-5-124(6)(c); campuses are not separate boards."
+  },
+  {
+   "id": "us-co-hied-cccs-state-board",
+   "name": "State Board for Community Colleges and Occupational Education",
+   "class": "higher_education_governing_board",
+   "parent_id": null,
+   "homepage": "https://www.cccs.edu/about-cccs/state-board/",
+   "status": "active",
+   "source_id": "crs_23_5_124",
+   "source_locator": "C.R.S. 23-5-124(6)(c)(VI)",
+   "homepage_verification": "verified_200",
+   "note": "Governing board enumerated in C.R.S. 23-5-124(6)(c); campuses are not separate boards."
+  },
+  {
+   "id": "us-co-state-agriculture",
+   "name": "Department of Agriculture",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://ag.colorado.gov/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(m)",
+   "homepage_verification": "verified_200",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-corrections",
+   "name": "Department of Corrections",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://cdoc.colorado.gov/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(t)",
+   "homepage_verification": "verified_200",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-early-childhood",
+   "name": "Department of Early Childhood",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://earlychildhood.colorado.gov/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(y)",
+   "homepage_verification": "unreachable_from_agent_2026_12_01",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-education",
+   "name": "Department of Education",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://www.cde.state.co.us/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(e)",
+   "homepage_verification": "blocked_403_to_automated_request",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-health-care-policy-and-financing",
+   "name": "Department of Health Care Policy and Financing",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://hcpf.colorado.gov/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(x)",
+   "homepage_verification": "verified_200",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-higher-education",
+   "name": "Department of Higher Education",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://cdhe.colorado.gov/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(d)",
+   "homepage_verification": "verified_200",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-human-services",
+   "name": "Department of Human Services",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://cdhs.colorado.gov/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(w)",
+   "homepage_verification": "verified_200",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-labor-and-employment",
+   "name": "Department of Labor and Employment",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://cdle.colorado.gov/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(k)",
+   "homepage_verification": "verified_200",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-law",
+   "name": "Department of Law",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://coag.gov/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(c)",
+   "homepage_verification": "verified_200",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-local-affairs",
+   "name": "Department of Local Affairs",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://dola.colorado.gov/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(o)",
+   "homepage_verification": "verified_200",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-military-and-veterans-affairs",
+   "name": "Department of Military and Veterans Affairs",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://dmva.colorado.gov/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(q)",
+   "homepage_verification": "verified_200",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-natural-resources",
+   "name": "Department of Natural Resources",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://dnr.colorado.gov/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(n)",
+   "homepage_verification": "verified_200",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-personnel",
+   "name": "Department of Personnel",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://dpa.colorado.gov/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(r)",
+   "homepage_verification": "verified_200",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-public-health-and-environment",
+   "name": "Department of Public Health and Environment",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://cdphe.colorado.gov/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(i)",
+   "homepage_verification": "verified_200",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-public-safety",
+   "name": "Department of Public Safety",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://cdps.colorado.gov/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(u)",
+   "homepage_verification": "unreachable_from_agent_2026_12_01",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-regulatory-agencies",
+   "name": "Department of Regulatory Agencies",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://dora.colorado.gov/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(l)",
+   "homepage_verification": "verified_200",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-revenue",
+   "name": "Department of Revenue",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://tax.colorado.gov/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(g)",
+   "homepage_verification": "blocked_403_to_automated_request",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-state",
+   "name": "Department of State",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://sos.state.co.us/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(a)",
+   "homepage_verification": "verified_200",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-transportation",
+   "name": "Department of Transportation",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://www.codot.gov/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(v)",
+   "homepage_verification": "verified_200",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-state-treasury",
+   "name": "Department of the Treasury",
+   "class": "state_agency",
+   "parent_id": null,
+   "homepage": "https://treasury.colorado.gov/",
+   "status": "active",
+   "source_id": "crs_24_1_110",
+   "source_locator": "C.R.S. 24-1-110(1)(b)",
+   "homepage_verification": "verified_200",
+   "note": "Principal department created by C.R.S. 24-1-110. Divisions and boards inside it are not separate rows in this register."
+  },
+  {
+   "id": "us-co-tribal-southern-ute",
+   "name": "Southern Ute Indian Tribe",
+   "class": "tribal_government",
+   "parent_id": null,
+   "homepage": "https://www.southernute-nsn.gov/",
+   "status": "active",
+   "source_id": "tribal_official_sites",
+   "source_locator": "Official tribal website: Southern Ute Indian Tribe, Ignacio, Colorado",
+   "homepage_verification": "verified_200",
+   "note": "Sovereign tribal government with a reservation in Colorado. State and local public-record law does not govern it."
+  },
+  {
+   "id": "us-co-tribal-ute-mountain-ute",
+   "name": "Ute Mountain Ute Tribe",
+   "class": "tribal_government",
+   "parent_id": null,
+   "homepage": "https://www.utemountainute.com/",
+   "status": "active",
+   "source_id": "tribal_official_sites",
+   "source_locator": "Official tribal website: Ute Mountain Ute Tribe, Towaoc, Colorado",
+   "homepage_verification": "verified_200",
+   "note": "Sovereign tribal government with a reservation in Colorado. State and local public-record law does not govern it."
+  }
+ ]
+}
