@@ -370,6 +370,7 @@ export function installColoradoCoverage({ getSnapshot }) {
   let pendingQuery = null;
   let pendingPlace = null;
   let selectedId = null;
+  let lastOpener = null;
   let indexedEntities = null;
   let indexedMode = null;
   let caseIndex = new Map();
@@ -447,7 +448,7 @@ export function installColoradoCoverage({ getSnapshot }) {
     } catch { /* History can be unavailable in an embedded view. */ }
     // On a narrow screen the detail sits below the browser list; bring it into
     // view without moving focus away from the selected place button.
-    if (matchMedia("(max-width: 800px)").matches) detail.scrollIntoView({ block: "nearest" });
+    if (matchMedia("(max-width: 800px)").matches) detail.scrollIntoView({ block: "start" });
   }
 
   function renderMap() {
@@ -567,7 +568,11 @@ export function installColoradoCoverage({ getSnapshot }) {
 
   function renderList() {
     if (!registry) return;
-    const matches = findCoveragePlaces(registry.jurisdictions, search.value, searchAllKinds ? null : kind);
+    const query = search.value.trim();
+    // A typed name searches every kind, so "Adams County" is found from the
+    // default cities-and-towns tab. An empty query keeps the tab filter.
+    const allKinds = searchAllKinds || query.length > 0;
+    const matches = findCoveragePlaces(registry.jurisdictions, query, allKinds ? null : kind);
     resultCount.textContent = `${matches.length.toLocaleString()} matches${matches.length > 100 ? " · showing first 100; narrow the search to find more" : ""}`;
     list.replaceChildren();
     for (const record of matches.slice(0, 100)) {
@@ -575,7 +580,7 @@ export function installColoradoCoverage({ getSnapshot }) {
       button.type = "button";
       button.classList.toggle("is-selected", record.id === selectedId);
       button.append(element("strong", "", record.name));
-      if (searchAllKinds) button.append(element("span", "", KIND_LABELS[record.kind] ?? "Jurisdiction"));
+      if (allKinds) button.append(element("span", "", KIND_LABELS[record.kind] ?? "Jurisdiction"));
       const view = placeRecordView(record, { decisions: casesFor(record), research: researchFor(record) });
       button.append(element("span", view.state === "released" ? "coverage-result__published" : view.state === "preliminary_only" ? "coverage-result__preliminary" : "coverage-result__not-indexed",
         view.state === "released"
@@ -589,16 +594,35 @@ export function installColoradoCoverage({ getSnapshot }) {
       button.addEventListener("click", () => select(record));
       list.append(button);
     }
+    if (!matches.length) {
+      list.append(element("p", "coverage-empty",
+        "No jurisdiction name matches this search. The directory is a starting index, not a complete list of Colorado public bodies. Try a county or municipality name, or browse the preliminary research."));
+    }
   }
 
   function renderResearchBlock(record, view) {
     const research = researchFor(record);
     if (view.state === "released") {
-      if (!research || !research.active) return null;
+      const attempt = research?.attempt;
+      if (!researchIndex.available && !attempt) return null;
       const block = element("div", "coverage-detail__block");
-      block.append(element("h4", "", "Also indexed as preliminary references"));
-      block.append(element("p", "coverage-detail__unknown",
-        `${research.active} preliminary source reference${research.active === 1 ? "" : "s"} mention this place in addition to the released decision. References are leads; they are not part of the released finding.`));
+      block.append(element("h4", "", "Preliminary source checks"));
+      if (research?.active) {
+        block.append(element("p", "coverage-detail__unknown",
+          `${research.active} preliminary source reference${research.active === 1 ? "" : "s"} mention this place in addition to the released decision. References are leads; they are not part of the released finding.`));
+      }
+      if (attempt) {
+        block.append(element("p", "coverage-detail__meta",
+          `Directory screening recorded ${isoDate(attempt.checked_at) ?? "an unrecorded date"}: ` +
+          `${attempt.website_check === "site_checked" ? "the site was reached" : "the site was unavailable"} · ` +
+          `${count(attempt.documents_screened)} documents with verified coverage · ${count(attempt.documents_failed)} incomplete · ` +
+          `${count(attempt.documents_redirected)} redirected · ${count(attempt.documents_queued)} queued · lookback period not established.`));
+      } else {
+        block.append(element("p", "coverage-detail__meta", "No directory website search attempt is recorded for this place in the preliminary snapshot."));
+      }
+      if (researchIndex.generatedAt) block.append(element("p", "coverage-detail__meta", `Preliminary snapshot generated ${researchIndex.generatedAt}; it is not a live source check.`));
+      block.append(element("p", "coverage-detail__caveat",
+        "Preliminary screening is partial: failed, queued, redirected, and OCR-revalidated documents remain uninspected. The date range covered is not established."));
       return block;
     }
     if (view.state === "preliminary_only") {
@@ -649,6 +673,12 @@ export function installColoradoCoverage({ getSnapshot }) {
       const checked = caseDates(decisions);
       detail.append(element("p", "coverage-detail__published",
         `${decisions.length} released decision${decisions.length === 1 ? "" : "s"} linked by a reviewed jurisdiction record.`));
+      const directRows = decisions.reduce((sum, decision) => sum + (decision.votes?.length ?? 0), 0);
+      const consentRows = decisions.reduce((sum, decision) => sum + (decision.consent_block?.roll_call?.length ?? 0), 0);
+      if (directRows || consentRows) {
+        detail.append(element("p", "coverage-detail__meta",
+          `Recorded vote rows: ${directRows} direct${consentRows ? ` · ${consentRows} consent-block context` : " · 0 consent-block rows"}.`));
+      }
       for (const decision of decisions) {
         const link = element("a", "coverage-decision-link", `Read ${decision.name} and its sources →`);
         link.href = decision.share_url?.includes(`/decisions/${decision.slug}.html`)
@@ -768,7 +798,10 @@ export function installColoradoCoverage({ getSnapshot }) {
 
   function open(query = null) {
     if (query !== null) pendingQuery = query;
-    if (!dialog.open) dialog.showModal();
+    if (!dialog.open) {
+      lastOpener = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+      dialog.showModal();
+    }
     if (registry) {
       render();
     } else if (!loadPromise) {
@@ -794,6 +827,19 @@ export function installColoradoCoverage({ getSnapshot }) {
   });
   closeButton.addEventListener("click", () => dialog.close());
   dialog.addEventListener("click", (event) => { if (event.target === dialog) dialog.close(); });
+  // Native dialog focus restoration cannot help when the opener is re-rendered
+  // (the totals tiles are rebuilt). Return focus to a stable, equivalent control.
+  dialog.addEventListener("close", () => {
+    if (lastOpener?.isConnected) {
+      lastOpener.focus();
+      return;
+    }
+    const candidates = [
+      document.querySelector("#coverage-open"),
+      ...[...document.querySelectorAll("#records-totals [role=button]")].reverse(),
+    ];
+    candidates.find((element) => element && element.getClientRects().length)?.focus?.();
+  });
   tabs.forEach((tab) => tab.addEventListener("click", () => {
     kind = tab.dataset.coverageKind;
     searchAllKinds = false;

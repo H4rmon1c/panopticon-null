@@ -109,6 +109,7 @@ first_release="$(readlink -f "$PNUL_CURRENT_LINK")"
 [[ -f "$PNUL_CURRENT_LINK/research-portraits/942839934eb8ea112842148a95aa7deb38f94793e503d7ea5bf76e09cf439da2.jpg" ]]
 cmp -s "$PNUL_CURRENT_LINK/public/research-signals.json" "$PNUL_CURRENT_LINK/api/v1/research.json"
 [[ ! -e "$PNUL_CURRENT_LINK/scripts/build-alert-api.mjs" ]]
+node "$repo_dir/web/panopticon-terminal/scripts/check-staged-public-parity.mjs" "$PNUL_CURRENT_LINK"
 
 # Withdrawn rows are checked after the active set exists, and retain their CLI args.
 export PNUL_TEST_CALLS="$scratch/publish-calls"

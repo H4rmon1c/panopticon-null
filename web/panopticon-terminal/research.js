@@ -241,6 +241,10 @@ function render(report) {
     card.append(detail);
     results.append(card);
   }
+  if (!matches.length) {
+    results.append(node('p', 'empty',
+      'No preliminary reference matches this search. Research coverage is incomplete: a missing match is not a finding that no relevant record exists.'));
+  }
 }
 
 try {

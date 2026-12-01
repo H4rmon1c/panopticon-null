@@ -11,3 +11,4 @@
 @import "./styles/10-colorado-coverage.css";
 
 @import "./styles/11-decision-cards.css";
+.no-script { max-width: 52rem; margin: 4rem auto; padding: 1.5rem; font-family: system-ui, sans-serif; color: #e8eeee; background: #071019; }
