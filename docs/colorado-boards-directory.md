@@ -81,13 +81,26 @@ DNR, DOLA, Treasury, Law, Agriculture, Public Safety); and a clear residual gap.
   page, not a verified agenda/minutes index;
 - that any board has a met or screened records window.
 
+## Bounded records-index audit (10 pages)
+
+A first bounded sample fetched 10 official pages under a single request each with
+a robots check. Result: **9 pages expose at least one meeting/agenda/minutes
+link** (candidate index), **1 was unreachable** (Agricultural Development
+Authority, HTTP 000), **0 are verified records indexes**, and **225 new bodies
+are not audited**.
+
+A keyword link is a **candidate**, not a verified endpoint. No page was archived,
+no source policy was recorded for a collector run, and no meeting was screened.
+The audit rows are in
+[`fixtures/co-inventory/statewide/records-audit.json`](../fixtures/co-inventory/statewide/records-audit.json).
+
 ## Next executable batch
 
 1. **Department linkage:** 75 are linked by official host; the remaining 160 need
    a departmental source (enabling act or department board list).
-2. **Records endpoints:** for bodies whose link is a meeting/records index,
-   bind the exact index URL and a tenant-safe policy; for the rest, record
-   `records_endpoint: not_established`.
+2. **Records endpoints:** audit the remaining 212 linked pages in bounded
+   batches; verify candidate indexes, then bind the exact index URL with a
+   tenant-safe policy; record `records_endpoint: not_established` otherwise.
 3. **Legislative hidden committees:** resolve the 18 names the committees page
    hides behind “Show all”, using an official per-session source.
 4. **Authorities subset:** close DOLA `lgTypeId` classes once a code table is

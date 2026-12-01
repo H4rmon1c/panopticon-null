@@ -35,8 +35,8 @@
   },
   "boards_directory": {
    "path": "data/colorado-inventory/boards-directory.json",
-   "bytes": 171252,
-   "sha256": "sha256:0a38d27e38dbc0588d7f8055646dd67fde1ba3a8b75ca440eaa918fef3570c64"
+   "bytes": 173480,
+   "sha256": "sha256:c67e488f3a3f24308d27119b6670e7d64d1f2197964391e1b4b33b7620397a97"
   },
   "statewide_additions": {
    "path": "data/colorado-inventory/statewide-additions.json",

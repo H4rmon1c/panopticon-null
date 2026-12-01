@@ -1,0 +1,242 @@
+{
+ "schema_version": "pnull-records-audit-v1",
+ "retrieved_at": "2026-12-01T21:55:00Z",
+ "note": "Bounded sample of 10 official board pages. A meeting/records link is a candidate, not a verified index; no page was archived.",
+ "rows": [
+  {
+   "id": "us-co-board-250-150-commission",
+   "name": "250-150 Commission",
+   "url": "https://leg.colorado.gov/bills/sb22-011",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "SB22-011 America 250 - Colorado 150 Commission | Colorado General Assembly",
+   "records_link_count": 11,
+   "records_links": [
+    [
+     "https://leg.colorado.gov/committee_meeting_hearing_items/10343/votes/13050",
+     "Vote summary"
+    ],
+    [
+     "https://leg.colorado.gov/committee_meeting_hearing_summary/10343",
+     "Hearing Summary"
+    ],
+    [
+     "https://leg.colorado.gov/committee_meeting_hearing_items/10284/votes/12971",
+     "Vote summary"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:f4acc7b685fb9796165790767db70d825f8f2160fbacef2b940e80fe3e51f3bc",
+   "retrieved_at": "2026-12-01T21:55:00Z"
+  },
+  {
+   "id": "us-co-board-988-crisis-hotline-enterprise-board-of-directors",
+   "name": "988 Crisis Hotline Enterprise Board of Directors",
+   "url": "https://bha.colorado.gov/988-crisis-hotline-enterprise-board-of-directors",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": "988 Crisis Hotline Enterprise Board of Directors | Behavioral Health Administration",
+   "records_link_count": 3,
+   "records_links": [
+    [
+     "https://bha.colorado.gov/about/meetings-and-events",
+     "Meetings and events"
+    ],
+    [
+     "https://docs.google.com/document/d/1PB05TZ7WtZjoHACRlGZ4oZrViWkVG-YO_-pSlNHL5tc/edit?usp=sharing",
+     "Agenda"
+    ],
+    [
+     "https://us02web.zoom.us/meeting/register/tZUsde2rrz0iE9W3i5zfoxJl1N9hGVbuDCWh#/registration",
+     "Zoom Meeting"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:ea6c546bc15e38f3bad2ae8a328b7dff150a505d521d02d5508c91ba2e01ac57",
+   "retrieved_at": "2026-12-01T21:55:00Z"
+  },
+  {
+   "id": "us-co-board-colorado-access-to-justice-commission",
+   "name": "Access to Justice Commission, Colorado",
+   "url": "https://www.coloradoaccesstojustice.org/",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": "Colorado Access to Justice | ATJC",
+   "records_link_count": 1,
+   "records_links": [
+    [
+     "https://coloradoaccesstojustice.org/meetings/",
+     "Meetings"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:de6f0699d0511dfdb9fe3e5784b41e03ddadd0330b326487024f79f8e33feb0f",
+   "retrieved_at": "2026-12-01T21:55:00Z"
+  },
+  {
+   "id": "us-co-board-state-board-of-accountancy",
+   "name": "Accountancy, State Board of",
+   "url": "https://dpo.colorado.gov/Accountancy",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Colorado Accountancy Homepage | Divisions of Professions and Occupations",
+   "records_link_count": 8,
+   "records_links": [
+    [
+     "https://dpo.colorado.gov/Accountancy#tab-35591-2",
+     "Public Notices"
+    ],
+    [
+     "https://dpo.colorado.gov/Accountancy#tab-35591-3",
+     "Meeting Minutes"
+    ],
+    [
+     "https://drive.google.com/file/d/1rmyZKfHz1jq2WQYNFCf0-XCGD--soDr7/view?usp=sharing",
+     "Permanent Rulemaking Hearing Notice"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:84150c04f56ec1c785cdd2a6ab16e86ec9f46dbd3c5a313561e239aadc8d3656",
+   "retrieved_at": "2026-12-01T21:55:00Z"
+  },
+  {
+   "id": "us-co-board-colorado-aeronautical-board",
+   "name": "Aeronautical Board, Colorado",
+   "url": "https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board",
+   "http": "200",
+   "content_type": "text/html;charset=utf-8",
+   "title": "Colorado Aeronautical Board \u2014 Colorado Department of Transportation",
+   "records_link_count": 5,
+   "records_links": [
+    [
+     "https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board/cab-meeting-minutes-1",
+     "CAB Meeting Minutes"
+    ],
+    [
+     "https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board/cab-meeting-video-playlist-1",
+     "CAB Meeting Video Playlist"
+    ],
+    [
+     "https://calendar.google.com/calendar/u/0?cid=Y18wODg2ZmNkYTcyNWY0MTJiOTczMTcyYWQ2NzA2YjNlNzhlMTFlY2VkOGZiZTA1NjU2NzEzNjdkYzUzZWE1OTAyQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20",
+     "CAB Meeting Calendar"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:6babcbd7e5ba594e88a61c5d01057d01bb15986ac39ea8c40022d3ff83bf05cb",
+   "retrieved_at": "2026-12-01T21:55:00Z"
+  },
+  {
+   "id": "us-co-board-colorado-commission-on-the-aging",
+   "name": "Aging, Colorado Commission on the",
+   "url": "https://cdhs.colorado.gov/ccoa#:~:text=The%20CCOA%20coordinates%20and%20contributes,strategic%20action%20plan%20on%20aging.&text=The%20CCOA%20was%20established%20by%20the%20Older%20Coloradans%20Act%20in%20the%201960s.",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Colorado Commission on Aging | Colorado Department of Human Services",
+   "records_link_count": 7,
+   "records_links": [
+    [
+     "https://ccdhhdb.colorado.gov/",
+     "Colorado Commission for the Deaf, Hard of Hearing, and Deafblind"
+    ],
+    [
+     "https://cdhs.colorado.gov/our-partners/boards-and-commissions/public-meeting-calendar",
+     "Public meeting calendar"
+    ],
+    [
+     "https://us02web.zoom.us/j/86325513358?pwd=n5d45Q3qXNeS8y2OGz1z7o61a3adTK.1#success",
+     "Meeting link"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:9d0625d1c8a038da0d880c63afdcbbf6639507ef2c6d5968bcf2bc4581c2eb06",
+   "retrieved_at": "2026-12-01T21:55:00Z"
+  },
+  {
+   "id": "us-co-board-state-agricultural-commission",
+   "name": "Agricultural Commission, State",
+   "url": "https://www.colorado.gov/pacific/agmain/ag-commission",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Home | Department of Agriculture",
+   "records_link_count": 3,
+   "records_links": [
+    [
+     "https://www.colorado.gov/home/legislation-laws-regulations-and-rule-hearings",
+     "Legislation, Laws, Regulations and Rule Hearings"
+    ],
+    [
+     "https://www.colorado.gov/events/ag-behavioral-health-work-group-meeting-december-2026",
+     "Ag Behavioral Health Work Group Meeting - December 2026"
+    ],
+    [
+     "https://www.colorado.gov/events/wild-horse-advisory-committee-meeting-december",
+     "Wild Horse Advisory Committee Meeting (December)"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:df821161cc03af370be7539ad11553e196da3475d9692ff90c710015e67d2919",
+   "retrieved_at": "2026-12-01T21:55:00Z"
+  },
+  {
+   "id": "us-co-board-colorado-agricultural-development-authority",
+   "name": "Agricultural Development Authority, Colorado",
+   "url": "https://cadafarmloan.com/",
+   "http": "000",
+   "content_type": "",
+   "title": null,
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "official_page_only",
+   "page_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "retrieved_at": "2026-12-01T21:55:00Z"
+  },
+  {
+   "id": "us-co-board-air-quality-control-commission",
+   "name": "Air Quality Control Commission",
+   "url": "https://cdphe.colorado.gov/aqcc",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": "Air Quality Control Commission | Colorado Department of Public Health and Environment",
+   "records_link_count": 40,
+   "records_links": [
+    [
+     "https://cdphe.colorado.gov/rulemaking-boards-and-commissions/air-quality-control-commission/aqcc-hearing-notices",
+     "Hearing notices"
+    ],
+    [
+     "https://cdphe.colorado.gov/aqcc-meeting-information-and-commission-calendar",
+     "Hearing folders - 2025, 2026, 2027"
+    ],
+    [
+     "https://cdphe.colorado.gov/aqcc-public-participation-and-hearing-guidance",
+     "Public participation and hearing guidance"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:792ddd2274b9e62c82df3685771c087c1e45400c30ae45a79be91b538cf0bcbc",
+   "retrieved_at": "2026-12-01T21:55:00Z"
+  },
+  {
+   "id": "us-co-board-arkansas-river-compact-administration",
+   "name": "Arkansas River Compact Administration",
+   "url": "https://co-ks-arkansasrivercompactadmin.org/",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": "Arkansas River Compact Administration \u2013 Official website of the ARCA",
+   "records_link_count": 2,
+   "records_links": [
+    [
+     "https://co-ks-arkansasrivercompactadmin.org/arca-meeting-minutes/",
+     "ARCA Meeting Minutes"
+    ],
+    [
+     "https://co-ks-arkansasrivercompactadmin.org/past-annual-meeting-presentations/",
+     "Past ARCA Annual Meeting Presentations"
+    ]
+   ],
+   "state": "index_candidate",
+   "page_sha256": "sha256:b2c4509996ddfbecf7cd7f28451faaa61224e5ad63d9de0fabcb7080a5b526b5",
+   "retrieved_at": "2026-12-01T21:55:00Z"
+  }
+ ]
+}

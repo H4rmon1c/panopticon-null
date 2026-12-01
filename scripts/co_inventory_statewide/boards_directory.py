@@ -28,6 +28,7 @@ FIXTURE = ROOT / "fixtures/co-inventory/statewide/boards-directory.json"
 INSTITUTIONAL = ROOT / "data/colorado-inventory/institutional-bodies.json"
 STATEWIDE = ROOT / "data/colorado-inventory/statewide-additions.json"
 OUTPUT = ROOT / "data/colorado-inventory/boards-directory.json"
+RECORDS_AUDIT = ROOT / "fixtures/co-inventory/statewide/records-audit.json"
 SCHEMA = "pnull-boards-directory-v1"
 
 EXCLUDED = {
@@ -172,6 +173,20 @@ def build() -> dict:
             }
         )
 
+    audit = {}
+    if RECORDS_AUDIT.exists():
+        for row in json.loads(RECORDS_AUDIT.read_text(encoding="utf-8"))["rows"]:
+            audit[row["id"]] = row
+    for item in new_bodies:
+        row = audit.get(item["id"])
+        if row:
+            item["records_endpoint_state"] = row["state"]
+            item["records_link_count"] = row["records_link_count"]
+            item["records_link_sample"] = [link for link, _text in row.get("records_links", [])[:2]]
+            item["records_audit_http"] = row.get("http")
+        else:
+            item["records_endpoint_state"] = "not_audited"
+
     in_scope = len(entries) - len(excluded_rows) - len(duplicate_rows)
     return {
         "schema_version": SCHEMA,
@@ -214,6 +229,10 @@ def build() -> dict:
             "parent_linked": sum(1 for body in new_bodies if body["parent_id"]),
             "parent_not_established": sum(1 for body in new_bodies if not body["parent_id"]),
             "records_endpoints_verified": 0,
+            "records_pages_audited": len(audit),
+            "records_index_candidates": sum(1 for row in audit.values() if row["state"] == "index_candidate"),
+            "records_pages_unreachable": sum(1 for row in audit.values() if row.get("http") not in ("200",)),
+            "records_pages_not_audited": len(new_bodies) - len(audit),
         },
         "bodies": new_bodies,
     }
