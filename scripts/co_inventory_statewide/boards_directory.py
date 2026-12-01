@@ -44,6 +44,33 @@ DUPLICATES = {
     "The Uninsured Employer Board": "Uninsured Employer Board",
 }
 
+PARENT_BY_HOST = {
+    "dpo.colorado.gov": "us-co-state-regulatory-agencies",
+    "dora.colorado.gov": "us-co-state-regulatory-agencies",
+    "banking.colorado.gov": "us-co-state-regulatory-agencies",
+    "securities.colorado.gov": "us-co-state-regulatory-agencies",
+    "dre.colorado.gov": "us-co-state-regulatory-agencies",
+    "insurance.colorado.gov": "us-co-state-regulatory-agencies",
+    "puc.colorado.gov": "us-co-state-regulatory-agencies",
+    "occ.colorado.gov": "us-co-state-regulatory-agencies",
+    "cdhs.colorado.gov": "us-co-state-human-services",
+    "cdphe.colorado.gov": "us-co-state-public-health-and-environment",
+    "cdle.colorado.gov": "us-co-state-labor-and-employment",
+    "cdhe.colorado.gov": "us-co-state-higher-education",
+    "cde.state.co.us": "us-co-state-education",
+    "codot.gov": "us-co-state-transportation",
+    "cpw.state.co.us": "us-co-state-natural-resources",
+    "dnr.colorado.gov": "us-co-state-natural-resources",
+    "drms.colorado.gov": "us-co-state-natural-resources",
+    "cwcb.colorado.gov": "us-co-state-natural-resources",
+    "cdola.colorado.gov": "us-co-state-local-affairs",
+    "treasury.colorado.gov": "us-co-state-treasury",
+    "coag.gov": "us-co-state-law",
+    "ag.colorado.gov": "us-co-state-agriculture",
+    "cdps.colorado.gov": "us-co-state-public-safety",
+    "csp.colorado.gov": "us-co-state-public-safety",
+}
+
 INTERSTATE = {
     "Arkansas River Compact Administration",
     "Upper Colorado River Commission",
@@ -120,15 +147,24 @@ def build() -> dict:
         if any(item["id"] == identifier for item in new_bodies):
             identifier = f"{identifier}-{slug(name)[-12:]}"
         scope = "interstate" if name in INTERSTATE else "state"
+        host = ""
+        if entry.get("url"):
+            from urllib.parse import urlparse
+            host = (urlparse(entry["url"]).hostname or "").lower()
+            if host.startswith("www."):
+                host = host[4:]
+        parent = PARENT_BY_HOST.get(host)
         new_bodies.append(
             {
                 "id": identifier,
                 "name": name,
                 "class": "board_or_commission",
                 "scope": scope,
-                "parent_id": None,
+                "parent_id": parent,
+                "parent_link_state": "official_link_host" if parent else "not_established",
                 "homepage": entry.get("url"),
                 "homepage_state": "listed" if entry.get("url") else "not_listed",
+                "records_endpoint_state": "not_verified",
                 "status": "active",
                 "source_id": "governor_boards_directory",
                 "source_locator": f"Governor's Boards and Commissions Directory: {name}",
@@ -175,6 +211,9 @@ def build() -> dict:
             "with_official_link": sum(1 for body in new_bodies if body["homepage"]),
             "without_official_link": sum(1 for body in new_bodies if not body["homepage"]),
             "interstate_bodies": sum(1 for body in new_bodies if body["scope"] == "interstate"),
+            "parent_linked": sum(1 for body in new_bodies if body["parent_id"]),
+            "parent_not_established": sum(1 for body in new_bodies if not body["parent_id"]),
+            "records_endpoints_verified": 0,
         },
         "bodies": new_bodies,
     }

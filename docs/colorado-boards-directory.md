@@ -23,6 +23,9 @@ Office of the Governor, retrieved **2026-12-01**, page SHA-256
 | With an official link | 212 |
 | Without an official link | 23 |
 | Interstate/regional bodies | 8 |
+| Parent department linked by official link host | 75 |
+| Parent department not established | 160 |
+| Records endpoints verified | 0 |
 
 The register is not a legal enumeration. It lists boards and commissions
 requiring **gubernatorial appointment**, so elected boards are outside it:
@@ -64,21 +67,24 @@ IDs rather than duplicated. The remaining 235 bodies are new
 
 **Establishes:** an authoritative, dated, reproducible reconciliation of every
 row in the Governor’s appointment directory; 235 new public-body identities;
-official page links for 212 of them; stable IDs; and a clear residual gap.
+official page links for 212 of them; stable IDs; **75 parent-department links**
+derived from the official link host (DORA, CDHS, CDPHE, CDLE, CDHE, CDE, CDOT,
+DNR, DOLA, Treasury, Law, Agriculture, Public Safety); and a clear residual gap.
 
 **Does not establish:**
 
 - that these 258 entries are the complete universe of Colorado boards and
   commissions (the page itself says “almost 300”; elected boards are absent);
-- a parent department for each body (the directory does not supply one);
+- a parent department for **160** bodies (the directory does not supply one;
+  75 are linked only where the official link host is owned by a known department);
 - that an official page is a meeting-records endpoint. The link is an official
   page, not a verified agenda/minutes index;
 - that any board has a met or screened records window.
 
 ## Next executable batch
 
-1. **Department linkage:** map each new board to its parent department using the
-   directory link and the department registers; record the source locator.
+1. **Department linkage:** 75 are linked by official host; the remaining 160 need
+   a departmental source (enabling act or department board list).
 2. **Records endpoints:** for bodies whose link is a meeting/records index,
    bind the exact index URL and a tenant-safe policy; for the rest, record
    `records_endpoint: not_established`.
