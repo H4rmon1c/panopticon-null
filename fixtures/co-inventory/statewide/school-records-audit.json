@@ -1,0 +1,923 @@
+{
+ "schema_version": "pnull-school-records-audit-v1",
+ "retrieved_at": "2026-12-01T22:07:47+00:00",
+ "window": {
+  "start": "2024-12-01",
+  "end": "2026-12-01",
+  "target_months": 24,
+  "note": "An index observation is not a date-window traversal; no coverage interval is established."
+ },
+ "note": "Bounded audit of 60 school-district official pages. A meeting/records link is a candidate; verified_index means the official HTML page was fetched and lists meetings. No page was archived and no screening or coverage is asserted.",
+ "batches": [
+  {
+   "audited_at": "2026-12-01T22:06:23+00:00",
+   "new_rows": 30,
+   "processed": {
+    "index_candidate": 1,
+    "official_page_only": 5,
+    "skipped_http_only": 24
+   }
+  },
+  {
+   "audited_at": "2026-12-01T22:07:47+00:00",
+   "new_rows": 30,
+   "processed": {
+    "index_candidate": 1,
+    "official_page_only": 18,
+    "skipped_http_only": 7,
+    "skipped_robots": 2,
+    "unreachable": 2
+   }
+  }
+ ],
+ "totals": {
+  "pages_audited": 60,
+  "verified_indexes": 0,
+  "verified_meeting_pages": 0,
+  "candidates": 2,
+  "robots_skipped": 2,
+  "http_only_skipped": 31,
+  "unreachable": 2,
+  "official_page_only": 23,
+  "states": {
+   "skipped_http_only": 31,
+   "official_page_only": 23,
+   "index_candidate": 2,
+   "skipped_robots": 2,
+   "unreachable": 2
+  }
+ },
+ "rows": [
+  {
+   "jurisdiction_ref": "us-co-school-0800001",
+   "name": "Cheyenne County RE-5",
+   "url": "http://www.cheyennesd.net/",
+   "retrieved_at": "2026-12-01T22:06:11+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0800016",
+   "name": "Yuma 1",
+   "url": "http://www.yumaschools.org/",
+   "retrieved_at": "2026-12-01T22:06:11+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0800017",
+   "name": "Wray RD-2",
+   "url": "http://www.wrayschools.org/",
+   "retrieved_at": "2026-12-01T22:06:11+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0800018",
+   "name": "Idalia RJ-3",
+   "url": "http://www.idaliaco.us/",
+   "retrieved_at": "2026-12-01T22:06:11+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0800019",
+   "name": "Liberty J-4",
+   "url": "http://www.libertyschoolj4.com/",
+   "retrieved_at": "2026-12-01T22:06:11+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0801920",
+   "name": "Academy 20",
+   "url": "https://www.asd20.org/",
+   "retrieved_at": "2026-12-01T22:06:11+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "page_sha256": "sha256:70538678e166ef677ade7505c18dee100d84b60def648e3406e2ed317eb7b4ad",
+   "bytes": 450271,
+   "final_url": "https://www.asd20.org/",
+   "redirects": [],
+   "title": "Home | Academy District 20",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0801950",
+   "name": "Adams County 14",
+   "url": "http://www.adams14.org/",
+   "retrieved_at": "2026-12-01T22:06:13+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0801980",
+   "name": "Agate 300",
+   "url": "https://www.agateschools.net/",
+   "retrieved_at": "2026-12-01T22:06:13+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "http": "200",
+   "content_type": "text/html;charset=utf-8",
+   "page_sha256": "sha256:ab499ca751547807fbfed40688ea2a6badee7c6fc68272b36ee88fc5b623b5fd",
+   "bytes": 1175297,
+   "final_url": "https://www.agateschools.net/",
+   "redirects": [],
+   "title": "Home | Agate School District No. 300",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802010",
+   "name": "Aguilar Reorganized 6",
+   "url": "http://www.aguilarschools.com/",
+   "retrieved_at": "2026-12-01T22:06:15+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802040",
+   "name": "Akron R-1",
+   "url": "http://www.akronrams.net/",
+   "retrieved_at": "2026-12-01T22:06:15+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802070",
+   "name": "Alamosa RE-11J",
+   "url": "http://alamosa.k12.co.us/",
+   "retrieved_at": "2026-12-01T22:06:15+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802130",
+   "name": "South Conejos RE-10",
+   "url": "http://southconejos.com/",
+   "retrieved_at": "2026-12-01T22:06:15+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802190",
+   "name": "Archuleta County 50 JT",
+   "url": "http://www.mypagosaschools.com/",
+   "retrieved_at": "2026-12-01T22:06:15+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802220",
+   "name": "Arickaree R-2",
+   "url": "https://www.arickaree.org/",
+   "retrieved_at": "2026-12-01T22:06:15+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "page_sha256": "sha256:33b7d634f512bcebbab2460848d85d3c116cb426121f07ccf503f6d4e9cadef8",
+   "bytes": 88454,
+   "final_url": "https://www.arickaree.org/",
+   "redirects": [],
+   "title": "Arickaree School District R-2",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802260",
+   "name": "Arriba-Flagler C-20",
+   "url": "https://www.af20.net/",
+   "retrieved_at": "2026-12-01T22:06:17+00:00",
+   "records_link_count": 3,
+   "records_links": [
+    [
+     "https://cdphe.colorado.gov/colorado-gun-violence-prevention-resource-bank/prevention-and-intervention-approaches/secure",
+     "Secure Firearm Resources"
+    ],
+    [
+     "https://cdphe.colorado.gov/gun-violence-prevention-for-parents-guardians-of-k-12-students",
+     "Gun Violence Prevention Resources"
+    ],
+    [
+     "https://cdphe.colorado.gov/suicide-prevention",
+     "Office of Suicide Prevention"
+    ]
+   ],
+   "http": "200",
+   "content_type": "text/html;charset=utf-8",
+   "page_sha256": "sha256:903cd3db46dc911c92c578e1888a40e6fc88ac7a6f500e1853ba9cdebe505792",
+   "bytes": 1376756,
+   "final_url": "https://www.af20.net/",
+   "redirects": [],
+   "title": "Home | Arriba-Flagler CSD #20",
+   "state": "index_candidate",
+   "endpoint_error": "robots_denied"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802280",
+   "name": "Aspen 1",
+   "url": "http://www.aspenk12.net/",
+   "retrieved_at": "2026-12-01T22:06:20+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802310",
+   "name": "Ault-Highland RE-9",
+   "url": "https://www.weldre9.org/",
+   "retrieved_at": "2026-12-01T22:06:20+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "http": "200",
+   "content_type": "text/html;charset=utf-8",
+   "page_sha256": "sha256:f949befe3c1db9b30c1466b24bd483586d1e38a1c2ae6b388647b249211dfe8f",
+   "bytes": 74157,
+   "final_url": "https://www.weldre9.org/",
+   "redirects": [],
+   "title": "Weld RE-9 School District",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802340",
+   "name": "Adams-Arapahoe 28J",
+   "url": "http://www.aurorak12.org/",
+   "retrieved_at": "2026-12-01T22:06:21+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802370",
+   "name": "Platte Canyon 1",
+   "url": "http://www.plattecanyonschools.org/",
+   "retrieved_at": "2026-12-01T22:06:21+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802400",
+   "name": "Bayfield 10 JT-R",
+   "url": "http://www.bayfield.k12.co.us/",
+   "retrieved_at": "2026-12-01T22:06:21+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802430",
+   "name": "Bennett 29J",
+   "url": "https://www.bsd29j.com/",
+   "retrieved_at": "2026-12-01T22:06:21+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "http": "200",
+   "content_type": "text/html;charset=utf-8",
+   "page_sha256": "sha256:7dee529b9fc0ee9124f5b981397692ce302841e5ddb10c9aa6ebcffa9cb45b50",
+   "bytes": 54451,
+   "final_url": "https://www.bsd29j.com/",
+   "redirects": [],
+   "title": "Bennett School District",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802460",
+   "name": "Bethune R-5",
+   "url": "http://www.bethuneschool.com/",
+   "retrieved_at": "2026-12-01T22:06:23+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802490",
+   "name": "Boulder Valley RE 2",
+   "url": "http://www.bvsd.org/",
+   "retrieved_at": "2026-12-01T22:06:23+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802520",
+   "name": "Branson Reorganized 82",
+   "url": "http://www.bransonschoolonline.com/",
+   "retrieved_at": "2026-12-01T22:06:23+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802550",
+   "name": "Briggsdale RE-10",
+   "url": "http://www.briggsdaleschool.org/",
+   "retrieved_at": "2026-12-01T22:06:23+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802580",
+   "name": "School District 27J",
+   "url": "http://www.sd27j.org/",
+   "retrieved_at": "2026-12-01T22:06:23+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802610",
+   "name": "Brush RE-2(J)",
+   "url": "http://www.brushschools.org/",
+   "retrieved_at": "2026-12-01T22:06:23+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802640",
+   "name": "Buena Vista R-31",
+   "url": "http://www.bvschools.org/",
+   "retrieved_at": "2026-12-01T22:06:23+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802670",
+   "name": "Burlington RE-6J",
+   "url": "http://www.burlingtonk12.org/",
+   "retrieved_at": "2026-12-01T22:06:23+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802700",
+   "name": "Byers 32J",
+   "url": "http://www.byers32j.k12.co.us/",
+   "retrieved_at": "2026-12-01T22:06:23+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802730",
+   "name": "Calhan RJ-1",
+   "url": "https://www.calhanschool.org/",
+   "retrieved_at": "2026-12-01T22:06:33+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "url_upgraded_from_http": "http://www.calhanschool.org/",
+   "http": "200",
+   "content_type": "text/html;charset=utf-8",
+   "page_sha256": "sha256:8975a2fbe899e6d3ae2f012b3613dbffb6ba8d72c8f158c830558ceeed764652",
+   "bytes": 1243622,
+   "final_url": "https://www.calhanschool.org/",
+   "redirects": [],
+   "title": "Home | Calhan School District",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802760",
+   "name": "Campo RE-6",
+   "url": "https://www.campok12.org/",
+   "retrieved_at": "2026-12-01T22:06:36+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "url_upgraded_from_http": "http://www.campok12.org/",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "page_sha256": "sha256:e248fd44e00187a68e2965119def0a6e03d797216f22a2fb74c20cbf1f63a18d",
+   "bytes": 182073,
+   "final_url": "https://www.campok12.org/",
+   "redirects": [],
+   "title": "Campo School District RE-6",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802790",
+   "name": "Canon City RE-1",
+   "url": "http://www.canoncityschools.org/",
+   "retrieved_at": "2026-12-01T22:06:39+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null,
+   "error": "RuntimeError"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802850",
+   "name": "Center 26 JT",
+   "url": "http://www.center.k12.co.us/",
+   "retrieved_at": "2026-12-01T22:06:39+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null,
+   "error": "ValueError"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802880",
+   "name": "Cheraw 31",
+   "url": "https://www.cheraw.k12.co.us/",
+   "retrieved_at": "2026-12-01T22:06:40+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "page_sha256": "sha256:3def2d704e776cdc6e99fef12673a66597f3798be173746ef8c52328640c9637",
+   "bytes": 231976,
+   "final_url": "https://www.cheraw.k12.co.us/en-US",
+   "redirects": [
+    {
+     "from": "https://www.cheraw.k12.co.us/",
+     "status": 307,
+     "to": "https://www.cheraw.k12.co.us/en-US"
+    }
+   ],
+   "title": "Home - Cheraw, School District No. 31",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802910",
+   "name": "Cherry Creek 5",
+   "url": "http://www.cherrycreekschools.org/",
+   "retrieved_at": "2026-12-01T22:06:43+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802940",
+   "name": "Cheyenne Mountain 12",
+   "url": "http://www.cmsd.k12.co.us/",
+   "retrieved_at": "2026-12-01T22:06:43+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null,
+   "error": "RuntimeError"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803000",
+   "name": "Clear Creek RE-1",
+   "url": "https://www.ccsdre1.org/",
+   "retrieved_at": "2026-12-01T22:06:45+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "url_upgraded_from_http": "http://www.ccsdre1.org/",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "page_sha256": "sha256:b4119de1ccc63096ecfc706374f999d16772758fc88fc2550ba3df246ae5c5b1",
+   "bytes": 238485,
+   "final_url": "https://www.ccsdre1.org/en-US",
+   "redirects": [
+    {
+     "from": "https://www.ccsdre1.org/",
+     "status": 307,
+     "to": "https://www.ccsdre1.org/en-US"
+    }
+   ],
+   "title": "Home - Clear Creek School District No. Re-1",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803030",
+   "name": "Plateau Valley 50",
+   "url": "https://www.pvsd50.org/",
+   "retrieved_at": "2026-12-01T22:06:50+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "url_upgraded_from_http": "http://www.pvsd50.org/",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "page_sha256": "sha256:fbab4be29f6f04c30a155163c132a46014a3df5cefdff94461fc8eb12b7922e7",
+   "bytes": 309251,
+   "final_url": "https://www.pvsd50.org/en-US",
+   "redirects": [
+    {
+     "from": "https://www.pvsd50.org/",
+     "status": 307,
+     "to": "https://www.pvsd50.org/en-US"
+    }
+   ],
+   "title": "Home - Plateau Valley, School District No. 50",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803060",
+   "name": "Colorado Springs 11",
+   "url": "http://www.d11.org/",
+   "retrieved_at": "2026-12-01T22:06:55+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803090",
+   "name": "Montezuma-Cortez RE-1",
+   "url": "http://www.cortez.k12.co.us/",
+   "retrieved_at": "2026-12-01T22:06:55+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null,
+   "error": "RuntimeError"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803120",
+   "name": "Cotopaxi RE-3",
+   "url": "https://www.cotopaxire3.org/",
+   "retrieved_at": "2026-12-01T22:06:56+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "url_upgraded_from_http": "http://www.cotopaxire3.org/",
+   "http": "200",
+   "content_type": "text/html;charset=utf-8",
+   "page_sha256": "sha256:cfb4d62ef8821fac9c03aa9caab82bde6c7866b10bb87ab8b96b376d252fe965",
+   "bytes": 1215915,
+   "final_url": "https://www.cotopaxire3.org/",
+   "redirects": [],
+   "title": "Home | Cotopaxi Consolidated Schools",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803150",
+   "name": "Creede School District",
+   "url": "https://www.creedek12.net/",
+   "retrieved_at": "2026-12-01T22:06:59+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "url_upgraded_from_http": "http://www.creedek12.net/",
+   "http": "200",
+   "content_type": "text/html;charset=utf-8",
+   "page_sha256": "sha256:c5930cbb081c130c7147886f8b8343e2140149a1f908e3b7e2bd7a262c4d0dc6",
+   "bytes": 1245377,
+   "final_url": "https://www.creedek12.net/",
+   "redirects": [],
+   "title": "Home | Creede School District",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803180",
+   "name": "Cripple Creek-Victor RE-1",
+   "url": "https://ccvschools.com/",
+   "retrieved_at": "2026-12-01T22:07:02+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "page_sha256": "sha256:0ad86d99403680bf816b7d2cccbe65a56c54c5587b6b619fe1944e30a0820ef7",
+   "bytes": 211177,
+   "final_url": "https://ccvschools.com/",
+   "redirects": [],
+   "title": "CC-V School District \u2013 \"Real skills for real life.\"Create a website or blog at WordPress.com",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803210",
+   "name": "Crowley County RE-1-J",
+   "url": "https://www.cck12.net/",
+   "retrieved_at": "2026-12-01T22:07:03+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "url_upgraded_from_http": "http://www.cck12.net/",
+   "http": "200",
+   "content_type": "text/html;charset=utf-8",
+   "page_sha256": "sha256:4ebbf1e5eeb8df6207fabe84183f7d51ff9509180e7fdef46cc74c4175606fee",
+   "bytes": 1194107,
+   "final_url": "https://www.cck12.net/",
+   "redirects": [],
+   "title": "Home | Home of the Chargers",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803240",
+   "name": "De Beque 49JT",
+   "url": "https://www.dbschools.org/",
+   "retrieved_at": "2026-12-01T22:07:06+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "url_upgraded_from_http": "http://www.dbschools.org/",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "page_sha256": "sha256:4fa73a429f037c6006ea6d05ae6040523392555db1ff2b2541d33533a7f9f860",
+   "bytes": 260878,
+   "final_url": "https://www.dbschools.org/en-US",
+   "redirects": [
+    {
+     "from": "https://www.dbschools.org/",
+     "status": 307,
+     "to": "https://www.dbschools.org/en-US"
+    }
+   ],
+   "title": "Home - De Beque Joint District No. 49",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803270",
+   "name": "Deer Trail 26J",
+   "url": "https://www.dt26j.com/",
+   "retrieved_at": "2026-12-01T22:07:11+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "url_upgraded_from_http": "http://www.dt26j.com/",
+   "state": "skipped_robots",
+   "http": null,
+   "robots_state": "denied_rule"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803300",
+   "name": "Upper Rio Grande School District C-7",
+   "url": "https://www.dncsd.org/",
+   "retrieved_at": "2026-12-01T22:07:13+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "url_upgraded_from_http": "http://www.dncsd.org/",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "page_sha256": "sha256:84011af9a009242c31919cf49827af57284c248d6aa9bee8ccc7c0ddbc07c247",
+   "bytes": 261550,
+   "final_url": "https://www.dncsd.org/en-US",
+   "redirects": [
+    {
+     "from": "https://www.dncsd.org/",
+     "status": 307,
+     "to": "https://www.dncsd.org/en-US"
+    }
+   ],
+   "title": "Home - Upper Rio Grande School District C7",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803330",
+   "name": "Delta County 50(J)",
+   "url": "https://www.deltaschools.com/",
+   "retrieved_at": "2026-12-01T22:07:18+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "url_upgraded_from_http": "http://www.deltaschools.com/",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "page_sha256": "sha256:a8f35d138ae7342120433a5d8dc98a5e453eba5c97011d6cb00304af6fca7e95",
+   "bytes": 277518,
+   "final_url": "https://www.deltaschools.com/en-US",
+   "redirects": [
+    {
+     "from": "https://www.deltaschools.com/",
+     "status": 307,
+     "to": "https://www.deltaschools.com/en-US"
+    }
+   ],
+   "title": "Home - Delta County Joint District No. 50",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803360",
+   "name": "Denver County 1",
+   "url": "http://www.dpsk12.org/",
+   "retrieved_at": "2026-12-01T22:07:23+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "state": "skipped_http_only",
+   "http": null,
+   "error": "ValueError"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803390",
+   "name": "Dolores RE-4a",
+   "url": "https://doloresschools.org/",
+   "retrieved_at": "2026-12-01T22:07:23+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "url_upgraded_from_http": "http://doloresschools.org/",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "page_sha256": "sha256:cb06f9f521f630408f783703924979d44d3e29631a5e165739c29211f1abbdb5",
+   "bytes": 215803,
+   "final_url": "https://doloresschools.org/",
+   "redirects": [],
+   "title": "Dolores School District",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803420",
+   "name": "Dolores County RE No.2",
+   "url": "https://www.dc2j.org/",
+   "retrieved_at": "2026-12-01T22:07:26+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "url_upgraded_from_http": "http://www.dc2j.org/",
+   "state": "skipped_robots",
+   "http": null,
+   "robots_state": "denied",
+   "robots_detail": "robots HTTP redirect rejected"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803450",
+   "name": "Douglas County RE 1",
+   "url": "https://www.dcsdk12.org/",
+   "retrieved_at": "2026-12-01T22:07:28+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "http": "403",
+   "content_type": "text/html; charset=UTF-8",
+   "page_sha256": "sha256:981bf2623f69ef7c20e8257e6c35c295cc247ad4885f5e69dd2a6ae837e20227",
+   "bytes": 5565,
+   "final_url": "https://www.dcsdk12.org/",
+   "redirects": [],
+   "state": "unreachable",
+   "title": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803480",
+   "name": "Durango 9-R",
+   "url": "https://www.durangoschools.org/",
+   "retrieved_at": "2026-12-01T22:07:29+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "url_upgraded_from_http": "http://www.durangoschools.org/",
+   "http": "200",
+   "content_type": "text/html;charset=utf-8",
+   "page_sha256": "sha256:d7a6b52b6864ce37a39f264f6a9a65c692dc579d6f9ae54763e14c3aba762f98",
+   "bytes": 80460,
+   "final_url": "https://www.durangoschools.org/",
+   "redirects": [],
+   "title": "Durango School District",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803510",
+   "name": "Eads RE-1",
+   "url": "https://www.eadseagles.org/",
+   "retrieved_at": "2026-12-01T22:07:31+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "url_upgraded_from_http": "http://www.eadseagles.org/",
+   "http": "200",
+   "content_type": "text/html;charset=utf-8",
+   "page_sha256": "sha256:d930b4bf8184052bbac554d58b987e17d0f8ab96561a4ba8ab25a94ba029237a",
+   "bytes": 1222723,
+   "final_url": "https://www.eadseagles.org/",
+   "redirects": [],
+   "title": "Home | Eads School District",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803540",
+   "name": "Eagle County RE 50",
+   "url": "https://www.eagleschools.net/",
+   "retrieved_at": "2026-12-01T22:07:34+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "url_upgraded_from_http": "http://www.eagleschools.net/",
+   "http": "403",
+   "content_type": "text/html; charset=UTF-8",
+   "page_sha256": "sha256:5108c1dfb9804ed4af07e8aa3e84f756d9f5618da404d520d8cec4e0202ffd55",
+   "bytes": 5570,
+   "final_url": "https://www.eagleschools.net/",
+   "redirects": [],
+   "state": "unreachable",
+   "title": null
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803600",
+   "name": "Eaton RE-2",
+   "url": "https://www.eaton.k12.co.us/",
+   "retrieved_at": "2026-12-01T22:07:37+00:00",
+   "records_link_count": 4,
+   "records_links": [
+    [
+     "https://www.eaton.k12.co.us/apps/events/2026/12/14/42934918/?REC_ID=42934918&id=0&d=2026-12-14",
+     "Board of Education Meeting"
+    ],
+    [
+     "https://www.eaton.k12.co.us/apps/events/",
+     "District Events"
+    ],
+    [
+     "https://www.eaton.k12.co.us/apps/events/2026/12/3/35925501/?REC_ID=35925501&id=0&d=2026-12-3",
+     "Meet and Confer"
+    ],
+    [
+     "https://www.eaton.k12.co.us/apps/pages/index.jsp?uREC_ID=4456383&type=d&pREC_ID=2735222",
+     "District Calendars"
+    ]
+   ],
+   "url_upgraded_from_http": "http://www.eaton.k12.co.us/",
+   "http": "200",
+   "content_type": "text/html;charset=utf-8",
+   "page_sha256": "sha256:cfcbfc8cd9119cf63c69e6f6fc8a91ba9adb75ab4f018a63ab7303888a400a9f",
+   "bytes": 62630,
+   "final_url": "https://www.eaton.k12.co.us/",
+   "redirects": [],
+   "title": "Eaton School District RE-2",
+   "state": "index_candidate",
+   "endpoint": {
+    "url": "https://www.eaton.k12.co.us/apps/events/2026/12/14/42934918/?REC_ID=42934918&id=0&d=2026-12-14",
+    "text": "Board of Education Meeting",
+    "http": "403",
+    "content_type": "text/html; charset=UTF-8",
+    "final_url": "https://www.eaton.k12.co.us/apps/events/2026/12/14/42934918/?REC_ID=42934918&id=0&d=2026-12-14",
+    "sha256": "sha256:4bd4bbda03029640c5349b037226be874b11063d68e9a2e2d29b91c67f0db188",
+    "bytes": 5834,
+    "redirects": [],
+    "title": "Just a moment...",
+    "meeting_terms": 0,
+    "dates_observed": [],
+    "dates_in_window": 0,
+    "index_kind": null
+   },
+   "endpoint_error": "http_403"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803630",
+   "name": "Edison 54 JT",
+   "url": "https://www.edison54jt.org/",
+   "retrieved_at": "2026-12-01T22:07:41+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "http": "200",
+   "content_type": "text/html;charset=utf-8",
+   "page_sha256": "sha256:b4f9a363ef68eb75c9f8559921d3ab242999439f126ca194ad6246be4d3756c2",
+   "bytes": 1205530,
+   "final_url": "https://www.edison54jt.org/",
+   "redirects": [],
+   "title": "Home | Edison School District 54JT",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803690",
+   "name": "Elbert 200",
+   "url": "https://www.elbertschool.org/",
+   "retrieved_at": "2026-12-01T22:07:43+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "url_upgraded_from_http": "http://www.elbertschool.org/",
+   "http": "200",
+   "content_type": "text/html;charset=utf-8",
+   "page_sha256": "sha256:6fadca5cfa20cc43be86ae095640815d9ddfc1f2d1be450c4d8eb35702848548",
+   "bytes": 100770,
+   "final_url": "https://www.elbertschool.org/",
+   "redirects": [],
+   "title": "Elbert School",
+   "state": "official_page_only"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803720",
+   "name": "Elizabeth School District",
+   "url": "https://www.elizabethschooldistrict.org/",
+   "retrieved_at": "2026-12-01T22:07:45+00:00",
+   "records_link_count": 0,
+   "records_links": [],
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "page_sha256": "sha256:e3c866a35631c7b0495feeb91cbf33a10b1adedf9448bbcf007d313bc3062511",
+   "bytes": 88787,
+   "final_url": "https://www.elizabethschooldistrict.org/",
+   "redirects": [],
+   "title": "Home - Elizabeth School District",
+   "state": "official_page_only"
+  }
+ ]
+}
