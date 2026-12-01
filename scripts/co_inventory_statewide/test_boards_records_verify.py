@@ -49,6 +49,24 @@ class Tests(unittest.TestCase):
             self.assertEqual(body["records_endpoint_url"], row["endpoint"]["url"])
             self.assertRegex(body["records_endpoint_sha256"], r"^sha256:[0-9a-f]{64}$")
 
+    def test_parent_evidence_is_official_and_complete(self):
+        report = boards_directory.build()
+        by_id = {body["id"]: body for body in report["bodies"]}
+        linked = [row for row in self.rows if row.get("parent")]
+        self.assertTrue(linked, "expected at least one title-evidenced parent link")
+        for row in linked:
+            parent = row["parent"]
+            self.assertTrue(parent["id"].startswith("us-co-state-"))
+            self.assertTrue(parent["evidence_url"].startswith("https://"))
+            self.assertRegex(parent["evidence_sha256"], r"^sha256:[0-9a-f]{64}$")
+            self.assertTrue(parent["title"])
+            body = by_id[row["id"]]
+            self.assertEqual(body["parent_id"], parent["id"])
+            # Host-derived linkage is preferred where it exists; otherwise the
+            # official title evidence is projected into the body record.
+            if body["parent_link_state"] == "official_page_title":
+                self.assertEqual(body["parent_evidence"]["url"], parent["evidence_url"])
+
     def test_verification_fixture_check_passes(self):
         result = subprocess.run([sys.executable, str(VERIFY), "--check"],
                                 capture_output=True, text=True, timeout=60)

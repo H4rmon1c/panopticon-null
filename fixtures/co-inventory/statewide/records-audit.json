@@ -1,6 +1,6 @@
 {
  "schema_version": "pnull-records-audit-v1",
- "retrieved_at": "2026-12-01T22:03:49+00:00",
+ "retrieved_at": "2026-12-01T22:04:37+00:00",
  "note": "Bounded audit of 212 official board pages. A meeting/records link is a candidate; verified_index means the official HTML page was fetched and is a meeting/records index. No page was archived and no screening or search coverage is asserted.",
  "rows": [
   {
@@ -109,7 +109,15 @@
    "state": "index_candidate",
    "page_sha256": "sha256:792ddd2274b9e62c82df3685771c087c1e45400c30ae45a79be91b538cf0bcbc",
    "retrieved_at": "2026-12-01T21:55:00Z",
-   "endpoint_error": "robots_denied"
+   "endpoint_error": "robots_denied",
+   "parent": {
+    "id": "us-co-state-public-health-and-environment",
+    "name": "Department of Public Health and Environment",
+    "evidence_url": "https://cdphe.colorado.gov/aqcc",
+    "evidence_sha256": "sha256:792ddd2274b9e62c82df3685771c087c1e45400c30ae45a79be91b538cf0bcbc",
+    "title": "Air Quality Control Commission | Colorado Department of Public Health and Environment",
+    "method": "official_page_title"
+   }
   },
   {
    "id": "us-co-board-air-quality-enterprise-board",
@@ -136,7 +144,15 @@
    "state": "index_candidate",
    "page_sha256": "sha256:46f3a52cdff2c94e07a4cf0ce20b5847130f34a0804a157cc5f6fe992d784462",
    "retrieved_at": "2026-12-01T22:05:00Z",
-   "endpoint_error": "robots_denied"
+   "endpoint_error": "robots_denied",
+   "parent": {
+    "id": "us-co-state-public-health-and-environment",
+    "name": "Department of Public Health and Environment",
+    "evidence_url": "https://cdphe.colorado.gov/enterprise-boards/air-quality-enterprise",
+    "evidence_sha256": "sha256:46f3a52cdff2c94e07a4cf0ce20b5847130f34a0804a157cc5f6fe992d784462",
+    "title": "Air Quality Enterprise | Colorado Department of Public Health and Environment",
+    "method": "official_page_title"
+   }
   },
   {
    "id": "us-co-board-and-civil-government-in-education-commission-history-culture-social-contributions",
@@ -244,7 +260,15 @@
     "dates_in_window": 0,
     "index_kind": "single_meeting_record"
    },
-   "verified_at": "2026-12-01T21:57:25+00:00"
+   "verified_at": "2026-12-01T21:57:25+00:00",
+   "parent": {
+    "id": "us-co-state-transportation",
+    "name": "Department of Transportation",
+    "evidence_url": "https://www.codot.gov/programs/ctio/board-meetings",
+    "evidence_sha256": "sha256:7f0790568d452ed610761f8134dce24ad9cbfb8a471424188e595dbf3323e868",
+    "title": "CTIO Board of Directors Meetings \u2014 Colorado Department of Transportation",
+    "method": "official_page_title"
+   }
   },
   {
    "id": "us-co-board-board-of-directors-front-range-passenger-rail-district",
@@ -462,7 +486,15 @@
    "state": "index_candidate",
    "page_sha256": "sha256:6ef7f4a8eebb6f1f969e7d34e2de776d32009bed07b76a73e3d081a9bbd3112f",
    "retrieved_at": "2026-12-01T22:05:00Z",
-   "endpoint_error": "no_official_candidate"
+   "endpoint_error": "no_official_candidate",
+   "parent": {
+    "id": "us-co-state-public-health-and-environment",
+    "name": "Department of Public Health and Environment",
+    "evidence_url": "https://www.colorado.gov/pacific/cdphe/cocac",
+    "evidence_sha256": "sha256:6ef7f4a8eebb6f1f969e7d34e2de776d32009bed07b76a73e3d081a9bbd3112f",
+    "title": "Colorado Chemical Demilitarization Citizens' Advisory Commission (CAC) | Colorado Department of Public Health and Environment",
+    "method": "official_page_title"
+   }
   },
   {
    "id": "us-co-board-cherry-creek-basin-water-quality-authority",
@@ -534,7 +566,15 @@
     "dates_in_window": 0,
     "index_kind": null
    },
-   "endpoint_error": "http_403"
+   "endpoint_error": "http_403",
+   "parent": {
+    "id": "us-co-state-human-services",
+    "name": "Department of Human Services",
+    "evidence_url": "https://www.colorado.gov/pacific/cdhs-boards-committees-collaboration/child-support-commission",
+    "evidence_sha256": "sha256:22daa97dc1ad5b293ce1af4735dd255bee735874ddffa294067d65a75b3d829b",
+    "title": "CDHS boards and commissions | Colorado Department of Human Services",
+    "method": "official_page_title"
+   }
   },
   {
    "id": "us-co-board-coal-mine-board-of-examiners",
@@ -580,7 +620,15 @@
    "state": "index_candidate",
    "page_sha256": "sha256:756ed8ecb7a3c51b8e5b61361e4bdf0d7164c4f15f43e30d77a689953a128637",
    "retrieved_at": "2026-12-01T22:05:00Z",
-   "endpoint_error": "no_official_candidate"
+   "endpoint_error": "no_official_candidate",
+   "parent": {
+    "id": "us-co-state-public-safety",
+    "name": "Department of Public Safety",
+    "evidence_url": "https://www.colorado.gov/pacific/publicsafety/cold-case-task-force",
+    "evidence_sha256": "sha256:756ed8ecb7a3c51b8e5b61361e4bdf0d7164c4f15f43e30d77a689953a128637",
+    "title": "Cold Case Task Force | Department of Public Safety",
+    "method": "official_page_title"
+   }
   },
   {
    "id": "us-co-board-collegeinvest-board-of-directors",
@@ -654,7 +702,15 @@
     "dates_in_window": 0,
     "index_kind": "single_meeting_record"
    },
-   "verified_at": "2026-12-01T21:57:21+00:00"
+   "verified_at": "2026-12-01T21:57:21+00:00",
+   "parent": {
+    "id": "us-co-state-transportation",
+    "name": "Department of Transportation",
+    "evidence_url": "https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board",
+    "evidence_sha256": "sha256:6babcbd7e5ba594e88a61c5d01057d01bb15986ac39ea8c40022d3ff83bf05cb",
+    "title": "Colorado Aeronautical Board \u2014 Colorado Department of Transportation",
+    "method": "official_page_title"
+   }
   },
   {
    "id": "us-co-board-colorado-agricultural-development-authority",
@@ -843,7 +899,15 @@
    "state": "index_candidate",
    "page_sha256": "sha256:9d0625d1c8a038da0d880c63afdcbbf6639507ef2c6d5968bcf2bc4581c2eb06",
    "retrieved_at": "2026-12-01T21:55:00Z",
-   "endpoint_error": "robots_denied"
+   "endpoint_error": "robots_denied",
+   "parent": {
+    "id": "us-co-state-human-services",
+    "name": "Department of Human Services",
+    "evidence_url": "https://cdhs.colorado.gov/ccoa#:~:text=The%20CCOA%20coordinates%20and%20contributes,strategic%20action%20plan%20on%20aging.&text=The%20CCOA%20was%20established%20by%20the%20Older%20Coloradans%20Act%20in%20the%201960s.",
+    "evidence_sha256": "sha256:9d0625d1c8a038da0d880c63afdcbbf6639507ef2c6d5968bcf2bc4581c2eb06",
+    "title": "Colorado Commission on Aging | Colorado Department of Human Services",
+    "method": "official_page_title"
+   }
   },
   {
    "id": "us-co-board-colorado-coroners-standards-and-training-board",
@@ -1309,7 +1373,15 @@
    "records_links": [],
    "state": "official_page_only",
    "page_sha256": "sha256:cc896b77e07f1fa71d1c7f514127b3c7aff43f859690e13d18dcfb8315192970",
-   "retrieved_at": "2026-12-01T22:05:00Z"
+   "retrieved_at": "2026-12-01T22:05:00Z",
+   "parent": {
+    "id": "us-co-state-public-health-and-environment",
+    "name": "Department of Public Health and Environment",
+    "evidence_url": "https://cdphe.colorado.gov/prevention-and-wellness/maternal-and-child-health/child-fatality-prevention-system#:~:text=CFPS%20and%20CDHS,welfare%20system%20within%20three%20years.",
+    "evidence_sha256": "sha256:cc896b77e07f1fa71d1c7f514127b3c7aff43f859690e13d18dcfb8315192970",
+    "title": "Child Fatality Prevention System | Colorado Department of Public Health and Environment",
+    "method": "official_page_title"
+   }
   },
   {
    "id": "us-co-board-colorado-state-fair-authority-board-of-commissioners",
@@ -1378,7 +1450,15 @@
    "state": "index_candidate",
    "page_sha256": "sha256:133c344302ca6c20d9b992e6e7e35bbabd1c97101f24e4d44cefa7a8fb4b8854",
    "retrieved_at": "2026-12-01T22:05:00Z",
-   "endpoint_error": "robots_denied"
+   "endpoint_error": "robots_denied",
+   "parent": {
+    "id": "us-co-state-human-services",
+    "name": "Department of Human Services",
+    "evidence_url": "https://cdhs.colorado.gov/mindsource-brain-injury-network-colorado-brain-injury-advisory-board",
+    "evidence_sha256": "sha256:133c344302ca6c20d9b992e6e7e35bbabd1c97101f24e4d44cefa7a8fb4b8854",
+    "title": "Colorado Brain Injury Advisory Board | Colorado Department of Human Services",
+    "method": "official_page_title"
+   }
   },
   {
    "id": "us-co-board-colorado-voter-access-modernized-elections-commission",
@@ -1549,7 +1629,15 @@
    "state": "index_candidate",
    "page_sha256": "sha256:aef4912782fd1f5bb00ddf8b2a44451ad04a6eb2eca9960e4a4c2bedcb8d8412",
    "retrieved_at": "2026-12-01T22:05:00Z",
-   "endpoint_error": "robots_denied"
+   "endpoint_error": "robots_denied",
+   "parent": {
+    "id": "us-co-state-human-services",
+    "name": "Department of Human Services",
+    "evidence_url": "https://cdhs.colorado.gov/communication-services-for-people-with-disabilities-enterprise",
+    "evidence_sha256": "sha256:aef4912782fd1f5bb00ddf8b2a44451ad04a6eb2eca9960e4a4c2bedcb8d8412",
+    "title": "Communication Services for People with Disabilities Enterprise | Colorado Department of Human Services",
+    "method": "official_page_title"
+   }
   },
   {
    "id": "us-co-board-community-corrections-advisory-council",
@@ -2852,7 +2940,15 @@
     "dates_in_window": 0,
     "index_kind": null
    },
-   "endpoint_error": "http_403"
+   "endpoint_error": "http_403",
+   "parent": {
+    "id": "us-co-state-agriculture",
+    "name": "Department of Agriculture",
+    "evidence_url": "https://www.colorado.gov/pacific/agmain/ag-commission",
+    "evidence_sha256": "sha256:df821161cc03af370be7539ad11553e196da3475d9692ff90c710015e67d2919",
+    "title": "Home | Department of Agriculture",
+    "method": "official_page_title"
+   }
   },
   {
    "id": "us-co-board-state-apprenticeship-council",
@@ -3174,7 +3270,15 @@
     "dates_in_window": 0,
     "index_kind": null
    },
-   "endpoint_error": "http_403"
+   "endpoint_error": "http_403",
+   "parent": {
+    "id": "us-co-state-agriculture",
+    "name": "Department of Agriculture",
+    "evidence_url": "https://www.colorado.gov/pacific/agconservation/conservationboard",
+    "evidence_sha256": "sha256:c742abde40f1110fe6854c438e6682c337f34405ba3587683c3cfee927b8c848",
+    "title": "Colorado State Conservation Board | Department of Agriculture",
+    "method": "official_page_title"
+   }
   },
   {
    "id": "us-co-board-state-electrical-board",
@@ -3496,7 +3600,15 @@
     "dates_in_window": 0,
     "index_kind": "single_meeting_record"
    },
-   "verified_at": "2026-12-01T22:03:43+00:00"
+   "verified_at": "2026-12-01T22:03:43+00:00",
+   "parent": {
+    "id": "us-co-state-transportation",
+    "name": "Department of Transportation",
+    "evidence_url": "https://www.codot.gov/about/transportation-commission",
+    "evidence_sha256": "sha256:1d8ed69445ebe67e8798ba3242e78140b49f5d2c294258bc0325a15108d8b0d3",
+    "title": "Transportation Commission of Colorado \u2014 Colorado Department of Transportation",
+    "method": "official_page_title"
+   }
   },
   {
    "id": "us-co-board-underground-damage-and-prevention-safety-commission",
@@ -3776,5 +3888,9 @@
     "verified_record_page": 1
    }
   }
- ]
+ ],
+ "parent_linkage": {
+  "linked_from_titles": 14,
+  "linked_at": "2026-12-01T22:04:37+00:00"
+ }
 }

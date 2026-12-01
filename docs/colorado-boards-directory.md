@@ -24,7 +24,8 @@ Office of the Governor, retrieved **2026-12-01**, page SHA-256
 | Without an official link | 23 |
 | Interstate/regional bodies | 8 |
 | Parent department linked by official link host | 75 |
-| Parent department not established | 160 |
+| Parent department linked by official page title | 5 |
+| Parent department not established | 155 |
 | Records indexes verified | 0 |
 | Verified single meeting/record pages | 4 |
 | Candidate meeting/records links (unverified) | 42 |
@@ -72,16 +73,17 @@ IDs rather than duplicated. The remaining 235 bodies are new
 
 **Establishes:** an authoritative, dated, reproducible reconciliation of every
 row in the Governor’s appointment directory; 235 new public-body identities;
-official page links for 212 of them; stable IDs; **75 parent-department links**
-derived from the official link host (DORA, CDHS, CDPHE, CDLE, CDHE, CDE, CDOT,
-DNR, DOLA, Treasury, Law, Agriculture, Public Safety); and a clear residual gap.
+official page links for 212 of them; stable IDs; **80 parent-department links**
+— 75 derived from the official link host (DORA, CDHS, CDPHE, CDLE, CDHE, CDE, CDOT,
+
 
 **Does not establish:**
 
 - that these 258 entries are the complete universe of Colorado boards and
   commissions (the page itself says “almost 300”; elected boards are absent);
-- a parent department for **160** bodies (the directory does not supply one;
-  75 are linked only where the official link host is owned by a known department);
+- a parent department for **155** bodies (the directory does not supply one;
+  75 are linked only where the official link host is owned by a known department,
+  and 5 only where the audited official page title names the department);
 - that an official page is a meeting-records endpoint. The link is an official
   page, not a verified agenda/minutes index;
 - that any board has a met or screened records window.
@@ -136,8 +138,9 @@ in [`fixtures/co-inventory/statewide/records-audit.json`](../fixtures/co-invento
 
 ## Next executable batch
 
-1. **Department linkage:** 75 are linked by official host; the remaining 160 need
-   a departmental source (enabling act or department board list).
+1. **Department linkage:** 75 are linked by official host and 5 by official page
+   title; the remaining 155 need a departmental source (enabling act or
+   department board list).
 2. **Records endpoints:** every linked page is now audited; no permitted
    automated index was verified. Where robots policy blocks the collector, the
    block is recorded and the endpoint is left not established rather than

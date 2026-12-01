@@ -148,8 +148,8 @@
   "with_official_link": 212,
   "without_official_link": 23,
   "interstate_bodies": 8,
-  "parent_linked": 75,
-  "parent_not_established": 160,
+  "parent_linked": 80,
+  "parent_not_established": 155,
   "records_endpoints_verified": 0,
   "records_meeting_pages_verified": 4,
   "records_pages_audited": 212,
@@ -331,8 +331,8 @@
    "name": "Agricultural Commission, State",
    "class": "board_or_commission",
    "scope": "state",
-   "parent_id": null,
-   "parent_link_state": "not_established",
+   "parent_id": "us-co-state-agriculture",
+   "parent_link_state": "official_page_title",
    "homepage": "https://www.colorado.gov/pacific/agmain/ag-commission",
    "homepage_state": "listed",
    "records_endpoint_state": "index_candidate",
@@ -345,7 +345,13 @@
     "https://www.colorado.gov/home/legislation-laws-regulations-and-rule-hearings",
     "https://www.colorado.gov/events/ag-behavioral-health-work-group-meeting-december-2026"
    ],
-   "records_audit_http": "200"
+   "records_audit_http": "200",
+   "parent_evidence": {
+    "method": "official_page_title",
+    "title": "Home | Department of Agriculture",
+    "url": "https://www.colorado.gov/pacific/agmain/ag-commission",
+    "sha256": "sha256:df821161cc03af370be7539ad11553e196da3475d9692ff90c710015e67d2919"
+   }
   },
   {
    "id": "us-co-board-colorado-agricultural-development-authority",
@@ -688,8 +694,8 @@
    "name": "Chemical Demilitarization Citizens Advisory Commission",
    "class": "board_or_commission",
    "scope": "state",
-   "parent_id": null,
-   "parent_link_state": "not_established",
+   "parent_id": "us-co-state-public-health-and-environment",
+   "parent_link_state": "official_page_title",
    "homepage": "https://www.colorado.gov/pacific/cdphe/cocac",
    "homepage_state": "listed",
    "records_endpoint_state": "index_candidate",
@@ -702,7 +708,13 @@
     "https://oitco.hylandcloud.com/cdphermpop/docpop/docpop.aspx?docid=66959126",
     "https://oitco.hylandcloud.com/cdphermpop/docpop/docpop.aspx?docid=45208841"
    ],
-   "records_audit_http": "200"
+   "records_audit_http": "200",
+   "parent_evidence": {
+    "method": "official_page_title",
+    "title": "Colorado Chemical Demilitarization Citizens' Advisory Commission (CAC) | Colorado Department of Public Health and Environment",
+    "url": "https://www.colorado.gov/pacific/cdphe/cocac",
+    "sha256": "sha256:6ef7f4a8eebb6f1f969e7d34e2de776d32009bed07b76a73e3d081a9bbd3112f"
+   }
   },
   {
    "id": "us-co-board-cherry-creek-basin-water-quality-authority",
@@ -802,8 +814,8 @@
    "name": "Child Support Commission",
    "class": "board_or_commission",
    "scope": "state",
-   "parent_id": null,
-   "parent_link_state": "not_established",
+   "parent_id": "us-co-state-human-services",
+   "parent_link_state": "official_page_title",
    "homepage": "https://www.colorado.gov/pacific/cdhs-boards-committees-collaboration/child-support-commission",
    "homepage_state": "listed",
    "records_endpoint_state": "index_candidate",
@@ -816,7 +828,13 @@
     "https://ccdhhdb.colorado.gov/",
     "https://www.colorado.gov/our-partners/boards-and-commissions/public-meeting-calendar"
    ],
-   "records_audit_http": "200"
+   "records_audit_http": "200",
+   "parent_evidence": {
+    "method": "official_page_title",
+    "title": "CDHS boards and commissions | Colorado Department of Human Services",
+    "url": "https://www.colorado.gov/pacific/cdhs-boards-committees-collaboration/child-support-commission",
+    "sha256": "sha256:22daa97dc1ad5b293ce1af4735dd255bee735874ddffa294067d65a75b3d829b"
+   }
   },
   {
    "id": "us-co-board-state-board-of-chiropractic-examiners",
@@ -882,8 +900,8 @@
    "name": "Cold Case Oversight Task Force",
    "class": "board_or_commission",
    "scope": "state",
-   "parent_id": null,
-   "parent_link_state": "not_established",
+   "parent_id": "us-co-state-public-safety",
+   "parent_link_state": "official_page_title",
    "homepage": "https://www.colorado.gov/pacific/publicsafety/cold-case-task-force",
    "homepage_state": "listed",
    "records_endpoint_state": "index_candidate",
@@ -896,7 +914,13 @@
     "https://docs.google.com/document/d/1-QnbhVfASjYB96XEkOQw3BszJLsjd_p2/edit?usp=sharing&amp;ouid=101731178062553298556&amp;rtpof=true&amp;sd=true",
     "https://docs.google.com/document/d/1RUO67vbSXaqp_8Q4_duhwKdtHZBjsLT1/edit?usp=sharing&amp;ouid=108843927450747955039&amp;rtpof=true&amp;sd=true"
    ],
-   "records_audit_http": "200"
+   "records_audit_http": "200",
+   "parent_evidence": {
+    "method": "official_page_title",
+    "title": "Cold Case Task Force | Department of Public Safety",
+    "url": "https://www.colorado.gov/pacific/publicsafety/cold-case-task-force",
+    "sha256": "sha256:756ed8ecb7a3c51b8e5b61361e4bdf0d7164c4f15f43e30d77a689953a128637"
+   }
   },
   {
    "id": "us-co-board-collegeinvest-board-of-directors",
@@ -1221,8 +1245,8 @@
    "name": "Conservation Board, State",
    "class": "board_or_commission",
    "scope": "state",
-   "parent_id": null,
-   "parent_link_state": "not_established",
+   "parent_id": "us-co-state-agriculture",
+   "parent_link_state": "official_page_title",
    "homepage": "https://www.colorado.gov/pacific/agconservation/conservationboard",
    "homepage_state": "listed",
    "records_endpoint_state": "index_candidate",
@@ -1234,7 +1258,13 @@
    "records_link_sample": [
     "https://www.colorado.gov/home/legislation-laws-regulations-and-rule-hearings"
    ],
-   "records_audit_http": "200"
+   "records_audit_http": "200",
+   "parent_evidence": {
+    "method": "official_page_title",
+    "title": "Colorado State Conservation Board | Department of Agriculture",
+    "url": "https://www.colorado.gov/pacific/agconservation/conservationboard",
+    "sha256": "sha256:c742abde40f1110fe6854c438e6682c337f34405ba3587683c3cfee927b8c848"
+   }
   },
   {
    "id": "us-co-board-council-of-advisors-on-consumer-credit",

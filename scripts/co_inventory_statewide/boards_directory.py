@@ -184,6 +184,16 @@ def build() -> dict:
             item["records_link_count"] = row["records_link_count"]
             item["records_link_sample"] = [link for link, _text in row.get("records_links", [])[:2]]
             item["records_audit_http"] = row.get("http")
+            if row.get("parent") and not item["parent_id"]:
+                parent = row["parent"]
+                item["parent_id"] = parent["id"]
+                item["parent_link_state"] = "official_page_title"
+                item["parent_evidence"] = {
+                    "method": parent.get("method", "official_page_title"),
+                    "title": parent.get("title"),
+                    "url": parent.get("evidence_url"),
+                    "sha256": parent.get("evidence_sha256"),
+                }
             endpoint = row.get("endpoint")
             if endpoint and row.get("state") in ("verified_index", "verified_record_page"):
                 item["records_endpoint_url"] = endpoint.get("url")
