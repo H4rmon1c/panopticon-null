@@ -43,7 +43,7 @@ The corrected fixture is `fixtures/co-inventory/statewide/school-enumeration-dol
 | Body ID | District | Status | Observed in window | Limit / gap |
 |---|---|---|---|---|
 | `us-co-school-0805190` | Lake County R-1 | **enumerated partial** | 35 meetings, 2025-07-21…2026-11-30; 17 agendas, 34 packets, 18 minutes | page has no prior-year archive; official media API recovers 2025-07-21 onward; 2024-12-01…2025-07-20 missing |
-| `us-co-school-0803180` | Cripple Creek-Victor RE-1 | **stale archive** | 0 in window; minutes stop 2024-06-03 | agenda page has only 3 non-meeting PDFs |
+| `us-co-school-0803180` | Cripple Creek-Victor RE-1 | **enumerated, edges missing** | 32 meetings 2024-12-02…2026-11-02; 19 agendas, 21 minutes, 20 packets | official media API recovered 77 PDFs; edges 2024-12-01 and 2026-11-03…12-01 missing |
 | `us-co-school-0804650` | Hoehne Reorganized 3 | **blocked external robots** | 61 agenda links observed on the official page | `files.smartsites.parentsquare.com` disallows `/`; no document fetched |
 | `us-co-school-0802310` | Ault-Highland RE-9 | **blocked HTTP 403** | 0 | board pages 403; the linked news article is not an index |
 
