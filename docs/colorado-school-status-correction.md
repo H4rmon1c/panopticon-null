@@ -61,3 +61,14 @@ established. It remains an **unbound lead**, not a verified source.
 - **Enumerated meeting** — a dated meeting is identified from an official index (Dolores, Lake, Steamboat).
 - **Captured document** — bytes preserved with a receipt (none).
 - **Screened document** — complete page/attachment coverage (none).
+
+## Batch 3 — WordPress media adapter
+
+Two more districts expose meeting archives through the same official WordPress media endpoint. Index-level only; none captured or screened.
+
+| Body ID | District | Status | Meetings / interval | Documents |
+|---|---|---|---|---|
+| `us-co-school-0805370` | St Vrain Valley RE 1J | **enumerated, edges missing** | 58; 2024-12-11…2026-11-18 | 34 agendas, 55 minutes (112 PDFs in window) |
+| `us-co-school-0806600` | Big Sandy 100J | **enumerated, edges missing** | 33; 2024-12-13…2026-08-05 | 33 minutes only |
+
+Missing edges: St Vrain `2024-12-01…12-10`, `2026-11-19…12-01`; Big Sandy `2024-12-01…12-12`, `2026-08-06…12-01`. Both use official board pages plus same-host `wp-json/wp/v2/media`; no source review, no capture.
