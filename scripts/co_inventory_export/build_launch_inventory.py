@@ -34,6 +34,7 @@ ARTIFACTS = {
     "dola_type_reconciliation": "data/colorado-inventory/dola-type-reconciliation.json",
     "lookback_shortlist": "data/colorado-inventory/lookback-shortlist.json",
     "statewide_additions": "data/colorado-inventory/statewide-additions.json",
+    "authorities": "data/colorado-inventory/authorities.json",
     "public_snapshot": "web/panopticon-terminal/public/public-snapshot.json",
     "research_signals": "web/panopticon-terminal/public/research-signals.json",
     "geography": "web/panopticon-terminal/geography/colorado-jurisdictions.json",
@@ -61,6 +62,7 @@ def build() -> dict:
     evidence = loaded["evidence_review"]
     boards = loaded["boards_directory"]
     statewide = loaded["statewide_additions"]
+    authorities = loaded["authorities"]
     board_packet = loaded["board_records_review_packet"]
     school_audit = loaded["school_records_audit"]
     dola_types = loaded["dola_type_reconciliation"]
@@ -139,8 +141,9 @@ def build() -> dict:
         "artifacts": artifacts,
         "totals": {
             "roster_entries": coverage["totals"]["geography_entries"],
-            "institutional_bodies": institutions["totals"]["bodies"] + statewide["totals"]["bodies_added"] + boards["totals"]["new_bodies"],
+            "institutional_bodies": institutions["totals"]["bodies"] + statewide["totals"]["bodies_added"] + boards["totals"]["new_bodies"] + authorities["totals"]["bodies_added"],
             "statewide_additions": statewide["totals"]["bodies_added"],
+            "authorities_verified": authorities["totals"]["bodies_added"],
             "boards_directory_rows": boards["totals"]["listed_rows"],
             "boards_directory_new": boards["totals"]["new_bodies"],
             "registered_classes_with_denominator": 8,

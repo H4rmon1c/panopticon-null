@@ -64,6 +64,11 @@
    "bytes": 37569,
    "sha256": "sha256:f9e53a19fcf7d35866b1adf7be81d11ad2f1733c746591031a53ae6d66e83cee"
   },
+  "authorities": {
+   "path": "data/colorado-inventory/authorities.json",
+   "bytes": 9397,
+   "sha256": "sha256:fb11ce5f14fe8330821761c51bdec0ac1140d422d48ee0cdf1fd8c07444abb54"
+  },
   "public_snapshot": {
    "path": "web/panopticon-terminal/public/public-snapshot.json",
    "bytes": 315500,
@@ -82,8 +87,9 @@
  },
  "totals": {
   "roster_entries": 4111,
-  "institutional_bodies": 345,
+  "institutional_bodies": 351,
   "statewide_additions": 76,
+  "authorities_verified": 6,
   "boards_directory_rows": 258,
   "boards_directory_new": 235,
   "registered_classes_with_denominator": 8,

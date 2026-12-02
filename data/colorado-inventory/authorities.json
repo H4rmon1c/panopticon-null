@@ -1,0 +1,250 @@
+{
+ "schema_version": "pnull-authorities-v1",
+ "generated_from": {
+  "reconciliation": {
+   "path": "data/colorado-inventory/dola-type-reconciliation.json",
+   "sha256": "sha256:4c2e5550a8dc132359b2a41c3abfec6cc0071937c0722f258a1156bd54bec645"
+  },
+  "verifications": {
+   "path": "fixtures/co-inventory/statewide/authority-verifications.json",
+   "sha256": "sha256:f7e1de0ec0eb2be7e07964d024fb9ee8befa4c171c57abf0fa66b7a7043e96e7"
+  }
+ },
+ "register": {
+  "source": "DOLA 7rar-v5z8 via dola-type-reconciliation",
+  "candidate_rows": 27,
+  "unique_candidates": 26,
+  "with_official_link": 9,
+  "supported_bodies": 6,
+  "unresolved": 20,
+  "denominator": null,
+  "denominator_note": "No exhaustive authority register; counts are a verified subset, not completeness."
+ },
+ "unresolved_codes": [
+  {
+   "code": 81,
+   "name": "Confluence Early Childhood Development Special District",
+   "state": "unresolved",
+   "reason": "absent from the reproduced DOLA type table; live dictionary not located"
+  },
+  {
+   "code": 85,
+   "name": "Front Range Passenger Rail District",
+   "state": "unresolved",
+   "reason": "absent from the reproduced DOLA type table; live dictionary not located"
+  }
+ ],
+ "unsupported_candidates": [
+  {
+   "lgid": "07053",
+   "name": "Longmont Downtown Development Authority",
+   "reason": "no official link in the DOLA website extract",
+   "official_url": null
+  },
+  {
+   "lgid": "10014",
+   "name": "Clear Creek Fire Authority",
+   "reason": "no official link in the DOLA website extract",
+   "official_url": null
+  },
+  {
+   "lgid": "18009",
+   "name": "Douglas County Law Enforcement Authority",
+   "reason": "no official link in the DOLA website extract",
+   "official_url": null
+  },
+  {
+   "lgid": "23028",
+   "name": "Rifle Downtown Development District",
+   "reason": "no official link in the DOLA website extract",
+   "official_url": null
+  },
+  {
+   "lgid": "23039",
+   "name": "Glenwood Springs Downtown Development Authority",
+   "reason": "no official link in the DOLA website extract",
+   "official_url": null
+  },
+  {
+   "lgid": "26019",
+   "name": "Mt. Crested Butte, Colorado Downtown Development Authority",
+   "reason": "no official link in the DOLA website extract",
+   "official_url": null
+  },
+  {
+   "lgid": "30045",
+   "name": "Jefferson County Law Enforcement Authority",
+   "reason": "no official link in the DOLA website extract",
+   "official_url": null
+  },
+  {
+   "lgid": "35010",
+   "name": "Fort Collins Downtown Development Authority",
+   "reason": "no official link in the DOLA website extract",
+   "official_url": null
+  },
+  {
+   "lgid": "39016",
+   "name": "Grand Junction Downtown Development Authority",
+   "reason": "no official link in the DOLA website extract",
+   "official_url": null
+  },
+  {
+   "lgid": "62083",
+   "name": "Beebe Draw Law Enforcement Authority",
+   "reason": "no official link in the DOLA website extract",
+   "official_url": null
+  },
+  {
+   "lgid": "64204",
+   "name": "Poudre Fire Authority",
+   "reason": "official link 403 or name mismatch",
+   "official_url": "https://www.poudre-fire.org"
+  },
+  {
+   "lgid": "65807",
+   "name": "Yampa Valley Housing Authority",
+   "reason": "no official link in the DOLA website extract",
+   "official_url": null
+  },
+  {
+   "lgid": "65853",
+   "name": "Southwestern Weld County Law Enforcement Authority",
+   "reason": "no official link in the DOLA website extract",
+   "official_url": null
+  },
+  {
+   "lgid": "65962",
+   "name": "Lake Durango Water Authority",
+   "reason": "no official link in the DOLA website extract",
+   "official_url": null
+  },
+  {
+   "lgid": "66189",
+   "name": "Regional Hazardous Materials Association of Eagle County",
+   "reason": "no official link in the DOLA website extract",
+   "official_url": null
+  },
+  {
+   "lgid": "66383",
+   "name": "Beebe Draw Farms Authority",
+   "reason": "official link 403 or name mismatch",
+   "official_url": "http://beebedrawfarmsauthority.colorado.gov/"
+  },
+  {
+   "lgid": "67212",
+   "name": "Brighton Crossings Operations Board",
+   "reason": "official link 410 or name mismatch",
+   "official_url": "https://brightoncrossings-connect.com/"
+  },
+  {
+   "lgid": "68025",
+   "name": "City of Central Downtown Development Authority",
+   "reason": "no official link in the DOLA website extract",
+   "official_url": null
+  },
+  {
+   "lgid": "68033",
+   "name": "Fraser Downtown Development Authority",
+   "reason": "no official link in the DOLA website extract",
+   "official_url": null
+  },
+  {
+   "lgid": "68042",
+   "name": "Ignacio Housing Authority",
+   "reason": "no official link in the DOLA website extract",
+   "official_url": null
+  }
+ ],
+ "totals": {
+  "bodies_added": 6,
+  "unresolved_candidates": 20,
+  "codes_unresolved": 2
+ },
+ "bodies": [
+  {
+   "id": "us-co-authority-rtd",
+   "name": "Regional Transportation District",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://www.rtd-denver.com",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 64116; Regional Transportation District; C.R.S. 32-9-101; last update June 2026",
+   "official_page_title": "Regional Transportation District | RTD-Denver",
+   "official_page_sha256": "sha256:10d9eabd09207f9779c7ed35ef360ec68f8ba9ab201f1f2ddcedf2d37de16d01",
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-arapahoe-county-water-and-wastewater-authority",
+   "name": "Arapahoe County Water and Wastewater Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://acwwa.com",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 64247; Water Authorities; C.R.S. 29-1-204.2; last update June 2021",
+   "official_page_title": "Arapahoe County WWA, CO | Official Website",
+   "official_page_sha256": "sha256:92271026cb2a678321e9368a2fff59d24e90379d1c758b165cfc19af7c8cdb72",
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-colorado-springs-downtown-development-authority",
+   "name": "Colorado Springs Downtown Development Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://downtowncs.com/dda/",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 65958; Downtown Development Authorities; C.R.S. 31-25-801; last update December 2015",
+   "official_page_title": "About DDA - Downtown Partnership",
+   "official_page_sha256": "sha256:6cee6d17d0f54522e45194270dc997ece9277ea0fda20fd28c2f67f2c447f941",
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-castle-rock-downtown-development-authority",
+   "name": "Castle Rock Downtown Development Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://www.downtowncastlerock.com",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 66061; Downtown Development Authorities; C.R.S. 31-25-801; last update December 2015",
+   "official_page_title": "Home | Downtown Castle Rock",
+   "official_page_sha256": "sha256:c3e265afea04962b47af43c397d2ea45e061e00f33e5a849bd351b20774124c3",
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-roaring-fork-fire-rescue-authority",
+   "name": "Roaring Fork Fire Rescue Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://roaringforkfire.gov",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 66857; Authorities (Intergovernmental Contract); C.R.S. 29-1-201 to 203; last update January 2021",
+   "official_page_title": "Homepage Roaring Fork Fire Rescue",
+   "official_page_sha256": "sha256:8b0b9c8bcab83d7667727cc85eded306c1823f981db98f3992b214224c283ba1",
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-aerotropolis-regional-transportation-authority",
+   "name": "Aerotropolis Regional Transportation Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://aerotropolisrta.org/",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 66863; Regional Transportation Authorities; C.R.S. 43-4-601; last update November 2025",
+   "official_page_title": "Homepage Aerotropolis Regional Transportation Authority",
+   "official_page_sha256": "sha256:af6ccf133c1b080fcf6216d650a1e625eca60e77cb738ebb74b934e388833ddc",
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  }
+ ]
+}
