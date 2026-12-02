@@ -1,0 +1,252 @@
+{
+ "schema_version": "pnull-school-board-links-v1",
+ "retrieved_at": "2026-12-03T00:05:00Z",
+ "note": "Audit of 21 board pages linked from reachable school homepages.",
+ "rows": [
+  {
+   "jurisdiction_ref": "us-co-school-0801920",
+   "name": "Academy 20",
+   "board_url": "https://directory.asd20.org/district/teams/board-of-education",
+   "text": "Directory",
+   "http": "200",
+   "title": "asd20-directory",
+   "pdf_links": 0,
+   "platforms": [],
+   "state": "no_documents"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802310",
+   "name": "Ault-Highland RE-9",
+   "board_url": "https://www.weldre9.org/apps/news/article/2102778?categoryId=24795",
+   "text": "Weld Re-9 School Board President Receives CASB McGuffey Award",
+   "http": "200",
+   "title": "Weld Re-9 School Board President Receives CASB McGuffey Award | Weld RE-9 School District",
+   "pdf_links": 4,
+   "platforms": [],
+   "state": "direct_documents"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802430",
+   "name": "Bennett 29J",
+   "board_url": "javascript:;",
+   "text": "Board",
+   "http": "000",
+   "title": null,
+   "pdf_links": 0,
+   "platforms": [],
+   "state": "blocked"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802760",
+   "name": "Campo RE-6",
+   "board_url": "https://www.campok12.org/school-board",
+   "text": "School Board",
+   "http": "200",
+   "title": "Campo School District RE-6 - School Board",
+   "pdf_links": 0,
+   "platforms": [],
+   "state": "no_documents"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803180",
+   "name": "Cripple Creek-Victor RE-1",
+   "board_url": "https://ccvschools.com/district-policies/",
+   "text": "Board of Education Policies",
+   "http": "200",
+   "title": "District Policies \u2013 CC-V School District",
+   "pdf_links": 3,
+   "platforms": [
+    "https://policies.boardbook.org/casb/browse/cripplecreek-casb",
+    "https://policies.boardbook.org/casb/browse/cripplecreek-casb/cripplecreek/z20000395",
+    "https://policies.boardbook.org/casb/browse/cripplecreek-casb/cripplecreek/z20000012/"
+   ],
+   "state": "direct_documents"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803390",
+   "name": "Dolores RE-4a",
+   "board_url": "https://doloresschools.org/school-board/",
+   "text": "School Board",
+   "http": "200",
+   "title": "Dolores School Board of Education \u2013 Dolores School District",
+   "pdf_links": 67,
+   "platforms": [],
+   "state": "direct_documents"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803690",
+   "name": "Elbert 200",
+   "board_url": "https://images.squarespace-cdn.com/content/v1/5470cd28e4b011a1687710e7/1420153277774-SGT8KOQJ7FKICOTU5RX3/favicon.ico?format=100w",
+   "text": "/* latin */ @font-face { font-family: 'Josefin Slab'; font-style: italic; font-w",
+   "http": "200",
+   "title": null,
+   "pdf_links": 0,
+   "platforms": [],
+   "state": "no_documents"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804020",
+   "name": "Weld Re-8 Schools",
+   "board_url": "https://www.weld8.org/apps/pages/index.jsp?uREC_ID=4472576&type=d",
+   "text": "Board of Education",
+   "http": "200",
+   "title": "Board of Education \u2013 Board of Education \u2013 Weld Re-8 School District",
+   "pdf_links": 0,
+   "platforms": [
+    "https://drive.google.com/file/d/1vzdAbNSY6n1dYBvFOvEdLnPlhWs7CiL1/view?usp=sharing",
+    "https://drive.google.com/file/d/1DjhFrB0cexS88s6czKkvMVfH2G3hdQk6/view?usp=sharing",
+    "https://drive.google.com/file/d/1fHvI58KIZL-zXy6CdheZz5TQ72WgY1Zi/view?usp=sharing"
+   ],
+   "state": "platform"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804230",
+   "name": "Gilpin County RE-1",
+   "board_url": "https://www.gilpin.k12.co.us/boardofeducation",
+   "text": "Board of Education",
+   "http": "200",
+   "title": "Gilpin County School District - Board of Education Home",
+   "pdf_links": 0,
+   "platforms": [
+    "https://drive.google.com/file/d/17c1BJF8o6Lu-ky38TaWtJSZoLEUDhKZF/view?usp=sharing"
+   ],
+   "state": "platform"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804260",
+   "name": "Roaring Fork RE-1",
+   "board_url": "https://www.rfschools.com/en-US/board-of-education-af2dc6c7",
+   "text": "Board of Education",
+   "http": "200",
+   "title": "Board of Education - Roaring Fork Schools",
+   "pdf_links": 0,
+   "platforms": [
+    "https://rfsd.community.diligentoneplatform.com/Portal/Default.aspx"
+   ],
+   "state": "platform"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804650",
+   "name": "Hoehne Reorganized 3",
+   "board_url": "https://www.hoehnesd.org/36766_1",
+   "text": "Hoehne School Board",
+   "http": "200",
+   "title": "Hoehne School District RE-3 - Hoehne School Board",
+   "pdf_links": 69,
+   "platforms": [],
+   "state": "direct_documents"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804740",
+   "name": "Genoa-Hugo C113",
+   "board_url": "https://www.genoahugo.org/en-US/pages/bc7547eb-af47-4295-89a9-3c1662dfc7f3",
+   "text": "School Board",
+   "http": "200",
+   "title": "School Board - Genoa-Hugo School District No. C-113",
+   "pdf_links": 0,
+   "platforms": [],
+   "state": "no_documents"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804920",
+   "name": "Weld County School District RE-3J",
+   "board_url": "https://www.re3j.com/board",
+   "text": "Board",
+   "http": "200",
+   "title": "Weld County School District Re-3J - Board",
+   "pdf_links": 0,
+   "platforms": [],
+   "state": "no_documents"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0805190",
+   "name": "Lake County R-1",
+   "board_url": "https://www.lakecountyschools.net/board-of-education/",
+   "text": "Board of Education",
+   "http": "200",
+   "title": "Board of Education - Lake County School District",
+   "pdf_links": 1,
+   "platforms": [],
+   "state": "direct_documents"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0805250",
+   "name": "Las Animas RE-1",
+   "board_url": "https://www.la-schools.com/school-board",
+   "text": "School Board",
+   "http": "200",
+   "title": "Las Animas School District - School Board",
+   "pdf_links": 0,
+   "platforms": [],
+   "state": "no_documents"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0805370",
+   "name": "St Vrain Valley RE 1J",
+   "board_url": "https://www.svvsd.org/about/board-of-education/",
+   "text": "Board of Education",
+   "http": "200",
+   "title": "Board of Education \u2013 St. Vrain Valley Schools",
+   "pdf_links": 0,
+   "platforms": [],
+   "state": "no_documents"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806300",
+   "name": "Mountain Valley RE 1",
+   "board_url": "https://docs.google.com/document/d/1kdSnNaIYOwPmXnqKE26UGJSX5Rorj63N/edit?usp=sharing&ouid=110755867860457494867&rtpof=true&sd=true",
+   "text": "Agenda",
+   "http": "200",
+   "title": "BOE_11_17_26_agenda.docx - Google Docs",
+   "pdf_links": 1,
+   "platforms": [],
+   "state": "direct_documents"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806570",
+   "name": "Silverton 1",
+   "board_url": "https://static.parastorage.com/client/pfavico.ico",
+   "text": "--> if (!window.Intl || !window.Intl.Segmenter) { (function() { var script = doc",
+   "http": "200",
+   "title": null,
+   "pdf_links": 0,
+   "platforms": [],
+   "state": "no_documents"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806600",
+   "name": "Big Sandy 100J",
+   "board_url": "https://bigsandy100j.com/board-of-education/",
+   "text": "Board of Education",
+   "http": "200",
+   "title": "Big Sandy 100J | Board of Education",
+   "pdf_links": 14,
+   "platforms": [],
+   "state": "direct_documents"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806870",
+   "name": "Telluride R-1",
+   "board_url": "https://www.tellurideschool.org/board",
+   "text": "Board",
+   "http": "200",
+   "title": "Board - Telluride School District R-1",
+   "pdf_links": 0,
+   "platforms": [],
+   "state": "no_documents"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0807350",
+   "name": "Weld RE-4",
+   "board_url": "https://weldre4.org/parent-applications-dashboard-079e8097",
+   "text": "",
+   "http": "200",
+   "title": "Parent Applications Dashboard - Weld RE-4 School District",
+   "pdf_links": 0,
+   "platforms": [
+    "https://drive.google.com/file/d/1xqAL8s7qiZSH6vaYsBi7mk_Ip7vmToNL/view?usp=sharing"
+   ],
+   "state": "platform"
+  }
+ ]
+}
