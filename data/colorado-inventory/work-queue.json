@@ -1,6 +1,6 @@
 {
  "schema_version": "pnull-work-queue-v1",
- "updated_at": "2026-12-02T03:00:00Z",
+ "updated_at": "2026-12-02T03:15:00Z",
  "batches": [
   {
    "id": "baseline-reproduction",
@@ -111,21 +111,32 @@
    "decisions_promoted": 0,
    "held": 0,
    "notes": "3,813 DOLA rows classified with the official type table (36 present codes, 34 classified); 2 current codes (81 Front Range Passenger Rail District, 85 Confluence Early Childhood Development Special District) remain unclassified without the live dictionary; 27 authority/intergovernmental candidates recorded, 0 bodies added; 10 named non-active rows and 56 shared hosts preserved; institutional/geography identity overlap 0."
+  },
+  {
+   "id": "first-lookback-shortlist",
+   "status": "blocked_no_source_review",
+   "register": "28 candidate record sources (23 board likely indexes + 5 verified school sources)",
+   "bodies_added": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "notes": "Target 2024-12-01..2026-12-01 (24 months). 0/28 sources permitted; 0 body-months measured; 0 completed body lookbacks. One shared-tenant review (ccdhhdb.colorado.gov, 5 bodies) or the CODOT group (3 sources) starts the first measurement. The 12 release-endpoint reviews are not meeting indexes. Measurement protocol and per-source blockers are in data/colorado-inventory/lookback-shortlist.json."
   }
  ],
  "next_batch": {
-  "id": "authority-candidate-identity-reconciliation",
+  "id": "first-lookback-after-owner-review",
   "status": "blocked",
-  "objective": "Reconcile the 27 DOLA authority/intergovernmental candidates against independently named official authority registers/enabling acts; obtain the live DOLA lgTypeId dictionary for codes 81/85 and status meanings.",
+  "objective": "After one owner source review is recorded and verified, enumerate the permitted index over 2024-12-01..2026-12-01, reconcile cancellations/special meetings/missing packets/inaccessible attachments, and record body-months plus the shortest substantiated interval for the first body.",
   "inputs": [
-   "data/colorado-inventory/dola-type-reconciliation.json",
-   "docs/co-dola-lgtype-classification.md"
+   "data/colorado-inventory/lookback-shortlist.json",
+   "docs/colorado-lookback-shortlist.md"
   ],
   "blocked_by": [
-   "live-dola-dictionary",
-   "independent-authority-register"
+   "owner-source-attestation",
+   "private-capture-store"
   ],
-  "notes": "Candidates are classifications, not bodies; no denominator adopted and no bodies added."
+  "notes": "No source may be enumerated before a verified human review; the shortlist names the smallest unlock."
  },
  "blocked": [
   {
@@ -157,6 +168,11 @@
    "group": "live DOLA type dictionary and authority register",
    "blocker": "the pinned DOLA extract has no code dictionary; the official report reproduction predates current codes 81/85 and no independently named exhaustive authority register is available",
    "operator_action": "obtain the current DOLA lgTypeId data dictionary or another authoritative classification, and an official authority/intergovernmental register, before adding authority bodies"
+  },
+  {
+   "group": "first measured lookback",
+   "blocker": "0 of 28 board/school candidate sources is permitted; 12 existing reviews cover exact release endpoints, not meeting indexes; private capture store absent for screening",
+   "operator_action": "record one owner review for the shared ccdhhdb.colorado.gov tenant (five bodies) or the CODOT group (three sources), then run the shortlist measurement protocol"
   }
  ]
 }

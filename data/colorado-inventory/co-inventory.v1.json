@@ -1,6 +1,6 @@
 {
  "schema_version": "pnull-co-inventory-v1",
- "generated_at": "2026-12-02T03:00:00Z",
+ "generated_at": "2026-12-02T03:15:00Z",
  "baseline": {
   "main": "ddadf89c926b3390123976c6c74d040eae3aa00c",
   "inventory_branch": "co-inventory",
@@ -53,6 +53,11 @@
    "path": "data/colorado-inventory/dola-type-reconciliation.json",
    "bytes": 144972,
    "sha256": "sha256:4c2e5550a8dc132359b2a41c3abfec6cc0071937c0722f258a1156bd54bec645"
+  },
+  "lookback_shortlist": {
+   "path": "data/colorado-inventory/lookback-shortlist.json",
+   "bytes": 42577,
+   "sha256": "sha256:6543360816be6bb84121d96f79fe17d5b7a4974caf83ab13f8ec97932dbcb72a"
   },
   "statewide_additions": {
    "path": "data/colorado-inventory/statewide-additions.json",
@@ -222,6 +227,16 @@
   "records_indexes_content_verified": 40,
   "records_policy_reviewed": 0
  },
+ "lookback": {
+  "target_months": 24,
+  "candidate_sources": 28,
+  "permitted_sources": 0,
+  "owner_reviews_needed": 28,
+  "bodies_one_shared_tenant_review_could_unlock": 5,
+  "measured_body_months": 0,
+  "completed_body_lookbacks": 0,
+  "state": "blocked_no_source_review"
+ },
  "records_endpoint_audits": {
   "board_sources": {
    "content_verified_bodies": 40,
@@ -259,6 +274,7 @@
   "no body has a complete screened date window; no lookback is established",
   "36 deduplicated board records sources are content-verified but await owner source-policy attestation (policy-reviewed 0)",
   "the live DOLA lgTypeId dictionary is unavailable; 2 current type codes (81, 85) remain unclassified and 27 authority candidates were not added",
+  "the first measured lookback is blocked: 0 of 28 candidate record sources is permitted (0 measured body-months)",
   "88 board pages and 25 candidate links are robots-blocked; 23 board bodies have no official link",
   "0 of 11 motion sidecars is a released atlas decision",
   "private capture store, OCR sandbox, and bwrap are absent in this checkout; no live collection or OCR repair was run",

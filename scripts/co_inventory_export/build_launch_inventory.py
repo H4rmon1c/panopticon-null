@@ -32,6 +32,7 @@ ARTIFACTS = {
     "board_records_review_packet": "data/colorado-inventory/board-records-review-packet.json",
     "school_records_audit": "fixtures/co-inventory/statewide/school-records-audit.json",
     "dola_type_reconciliation": "data/colorado-inventory/dola-type-reconciliation.json",
+    "lookback_shortlist": "data/colorado-inventory/lookback-shortlist.json",
     "statewide_additions": "data/colorado-inventory/statewide-additions.json",
     "public_snapshot": "web/panopticon-terminal/public/public-snapshot.json",
     "research_signals": "web/panopticon-terminal/public/research-signals.json",
@@ -63,6 +64,7 @@ def build() -> dict:
     board_packet = loaded["board_records_review_packet"]
     school_audit = loaded["school_records_audit"]
     dola_types = loaded["dola_type_reconciliation"]
+    lookback = loaded["lookback_shortlist"]
 
     classes = []
     for register in registers:
@@ -126,7 +128,7 @@ def build() -> dict:
 
     return {
         "schema_version": SCHEMA,
-        "generated_at": "2026-12-02T03:00:00Z",
+        "generated_at": "2026-12-02T03:15:00Z",
         "baseline": {
             "main": "ddadf89c926b3390123976c6c74d040eae3aa00c",
             "inventory_branch": "co-inventory",
@@ -172,6 +174,16 @@ def build() -> dict:
             "records_indexes_content_verified": boards["totals"].get("records_indexes_content_verified", 0),
             "records_policy_reviewed": boards["totals"].get("records_policy_reviewed", 0),
         },
+        "lookback": {
+            "target_months": lookback["target_window"]["months"],
+            "candidate_sources": lookback["summary"]["candidate_sources"],
+            "permitted_sources": lookback["summary"]["permitted_sources"],
+            "owner_reviews_needed": lookback["summary"]["owner_reviews_needed_for_all"],
+            "bodies_one_shared_tenant_review_could_unlock": lookback["summary"]["bodies_that_one_shared_tenant_review_could_unlock"],
+            "measured_body_months": lookback["summary"]["measured_body_months"],
+            "completed_body_lookbacks": lookback["summary"]["completed_body_lookbacks"],
+            "state": lookback["status"]["first_lookback_state"],
+        },
         "records_endpoint_audits": {
             "board_sources": {
                 "content_verified_bodies": board_packet["summary"]["content_verified_bodies"],
@@ -209,6 +221,7 @@ def build() -> dict:
             "no body has a complete screened date window; no lookback is established",
             "36 deduplicated board records sources are content-verified but await owner source-policy attestation (policy-reviewed 0)",
             "the live DOLA lgTypeId dictionary is unavailable; 2 current type codes (81, 85) remain unclassified and 27 authority candidates were not added",
+            "the first measured lookback is blocked: 0 of 28 candidate record sources is permitted (0 measured body-months)",
             "88 board pages and 25 candidate links are robots-blocked; 23 board bodies have no official link",
             "0 of 11 motion sidecars is a released atlas decision",
             "private capture store, OCR sandbox, and bwrap are absent in this checkout; no live collection or OCR repair was run",
