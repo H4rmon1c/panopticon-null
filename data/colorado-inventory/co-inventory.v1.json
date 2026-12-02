@@ -56,8 +56,8 @@
   },
   "lookback_shortlist": {
    "path": "data/colorado-inventory/lookback-shortlist.json",
-   "bytes": 48440,
-   "sha256": "sha256:762f0f77b89106728d578c1fd6a2b9f6158d3e6cd924bef9f6a4fdeae3d6f3c7"
+   "bytes": 48470,
+   "sha256": "sha256:ce84eba589f54b12e3df266c17697d5a6e99bc40a3c0a84690c54e568ab88bfa"
   },
   "statewide_additions": {
    "path": "data/colorado-inventory/statewide-additions.json",

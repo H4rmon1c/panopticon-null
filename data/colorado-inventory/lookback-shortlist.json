@@ -287,14 +287,16 @@
     "meeting_link_count": null,
     "retrieved_at": null
    },
-   "observed_meetings": 53,
-   "meetings_in_window": 53,
+   "observed_meetings": 45,
+   "meetings_in_window": 45,
    "listed_interval": {
     "start": "2024-12-04",
-    "end": "2026-11-20"
+    "end": "2026-11-09"
    },
    "missing_regular_months": [
-    "2025-01"
+    "2025-09",
+    "2025-11",
+    "2026-08"
    ],
    "screened_documents": 0,
    "measured_interval": null,

@@ -45,7 +45,7 @@ class Tests(unittest.TestCase):
         dolores = [c for c in self.report["candidates"]
                    if c.get("body_bindings") and c["body_bindings"][0]["id"] == "us-co-school-0803390"]
         self.assertEqual(len(dolores), 1)
-        self.assertEqual(dolores[0]["observed_meetings"], 53)
+        self.assertEqual(dolores[0]["observed_meetings"], 45)
         self.assertEqual(dolores[0]["stage"], "meetings_enumerated_not_screened")
 
     def test_measurement_protocol_is_complete(self):

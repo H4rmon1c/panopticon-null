@@ -17,10 +17,10 @@ paths, and only the source review is missing.
 | Current page | `https://doloresschools.org/school-board/` |
 | Archive page | `https://doloresschools.org/board-agenda-minutes/` |
 | Document prefix | `https://doloresschools.org/wp-content/uploads/` (only agenda/minute PDFs linked from the two pages) |
-| Evidence | Both pages HTTP 200; robots allows the board paths (it disallows only `/calendar/action~*`); 120 document links, 53 meetings, 41 agendas, 20 minutes, 18 with both |
-| Enumerated interval | 2024-12-04…2026-11-20 |
-| Missing | 2024-12-01…12-03 and 2026-11-21…12-01 not exposed; no regular-meeting document for 2025-01 |
-| Proposed limits | HTML 2 MiB, PDF 20 MiB, ≥120 s between requests, one document per invocation; expiry is the owner’s choice |
+| Evidence | Both pages HTTP 200; robots allows the board paths (it disallows only `/calendar/action~*`); 120 document links, 45 meetings, 41 agendas, 18 minutes, 14 with both |
+| Enumerated interval | 2024-12-04…2026-11-09 |
+| Missing | 2024-12-01…12-03 and 2026-11-10…12-01 not exposed; January 2025 is present (Jan 13 Regular); 2025-09-08 Regular is cancelled; no Regular document for 2025-09, 2025-11, 2026-08 |
+| Proposed limits | HTML 2 MiB, PDF 20 MiB, ≥120 s between PDF requests, one document per invocation; expiry is the owner’s choice |
 | Remaining uncertainty | Whether every special meeting is listed; whether any PDF is scanned (unknown until capture); no proof of continuous coverage |
 
 ## Why not ccdhhdb first
@@ -45,6 +45,33 @@ that work.
 4. The record refuses without a capture in the last 24 hours. It binds the source
    config digest, hosts, endpoint patterns, robots digest/receipt, reviewer,
    note, expiry, interval, and restrictions.
+
+## Bounded first run after the review
+
+Config shape mirrors `configs/states/co-silver-plume.toml`: one `html_page`
+index source each for the current and archive pages, plus one
+`candidate_index_pdf` path policy for `https://doloresschools.org/wp-content/uploads/`.
+
+```sh
+pnull --config configs/states/co-schools.toml --data-dir /private/panopticon source review capture dolores-board-index
+pnull --config configs/states/co-schools.toml --data-dir /private/panopticon source review record dolores-board-index --reviewer <name> --note "<terms/robots checked>" --expires <date>
+pnull --config configs/states/co-schools.toml --data-dir /private/panopticon source discover-index dolores-board-index
+pnull --config configs/states/co-schools.toml --data-dir /private/panopticon source archive-queue dolores-board-index --max-fetches 2 --dry-run
+```
+
+Remove `--dry-run` only after the queue shows the expected digest-bound candidates. Repeat `review capture/record` for `dolores-board-pdf-documents` before any PDF fetch.
+
+## Prerequisite check (this environment)
+
+| Prerequisite | State |
+|---|---|
+| `pnull` binary | **missing** in this checkout (`target/debug/pnull` absent) |
+| Bubblewrap / Poppler / Tesseract | **all missing** |
+| Private data store (`/var/lib/panopticon`, `/private`) | **missing** |
+| Source review for Dolores | **not recorded** |
+
+So even with a recorded review, the first real capture cannot run here until the
+binary, sandbox/tools, and private store exist.
 
 ## What still blocks a first capture run
 

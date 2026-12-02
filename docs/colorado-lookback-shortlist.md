@@ -16,7 +16,7 @@ evidence. No new fetch, archive, screening or coverage claim is made here.
 | — school **board-meeting indexes** | **0** |
 | — district-year calendars (not board indexes) | 4 |
 | — blocked board pages | 1 |
-| — bodies with meetings **enumerated** (not screened) | **2** (Dolores 53, Steamboat 27) |
+| — bodies with meetings **enumerated** (not screened) | **2** (Dolores 45, Steamboat 27) |
 | **Permitted sources** | **0** |
 | Owner reviews needed for all | 30 |
 | Bodies one shared-tenant review could unlock | 5 (`ccdhhdb.colorado.gov`) |
@@ -27,8 +27,8 @@ evidence. No new fetch, archive, screening or coverage claim is made here.
 **Correction:** the prior “5 verified school sources” figure conflated four
 district-year calendars and one blocked board page with board-meeting indexes.
 The four calendars are not meeting indexes; Meeker’s board page is a client
-challenge. The first real school index enumeration is Dolores RE-4a (53 meetings,
-2024-12-04…2026-11-20), followed by the partial Steamboat BoardBook list (27
+challenge. The first real school index enumeration is Dolores RE-4a (45 meetings,
+2024-12-04…2026-11-09), followed by the partial Steamboat BoardBook list (27
 meetings, 2025-11-03…2026-11-09). Neither is screened.
 
 The target window is 2024-12-01 through 2026-12-01 (24 months). **No source may be
@@ -65,7 +65,7 @@ Each row keeps its body bindings, evidence digest, shape and the exact blocker.
 ## Owner actions that unlock the most work
 
 1. Record **one** source review for the enumerated **Dolores RE-4a** board
-   scope first: 53 meetings are already enumerated, the host is official, robots
+   scope first: 45 meetings are already enumerated, the host is official, robots
    allows the paths, and only the review blocks capture. The shared
    `ccdhhdb.colorado.gov` tenant (five bodies) is the next multi-body unlock, but
    each binding must be proven separately.
