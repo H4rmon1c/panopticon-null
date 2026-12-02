@@ -76,6 +76,41 @@ HTTPS origin once and recorded the failure. Missing prerequisite: a published
 HTTPS endpoint or an owner decision to allow cleartext for that exact host.
 No different host is substituted.
 
+## Packet E — Dolores RE-4a (full 24-month index enumeration)
+
+Official board pages, both 200, robots allows the paths:
+- Current: `https://doloresschools.org/school-board/`
+- Archive: `https://doloresschools.org/board-agenda-minutes/`
+
+Enumerated **53 meetings** in 2024-12-01…2026-12-01: **41 agendas, 20 minutes,
+18 with both**. Listed interval **2024-12-04…2026-11-20**. Missing intervals:
+`2024-12-01…2024-12-03` and `2026-11-21…2026-12-01` (not exposed). The page
+states regular meetings are the 2nd Monday excluding July; **2025-01 has no
+regular meeting document** — a gap to investigate, not a no-meeting finding.
+
+**Only the source review is missing.** Robots allows the board pages; the 120
+document links are on the official district host. Once a review covers the
+exact scope, capture/screening can proceed. Fixture:
+`fixtures/co-inventory/statewide/school-enumeration-dolores.json`;
+validator: `python3 scripts/co_inventory_statewide/school_enumerate.py --fixture fixtures/co-inventory/statewide/school-enumeration-dolores.json --check`.
+
+## Platform and board-link scan
+
+94 reachable school homepages were scanned once for platform links:
+
+| Result | Count |
+|---|---:|
+| Google Drive links (robots `Disallow: /`) | 16 districts |
+| Diligent Community portal (robots `Disallow: /`) | 1 district (Durango 9-R) |
+| Board page links (non-platform) | 21 districts |
+| No platform/board link | 56 districts |
+
+Of the 21 linked board pages: 7 expose direct PDFs on an accessible district
+host (Dolores 67 links, Hoehne 69, Big Sandy 14, Ault-Highland 4,
+Cripple Creek-Victor 3, Lake County 1, Mountain Valley 1), 4 are platforms,
+1 is blocked, and 9 expose no documents. These are the next enumeration
+candidates; none has a source review.
+
 ## What the lead/operator must do
 
 1. Record source reviews for the exact scopes above (Steamboat BoardBook first;
