@@ -29,6 +29,7 @@ INSTITUTIONAL = ROOT / "data/colorado-inventory/institutional-bodies.json"
 STATEWIDE = ROOT / "data/colorado-inventory/statewide-additions.json"
 OUTPUT = ROOT / "data/colorado-inventory/boards-directory.json"
 RECORDS_AUDIT = ROOT / "fixtures/co-inventory/statewide/records-audit.json"
+RECORDS_VERIFY = ROOT / "fixtures/co-inventory/statewide/records-index-verification.json"
 SCHEMA = "pnull-boards-directory-v1"
 
 EXCLUDED = {
@@ -177,7 +178,18 @@ def build() -> dict:
     if RECORDS_AUDIT.exists():
         for row in json.loads(RECORDS_AUDIT.read_text(encoding="utf-8"))["rows"]:
             audit[row["id"]] = row
+    verification = {}
+    if RECORDS_VERIFY.exists():
+        for row in json.loads(RECORDS_VERIFY.read_text(encoding="utf-8"))["rows"]:
+            verification[row["id"]] = row
     for item in new_bodies:
+        vrow = verification.get(item["id"])
+        if vrow:
+            item["records_index_url"] = vrow.get("candidate_url")
+            item["records_index_title"] = vrow.get("title")
+            item["records_index_http"] = vrow.get("http")
+            item["records_index_state"] = vrow["state"] if vrow["state"] != "content_verified_index" else "content_verified"
+            item["records_policy_reviewed"] = False
         row = audit.get(item["id"])
         if row:
             item["records_endpoint_state"] = row["state"]
@@ -234,6 +246,10 @@ def build() -> dict:
             "records_pages_unreachable": sum(1 for row in audit.values() if row.get("http") not in ("200",) and row.get("state") != "skipped_robots"),
             "records_pages_skipped_robots": sum(1 for row in audit.values() if row.get("state") == "skipped_robots"),
             "records_pages_not_audited": len(new_bodies) - len(audit),
+            "records_indexes_content_verified": sum(1 for row in verification.values() if row["state"] == "content_verified_index"),
+            "records_indexes_robots_blocked_again": sum(1 for row in verification.values() if row["state"] == "robots_blocked"),
+            "records_indexes_unreachable": sum(1 for row in verification.values() if row["state"] == "unreachable"),
+            "records_policy_reviewed": 0,
         },
         "bodies": new_bodies,
     }

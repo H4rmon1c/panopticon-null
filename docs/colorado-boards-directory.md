@@ -102,6 +102,24 @@ page was archived, no source policy was recorded for a collector run, and no
 meeting was screened. Audit rows:
 [`fixtures/co-inventory/statewide/records-audit.json`](../fixtures/co-inventory/statewide/records-audit.json).
 
+## Candidate index verification (82)
+
+Each candidate's first meeting link was fetched once after a robots check and
+inspected for meeting/agenda/minutes signals:
+
+| Result | Count |
+|---|---:|
+| Content-verified index (HTTP 200 + meeting signals) | **40** |
+| Robots-blocked on the candidate link | 25 |
+| Unreachable | 14 |
+| No index signals | 3 |
+| **Source-policy reviewed** | **0** |
+
+`content_verified` is not a source-policy approval: the page was not archived,
+no collector policy was recorded, and no meeting was screened. It means the
+official page really does look like a meeting index. Rows are in
+[`fixtures/co-inventory/statewide/records-index-verification.json`](../fixtures/co-inventory/statewide/records-index-verification.json).
+
 ## Next executable batch
 
 1. **Department linkage:** 75 are linked by official host; the remaining 160 need

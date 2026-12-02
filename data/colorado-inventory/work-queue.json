@@ -1,6 +1,6 @@
 {
  "schema_version": "pnull-work-queue-v1",
- "updated_at": "2026-12-01T22:55:00Z",
+ "updated_at": "2026-12-01T23:05:00Z",
  "batches": [
   {
    "id": "baseline-reproduction",
@@ -77,20 +77,22 @@
    "lookback_intervals": 0,
    "decisions_promoted": 0,
    "held": 0,
-   "notes": "258 listed rows; 249 in scope; 235 new; 212 linked pages audited, 82 index candidates, 88 robots-blocked, 0 verified.",
+   "notes": "258 rows; 249 in scope; 235 new; 82 candidates; 40 content-verified indexes; 88 robots-blocked pages; 0 policy-reviewed.",
    "parent_linked": 75,
    "parent_not_established": 160,
    "records_endpoints_verified": 0,
    "records_pages_audited": 212,
    "records_index_candidates": 82,
    "records_pages_unreachable": 13,
-   "records_pages_skipped_robots": 88
+   "records_pages_skipped_robots": 88,
+   "records_indexes_content_verified": 40,
+   "records_policy_reviewed": 0
   }
  ],
  "next_batch": {
-  "id": "verify-board-records-indexes",
+  "id": "policy-review-40-verified-indexes",
   "status": "ready",
-  "objective": "Verify the 82 candidate meeting/records indexes under a source-policy review; bind exact tenant-safe URLs; escalate the 88 robots-blocked pages to the owner; source the 23 unlinked bodies.",
+  "objective": "Record source-policy reviews for the 40 content-verified board indexes and bind exact tenant-safe URLs; obtain owner decision for robots-blocked pages; source the 23 unlinked bodies.",
   "inputs": [
    "data/colorado-inventory/boards-directory.json"
   ],
