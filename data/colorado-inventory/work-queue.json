@@ -1,6 +1,6 @@
 {
  "schema_version": "pnull-work-queue-v1",
- "updated_at": "2026-12-02T03:15:00Z",
+ "updated_at": "2026-12-02T03:25:00Z",
  "batches": [
   {
    "id": "baseline-reproduction",
@@ -173,6 +173,11 @@
    "group": "first measured lookback",
    "blocker": "0 of 28 board/school candidate sources is permitted; 12 existing reviews cover exact release endpoints, not meeting indexes; private capture store absent for screening",
    "operator_action": "record one owner review for the shared ccdhhdb.colorado.gov tenant (five bodies) or the CODOT group (three sources), then run the shortlist measurement protocol"
+  },
+  {
+   "group": "parent-agency shared calendars",
+   "blocker": "the six audited parent landing pages expose no accessible shared board/meeting calendar (robots 403/disallow/redirect scope)",
+   "operator_action": "obtain official permission or a published parent-agency calendar for DORA/CDPHE/DNR/CDHS/CDE/DOLA before attributing parent-hosted records"
   }
  ]
 }

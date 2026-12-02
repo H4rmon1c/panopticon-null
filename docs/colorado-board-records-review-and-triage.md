@@ -77,6 +77,12 @@ Parent-agency route candidates (to be verified, not attributed): DORA 25
 affected bodies, CDPHE 8, DNR 7, CDE 4, DOLA 3, CDHE 3, CDHS and others. These
 are routes to investigate, not coverage.
 
+A bounded one-request-per-host audit of six parent landing pages found **0
+accessible shared board/meeting calendars**: DORA, CDPHE, DNR and CDHS return
+robots HTTP 403 to the collector; CDE's homepage path is disallowed; DOLA's
+landing redirect leaves the permitted host scope. All six are preserved as
+blockers in the packet (`parent_agency_route_audit`), not as no-record findings.
+
 ## 4. Owner decisions required
 
 1. Attest (or decline) review scope/terms for the 36 exact unique sources.

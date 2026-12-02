@@ -12,6 +12,10 @@
   "records_audit": {
    "path": "fixtures/co-inventory/statewide/records-audit.json",
    "sha256": "sha256:b42c15039520fb002a95c895710cd480503b6955334fa7854d2e2c3af8dc3ff6"
+  },
+  "parent_route_audit": {
+   "path": "fixtures/co-inventory/statewide/parent-route-audit.json",
+   "sha256": "sha256:ba0e1c3bffa64598b7aa0b42a225b942e64c820f69c7e2c265bef0b1c2fede2e"
   }
  },
  "review_policy": {
@@ -2028,7 +2032,18 @@
     "affected_bodies": 1,
     "route_state": "candidate_parent_agency_page_requires_verification"
    }
-  ]
+  ],
+  "parent_agency_route_audit": {
+   "path": "fixtures/co-inventory/statewide/parent-route-audit.json",
+   "sha256": "sha256:ba0e1c3bffa64598b7aa0b42a225b942e64c820f69c7e2c265bef0b1c2fede2e",
+   "summary": {
+    "hosts_audited": 6,
+    "robots_blocked": 6,
+    "accessible_board_meeting_pages": 0,
+    "shared_parent_calendars_verified": 0
+   },
+   "note": "Parent landing pages were audited once under robots policy; none exposed a verified shared board calendar. Robots blocks are preserved as blockers."
+  }
  },
  "decisions_required": [
   "Attest review scope/terms for the exact unique sources listed above (or decline them).",

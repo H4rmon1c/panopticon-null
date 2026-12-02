@@ -41,8 +41,8 @@
   },
   "board_records_review_packet": {
    "path": "data/colorado-inventory/board-records-review-packet.json",
-   "bytes": 86910,
-   "sha256": "sha256:80c6eaa805713756dc68050e63fa255474238d44d55be57cff5bd129ee287de4"
+   "bytes": 87609,
+   "sha256": "sha256:0c2cc4476b6811e2b845d533add31304f215221aae304f774ad79e20dfa3c21f"
   },
   "school_records_audit": {
    "path": "fixtures/co-inventory/statewide/school-records-audit.json",
@@ -57,7 +57,7 @@
   "lookback_shortlist": {
    "path": "data/colorado-inventory/lookback-shortlist.json",
    "bytes": 42577,
-   "sha256": "sha256:6543360816be6bb84121d96f79fe17d5b7a4974caf83ab13f8ec97932dbcb72a"
+   "sha256": "sha256:19d4e53487452216412412ed339dcfb1d6a453d97279c8545798b620d8aefaf4"
   },
   "statewide_additions": {
    "path": "data/colorado-inventory/statewide-additions.json",

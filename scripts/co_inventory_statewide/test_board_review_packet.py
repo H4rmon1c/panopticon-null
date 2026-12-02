@@ -48,6 +48,10 @@ class Tests(unittest.TestCase):
         self.assertEqual(triage["overlap"]["homepage_blocked_and_candidate_blocked"]["count"], len(blocked & candidates))
         for group in ("candidate_unreachable", "candidate_no_index_signals", "no_link_or_non_html_pages", "unlinked_bodies"):
             self.assertEqual(triage[group]["count"], len(triage[group]["ids"]), group)
+        parent = triage["parent_agency_route_audit"]
+        self.assertEqual(parent["summary"]["shared_parent_calendars_verified"], 0)
+        self.assertEqual(parent["summary"]["accessible_board_meeting_pages"], 0)
+        self.assertGreaterEqual(parent["summary"]["robots_blocked"], 5)
 
     def test_packet_check_passes(self):
         result = subprocess.run([sys.executable, str(SCRIPT), "--check"],

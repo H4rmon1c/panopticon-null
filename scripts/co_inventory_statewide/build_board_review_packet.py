@@ -35,6 +35,7 @@ ROOT = Path(__file__).resolve().parents[2]
 BOARDS = ROOT / "data/colorado-inventory/boards-directory.json"
 VERIFY = ROOT / "fixtures/co-inventory/statewide/records-index-verification.json"
 AUDIT = ROOT / "fixtures/co-inventory/statewide/records-audit.json"
+PARENT_AUDIT = ROOT / "fixtures/co-inventory/statewide/parent-route-audit.json"
 INSTITUTIONAL = ROOT / "data/colorado-inventory/institutional-bodies.json"
 STATEWIDE = ROOT / "data/colorado-inventory/statewide-additions.json"
 RELEASE_SOURCES = ROOT / "deploy/selfhost/collection-release-sources.tsv"
@@ -230,6 +231,7 @@ def main():
             "boards_directory": {"path": str(BOARDS.relative_to(ROOT)), "sha256": sha(BOARDS)},
             "records_index_verification": {"path": str(VERIFY.relative_to(ROOT)), "sha256": sha(VERIFY)},
             "records_audit": {"path": str(AUDIT.relative_to(ROOT)), "sha256": sha(AUDIT)},
+            **({"parent_route_audit": {"path": str(PARENT_AUDIT.relative_to(ROOT)), "sha256": sha(PARENT_AUDIT)}} if PARENT_AUDIT.exists() else {}),
         },
         "review_policy": {
             "requirement": (
@@ -279,6 +281,14 @@ def main():
                 "note": "Measured at different stages; intersections are reported instead of summing groups as disjoint work.",
             },
             "parent_agency_opportunities": parent_opportunities,
+            "parent_agency_route_audit": (
+                {
+                    "path": str(PARENT_AUDIT.relative_to(ROOT)),
+                    "sha256": sha(PARENT_AUDIT),
+                    "summary": load(PARENT_AUDIT)["summary"],
+                    "note": "Parent landing pages were audited once under robots policy; none exposed a verified shared board calendar. Robots blocks are preserved as blockers.",
+                } if PARENT_AUDIT.exists() else None
+            ),
         },
         "decisions_required": [
             "Attest review scope/terms for the exact unique sources listed above (or decline them).",
