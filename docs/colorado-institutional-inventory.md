@@ -73,6 +73,10 @@ the legislative and judicial branches, and special-purpose bodies remain outside
 
 ## Known gaps
 
+- **Colorado Office of Economic Development** (C.R.S. 24-48.5-101) is a state
+  agency outside the 24-1-110 principal-department register; it is not one of the
+  20. DOLA's Division of Housing is a division, not a department. Both are
+  outside this register and are not counted here.
 - Governor/Lieutenant Governor offices, General Assembly, Judicial Branch.
 - Boards, commissions, and divisions inside the 20 departments.
 - Authorities and intergovernmental bodies (no register).
@@ -83,6 +87,10 @@ the legislative and judicial branches, and special-purpose bodies remain outside
   `earlychildhood.colorado.gov`) did not resolve from the agent host on
   2026-12-01; two higher-ed board pages were not resolved and the institution
   homepage is recorded instead. Identity comes from the statute, not the URL.
+- Tribal raw captures are not committed (`file` pointer absent). Southern Ute's
+  dynamic homepage digest can no longer be re-verified; Ute Mountain Ute's
+  re-verified exactly. Identity comes from the official site and the stated
+  scope, not from byte re-verification.
 
 ## Reproduce
 
