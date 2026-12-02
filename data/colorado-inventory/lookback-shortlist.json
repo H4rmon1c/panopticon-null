@@ -18,11 +18,18 @@
   "note": "No source has a recorded review, so no body-months have been measured."
  },
  "summary": {
-  "candidate_sources": 28,
+  "candidate_sources": 30,
   "board_candidates": 23,
-  "school_candidates": 5,
+  "school_candidates": 7,
+  "school_meeting_indexes": 0,
+  "school_district_calendars": 4,
+  "school_blocked_pages": 1,
+  "school_enumerated_meetings": 2,
+  "bodies_with_enumerated_meetings": 2,
+  "documents_screened": 0,
+  "screened_intervals": 0,
   "permitted_sources": 0,
-  "owner_reviews_needed_for_all": 28,
+  "owner_reviews_needed_for_all": 30,
   "bodies_that_one_shared_tenant_review_could_unlock": 5,
   "already_reviewed_release_endpoints": 12,
   "already_reviewed_meeting_indexes": 0,
@@ -41,6 +48,7 @@
    "host": "ccdhhdb.colorado.gov",
    "path": "/",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": true,
    "scheme_state": "https",
    "shape": "likely_index",
@@ -93,6 +101,7 @@
    "host": "sensecolorado.gov",
    "path": "/coehdi/",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": true,
    "scheme_state": "https",
    "shape": "likely_index",
@@ -125,6 +134,7 @@
    "host": "www.codot.gov",
    "path": "/about/transportation-commission/meeting-agenda",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": true,
    "scheme_state": "https",
    "shape": "likely_index",
@@ -157,6 +167,7 @@
    "host": "www.codot.gov",
    "path": "/programs/aeronautics/colorado-aeronautical-board/cab-meeting-minutes-1",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": true,
    "scheme_state": "https",
    "shape": "likely_index",
@@ -189,6 +200,7 @@
    "host": "www.codot.gov",
    "path": "/programs/ctio/board-meetings/agenda",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": true,
    "scheme_state": "https",
    "shape": "likely_index",
@@ -221,6 +233,7 @@
    "host": "www.colorado.gov",
    "path": "/pacific/dora/Combative_Sports",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": true,
    "scheme_state": "https",
    "shape": "likely_index",
@@ -248,11 +261,55 @@
    "tractability_score": 9
   },
   {
+   "source_id": "school-enumerated-0803390",
+   "url": "https://doloresschools.org/school-board/",
+   "host": "doloresschools.org",
+   "path": "/school-board/",
+   "kind": "school_enumerated_meetings",
+   "stage": "meetings_enumerated_not_screened",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "enumerated_meetings",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0803390",
+     "name": "Dolores RE-4a"
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": 200,
+    "title": "official WordPress site",
+    "page_sha256": [
+     "sha256:8ab5143a59392affca309943c7f4977c90bdad8d0d26cc1e29dd362808f201bd",
+     "sha256:41e35ae5014e4166810c6fa67a6305af3e8cbe64a5f93d64f9ab46a3f8d2cb94"
+    ],
+    "meeting_link_count": null,
+    "retrieved_at": null
+   },
+   "observed_meetings": 53,
+   "meetings_in_window": 53,
+   "listed_interval": {
+    "start": "2024-12-04",
+    "end": "2026-11-20"
+   },
+   "missing_regular_months": [
+    "2025-01"
+   ],
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "source review not recorded; capture and screening not permitted",
+   "tractability_score": 8
+  },
+  {
    "source_id": "board-records-trustlands-state-co-us-public",
    "url": "http://trustlands.state.co.us/public",
    "host": "trustlands.state.co.us",
    "path": "/public",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": true,
    "scheme_state": "http_candidate_requires_https_check",
    "shape": "likely_index",
@@ -280,123 +337,12 @@
    "tractability_score": 6
   },
   {
-   "source_id": "school-records-0804230",
-   "url": "https://www.gilpin.k12.co.us/351560_2",
-   "host": "www.gilpin.k12.co.us",
-   "path": "/351560_2",
-   "kind": "school_records_index",
-   "official_host": true,
-   "scheme_state": "https",
-   "shape": "likely_index",
-   "body_bindings": [
-    {
-     "id": "us-co-school-0804230",
-     "name": "Gilpin County RE-1"
-    }
-   ],
-   "shared_tenant": false,
-   "evidence": {
-    "http": "200",
-    "title": "Gilpin County School District - District School Year Calendars",
-    "page_sha256": "sha256:2d2ba27a258edf124dd88f81a0bcf0a28688c7879db4aed2707d2461b4239531",
-    "meeting_link_count": null,
-    "retrieved_at": "2026-12-01T22:08:58+00:00"
-   },
-   "permission_state": "owner_attestation_required",
-   "policy_reviewed": false,
-   "blocker": "no human source review recorded",
-   "tractability_score": 5
-  },
-  {
-   "source_id": "school-records-0806060",
-   "url": "https://www.peyton.k12.co.us/page/district-calendar",
-   "host": "www.peyton.k12.co.us",
-   "path": "/page/district-calendar",
-   "kind": "school_records_index",
-   "official_host": true,
-   "scheme_state": "https",
-   "shape": "likely_index",
-   "body_bindings": [
-    {
-     "id": "us-co-school-0806060",
-     "name": "Peyton 23 JT"
-    }
-   ],
-   "shared_tenant": false,
-   "evidence": {
-    "http": "200",
-    "title": "District Calendar  | Peyton School District",
-    "page_sha256": "sha256:8159c6f1ad0ba00547892a9a471d60eb49fa0da5dfe3d0e0ea1a395797dc36ae",
-    "meeting_link_count": null,
-    "retrieved_at": "2026-12-01T22:11:34+00:00"
-   },
-   "permission_state": "owner_attestation_required",
-   "policy_reviewed": false,
-   "blocker": "no human source review recorded",
-   "tractability_score": 5
-  },
-  {
-   "source_id": "school-records-0806210",
-   "url": "https://www.ridgway.k12.co.us/page/district-calendar",
-   "host": "www.ridgway.k12.co.us",
-   "path": "/page/district-calendar",
-   "kind": "school_records_index",
-   "official_host": true,
-   "scheme_state": "https",
-   "shape": "likely_index",
-   "body_bindings": [
-    {
-     "id": "us-co-school-0806210",
-     "name": "Ridgway R-2"
-    }
-   ],
-   "shared_tenant": false,
-   "evidence": {
-    "http": "200",
-    "title": "District Calendar | Ridgway School District R-2",
-    "page_sha256": "sha256:54d6cf34c6eecffa45a9d97227a05138e74aee005783a06e21b925a987ba324c",
-    "meeting_link_count": null,
-    "retrieved_at": "2026-12-01T22:11:50+00:00"
-   },
-   "permission_state": "owner_attestation_required",
-   "policy_reviewed": false,
-   "blocker": "no human source review recorded",
-   "tractability_score": 5
-  },
-  {
-   "source_id": "school-records-0805910",
-   "url": "https://www.southroutt.k12.co.us/calendar",
-   "host": "www.southroutt.k12.co.us",
-   "path": "/calendar",
-   "kind": "school_records_index",
-   "official_host": true,
-   "scheme_state": "https",
-   "shape": "likely_index",
-   "body_bindings": [
-    {
-     "id": "us-co-school-0805910",
-     "name": "South Routt RE 3"
-    }
-   ],
-   "shared_tenant": false,
-   "evidence": {
-    "http": "200",
-    "title": "Home - South Routt School District RE-3",
-    "page_sha256": "sha256:1f79c643fc39cda23ad74895ea30689225c2138edc57db46a86446fe5453f29f",
-    "meeting_link_count": null,
-    "retrieved_at": "2026-12-01T22:11:13+00:00"
-   },
-   "permission_state": "owner_attestation_required",
-   "policy_reviewed": false,
-   "blocker": "no human source review recorded",
-   "tractability_score": 5
-  },
-  {
    "source_id": "board-records-aurariacampus-edu-auraria-board-abod-meetings",
    "url": "https://aurariacampus.edu/auraria/board/abod-meetings/",
    "host": "aurariacampus.edu",
    "path": "/auraria/board/abod-meetings/",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": false,
    "scheme_state": "https",
    "shape": "likely_index",
@@ -429,6 +375,7 @@
    "host": "co-ks-arkansasrivercompactadmin.org",
    "path": "/arca-meeting-minutes/",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": false,
    "scheme_state": "https",
    "shape": "likely_index",
@@ -461,6 +408,7 @@
    "host": "coloradoaccesstojustice.org",
    "path": "/meetings/",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": false,
    "scheme_state": "https",
    "shape": "likely_index",
@@ -493,6 +441,7 @@
    "host": "connectforhealthco.com",
    "path": "/all-upcoming-meetings/",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": false,
    "scheme_state": "https",
    "shape": "likely_index",
@@ -525,6 +474,7 @@
    "host": "raqc.org",
    "path": "/meetings/",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": false,
    "scheme_state": "https",
    "shape": "likely_index",
@@ -557,6 +507,7 @@
    "host": "westernstateswater.org",
    "path": "/upcoming-events/",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": false,
    "scheme_state": "https",
    "shape": "likely_index",
@@ -589,6 +540,7 @@
    "host": "www.cecfa.org",
    "path": "/calendar/",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": false,
    "scheme_state": "https",
    "shape": "likely_index",
@@ -621,6 +573,7 @@
    "host": "www.cotransmissionauthority.com",
    "path": "/meetings",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": false,
    "scheme_state": "https",
    "shape": "likely_index",
@@ -653,6 +606,7 @@
    "host": "www.instituteofcannabisresearchcolorado.org",
    "path": "/meetings/",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": false,
    "scheme_state": "https",
    "shape": "likely_index",
@@ -685,6 +639,7 @@
    "host": "www.tailholtdistrict.com",
    "path": "/board-meetings",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": false,
    "scheme_state": "https",
    "shape": "likely_index",
@@ -717,6 +672,7 @@
    "host": "www.westernenergyboard.org",
    "path": "/meeting-calendar/",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": false,
    "scheme_state": "https",
    "shape": "likely_index",
@@ -749,6 +705,7 @@
    "host": "www.wiche.edu",
    "path": "/collaboration-leadership/academic-partnerships-annual-meeting/western-alliance-of-community-college-academic-leaders/",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": false,
    "scheme_state": "https",
    "shape": "likely_index",
@@ -776,31 +733,41 @@
    "tractability_score": 4
   },
   {
-   "source_id": "school-records-0805610",
-   "url": "https://www.meeker.k12.co.us/o/msdr/page/board-agenda",
-   "host": "www.meeker.k12.co.us",
-   "path": "/o/msdr/page/board-agenda",
-   "kind": "school_meeting_record",
+   "source_id": "school-enumerated-0806210",
+   "url": "https://meetings.boardbook.org/Public/Organization/1737",
+   "host": "meetings.boardbook.org",
+   "path": "/Public/Organization/1737",
+   "kind": "school_enumerated_meetings",
+   "stage": "meetings_enumerated_not_screened",
    "official_host": true,
    "scheme_state": "https",
-   "shape": "single_record",
+   "shape": "enumerated_meetings",
    "body_bindings": [
     {
-     "id": "us-co-school-0805610",
-     "name": "Meeker RE1"
+     "id": "us-co-school-0806210",
+     "name": "Steamboat Springs School District RE-2"
     }
    ],
-   "shared_tenant": false,
+   "shared_tenant": true,
    "evidence": {
-    "http": "200",
-    "title": "School Board | Meeker School District Re1",
-    "page_sha256": "sha256:210aec7b395871f7e20ac2bd340d83a9bf8a9962cae374065247a05adc80623b",
+    "http": 200,
+    "title": "BoardBook Premier",
+    "page_sha256": "sha256:f5160d785e3d0776c7b5c2f4bea476373430588cf6e89c406fdd43512a1c431e",
     "meeting_link_count": null,
-    "retrieved_at": "2026-12-01T22:10:55+00:00"
+    "retrieved_at": null
    },
+   "observed_meetings": 27,
+   "meetings_in_window": 27,
+   "listed_interval": {
+    "start": "2025-11-03",
+    "end": "2026-11-09"
+   },
+   "missing_regular_months": [],
+   "screened_documents": 0,
+   "measured_interval": null,
    "permission_state": "owner_attestation_required",
    "policy_reviewed": false,
-   "blocker": "no human source review recorded",
+   "blocker": "source review not recorded; capture and screening not permitted",
    "tractability_score": 3
   },
   {
@@ -809,6 +776,7 @@
    "host": "dmmlbsd.com",
    "path": "/board-meetings",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": false,
    "scheme_state": "http_candidate_requires_https_check",
    "shape": "likely_index",
@@ -841,6 +809,7 @@
    "host": "www.cwrpda.com",
    "path": "/upcoming-board-meetings",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": false,
    "scheme_state": "http_candidate_requires_https_check",
    "shape": "likely_index",
@@ -873,6 +842,7 @@
    "host": "www.earlychildhoodcolorado.org",
    "path": "/meetings-calendar",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": false,
    "scheme_state": "http_candidate_requires_https_check",
    "shape": "likely_index",
@@ -900,11 +870,136 @@
    "tractability_score": 1
   },
   {
+   "source_id": "school-records-0804230",
+   "url": "https://www.gilpin.k12.co.us/351560_2",
+   "host": "www.gilpin.k12.co.us",
+   "path": "/351560_2",
+   "kind": "school_district_calendar",
+   "stage": "district_calendar_not_board_index",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "calendar_not_meeting_index",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0804230",
+     "name": "Gilpin County RE-1"
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": "200",
+    "title": "Gilpin County School District - District School Year Calendars",
+    "page_sha256": "sha256:2d2ba27a258edf124dd88f81a0bcf0a28688c7879db4aed2707d2461b4239531",
+    "meeting_link_count": null,
+    "retrieved_at": "2026-12-01T22:08:58+00:00"
+   },
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "district-year calendar, not a board-meeting index",
+   "tractability_score": 1
+  },
+  {
+   "source_id": "school-records-0806060",
+   "url": "https://www.peyton.k12.co.us/page/district-calendar",
+   "host": "www.peyton.k12.co.us",
+   "path": "/page/district-calendar",
+   "kind": "school_district_calendar",
+   "stage": "district_calendar_not_board_index",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "calendar_not_meeting_index",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0806060",
+     "name": "Peyton 23 JT"
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": "200",
+    "title": "District Calendar  | Peyton School District",
+    "page_sha256": "sha256:8159c6f1ad0ba00547892a9a471d60eb49fa0da5dfe3d0e0ea1a395797dc36ae",
+    "meeting_link_count": null,
+    "retrieved_at": "2026-12-01T22:11:34+00:00"
+   },
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "district-year calendar, not a board-meeting index",
+   "tractability_score": 1
+  },
+  {
+   "source_id": "school-records-0806210",
+   "url": "https://www.ridgway.k12.co.us/page/district-calendar",
+   "host": "www.ridgway.k12.co.us",
+   "path": "/page/district-calendar",
+   "kind": "school_district_calendar",
+   "stage": "district_calendar_not_board_index",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "calendar_not_meeting_index",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0806210",
+     "name": "Ridgway R-2"
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": "200",
+    "title": "District Calendar | Ridgway School District R-2",
+    "page_sha256": "sha256:54d6cf34c6eecffa45a9d97227a05138e74aee005783a06e21b925a987ba324c",
+    "meeting_link_count": null,
+    "retrieved_at": "2026-12-01T22:11:50+00:00"
+   },
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "district-year calendar, not a board-meeting index",
+   "tractability_score": 1
+  },
+  {
+   "source_id": "school-records-0805910",
+   "url": "https://www.southroutt.k12.co.us/calendar",
+   "host": "www.southroutt.k12.co.us",
+   "path": "/calendar",
+   "kind": "school_district_calendar",
+   "stage": "district_calendar_not_board_index",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "calendar_not_meeting_index",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0805910",
+     "name": "South Routt RE 3"
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": "200",
+    "title": "Home - South Routt School District RE-3",
+    "page_sha256": "sha256:1f79c643fc39cda23ad74895ea30689225c2138edc57db46a86446fe5453f29f",
+    "meeting_link_count": null,
+    "retrieved_at": "2026-12-01T22:11:13+00:00"
+   },
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "district-year calendar, not a board-meeting index",
+   "tractability_score": 1
+  },
+  {
    "source_id": "board-records-www-ucrcommission-com",
    "url": "http://www.ucrcommission.com/",
    "host": "www.ucrcommission.com",
    "path": "/",
    "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
    "official_host": false,
    "scheme_state": "http_candidate_requires_https_check",
    "shape": "likely_index",
@@ -930,6 +1025,37 @@
    "policy_reviewed": false,
    "blocker": "no human source review recorded; packet lists the exact scope",
    "tractability_score": 1
+  },
+  {
+   "source_id": "school-records-0805610",
+   "url": "https://www.meeker.k12.co.us/o/msdr/page/board-agenda",
+   "host": "www.meeker.k12.co.us",
+   "path": "/o/msdr/page/board-agenda",
+   "kind": "school_blocked_board_page",
+   "stage": "blocked_board_page",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "blocked_page",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0805610",
+     "name": "Meeker RE1"
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": "200",
+    "title": "School Board | Meeker School District Re1",
+    "page_sha256": "sha256:210aec7b395871f7e20ac2bd340d83a9bf8a9962cae374065247a05adc80623b",
+    "meeting_link_count": null,
+    "retrieved_at": "2026-12-01T22:10:55+00:00"
+   },
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "client challenge; no accessible board index",
+   "tractability_score": 0
   }
  ],
  "shared_tenant_groups": {
@@ -940,6 +1066,7 @@
     "host": "ccdhhdb.colorado.gov",
     "path": "/",
     "kind": "board_records_index",
+    "stage": "content_verified_index_not_reviewed",
     "official_host": true,
     "scheme_state": "https",
     "shape": "likely_index",
@@ -985,6 +1112,46 @@
     "policy_reviewed": false,
     "blocker": "no human source review recorded; packet lists the exact scope",
     "tractability_score": 11
+   }
+  ],
+  "school-enumerated-0806210": [
+   {
+    "source_id": "school-enumerated-0806210",
+    "url": "https://meetings.boardbook.org/Public/Organization/1737",
+    "host": "meetings.boardbook.org",
+    "path": "/Public/Organization/1737",
+    "kind": "school_enumerated_meetings",
+    "stage": "meetings_enumerated_not_screened",
+    "official_host": true,
+    "scheme_state": "https",
+    "shape": "enumerated_meetings",
+    "body_bindings": [
+     {
+      "id": "us-co-school-0806210",
+      "name": "Steamboat Springs School District RE-2"
+     }
+    ],
+    "shared_tenant": true,
+    "evidence": {
+     "http": 200,
+     "title": "BoardBook Premier",
+     "page_sha256": "sha256:f5160d785e3d0776c7b5c2f4bea476373430588cf6e89c406fdd43512a1c431e",
+     "meeting_link_count": null,
+     "retrieved_at": null
+    },
+    "observed_meetings": 27,
+    "meetings_in_window": 27,
+    "listed_interval": {
+     "start": "2025-11-03",
+     "end": "2026-11-09"
+    },
+    "missing_regular_months": [],
+    "screened_documents": 0,
+    "measured_interval": null,
+    "permission_state": "owner_attestation_required",
+    "policy_reviewed": false,
+    "blocker": "source review not recorded; capture and screening not permitted",
+    "tractability_score": 3
    }
   ]
  },
@@ -1174,6 +1341,8 @@
   "first_lookback_state": "blocked_no_source_review",
   "search_coverage_state": "not_established",
   "bodies_with_completed_lookback": 0,
-  "bodies_with_measured_interval": 0
+  "bodies_with_measured_interval": 0,
+  "bodies_with_enumerated_meetings": 2,
+  "documents_screened": 0
  }
 }

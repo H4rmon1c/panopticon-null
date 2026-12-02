@@ -10,15 +10,26 @@ evidence. No new fetch, archive, screening or coverage claim is made here.
 
 | Measure | Value |
 |---|---:|
-| Candidate record sources (board likely-index + school verified) | **28** |
-| Board candidates | 23 |
-| School candidates | 5 |
+| Candidate record sources | **30** |
+| Board content-verified indexes (not policy-reviewed) | 23 |
+| School candidates | 7 |
+| — school **board-meeting indexes** | **0** |
+| — district-year calendars (not board indexes) | 4 |
+| — blocked board pages | 1 |
+| — bodies with meetings **enumerated** (not screened) | **2** (Dolores 53, Steamboat 27) |
 | **Permitted sources** | **0** |
-| Owner reviews needed for all | 28 |
+| Owner reviews needed for all | 30 |
 | Bodies one shared-tenant review could unlock | 5 (`ccdhhdb.colorado.gov`) |
 | Already-reviewed release endpoints (not meeting indexes) | 12 |
-| Measured body-months | **0** |
-| Completed body lookbacks | **0** |
+| Documents completely screened | **0** |
+| Measured body-months / completed lookbacks | **0 / 0** |
+
+**Correction:** the prior “5 verified school sources” figure conflated four
+district-year calendars and one blocked board page with board-meeting indexes.
+The four calendars are not meeting indexes; Meeker’s board page is a client
+challenge. The first real school index enumeration is Dolores RE-4a (53 meetings,
+2024-12-04…2026-11-20), followed by the partial Steamboat BoardBook list (27
+meetings, 2025-11-03…2026-11-09). Neither is screened.
 
 The target window is 2024-12-01 through 2026-12-01 (24 months). **No source may be
 enumerated yet**: the 12 existing reviews cover exact release endpoints, not
@@ -46,15 +57,18 @@ Artifact fields: `body_id`, `source_id`, `permitted_scope`, `observed_meetings`,
 
 The shortlist orders by official HTTPS host, likely-index shape, body count and
 observed meeting links. It includes the 23 board likely-index sources from the
-[board review packet](colorado-board-records-review-and-triage.md) and the five
-verified school sources from the [school audit](colorado-school-records-audit.md).
+[board review packet](colorado-board-records-review-and-triage.md) and the seven
+school entries (four calendars, one blocked page, two enumerations) from the
+[school packets](colorado-school-review-packets.md).
 Each row keeps its body bindings, evidence digest, shape and the exact blocker.
 
 ## Owner actions that unlock the most work
 
-1. Record **one** source review for the shared `ccdhhdb.colorado.gov` tenant
-   (five bodies) or the three-source CODOT group; this starts the first measured
-   interval.
+1. Record **one** source review for the enumerated **Dolores RE-4a** board
+   scope first: 53 meetings are already enumerated, the host is official, robots
+   allows the paths, and only the review blocks capture. The shared
+   `ccdhhdb.colorado.gov` tenant (five bodies) is the next multi-body unlock, but
+   each binding must be proven separately.
 2. Provide the private capture store and OCR sandbox for document screening;
    without it a permitted index can be measured but not promoted.
 3. Renew the 12 release-endpoint reviews before `2026-12-09T22:30:23Z`; that store

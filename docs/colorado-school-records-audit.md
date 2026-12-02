@@ -1,5 +1,14 @@
 # School-board official records endpoint audit — December 1, 2026
 
+> **Correction (2026-12-01):** the five entries below recorded as
+> `verified_index` / `verified_record_page` are **four district-year calendars
+> and one blocked board page**, not board-meeting indexes. The truthful count of
+> verified school **board-meeting** indexes is **0**. A later enumeration of
+> Dolores RE-4a (53 meetings) and a partial Steamboat BoardBook list (27
+> meetings) are index-level only and unscreened. See
+> [school review packets](colorado-school-review-packets.md).
+
+
 Partition: school-district meeting/records indexes, using the existing
 reconciled roster in
 [`configs/states/co-school-websites.v1.json`](../configs/states/co-school-websites.v1.json)

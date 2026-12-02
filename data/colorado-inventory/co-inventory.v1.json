@@ -56,8 +56,8 @@
   },
   "lookback_shortlist": {
    "path": "data/colorado-inventory/lookback-shortlist.json",
-   "bytes": 42577,
-   "sha256": "sha256:19d4e53487452216412412ed339dcfb1d6a453d97279c8545798b620d8aefaf4"
+   "bytes": 48440,
+   "sha256": "sha256:762f0f77b89106728d578c1fd6a2b9f6158d3e6cd924bef9f6a4fdeae3d6f3c7"
   },
   "statewide_additions": {
    "path": "data/colorado-inventory/statewide-additions.json",
@@ -229,9 +229,9 @@
  },
  "lookback": {
   "target_months": 24,
-  "candidate_sources": 28,
+  "candidate_sources": 30,
   "permitted_sources": 0,
-  "owner_reviews_needed": 28,
+  "owner_reviews_needed": 30,
   "bodies_one_shared_tenant_review_could_unlock": 5,
   "measured_body_months": 0,
   "completed_body_lookbacks": 0,

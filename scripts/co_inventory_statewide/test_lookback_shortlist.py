@@ -28,10 +28,25 @@ class Tests(unittest.TestCase):
         ids = [candidate["source_id"] for candidate in self.report["candidates"]]
         self.assertEqual(len(ids), len(set(ids)))
         bound = {body["id"] for candidate in self.report["candidates"] for body in candidate["body_bindings"]}
-        self.assertGreaterEqual(len(bound), 28)
+        self.assertGreaterEqual(len(bound), 30)
         for candidate in self.report["candidates"]:
-            self.assertIn(candidate["shape"], {"likely_index", "single_record"})
+            self.assertIn(candidate["shape"], {"likely_index", "single_record", "calendar_not_meeting_index",
+                                               "blocked_page", "enumerated_meetings"})
             self.assertTrue(candidate["blocker"])
+            self.assertTrue(candidate["stage"])
+
+    def test_school_stages_are_distinct(self):
+        summary = self.report["summary"]
+        self.assertEqual(summary["school_meeting_indexes"], 0)
+        self.assertEqual(summary["school_district_calendars"], 4)
+        self.assertEqual(summary["school_blocked_pages"], 1)
+        self.assertEqual(summary["school_enumerated_meetings"], 2)
+        self.assertEqual(summary["documents_screened"], 0)
+        dolores = [c for c in self.report["candidates"]
+                   if c.get("body_bindings") and c["body_bindings"][0]["id"] == "us-co-school-0803390"]
+        self.assertEqual(len(dolores), 1)
+        self.assertEqual(dolores[0]["observed_meetings"], 53)
+        self.assertEqual(dolores[0]["stage"], "meetings_enumerated_not_screened")
 
     def test_measurement_protocol_is_complete(self):
         fields = self.report["measurement_protocol"]["fields"]

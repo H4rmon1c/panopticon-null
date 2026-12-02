@@ -25,6 +25,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 PACKET = ROOT / "data/colorado-inventory/board-records-review-packet.json"
 SCHOOL = ROOT / "fixtures/co-inventory/statewide/school-records-audit.json"
+SCHOOL_ENUMERATIONS = [
+    ROOT / "fixtures/co-inventory/statewide/school-enumeration-dolores.json",
+    ROOT / "fixtures/co-inventory/statewide/school-enumeration-steamboat.json",
+]
 RELEASE_SOURCES = ROOT / "deploy/selfhost/collection-release-sources.tsv"
 CONFIG_DIR = ROOT / "configs/states"
 BOARDS = ROOT / "data/colorado-inventory/boards-directory.json"
@@ -95,6 +99,7 @@ def main():
             "host": source["host"],
             "path": source["path"],
             "kind": "board_records_index",
+            "stage": "content_verified_index_not_reviewed",
             "official_host": source["official_host"],
             "scheme_state": source["scheme_state"],
             "shape": source["shape"],
@@ -106,27 +111,70 @@ def main():
             "blocker": "no human source review recorded; packet lists the exact scope",
             "tractability_score": score,
         })
-    school_verified = [row for row in school["rows"] if row["state"] in ("verified_index", "verified_record_page")]
-    for row in school_verified:
-        endpoint = row["endpoint"]
+    # The 2026-12-01 school audit called four district-year calendars and one
+    # blocked board page "verified". They are not board-meeting indexes. Keep
+    # the stage visible instead of collapsing everything into "verified".
+    for row in school["rows"]:
+        if row["state"] not in ("verified_index", "verified_record_page"):
+            continue
+        endpoint = row.get("endpoint") or {}
+        url = endpoint.get("url") or (row.get("records_links") or [[""]])[0][0]
+        is_calendar = row["state"] == "verified_index"
         candidates.append({
             "source_id": "school-records-" + row["jurisdiction_ref"].replace("us-co-school-", ""),
-            "url": endpoint["url"],
-            "host": (endpoint["url"].split("/")[2] if "://" in endpoint["url"] else ""),
-            "path": "/" + "/".join(endpoint["url"].split("/")[3:]),
-            "kind": "school_records_index" if row["state"] == "verified_index" else "school_meeting_record",
-            "official_host": bool((endpoint["url"].split("/")[2] if "://" in endpoint["url"] else "").endswith((".gov", ".us"))),
+            "url": url,
+            "host": (url.split("/")[2] if "://" in url else ""),
+            "path": "/" + "/".join(url.split("/")[3:]) if "://" in url else url,
+            "kind": "school_district_calendar" if is_calendar else "school_blocked_board_page",
+            "stage": "district_calendar_not_board_index" if is_calendar else "blocked_board_page",
+            "official_host": bool((url.split("/")[2] if "://" in url else "").endswith((".gov", ".us"))),
             "scheme_state": "https",
-            "shape": "likely_index" if row["state"] == "verified_index" else "single_record",
+            "shape": "calendar_not_meeting_index" if is_calendar else "blocked_page",
             "body_bindings": [{"id": row["jurisdiction_ref"], "name": row["name"]}],
             "shared_tenant": False,
             "evidence": {"http": endpoint.get("http"), "title": endpoint.get("title"),
                          "page_sha256": endpoint.get("sha256"), "meeting_link_count": None,
                          "retrieved_at": row.get("retrieved_at")},
+            "screened_documents": 0,
+            "measured_interval": None,
             "permission_state": "owner_attestation_required",
             "policy_reviewed": False,
-            "blocker": "no human source review recorded",
-            "tractability_score": 5 if row["state"] == "verified_index" else 3,
+            "blocker": ("district-year calendar, not a board-meeting index"
+                        if is_calendar else "client challenge; no accessible board index"),
+            "tractability_score": 1 if is_calendar else 0,
+        })
+
+    for fixture in SCHOOL_ENUMERATIONS:
+        data = load(fixture)
+        meetings = data.get("meetings") or data.get("meetings_in_target_window") or []
+        listed = data.get("listed_interval") or {}
+        start_date = listed.get("start") or min(m["date"] for m in meetings)
+        end_date = listed.get("end") or max(m["date"] for m in meetings)
+        body = data["district"]
+        candidates.append({
+            "source_id": "school-enumerated-" + body["jurisdiction_ref"].replace("us-co-school-", ""),
+            "url": data["sources"][0]["url"] if "sources" in data else data["source"]["url"],
+            "host": (data["sources"][0]["url"].split("/")[2] if "sources" in data else data["source"]["url"].split("/")[2]),
+            "path": "/" + "/".join((data["sources"][0]["url"] if "sources" in data else data["source"]["url"]).split("/")[3:]),
+            "kind": "school_enumerated_meetings",
+            "stage": "meetings_enumerated_not_screened",
+            "official_host": True,
+            "scheme_state": "https",
+            "shape": "enumerated_meetings",
+            "body_bindings": [{"id": body["jurisdiction_ref"], "name": body["name"]}],
+            "shared_tenant": body.get("platform") == "BoardBook Premier",
+            "evidence": {"http": 200, "title": body.get("platform"), "page_sha256": data.get("source", {}).get("page_sha256") or [s["page_sha256"] for s in data.get("sources", [])],
+                         "meeting_link_count": None, "retrieved_at": data.get("retrieved_at")},
+            "observed_meetings": len(meetings),
+            "meetings_in_window": len(meetings),
+            "listed_interval": {"start": start_date, "end": end_date},
+            "missing_regular_months": data.get("missing_regular_months", []),
+            "screened_documents": 0,
+            "measured_interval": None,
+            "permission_state": "owner_attestation_required",
+            "policy_reviewed": False,
+            "blocker": "source review not recorded; capture and screening not permitted",
+            "tractability_score": 8 if "Dolores" in body["name"] else 3,
         })
 
     candidates.sort(key=lambda item: (-item["tractability_score"], item["host"], item["path"]))
@@ -151,6 +199,13 @@ def main():
             "candidate_sources": len(candidates),
             "board_candidates": sum(1 for candidate in candidates if candidate["kind"].startswith("board")),
             "school_candidates": sum(1 for candidate in candidates if candidate["kind"].startswith("school")),
+            "school_meeting_indexes": sum(1 for candidate in candidates if candidate["stage"] == "meeting_index"),
+            "school_district_calendars": sum(1 for candidate in candidates if candidate["kind"] == "school_district_calendar"),
+            "school_blocked_pages": sum(1 for candidate in candidates if candidate["kind"] == "school_blocked_board_page"),
+            "school_enumerated_meetings": sum(1 for candidate in candidates if candidate["kind"] == "school_enumerated_meetings"),
+            "bodies_with_enumerated_meetings": 2,
+            "documents_screened": 0,
+            "screened_intervals": 0,
             "permitted_sources": len(permitted),
             "owner_reviews_needed_for_all": len({candidate["source_id"] for candidate in candidates}),
             "bodies_that_one_shared_tenant_review_could_unlock": max(
@@ -184,6 +239,8 @@ def main():
             "search_coverage_state": "not_established",
             "bodies_with_completed_lookback": 0,
             "bodies_with_measured_interval": 0,
+            "bodies_with_enumerated_meetings": 2,
+            "documents_screened": 0,
         },
     }
     output = json.dumps(report, indent=1, sort_keys=False) + "\n"
