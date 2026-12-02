@@ -42,12 +42,12 @@ The corrected fixture is `fixtures/co-inventory/statewide/school-enumeration-dol
 
 | Body ID | District | Status | Observed in window | Limit / gap |
 |---|---|---|---|---|
-| `us-co-school-0805190` | Lake County R-1 | **enumerated partial** | 28 meetings, 2025-11-10…2026-11-30; 15 agendas, 27 packets, 5 minutes | no prior-year archive exposed; 2024-12-01…2025-11-09 missing |
+| `us-co-school-0805190` | Lake County R-1 | **enumerated partial** | 35 meetings, 2025-07-21…2026-11-30; 17 agendas, 34 packets, 18 minutes | page has no prior-year archive; official media API recovers 2025-07-21 onward; 2024-12-01…2025-07-20 missing |
 | `us-co-school-0803180` | Cripple Creek-Victor RE-1 | **stale archive** | 0 in window; minutes stop 2024-06-03 | agenda page has only 3 non-meeting PDFs |
 | `us-co-school-0804650` | Hoehne Reorganized 3 | **blocked external robots** | 61 agenda links observed on the official page | `files.smartsites.parentsquare.com` disallows `/`; no document fetched |
 | `us-co-school-0802310` | Ault-Highland RE-9 | **blocked HTTP 403** | 0 | board pages 403; the linked news article is not an index |
 
-Lake’s 28 meetings are index-level only; no document was captured or screened.
+Lake’s 35 meetings are index-level only; no document was captured or screened.
 
 ## Steamboat RE-2 — unbound lead
 
