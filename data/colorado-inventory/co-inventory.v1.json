@@ -1,11 +1,12 @@
 {
  "schema_version": "pnull-co-inventory-v1",
- "generated_at": "2026-12-01T18:55:00Z",
+ "generated_at": "2026-12-02T03:00:00Z",
  "baseline": {
   "main": "ddadf89c926b3390123976c6c74d040eae3aa00c",
   "inventory_branch": "co-inventory",
   "atlas_branch": "co-launch",
-  "integration_branch": "co-launch-integration"
+  "integration_branch": "co-launch-integration",
+  "integration_candidate": "d9dd13638b00b959f83c3ddb71439a9a13b0cac4"
  },
  "artifacts": {
   "register_reconciliation": {
@@ -37,6 +38,21 @@
    "path": "data/colorado-inventory/boards-directory.json",
    "bytes": 225103,
    "sha256": "sha256:32dfd786d1faaa77fdee8f4f43e05cde98b31728986081a00a32194166b9bda1"
+  },
+  "board_records_review_packet": {
+   "path": "data/colorado-inventory/board-records-review-packet.json",
+   "bytes": 86910,
+   "sha256": "sha256:80c6eaa805713756dc68050e63fa255474238d44d55be57cff5bd129ee287de4"
+  },
+  "school_records_audit": {
+   "path": "fixtures/co-inventory/statewide/school-records-audit.json",
+   "bytes": 98719,
+   "sha256": "sha256:3b0fbd3b17c3943874335d8374bed306b73a29df5a0a07c58ce4f3a75effdb85"
+  },
+  "dola_type_reconciliation": {
+   "path": "data/colorado-inventory/dola-type-reconciliation.json",
+   "bytes": 144972,
+   "sha256": "sha256:4c2e5550a8dc132359b2a41c3abfec6cc0071937c0722f258a1156bd54bec645"
   },
   "statewide_additions": {
    "path": "data/colorado-inventory/statewide-additions.json",
@@ -202,7 +218,38 @@
   "new_bodies": 235,
   "matched_existing": 14,
   "excluded": 6,
-  "unresolved": 0
+  "unresolved": 0,
+  "records_indexes_content_verified": 40,
+  "records_policy_reviewed": 0
+ },
+ "records_endpoint_audits": {
+  "board_sources": {
+   "content_verified_bodies": 40,
+   "unique_sources": 36,
+   "policy_reviewed": 0,
+   "owner_decisions_needed": 36,
+   "triage": {
+    "homepage_robots_skipped": 88,
+    "candidate_link_robots_blocked": 25,
+    "unlinked_bodies": 23
+   }
+  },
+  "dola_types": {
+   "rows": 3813,
+   "classified_type_codes": 34,
+   "unclassified_rows": 2,
+   "authority_candidates": 27,
+   "authority_bodies_added": 0,
+   "live_dictionary_state": "official_report_reproduction_applied; live_dola_dictionary_pending"
+  },
+  "school_districts": {
+   "leads_audited": 177,
+   "verified_indexes": 4,
+   "verified_meeting_pages": 1,
+   "unverified_candidates": 7,
+   "http_only_leads": 53,
+   "remaining_leads": 0
+  }
  },
  "known_gaps": [
   "authorities/intergovernmental bodies have no authoritative exhaustive register",
@@ -210,6 +257,9 @@
   "boards, commissions, and divisions inside the 20 principal departments are not separate rows",
   "3,595 DOLA district rows are provisional; 10 carry a non-active source status",
   "no body has a complete screened date window; no lookback is established",
+  "36 deduplicated board records sources are content-verified but await owner source-policy attestation (policy-reviewed 0)",
+  "the live DOLA lgTypeId dictionary is unavailable; 2 current type codes (81, 85) remain unclassified and 27 authority candidates were not added",
+  "88 board pages and 25 candidate links are robots-blocked; 23 board bodies have no official link",
   "0 of 11 motion sidecars is a released atlas decision",
   "private capture store, OCR sandbox, and bwrap are absent in this checkout; no live collection or OCR repair was run",
   "two C.R.S. PDFs were hashed but not committed (size); section extracts are committed",

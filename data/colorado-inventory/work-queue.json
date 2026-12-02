@@ -1,6 +1,6 @@
 {
  "schema_version": "pnull-work-queue-v1",
- "updated_at": "2026-12-01T23:05:00Z",
+ "updated_at": "2026-12-02T03:00:00Z",
  "batches": [
   {
    "id": "baseline-reproduction",
@@ -87,17 +87,45 @@
    "records_pages_skipped_robots": 88,
    "records_indexes_content_verified": 40,
    "records_policy_reviewed": 0
+  },
+  {
+   "id": "board-records-policy-packet",
+   "status": "blocked_owner_attestation",
+   "register": "Governor's Boards and Commissions Directory 2026-12-01",
+   "bodies_advanced": 40,
+   "reviewed_source_scopes": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "notes": "40 content-verified board indexes deduped to 36 exact sources: 23 likely indexes, 16 official hosts, 20 tenant-unverified, 4 duplicate body bindings, 6 HTTP-only, 0 overlap with the 12 release reviews; policy-reviewed 0. Triage retains 88 homepage robots blocks and 25 candidate-link blocks as different stages (intersection 0), 14 unreachable candidates, 3 no-signal candidates, 42 no-link pages, 23 unlinked bodies."
+  },
+  {
+   "id": "dola-lgtype-reconciliation",
+   "status": "complete_with_gaps",
+   "register": "DOLA 7rar-v5z8 district extract + official Colorado Division of Property Taxation type table",
+   "bodies_added": 0,
+   "authority_candidates": 27,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "notes": "3,813 DOLA rows classified with the official type table (36 present codes, 34 classified); 2 current codes (81 Front Range Passenger Rail District, 85 Confluence Early Childhood Development Special District) remain unclassified without the live dictionary; 27 authority/intergovernmental candidates recorded, 0 bodies added; 10 named non-active rows and 56 shared hosts preserved; institutional/geography identity overlap 0."
   }
  ],
  "next_batch": {
-  "id": "policy-review-40-verified-indexes",
-  "status": "ready",
-  "objective": "Record source-policy reviews for the 40 content-verified board indexes and bind exact tenant-safe URLs; obtain owner decision for robots-blocked pages; source the 23 unlinked bodies.",
+  "id": "authority-candidate-identity-reconciliation",
+  "status": "blocked",
+  "objective": "Reconcile the 27 DOLA authority/intergovernmental candidates against independently named official authority registers/enabling acts; obtain the live DOLA lgTypeId dictionary for codes 81/85 and status meanings.",
   "inputs": [
-   "data/colorado-inventory/boards-directory.json"
+   "data/colorado-inventory/dola-type-reconciliation.json",
+   "docs/co-dola-lgtype-classification.md"
   ],
-  "blocked_by": [],
-  "notes": "Public official pages only; no screening or decision promotion without the private store."
+  "blocked_by": [
+   "live-dola-dictionary",
+   "independent-authority-register"
+  ],
+  "notes": "Candidates are classifications, not bodies; no denominator adopted and no bodies added."
  },
  "blocked": [
   {
@@ -118,7 +146,17 @@
   {
    "group": "source-review renewal",
    "blocker": "private review store; reviews expire 2026-12-09T22:30:23Z",
-   "operator_action": "renew the 12 endpoint reviews before the expiry"
+   "operator_action": "renew the 12 release-endpoint reviews before 2026-12-09T22:30:23Z"
+  },
+  {
+   "group": "board source-policy attestation",
+   "blocker": "36 deduped board records sources have content evidence but no human robots/terms review; the private review store and a human attestation are absent",
+   "operator_action": "review data/colorado-inventory/board-records-review-packet.json, then run pnull source review capture/record/verify for the scopes the owner approves"
+  },
+  {
+   "group": "live DOLA type dictionary and authority register",
+   "blocker": "the pinned DOLA extract has no code dictionary; the official report reproduction predates current codes 81/85 and no independently named exhaustive authority register is available",
+   "operator_action": "obtain the current DOLA lgTypeId data dictionary or another authoritative classification, and an official authority/intergovernmental register, before adding authority bodies"
   }
  ]
 }

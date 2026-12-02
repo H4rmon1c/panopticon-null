@@ -120,22 +120,51 @@ no collector policy was recorded, and no meeting was screened. It means the
 official page really does look like a meeting index. Rows are in
 [`fixtures/co-inventory/statewide/records-index-verification.json`](../fixtures/co-inventory/statewide/records-index-verification.json).
 
+## Owner review packet and failure triage
+
+The 40 content-verified bodies dedupe to **36 exact sources** (scheme/host/path):
+23 likely meeting indexes, 6 single meeting-record pages, 2 single documents,
+2 third-party meeting registrations, 1 non-record page, 2 requiring a live shape
+review; 16 are on official `.gov`/`.us` hosts, 20 need tenant/identity review, 6
+are HTTP-only, and **0 overlap the 12 already reviewed release endpoints**.
+**Policy-reviewed sources: 0.** One shared tenant (`ccdhhdb.colorado.gov`) binds
+five bodies and keeps all five bindings.
+
+The failure groups are preserved by identity instead of summed: 88 homepage
+robots blocks, 25 candidate-link robots blocks (intersection 0), 14 unreachable
+candidates, 3 no-signal candidates, 42 no-link/non-HTML pages, and 23 bodies
+without an official link. Candidate parent-agency routes (DORA 25 affected,
+CDPHE 8, DNR 7, CDE 4, DOLA 3, CDHE 3, CDHS …) are routes to verify, not coverage.
+
+Details, required human-attestation workflow, owner decisions and reproduce
+commands:
+[board records review and triage](colorado-board-records-review-and-triage.md).
+Packet: [`data/colorado-inventory/board-records-review-packet.json`](../data/colorado-inventory/board-records-review-packet.json).
+
 ## Next executable batch
 
 1. **Department linkage:** 75 are linked by official host; the remaining 160 need
    a departmental source (enabling act or department board list).
-2. **Records endpoints:** verify the 82 candidate indexes under a source-policy
-   review; bind exact tenant-safe URLs; decide the 88 robots-blocked pages with
-   the owner; find sources for the 23 unlinked bodies.
-3. **Legislative hidden committees:** resolve the 18 names the committees page
-   hides behind “Show all”, using an official per-session source.
-4. **Authorities subset:** close DOLA `lgTypeId` classes once a code table is
-   sourced, starting with regional transportation and intergovernmental bodies.
+2. **Records endpoints:** owner attestation for the 36 deduped board source scopes
+   (then record/verify reviews and bind tenant-safe URLs); owner decision for the
+   88 robots-blocked pages; verify candidate parent-agency calendars (DORA, CDPHE,
+   DNR …) for the blocked/no-link bodies instead of bypassing robots.
+3. **Legislative committees:** resolved — the current-session 2026A index gives
+   42/42 in-scope committees, 11 internal exclusions, 0 unresolved.
+4. **Authorities subset:** the DOLA extract is now classified with an official
+   property-tax report table (34/36 present codes; 27 authority/intergovernmental
+   candidates; 0 bodies added) — see
+   [DOLA type classification](co-dola-lgtype-classification.md). The live DOLA
+   dictionary is still needed for current codes 81/85 and status meanings, and an
+   independent authority register is still needed before adding bodies.
 
 ## Reproduce
 
 ```sh
 python3 scripts/co_inventory_statewide/boards_directory.py
 python3 scripts/co_inventory_statewide/boards_directory.py --check
+python3 scripts/co_inventory_statewide/build_board_review_packet.py
+python3 scripts/co_inventory_statewide/build_board_review_packet.py --check
+python3 scripts/co_inventory_statewide/test_board_review_packet.py
 python3 scripts/co_inventory_export/build_launch_inventory.py --check
 ```

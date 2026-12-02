@@ -1,0 +1,97 @@
+# Board records sources — owner review packet and failure triage
+
+Date: 2026-12-02. Derived from the Governor's Boards and Commissions reconciliation
+([boards directory](colorado-boards-directory.md)) and the bounded records-index
+verification. Machine-readable packet:
+[`data/colorado-inventory/board-records-review-packet.json`](../data/colorado-inventory/board-records-review-packet.json)
+(schema `pnull-board-review-packet-v1`, built by
+`scripts/co_inventory_statewide/build_board_review_packet.py`).
+
+**Nothing in this packet is an approval.** `content_verified` means an official
+page was fetched and looked like a meeting/records index. It is not a source-policy
+review, not a licence to crawl, and establishes no search coverage.
+
+## 1. Verified indexes deduplicated for review
+
+| Measure | Count |
+|---|---:|
+| Bodies with a content-verified candidate | 40 |
+| Unique sources after dedupe by scheme/host/exact path | **36** |
+| Duplicate body bindings retained on shared sources | 4 |
+| Official government hosts (`.gov`/`.us`) | 16 |
+| Non-government/tenant identity requires review | 20 |
+| HTTP-only candidate URLs requiring an HTTPS check | 6 |
+| Existing release-review overlaps | **0** |
+| Policy-reviewed sources | **0** |
+| Owner decisions needed | **36** |
+
+Shape classification of the 36 stored destinations: **23 likely index**, 6 single
+meeting-record pages, 2 single documents, 2 third-party meeting registrations,
+1 non-record page, 2 requiring a live shape review. Shape is inferred from the
+stored URL/title/meeting-link evidence only; the owner review must confirm it.
+
+The one shared source is `ccdhhdb.colorado.gov` (five bodies: Commission on the
+Aging, Traumatic Brain Injury Board, Child Support Commission, Communication
+Services for People with Disabilities Enterprise, State Board of Human Services).
+Its body bindings are retained instead of collapsing the bodies; whether one
+review may cover the shared tenant is an owner decision.
+
+## 2. What a real source review requires
+
+From [the source-review operator guide](operator-guide-source-review.md):
+
+1. `pnull source review capture <source_id>` — preserve current robots bytes and a
+   fetch receipt (must be within 24 hours of recording).
+2. `pnull source review record <source_id> --reviewer <name> --note <text> --expires <date>`
+   — a **human reviewer** attests robots and terms, exact hosts/endpoints, limits,
+   and expiry.
+3. `pnull source review show <source_id>` / `verify <source_id>` — verify the review
+   is current and bound to the exact bytes before live retrieval.
+
+- **Who may attest:** the project owner/operator acting as the human reviewer.
+  An agent may prepare evidence but must not manufacture an attestation.
+- **Existing reviews:** the 12 release-endpoint reviews expire
+  **`2026-12-09T22:30:23Z`**; none of their exact host/path scopes overlap these 36
+  board sources. Their private store is absent in this checkout, so current validity
+  cannot be verified here.
+- **A robots check or HTTP 200 is not approval.** A robots `Disallow` would block
+  recording/verification even with a reviewer note; seek an official alternate or
+  owner decision instead.
+
+## 3. Failure triage — measured at different stages, never summed
+
+| Stage group | Bodies |
+|---|---:|
+| Homepage skipped by robots (`Disallow`/403 for the collector UA) | 88 |
+| Candidate link robots-blocked | 25 |
+| Candidate link unreachable | 14 |
+| Candidate fetched but no index signals | 3 |
+| Audited page with no meeting link or non-HTML | 42 |
+| Bodies with no official link at all | 23 |
+| **Homepage-blocked ∩ candidate-blocked** | **0** |
+| **No-link page ∩ no-signal candidate** | **0** |
+
+The 88 homepage blocks and 25 candidate-link blocks were measured at different
+stages, so no body is counted twice; ids for every group are in the packet.
+Parent-agency route candidates (to be verified, not attributed): DORA 25
+affected bodies, CDPHE 8, DNR 7, CDE 4, DOLA 3, CDHE 3, CDHS and others. These
+are routes to investigate, not coverage.
+
+## 4. Owner decisions required
+
+1. Attest (or decline) review scope/terms for the 36 exact unique sources.
+2. Choose review expiry and minimum interval for board records indexes.
+3. Decide whether one review may cover the shared `ccdhhdb.colorado.gov` tenant
+   with explicit five-body bindings.
+4. Decide the route for the 88 robots-blocked pages: request permission, manual
+   review outside automation, or leave not established.
+5. Decide whether any non-government host (20 sources) can be attributed to the
+   public body by official page evidence; otherwise they remain tenant-unverified.
+
+## 5. Reproduce
+
+```sh
+python3 scripts/co_inventory_statewide/build_board_review_packet.py
+python3 scripts/co_inventory_statewide/build_board_review_packet.py --check
+python3 scripts/co_inventory_statewide/test_board_review_packet.py
+```

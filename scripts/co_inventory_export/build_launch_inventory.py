@@ -29,6 +29,9 @@ ARTIFACTS = {
     "collection_coverage": "data/colorado-inventory/collection-coverage.json",
     "evidence_review": "data/colorado-inventory/evidence-review.json",
     "boards_directory": "data/colorado-inventory/boards-directory.json",
+    "board_records_review_packet": "data/colorado-inventory/board-records-review-packet.json",
+    "school_records_audit": "fixtures/co-inventory/statewide/school-records-audit.json",
+    "dola_type_reconciliation": "data/colorado-inventory/dola-type-reconciliation.json",
     "statewide_additions": "data/colorado-inventory/statewide-additions.json",
     "public_snapshot": "web/panopticon-terminal/public/public-snapshot.json",
     "research_signals": "web/panopticon-terminal/public/research-signals.json",
@@ -57,6 +60,9 @@ def build() -> dict:
     evidence = loaded["evidence_review"]
     boards = loaded["boards_directory"]
     statewide = loaded["statewide_additions"]
+    board_packet = loaded["board_records_review_packet"]
+    school_audit = loaded["school_records_audit"]
+    dola_types = loaded["dola_type_reconciliation"]
 
     classes = []
     for register in registers:
@@ -120,12 +126,13 @@ def build() -> dict:
 
     return {
         "schema_version": SCHEMA,
-        "generated_at": "2026-12-01T18:55:00Z",
+        "generated_at": "2026-12-02T03:00:00Z",
         "baseline": {
             "main": "ddadf89c926b3390123976c6c74d040eae3aa00c",
             "inventory_branch": "co-inventory",
             "atlas_branch": "co-launch",
             "integration_branch": "co-launch-integration",
+            "integration_candidate": "d9dd13638b00b959f83c3ddb71439a9a13b0cac4",
         },
         "artifacts": artifacts,
         "totals": {
@@ -162,6 +169,37 @@ def build() -> dict:
             "matched_existing": boards["totals"]["matched_existing"],
             "excluded": boards["totals"]["excluded"],
             "unresolved": boards["register"]["unresolved_rows"],
+            "records_indexes_content_verified": boards["totals"].get("records_indexes_content_verified", 0),
+            "records_policy_reviewed": boards["totals"].get("records_policy_reviewed", 0),
+        },
+        "records_endpoint_audits": {
+            "board_sources": {
+                "content_verified_bodies": board_packet["summary"]["content_verified_bodies"],
+                "unique_sources": board_packet["summary"]["unique_sources"],
+                "policy_reviewed": board_packet["summary"]["policy_reviewed"],
+                "owner_decisions_needed": board_packet["summary"]["owner_decisions_needed"],
+                "triage": {
+                    "homepage_robots_skipped": board_packet["triage"]["homepage_robots_skipped"]["count"],
+                    "candidate_link_robots_blocked": board_packet["triage"]["candidate_link_robots_blocked"]["count"],
+                    "unlinked_bodies": board_packet["triage"]["unlinked_bodies"]["count"],
+                },
+            },
+            "dola_types": {
+                "rows": dola_types["totals"]["dola_rows"],
+                "classified_type_codes": dola_types["totals"]["classified_type_codes"],
+                "unclassified_rows": dola_types["totals"]["unclassified_rows"],
+                "authority_candidates": dola_types["totals"]["authority_candidates"],
+                "authority_bodies_added": dola_types["totals"]["bodies_added"],
+                "live_dictionary_state": dola_types["status"]["classification_state"],
+            },
+            "school_districts": {
+                "leads_audited": school_audit["totals"]["pages_audited"],
+                "verified_indexes": school_audit["totals"]["verified_indexes"],
+                "verified_meeting_pages": school_audit["totals"]["verified_meeting_pages"],
+                "unverified_candidates": school_audit["totals"]["candidates"],
+                "http_only_leads": school_audit["totals"]["http_only_skipped"],
+                "remaining_leads": 0,
+            },
         },
         "known_gaps": [
             "authorities/intergovernmental bodies have no authoritative exhaustive register",
@@ -169,6 +207,9 @@ def build() -> dict:
             "boards, commissions, and divisions inside the 20 principal departments are not separate rows",
             "3,595 DOLA district rows are provisional; 10 carry a non-active source status",
             "no body has a complete screened date window; no lookback is established",
+            "36 deduplicated board records sources are content-verified but await owner source-policy attestation (policy-reviewed 0)",
+            "the live DOLA lgTypeId dictionary is unavailable; 2 current type codes (81, 85) remain unclassified and 27 authority candidates were not added",
+            "88 board pages and 25 candidate links are robots-blocked; 23 board bodies have no official link",
             "0 of 11 motion sidecars is a released atlas decision",
             "private capture store, OCR sandbox, and bwrap are absent in this checkout; no live collection or OCR repair was run",
             "two C.R.S. PDFs were hashed but not committed (size); section extracts are committed",
