@@ -112,3 +112,25 @@ body[data-atlas-view="map"] #atlas-view-toggle { padding:11px 16px; border:1px s
  .decision-card__people { gap:7px; }
  .record-person { font-size:11px; }
 }
+/* Published-artifact totals on the simple records surface. */
+.records-totals { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin:24px 0 0; }
+.records-total { display:flex; flex-direction:column; gap:3px; min-width:0; padding:14px; border:1px solid #34505a; border-radius:5px; background:#0d2029; color:#e6f2ef; text-decoration:none; }
+.records-total[role="button"] { cursor:pointer; }
+.records-total:hover, .records-total:focus-visible { border-color:#78dbe4; outline:none; }
+.records-total strong { font-size:23px; color:#f4fbfa; }
+.records-total span { font-size:13px; font-weight:750; color:#bcd3d4; }
+.records-total small { font-size:11px; color:#93adaf; line-height:1.4; }
+body[data-atlas-view="records"] .coverage-total__label,
+body[data-atlas-view="records"] .coverage-total__note,
+body[data-atlas-view="records"] .coverage-totals__dates,
+body[data-atlas-view="records"] .coverage-totals__caveat { font-family:system-ui,sans-serif; }
+body[data-atlas-view="records"] .coverage-total__note,
+body[data-atlas-view="records"] .coverage-totals__dates,
+body[data-atlas-view="records"] .coverage-totals__caveat { font-size:11px; }
+body[data-atlas-view="records"] .coverage-detail__block h4 { font:700 12px system-ui,sans-serif; }
+@media (max-width:760px) { .records-totals { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:420px) { .records-totals { grid-template-columns:1fr; } }
+.records-index { margin-top:26px; }
+.records-index .records-eyebrow { margin-bottom:10px; }
+.records-total:focus-visible { outline:2px solid #78dbe4; outline-offset:3px; }
+.records-totals a:focus-visible { outline:2px solid #78dbe4; outline-offset:3px; border-radius:3px; }

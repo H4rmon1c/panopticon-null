@@ -1,5 +1,15 @@
 # Colorado coverage measures — November 11, 2026
 
+> **Correction (2026-12-01):** the checked-in public artifact containing the
+> 289 references / 61 jurisdictions is `research-signals.json` with
+> `generated_at 2026-11-11T23:05:18Z`, not the private 2026-11-12T01:33Z
+> snapshot. The table's preliminary-reference column sums to **56**, not 61;
+> recomputed distinct jurisdictions are counties 12, municipalities **36**,
+> provisional 13. The **545** partial-screen measure cannot be recomputed from
+> the public export, where `documents_screened` is 0. These are dated measures,
+> preserved as recorded; see `docs/colorado-baseline-reproduction-2026-12-01.md`.
+
+
 The later private snapshot at 2026-11-12 01:33 UTC contains **289 preliminary
 references across 61 mapped jurisdictions**. Those references are leads with
 varying evidence, not a count of approvals or independently established cases.

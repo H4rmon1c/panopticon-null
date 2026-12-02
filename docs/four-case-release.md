@@ -1,5 +1,12 @@
 # Four-case Colorado static release
 
+> **Correction (2026-12-01):** this is a dated historical record. Castle Rock
+> Resolution 2025-071 was added after its preserved revision was reconciled; the
+> current checked-in release has **five decisions in four municipalities**. The
+> four Arapahoe/Denver consent cases remain preview-only. See
+> [the production release](colorado-production-release.md).
+
+
 Historical release record. The [current production release](colorado-production-release.md)
 adds Castle Rock after its preserved source revision was reconciled.
 

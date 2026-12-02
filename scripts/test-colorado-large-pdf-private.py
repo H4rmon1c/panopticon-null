@@ -63,10 +63,11 @@ class Tests(unittest.TestCase):
     def test_real_sandbox_maps_later_page(self):
         if not shutil.which('bwrap'):
             self.skipTest('bubblewrap is unavailable')
+        # Bind the host root read-only instead of rebuilding a minimal root:
+        # newer Ubuntu images place the loader where the old selective mounts
+        # did not resolve it, producing a false 'execvp: no such file'.
         command=['bwrap','--unshare-all','--die-with-parent','--new-session',
-                 '--tmpfs','/','--ro-bind','/usr','/usr','--symlink','usr/lib','/lib',
-                 '--symlink','usr/lib','/lib64','--symlink','usr/bin','/bin',
-                 '--proc','/proc','--dev','/dev','/usr/bin/true']
+                 '--ro-bind','/','/','--proc','/proc','--dev','/dev','/usr/bin/true']
         try:
             probe=subprocess.run(command,stdout=subprocess.DEVNULL,stderr=subprocess.PIPE,timeout=10)
         except (FileNotFoundError,PermissionError) as error:

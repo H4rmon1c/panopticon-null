@@ -37,8 +37,13 @@ raise SystemExit(1 if sys.argv[4] == os.environ.get('PNUL_TEST_FAIL') else 0)
         data = base / 'private'
         data.mkdir()
         log = base / 'calls.jsonl'
+        # research.sh refuses symlinked binaries. /usr/bin/true is a symlink on
+        # newer merged-/usr images, so use a regular executable stub instead.
+        stub = base / 'pnull-stub'
+        stub.write_text('#!/bin/sh\nexit 0\n')
+        stub.chmod(0o755)
         environment = {**os.environ, 'PATH': f'{base}:/usr/bin:/bin', 'PNUL_REPO_DIR': str(ROOT),
-                       'PNUL_DATA_DIR': str(data), 'PNUL_BIN': '/usr/bin/true', 'PNUL_TEST_LOG': str(log)}
+                       'PNUL_DATA_DIR': str(data), 'PNUL_BIN': str(stub), 'PNUL_TEST_LOG': str(log)}
         environment.pop('PNUL_HELD_LOCKS', None)
         environment.pop('PNUL_TEST_FAIL', None)
         environment.pop('PNUL_ALLOW_TOWNCLOUD_PUBLIC', None)
@@ -49,6 +54,10 @@ raise SystemExit(1 if sys.argv[4] == os.environ.get('PNUL_TEST_FAIL') else 0)
         def run():
             result = subprocess.run(['bash', str(script)], env=environment, stdout=subprocess.PIPE,
                                     stderr=subprocess.PIPE, text=True, timeout=30)
+            if not log.exists():
+                raise AssertionError(
+                    'research schedule produced no calls: '
+                    f'exit={result.returncode}, stdout={result.stdout!r}, stderr={result.stderr!r}')
             calls = [json.loads(line) for line in log.read_text().splitlines()]
             return result, calls
 

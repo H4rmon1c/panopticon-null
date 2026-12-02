@@ -1,0 +1,172 @@
+#!/usr/bin/env python3
+"""Compose the single Colorado launch inventory index.
+
+The detailed artifacts stay separate; this index binds them by SHA-256, reports
+the per-class denominators and dispositions, and states the launch gaps. It is
+the artifact to cite in the launch handoff.
+
+Usage:
+    python3 scripts/co_inventory_export/build_launch_inventory.py
+    python3 scripts/co_inventory_export/build_launch_inventory.py --check
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+INVENTORY = ROOT / "data/colorado-inventory"
+OUTPUT = INVENTORY / "co-inventory.v1.json"
+SCHEMA = "pnull-co-inventory-v1"
+
+ARTIFACTS = {
+    "register_reconciliation": "data/colorado-inventory/register-reconciliation.json",
+    "institutional_bodies": "data/colorado-inventory/institutional-bodies.json",
+    "atlas_coverage": "data/colorado-inventory/atlas-coverage.v1.json",
+    "collection_coverage": "data/colorado-inventory/collection-coverage.json",
+    "evidence_review": "data/colorado-inventory/evidence-review.json",
+    "public_snapshot": "web/panopticon-terminal/public/public-snapshot.json",
+    "research_signals": "web/panopticon-terminal/public/research-signals.json",
+    "geography": "web/panopticon-terminal/geography/colorado-jurisdictions.json",
+}
+
+
+def digest(path: Path) -> str:
+    return f"sha256:{hashlib.sha256(path.read_bytes()).hexdigest()}"
+
+
+def build() -> dict:
+    loaded = {}
+    artifacts = {}
+    for key, relative in ARTIFACTS.items():
+        path = ROOT / relative
+        if not path.exists():
+            raise SystemExit(f"missing required artifact {relative}")
+        artifacts[key] = {"path": relative, "bytes": path.stat().st_size, "sha256": digest(path)}
+        loaded[key] = json.loads(path.read_text(encoding="utf-8"))
+
+    registers = loaded["register_reconciliation"]["registers"]
+    institutions = loaded["institutional_bodies"]
+    coverage = loaded["atlas_coverage"]
+    collection = loaded["collection_coverage"]
+    evidence = loaded["evidence_review"]
+
+    classes = []
+    for register in registers:
+        classes.append(
+            {
+                "class": register["class"],
+                "register": register["register_id"],
+                "publisher": register["publisher"],
+                "version": register.get("as_of") or register.get("archived_on"),
+                "denominator": register["denominator"],
+                "represented": register["dispositions"]["matched"],
+                "excluded": register["dispositions"]["excluded"],
+                "unresolved": register["dispositions"]["unresolved"],
+                "artifact": "register-reconciliation.json",
+            }
+        )
+    for register in institutions["registers"]:
+        if register["class"] == "authority_or_intergovernmental":
+            continue
+        classes.append(
+            {
+                "class": register["class"],
+                "register": register["register_id"],
+                "publisher": register["publisher"],
+                "version": register.get("version"),
+                "denominator": register["denominator"],
+                "represented": register["dispositions"]["matched"],
+                "excluded": register["dispositions"]["excluded"],
+                "unresolved": register["dispositions"]["unresolved"],
+                "artifact": "institutional-bodies.json",
+            }
+        )
+    classes.append(
+        {
+            "class": "authority_or_intergovernmental",
+            "register": None,
+            "publisher": None,
+            "version": None,
+            "denominator": None,
+            "represented": 0,
+            "excluded": 0,
+            "unresolved": None,
+            "artifact": "institutional-bodies.json",
+            "note": "no reliable denominator; examples listed but not counted",
+        }
+    )
+
+    return {
+        "schema_version": SCHEMA,
+        "generated_at": "2026-12-01T18:55:00Z",
+        "baseline": {
+            "main": "ddadf89c926b3390123976c6c74d040eae3aa00c",
+            "inventory_branch": "co-inventory",
+            "atlas_branch": "co-launch",
+            "integration_branch": "co-launch-integration",
+        },
+        "artifacts": artifacts,
+        "totals": {
+            "roster_entries": coverage["totals"]["geography_entries"],
+            "institutional_bodies": institutions["totals"]["bodies"],
+            "registered_classes_with_denominator": 7,
+            "classes_without_denominator": 1,
+            "published_decisions": coverage["totals"]["published_decisions"],
+            "jurisdictions_with_published_records": coverage["totals"]["bodies_with_published_records"],
+            "direct_vote_rows": coverage["totals"]["direct_vote_rows"],
+            "preliminary_references": coverage["totals"]["preliminary_references"],
+            "jurisdictions_with_preliminary_references": coverage["totals"]["bodies_with_preliminary_references"],
+            "bodies_with_complete_screening": collection["totals"]["bodies_with_complete_screening"],
+            "motion_sidecars": evidence["totals"]["sidecars"],
+            "motion_sidecars_release_candidates": evidence["totals"]["atlas_release_candidates"],
+        },
+        "classes": sorted(classes, key=lambda item: item["class"]),
+        "search_coverage": {
+            "state": collection["achieved_coverage"]["state"],
+            "target_lookback": collection["target_lookback"],
+            "bodies_with_measured_interval": collection["totals"]["bodies_with_measured_interval"],
+            "bodies_with_complete_screening": collection["totals"]["bodies_with_complete_screening"],
+            "attempts": collection["totals"]["attempts"],
+            "website_reached": collection["totals"]["website_reached"],
+            "portal_or_agenda_page": collection["totals"]["portal_or_agenda_page"],
+        },
+        "known_gaps": [
+            "authorities/intergovernmental bodies have no authoritative exhaustive register",
+            "Governor/Lieutenant Governor offices, General Assembly, and Judicial Branch are outside the state-department register",
+            "boards, commissions, and divisions inside the 20 principal departments are not separate rows",
+            "3,595 DOLA district rows are provisional; 10 carry a non-active source status",
+            "no body has a complete screened date window; no lookback is established",
+            "0 of 11 motion sidecars is a released atlas decision",
+            "private capture store, OCR sandbox, and bwrap are absent in this checkout; no live collection or OCR repair was run",
+            "two C.R.S. PDFs were hashed but not committed (size); section extracts are committed",
+            "the December 9, 2026 22:30:23 UTC source-review expiry cannot be verified without the private review store",
+        ],
+        "launch_claim": "partial_atlas_only",
+    }
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--check", action="store_true")
+    args = parser.parse_args()
+    report = build()
+    output = json.dumps(report, indent=1, sort_keys=False) + "\n"
+    if args.check:
+        if not OUTPUT.exists():
+            raise SystemExit(f"missing {OUTPUT}")
+        if OUTPUT.read_text(encoding="utf-8") != output:
+            raise SystemExit("launch inventory index is stale; rerun without --check")
+        print("launch inventory index is current")
+        return 0
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    OUTPUT.write_text(output, encoding="utf-8")
+    print(json.dumps(report["totals"], indent=1))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

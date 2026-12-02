@@ -41,6 +41,13 @@ jobs:
         run: node web/panopticon-terminal/scripts/check-commerce-launch-card.mjs
       - name: Verify Denver official portrait bindings
         run: node --test web/panopticon-terminal/scripts/test-denver-portraits.mjs
+      - name: Install Bubblewrap and Poppler for the sandbox probe
+        # ubuntu-24.04 restricts unprivileged user namespaces; the real
+        # sandbox probe must run instead of failing or silently skipping.
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends bubblewrap poppler-utils
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
       - name: Test preliminary research provenance and public API
         run: |
           python3 scripts/test-colorado-research.py
@@ -157,7 +164,7 @@ jobs:
 
           chrome="$(command -v google-chrome || command -v chromium || command -v chromium-browser || true)"
           test -n "$chrome"
-          test_url="http://127.0.0.1:4173/?ci=1"
+          test_url="http://127.0.0.1:4173/index.html?ci=1"
 
           status=0
           timeout --signal=TERM 45s "$chrome" \
@@ -192,6 +199,32 @@ jobs:
           grep --quiet "THE PUBLIC RECORD, CONNECTED" /tmp/pnull-terminal-dom.html
           grep --quiet "POWER LEAVES A RECORD. WE CONNECT IT." /tmp/pnull-terminal-dom.html
           grep --quiet "No private-person tracking" /tmp/pnull-terminal-dom.html
+          # Production Caddy serves /home.html at / and the atlas at /index.html.
+          # The CI static server does not rewrite, so check /home.html directly.
+          status=0
+          timeout --signal=TERM 45s "$chrome" \
+            --headless=new \
+            --no-sandbox \
+            --disable-gpu \
+            --disable-dev-shm-usage \
+            --disable-background-networking \
+            --virtual-time-budget=6500 \
+            --dump-dom \
+            "http://127.0.0.1:4173/home.html" \
+            > /tmp/pnull-terminal-home-dom.html \
+            2>> /tmp/pnull-terminal-chrome.log || status=$?
+          if [[ "$status" -ne 0 && "$status" -ne 124 ]]; then
+            cat /tmp/pnull-terminal-chrome.log
+            exit "$status"
+          fi
+          grep --quiet "Power leaves" /tmp/pnull-terminal-home-dom.html
+          grep --quiet "A missing record" /tmp/pnull-terminal-home-dom.html
+          grep --quiet "is" /tmp/pnull-terminal-home-dom.html
+          grep --quiet "COVERAGE / WORK IN PROGRESS" /tmp/pnull-terminal-home-dom.html
+          grep --quiet "PUBLISHED INDEX" /tmp/pnull-terminal-dom.html
+          grep --quiet "Preliminary references" /tmp/pnull-terminal-dom.html
+          grep --quiet "4,111" /tmp/pnull-terminal-dom.html
+          grep --quiet "289" /tmp/pnull-terminal-dom.html
 
           status=0
           timeout --signal=TERM 45s "$chrome" \
@@ -202,7 +235,7 @@ jobs:
             --disable-background-networking \
             --virtual-time-budget=6500 \
             --dump-dom \
-            "http://127.0.0.1:4173/?ci=1&demo=1" \
+            "http://127.0.0.1:4173/index.html?ci=1&demo=1" \
             > /tmp/pnull-terminal-demo-dom.html \
             2>> /tmp/pnull-terminal-chrome.log || status=$?
           if [[ "$status" -ne 0 && "$status" -ne 124 ]]; then
@@ -232,6 +265,71 @@ jobs:
           grep --quiet "Portrait of Tom Bailey" /tmp/pnull-terminal-decision-dom.html
           grep --quiet "Public role and term: not established" /tmp/pnull-terminal-decision-dom.html
 
+          dump_dom() { # url, output file
+            local url="$1" output="$2" status=0
+            timeout --signal=TERM 45s "$chrome" \
+              --headless=new \
+              --no-sandbox \
+              --disable-gpu \
+              --disable-dev-shm-usage \
+              --disable-background-networking \
+              --virtual-time-budget=8000 \
+              --dump-dom \
+              "$url" \
+              > "$output" \
+              2>> /tmp/pnull-terminal-chrome.log || status=$?
+            if [[ "$status" -ne 0 && "$status" -ne 124 ]]; then
+              cat /tmp/pnull-terminal-chrome.log
+              exit "$status"
+            fi
+            test -s "$output"
+          }
+
+          # Journey 1: a released decision opens its record and states that a
+          # source-check date is not published, rather than inventing one.
+          dump_dom "http://127.0.0.1:4173/index.html?ci=1&place=us-co-place-0816000" /tmp/pnull-journey-released.html
+          grep --quiet "Released decision" /tmp/pnull-journey-released.html
+          grep --quiet "Read Ordinance 25-93 and its sources" /tmp/pnull-journey-released.html
+          grep --quiet "Source check date: not published in this release" /tmp/pnull-journey-released.html
+          grep --quiet "Preliminary source checks" /tmp/pnull-journey-released.html
+          grep --quiet "lookback period not established" /tmp/pnull-journey-released.html
+          grep --quiet "decisions/co-colorado-springs-25-581-2025-11-25.html" /tmp/pnull-journey-released.html
+
+          # Journey 2: preliminary references only. Leads stay labeled as leads
+          # and the partial source check stays legible.
+          dump_dom "http://127.0.0.1:4173/index.html?ci=1&place=us-co-county-08005" /tmp/pnull-journey-preliminary.html
+          grep --quiet "Preliminary references only" /tmp/pnull-journey-preliminary.html
+          grep --quiet "8 preliminary source references" /tmp/pnull-journey-preliminary.html
+          grep --quiet "Latest recorded source check for this place: 2026-11-11" /tmp/pnull-journey-preliminary.html
+          grep --quiet "was unavailable on 2026-11-11" /tmp/pnull-journey-preliminary.html
+          grep --quiet "Search coverage: not established" /tmp/pnull-journey-preliminary.html
+
+          # Journey 3: a directory entry with no indexed records. The page says
+          # Records not indexed and never turns the gap into a no-surveillance finding.
+          dump_dom "http://127.0.0.1:4173/index.html?ci=1&place=us-co-county-08001" /tmp/pnull-journey-none.html
+          grep --quiet "Records not indexed" /tmp/pnull-journey-none.html
+          grep --quiet "A directory website check was recorded on 2026-11-11" /tmp/pnull-journey-none.html
+          grep --quiet "not proof that no relevant record exists" /tmp/pnull-journey-none.html
+          grep --quiet "Lookback period: not established" /tmp/pnull-journey-none.html
+          if grep --ignore-case --quiet -E "no surveillance|no matches|nothing found" /tmp/pnull-journey-none.html /tmp/pnull-journey-preliminary.html /tmp/pnull-journey-released.html; then
+            echo "a place view turned an unindexed directory entry into a negative finding" >&2
+            exit 1
+          fi
+
+          # Preliminary research surface: snapshot date, incomplete screening,
+          # and unknown lookback are explicit.
+          dump_dom "http://127.0.0.1:4173/research.html?jurisdiction=us-co-county-08005" /tmp/pnull-journey-research.html
+          grep --quiet "8 matches linked to this jurisdiction" /tmp/pnull-journey-research.html
+          grep --quiet "snapshot generated 2026-11-11 (not live)" /tmp/pnull-journey-research.html
+          grep --quiet "lookback period not established" /tmp/pnull-journey-research.html
+          grep --quiet "document checks incomplete" /tmp/pnull-journey-research.html
+
+          # Released decision pages state the recorded outcome and check-date gap.
+          dump_dom "http://127.0.0.1:4173/decisions/co-denver-25-0413-2025-05-05.html" /tmp/pnull-journey-failed.html
+          grep --quiet "Recorded outcome: Failed" /tmp/pnull-journey-failed.html
+          grep --quiet "Source check date: not published in this release" /tmp/pnull-journey-failed.html
+          grep --quiet "Recorded positions on this decision" /tmp/pnull-journey-failed.html
+
           status=0
           timeout --signal=TERM 45s "$chrome" \
             --headless=new \
@@ -259,7 +357,13 @@ jobs:
           path: |
             /tmp/panopticon-civic-atlas.png
             /tmp/pnull-terminal-dom.html
+            /tmp/pnull-terminal-home-dom.html
             /tmp/pnull-terminal-demo-dom.html
             /tmp/pnull-terminal-decision-dom.html
+            /tmp/pnull-journey-released.html
+            /tmp/pnull-journey-preliminary.html
+            /tmp/pnull-journey-none.html
+            /tmp/pnull-journey-research.html
+            /tmp/pnull-journey-failed.html
             /tmp/pnull-terminal-server.log
             /tmp/pnull-terminal-chrome.log
