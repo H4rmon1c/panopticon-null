@@ -56,7 +56,7 @@ def body(identifier, name, body_class, parent, homepage, source_id, locator, not
 def build() -> dict:
     manifest = json.loads((FIXTURES / "manifest.json").read_text(encoding="utf-8"))
     districts = json.loads((FIXTURES / "judicial-districts.json").read_text(encoding="utf-8"))
-    committees = json.loads((FIXTURES / "committees.json").read_text(encoding="utf-8"))
+    committees = json.loads((FIXTURES / "committees-2026a.json").read_text(encoding="utf-8"))
     boards = json.loads((FIXTURES / "dora-boards-extract.json").read_text(encoding="utf-8"))
 
     bodies = []
@@ -82,23 +82,24 @@ def build() -> dict:
              "Colo. Const. art. V, §§ 1, 2"),
     ]
     section_prefix = {
-        "House Committees of Reference": ("house", "us-co-leg-house"),
-        "Senate Committees of Reference": ("senate", "us-co-leg-senate"),
-        "Year-Round Committees": ("year-round", "us-co-leg-general-assembly"),
-        "Interim Committees": ("interim", "us-co-leg-general-assembly"),
+        "house": ("house", "us-co-leg-house"),
+        "senate": ("senate", "us-co-leg-senate"),
+        "year-round": ("year-round", "us-co-leg-general-assembly"),
+        "interim": ("interim", "us-co-leg-general-assembly"),
     }
     committee_count = 0
-    unresolved_committees = 0
-    for section, (prefix, parent) in section_prefix.items():
-        payload = committees["sections"][section]
-        for name in payload["visible"]:
-            bodies.append(body(
-                f"us-co-leg-committee-{prefix}-{slug(name)}", name, "legislative_committee", parent,
-                "https://leg.colorado.gov/committees", "leg_committees",
-                f"{section}: {name}",
-            ))
-            committee_count += 1
-        unresolved_committees += payload["hidden"]
+    excluded_committees = 0
+    for entry in committees["entries"]:
+        if entry["section"] == "other":
+            excluded_committees += 1
+            continue
+        prefix, parent = section_prefix[entry["section"]]
+        bodies.append(body(
+            f"us-co-leg-committee-{prefix}-{slug(entry['name'])}", entry["name"], "legislative_committee", parent,
+            entry["url"], "leg_committees_2026a",
+            f"2026A {entry['section']} committee: {entry['name']}",
+        ))
+        committee_count += 1
 
     # Judicial branch.
     bodies.append(body(
@@ -158,17 +159,17 @@ def build() -> dict:
             "register_id": "leg_committees",
             "class": "legislative_body",
             "publisher": "Colorado General Assembly",
-            "source_url": "https://leg.colorado.gov/committees",
-            "version": "committees page retrieved 2026-12-01",
-            "raw_input_rows": 1 + 2 + 60 + 16,
-            "in_scope_rows": 1 + 2 + 60,
+            "source_url": committees["source"],
+            "version": "2026A session index retrieved 2026-12-01",
+            "raw_input_rows": 1 + 2 + len(committees["entries"]),
+            "in_scope_rows": 1 + 2 + committee_count,
             "matched": 1 + 2 + committee_count,
-            "excluded": 16,
-            "unresolved": unresolved_committees,
+            "excluded": excluded_committees,
+            "unresolved": 0,
             "exclusion_reasons": {
-                "other_committees": "16 internal caucus, leadership-election, workplace-harassment and ethics entries; internal chamber governance, not a surveillance-technology decision body at launch"
+                "other_committees": f"{excluded_committees} internal caucus, leadership-election, workplace-harassment and ethics entries; internal chamber governance, not a surveillance-technology decision body at launch"
             },
-            "note": "The page's own 'Show all (N)' controls indicate 18 committees whose names are not present in the static response; they stay unresolved, not guessed.",
+            "note": "The 2026A session index lists 53 committees and exactly 42 in-scope committees. The parent page's 'Show all' counts include entries from other sessions; they do not add current-session bodies. Unresolved is 0.",
         },
         {
             "register_id": "crs_title_13",
@@ -221,14 +222,14 @@ def build() -> dict:
         "generated_from": {
             "manifest": {"path": "fixtures/co-inventory/statewide/manifest.json", "sha256": sha256_file(FIXTURES / "manifest.json")},
             "judicial_districts": {"path": "fixtures/co-inventory/statewide/judicial-districts.json", "sha256": sha256_file(FIXTURES / "judicial-districts.json")},
-            "committees": {"path": "fixtures/co-inventory/statewide/committees.json", "sha256": sha256_file(FIXTURES / "committees.json")},
+            "committees": {"path": "fixtures/co-inventory/statewide/committees-2026a.json", "sha256": sha256_file(FIXTURES / "committees-2026a.json")},
             "dola_exceptions": {"path": "fixtures/co-inventory/statewide/dola-exceptions.json", "sha256": sha256_file(FIXTURES / "dola-exceptions.json")},
         },
         "registers": registers,
         "summary_by_class": {
             "executive_office": {"denominator": 2, "added": 2, "unresolved": 0},
-            "legislative_body": {"denominator": 63, "added": 1 + 2 + committee_count, "unresolved": unresolved_committees},
-            "legislative_committee": {"denominator": 60, "added": committee_count, "unresolved": unresolved_committees},
+            "legislative_body": {"denominator": 1 + 2 + committee_count, "added": 1 + 2 + committee_count, "unresolved": 0},
+            "legislative_committee": {"denominator": committee_count, "added": committee_count, "unresolved": 0},
             "judicial_body": {"denominator": 26, "added": 1 + 2 + 23, "unresolved": 0},
             "subdepartment_board": {"denominator": None, "added": len(boards["boards"]), "unresolved": None, "note": "named subset; no reliable denominator"},
             "authority_or_intergovernmental": {"denominator": None, "added": 0, "unresolved": None, "note": "no reliable denominator"},
@@ -237,7 +238,8 @@ def build() -> dict:
             "bodies_added": len(bodies),
             "by_class": dict(sorted(by_class.items())),
             "committees_named": committee_count,
-            "committees_unresolved": unresolved_committees,
+            "committees_unresolved": 0,
+            "committees_excluded_internal": excluded_committees,
             "classes_with_reliable_denominator": 3,
             "classes_without_reliable_denominator": 2,
         },

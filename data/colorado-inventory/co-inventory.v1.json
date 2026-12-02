@@ -40,8 +40,8 @@
   },
   "statewide_additions": {
    "path": "data/colorado-inventory/statewide-additions.json",
-   "bytes": 35453,
-   "sha256": "sha256:835a8491b2c71bca788b37b2ecfd41ccf0ec1b896ef25b85dba828456825b725"
+   "bytes": 37569,
+   "sha256": "sha256:f9e53a19fcf7d35866b1adf7be81d11ad2f1733c746591031a53ae6d66e83cee"
   },
   "public_snapshot": {
    "path": "web/panopticon-terminal/public/public-snapshot.json",

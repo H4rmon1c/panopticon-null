@@ -15,7 +15,7 @@ Unit counted, raw input rows, in-scope rows, matches, exclusions, unresolved.
 | Class | Register | Unit counted | Raw rows | In scope | Matched | Excluded | Unresolved |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Executive offices | Colo. Const. art. IV; official pages | elected offices | 2 | 2 | 2 | 0 | 0 |
-| Legislative branch | [leg.colorado.gov/committees](https://leg.colorado.gov/committees) + Const. art. V | General Assembly + chambers + committees | 79 | 63 | 45 | 16 | **18** |
+| Legislative branch | [leg.colorado.gov/committees/2026A](https://leg.colorado.gov/committees/2026A) + Const. art. V | General Assembly + chambers + committees | 56 | 45 | 45 | 11 | **0** |
 | Judicial branch | C.R.S. 13-5-101…13-5-123.1 (2024) | branch + appellate courts + districts | 26 | 26 | 26 | 0 | 0 |
 | DORA boards | [DORA divisions/boards page](https://dora.colorado.gov/dora-divisions-programs-boards) | named subset only | 3 | 3 | 3 | 0 | n/a |
 | Authorities / intergovernmental | **none found** | — | 0 | 0 | 0 | 0 | **no denominator** |
@@ -26,13 +26,13 @@ Unit counted, raw input rows, in-scope rows, matches, exclusions, unresolved.
   bodies. They are constitutional offices, not principal departments. The
   Secretary of State, Treasurer, and Attorney General were already represented
   as departments under C.R.S. 24-1-110.
-- **Legislative:** the General Assembly, House, Senate, and the **42 committees
-  the official page exposes** are represented. The page's own `Show all (N)`
-  controls indicate **18 more committees** whose names are not present in the
-  static response; they stay **unresolved, not guessed**. Sixteen “Other
-  Committees” entries (caucus and leadership elections, workplace-harassment,
-  ethics) are excluded as internal chamber governance with no
-  surveillance-technology decision role at launch.
+- **Legislative:** the General Assembly, House, Senate, and **42 current-session
+  committees** are represented. The 2026A index lists 53 committees: 10 House,
+  10 Senate, 13 year-round, 9 interim, and 11 internal “other”. The 11 internal
+  entries (caucus/leadership elections, workplace-harassment, ethics) are
+  excluded as internal chamber governance; the 42 others are all matched.
+  **Unresolved is now 0.** The parent page’s “Show all” counts include entries
+  from other sessions and do not add current-session bodies.
 - **Judicial:** the branch, Supreme Court, Court of Appeals, and **23 judicial
   districts**. C.R.S. 13-5-101 was amended by HB 20-1026 (effective January 7,
   2025) to create a **23rd district** (Douglas, Elbert, Lincoln). County courts,
@@ -83,7 +83,9 @@ extract is committed. Committee and DORA extracts are committed.
 
 ## Gaps that remain
 
-- 18 legislative committee names are not exposed by the official static page.
+- The parent `/committees` page still hides 18 entries behind “Show all”; the
+  2026A index shows they are not current-session bodies, so they are excluded
+  from the current denominator rather than left unresolved.
 - No exhaustive register for sub-department boards (only the DORA subset).
 - No authoritative register for authorities/intergovernmental bodies.
 - Boards and commissions created under departments other than DORA are not

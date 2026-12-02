@@ -1,6 +1,6 @@
 {
  "schema_version": "pnull-work-queue-v1",
- "updated_at": "2026-12-01T22:35:00Z",
+ "updated_at": "2026-12-01T22:55:00Z",
  "batches": [
   {
    "id": "baseline-reproduction",
@@ -42,12 +42,13 @@
    "status": "complete",
    "register": "Colo. Const. art. IV/V; leg.colorado.gov/committees; C.R.S. Title 13",
    "bodies_added": 76,
-   "committees_unresolved": 18,
+   "committees_unresolved": 0,
    "documents_screened": 0,
    "lookback_intervals": 0,
    "decisions_promoted": 0,
-   "held": 24,
-   "notes": "2 executive offices, 45 legislative bodies/committees, 26 judicial bodies, 3 DORA boards; 23 judicial districts incl. the HB 20-1026 23rd."
+   "held": 0,
+   "notes": "2 executive offices, 45 legislative bodies/committees, 26 judicial bodies, 3 DORA boards; 2026A index resolves the 42 in-scope committees and 11 internal exclusions; 23 judicial districts.",
+   "committees_excluded_internal": 11
   },
   {
    "id": "district-exceptions",

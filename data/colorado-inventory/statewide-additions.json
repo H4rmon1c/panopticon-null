@@ -10,8 +10,8 @@
    "sha256": "sha256:51a9d54f5c3c6a6cecaafbb3a0ba52459a6aa1521aff88d026f6d4b6f114b8b4"
   },
   "committees": {
-   "path": "fixtures/co-inventory/statewide/committees.json",
-   "sha256": "sha256:2e8f357dd921b00da2b00e17505b22f64478fbc0cebe20665c100108e31ee035"
+   "path": "fixtures/co-inventory/statewide/committees-2026a.json",
+   "sha256": "sha256:b43e81a8980a799109139bb6dcfd68ab7591957ae5ff1b449bce1df250b4ef87"
   },
   "dola_exceptions": {
    "path": "fixtures/co-inventory/statewide/dola-exceptions.json",
@@ -37,17 +37,17 @@
    "register_id": "leg_committees",
    "class": "legislative_body",
    "publisher": "Colorado General Assembly",
-   "source_url": "https://leg.colorado.gov/committees",
-   "version": "committees page retrieved 2026-12-01",
-   "raw_input_rows": 79,
-   "in_scope_rows": 63,
+   "source_url": "https://leg.colorado.gov/committees/2026A",
+   "version": "2026A session index retrieved 2026-12-01",
+   "raw_input_rows": 56,
+   "in_scope_rows": 45,
    "matched": 45,
-   "excluded": 16,
-   "unresolved": 18,
+   "excluded": 11,
+   "unresolved": 0,
    "exclusion_reasons": {
-    "other_committees": "16 internal caucus, leadership-election, workplace-harassment and ethics entries; internal chamber governance, not a surveillance-technology decision body at launch"
+    "other_committees": "11 internal caucus, leadership-election, workplace-harassment and ethics entries; internal chamber governance, not a surveillance-technology decision body at launch"
    },
-   "note": "The page's own 'Show all (N)' controls indicate 18 committees whose names are not present in the static response; they stay unresolved, not guessed."
+   "note": "The 2026A session index lists 53 committees and exactly 42 in-scope committees. The parent page's 'Show all' counts include entries from other sessions; they do not add current-session bodies. Unresolved is 0."
   },
   {
    "register_id": "crs_title_13",
@@ -101,14 +101,14 @@
    "unresolved": 0
   },
   "legislative_body": {
-   "denominator": 63,
+   "denominator": 45,
    "added": 45,
-   "unresolved": 18
+   "unresolved": 0
   },
   "legislative_committee": {
-   "denominator": 60,
+   "denominator": 42,
    "added": 42,
-   "unresolved": 18
+   "unresolved": 0
   },
   "judicial_body": {
    "denominator": 26,
@@ -138,7 +138,8 @@
    "subdepartment_board": 3
   },
   "committees_named": 42,
-  "committees_unresolved": 18,
+  "committees_unresolved": 0,
+  "committees_excluded_internal": 11,
   "classes_with_reliable_denominator": 3,
   "classes_without_reliable_denominator": 2
  },
@@ -516,10 +517,10 @@
    "name": "Agriculture & Natural Resources",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-senate",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/senate/AgricultureNaturalResources",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Senate Committees of Reference: Agriculture & Natural Resources",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A senate committee: Agriculture & Natural Resources",
    "note": ""
   },
   {
@@ -527,10 +528,10 @@
    "name": "Agriculture, Water & Natural Resources",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-house",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/house/AgricultureWaterNaturalResources",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "House Committees of Reference: Agriculture, Water & Natural Resources",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A house committee: Agriculture, Water & Natural Resources",
    "note": ""
   },
   {
@@ -538,10 +539,10 @@
    "name": "Appropriations",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-house",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/house/Appropriations",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "House Committees of Reference: Appropriations",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A house committee: Appropriations",
    "note": ""
   },
   {
@@ -549,10 +550,10 @@
    "name": "Appropriations",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-senate",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/senate/Appropriations",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Senate Committees of Reference: Appropriations",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A senate committee: Appropriations",
    "note": ""
   },
   {
@@ -560,10 +561,10 @@
    "name": "Artificial Intelligence Impact Task Force",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/interim/ArtificialIntelligenceImpactTaskForce",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Interim Committees: Artificial Intelligence Impact Task Force",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A interim committee: Artificial Intelligence Impact Task Force",
    "note": ""
   },
   {
@@ -571,10 +572,10 @@
    "name": "Black Coloradan Racial Equity Study Commission",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/year-round/BlackColoradanRacialEquityStudyCommission",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Year-Round Committees: Black Coloradan Racial Equity Study Commission",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A year-round committee: Black Coloradan Racial Equity Study Commission",
    "note": ""
   },
   {
@@ -582,10 +583,10 @@
    "name": "Business Affairs & Labor",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-house",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/house/BusinessAffairsLabor",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "House Committees of Reference: Business Affairs & Labor",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A house committee: Business Affairs & Labor",
    "note": ""
   },
   {
@@ -593,10 +594,10 @@
    "name": "Business, Labor, & Technology",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-senate",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/senate/BusinessLaborTechnology",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Senate Committees of Reference: Business, Labor, & Technology",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A senate committee: Business, Labor, & Technology",
    "note": ""
   },
   {
@@ -604,10 +605,10 @@
    "name": "Capital Development Committee",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/year-round/CapitalDevelopmentCommittee",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Year-Round Committees: Capital Development Committee",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A year-round committee: Capital Development Committee",
    "note": ""
   },
   {
@@ -615,10 +616,10 @@
    "name": "Capitol Building Advisory Committee",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/year-round/CapitolBuildingAdvisoryCommittee",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Year-Round Committees: Capitol Building Advisory Committee",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A year-round committee: Capitol Building Advisory Committee",
    "note": ""
   },
   {
@@ -626,10 +627,10 @@
    "name": "Colorado Commission on Uniform State Laws",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/year-round/ColoradoCommissiononUniformStateLaws",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Year-Round Committees: Colorado Commission on Uniform State Laws",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A year-round committee: Colorado Commission on Uniform State Laws",
    "note": ""
   },
   {
@@ -637,10 +638,10 @@
    "name": "Colorado Health Insurance Exchange Oversight Committee",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/year-round/ColoradoHealthInsuranceExchangeOversightCommittee",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Year-Round Committees: Colorado Health Insurance Exchange Oversight Committee",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A year-round committee: Colorado Health Insurance Exchange Oversight Committee",
    "note": ""
   },
   {
@@ -648,10 +649,10 @@
    "name": "Colorado Youth Advisory Council Committee",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/interim/ColoradoYouthAdvisoryCouncilCommittee",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Interim Committees: Colorado Youth Advisory Council Committee",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A interim committee: Colorado Youth Advisory Council Committee",
    "note": ""
   },
   {
@@ -659,10 +660,10 @@
    "name": "Commission on Medicaid",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/interim/CommissiononMedicaid",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Interim Committees: Commission on Medicaid",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A interim committee: Commission on Medicaid",
    "note": ""
   },
   {
@@ -670,10 +671,10 @@
    "name": "Committee on Legal Services",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/year-round/CommitteeonLegalServices",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Year-Round Committees: Committee on Legal Services",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A year-round committee: Committee on Legal Services",
    "note": ""
   },
   {
@@ -681,10 +682,10 @@
    "name": "Education",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-house",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/house/Education",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "House Committees of Reference: Education",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A house committee: Education",
    "note": ""
   },
   {
@@ -692,10 +693,10 @@
    "name": "Education",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-senate",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/senate/Education",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Senate Committees of Reference: Education",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A senate committee: Education",
    "note": ""
   },
   {
@@ -703,10 +704,10 @@
    "name": "Energy & Environment",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-house",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/house/EnergyEnvironment",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "House Committees of Reference: Energy & Environment",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A house committee: Energy & Environment",
    "note": ""
   },
   {
@@ -714,10 +715,10 @@
    "name": "Executive Committee of the Legislative Council",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/year-round/ExecutiveCommitteeoftheLegislativeCouncil",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Year-Round Committees: Executive Committee of the Legislative Council",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A year-round committee: Executive Committee of the Legislative Council",
    "note": ""
   },
   {
@@ -725,10 +726,10 @@
    "name": "Finance",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-house",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/house/Finance",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "House Committees of Reference: Finance",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A house committee: Finance",
    "note": ""
   },
   {
@@ -736,10 +737,10 @@
    "name": "Finance",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-senate",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/senate/Finance",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Senate Committees of Reference: Finance",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A senate committee: Finance",
    "note": ""
   },
   {
@@ -747,10 +748,10 @@
    "name": "Health & Human Services",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-house",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/house/HealthHumanServices",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "House Committees of Reference: Health & Human Services",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A house committee: Health & Human Services",
    "note": ""
   },
   {
@@ -758,10 +759,10 @@
    "name": "Health & Human Services",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-senate",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/senate/HealthHumanServices",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Senate Committees of Reference: Health & Human Services",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A senate committee: Health & Human Services",
    "note": ""
   },
   {
@@ -769,10 +770,10 @@
    "name": "Joint Budget Committee",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/year-round/JointBudgetCommittee",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Year-Round Committees: Joint Budget Committee",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A year-round committee: Joint Budget Committee",
    "note": ""
   },
   {
@@ -780,10 +781,10 @@
    "name": "Joint Technology Committee",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/year-round/JointTechnologyCommittee",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Year-Round Committees: Joint Technology Committee",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A year-round committee: Joint Technology Committee",
    "note": ""
   },
   {
@@ -791,10 +792,10 @@
    "name": "Judiciary",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-house",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/house/Judiciary",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "House Committees of Reference: Judiciary",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A house committee: Judiciary",
    "note": ""
   },
   {
@@ -802,10 +803,10 @@
    "name": "Judiciary",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-senate",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/senate/Judiciary",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Senate Committees of Reference: Judiciary",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A senate committee: Judiciary",
    "note": ""
   },
   {
@@ -813,10 +814,10 @@
    "name": "Legislative Audit Committee",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/year-round/LegislativeAuditCommittee",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Year-Round Committees: Legislative Audit Committee",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A year-round committee: Legislative Audit Committee",
    "note": ""
   },
   {
@@ -824,10 +825,10 @@
    "name": "Legislative Council",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/year-round/LegislativeCouncil",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Year-Round Committees: Legislative Council",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A year-round committee: Legislative Council",
    "note": ""
   },
   {
@@ -835,10 +836,10 @@
    "name": "Legislative Oversight Committee Concerning Colorado Jail Standards",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/interim/LegislativeOversightCommitteeConcerningColoradoJailStandards",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Interim Committees: Legislative Oversight Committee Concerning Colorado Jail Standards",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A interim committee: Legislative Oversight Committee Concerning Colorado Jail Standards",
    "note": ""
   },
   {
@@ -846,10 +847,10 @@
    "name": "Legislative Oversight Committee Concerning Tax Policy & Task Force",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/interim/LegislativeOversightCommitteeConcerningTaxPolicyTaskForce",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Interim Committees: Legislative Oversight Committee Concerning Tax Policy & Task Force",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A interim committee: Legislative Oversight Committee Concerning Tax Policy & Task Force",
    "note": ""
   },
   {
@@ -857,10 +858,10 @@
    "name": "Local Government & Housing",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-senate",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/senate/LocalGovernmentHousing",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Senate Committees of Reference: Local Government & Housing",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A senate committee: Local Government & Housing",
    "note": ""
   },
   {
@@ -868,10 +869,10 @@
    "name": "Pension Review Commission",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/interim/PensionReviewCommission",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Interim Committees: Pension Review Commission",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A interim committee: Pension Review Commission",
    "note": ""
   },
   {
@@ -879,10 +880,10 @@
    "name": "Pension Review Subcommittee",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/interim/PensionReviewSubcommittee",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Interim Committees: Pension Review Subcommittee",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A interim committee: Pension Review Subcommittee",
    "note": ""
   },
   {
@@ -890,10 +891,10 @@
    "name": "State, Civic, Military, & Veterans Affairs",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-house",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/house/StateCivicMilitaryVeteransAffairs",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "House Committees of Reference: State, Civic, Military, & Veterans Affairs",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A house committee: State, Civic, Military, & Veterans Affairs",
    "note": ""
   },
   {
@@ -901,10 +902,10 @@
    "name": "State, Veterans, & Military Affairs",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-senate",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/senate/StateVeteransMilitaryAffairs",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Senate Committees of Reference: State, Veterans, & Military Affairs",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A senate committee: State, Veterans, & Military Affairs",
    "note": ""
   },
   {
@@ -912,10 +913,10 @@
    "name": "Statutory Revision Committee",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/year-round/StatutoryRevisionCommittee",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Year-Round Committees: Statutory Revision Committee",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A year-round committee: Statutory Revision Committee",
    "note": ""
   },
   {
@@ -923,10 +924,10 @@
    "name": "Transportation & Energy",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-senate",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/senate/TransportationEnergy",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Senate Committees of Reference: Transportation & Energy",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A senate committee: Transportation & Energy",
    "note": ""
   },
   {
@@ -934,10 +935,10 @@
    "name": "Transportation Legislation Review Committee",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/interim/TransportationLegislationReviewCommittee",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Interim Committees: Transportation Legislation Review Committee",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A interim committee: Transportation Legislation Review Committee",
    "note": ""
   },
   {
@@ -945,10 +946,10 @@
    "name": "Transportation, Housing & Local Government",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-house",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/house/TransportationHousingLocalGovernment",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "House Committees of Reference: Transportation, Housing & Local Government",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A house committee: Transportation, Housing & Local Government",
    "note": ""
   },
   {
@@ -956,10 +957,10 @@
    "name": "Treatment of Persons with Behavioral Health Disorders in the Criminal and Juvenile Justice Systems",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/interim/TreatmentofPersonswithBehavioralHealthDisordersintheCriminalandJuvenileJusticeSystems",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Interim Committees: Treatment of Persons with Behavioral Health Disorders in the Criminal and Juvenile Justice Systems",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A interim committee: Treatment of Persons with Behavioral Health Disorders in the Criminal and Juvenile Justice Systems",
    "note": ""
   },
   {
@@ -967,10 +968,10 @@
    "name": "Water Resources and Agriculture Review Committee",
    "class": "legislative_committee",
    "parent_id": "us-co-leg-general-assembly",
-   "homepage": "https://leg.colorado.gov/committees",
+   "homepage": "https://leg.colorado.gov/committees/2026A/year-round/WaterResourcesandAgricultureReviewCommittee",
    "status": "active",
-   "source_id": "leg_committees",
-   "source_locator": "Year-Round Committees: Water Resources and Agriculture Review Committee",
+   "source_id": "leg_committees_2026a",
+   "source_locator": "2026A year-round committee: Water Resources and Agriculture Review Committee",
    "note": ""
   },
   {
