@@ -285,11 +285,11 @@
   {
    "body_id": "us-co-school-0803180",
    "name": "Cripple Creek-Victor RE-1",
-   "status": "stale_archive",
-   "official_page": "https://ccvschools.com/school-board-minutes/",
+   "status": "enumerated_edges_missing",
+   "official_page": "https://ccvschools.com/school-board-agendas/",
    "page_sha256": "sha256:04b361af1fbd1e26a13982f4d39dc66a499221647796cf13c2da35ae335de93b",
-   "platform": "official WordPress site",
-   "binding": "official district minutes page hosts the PDFs",
+   "platform": "official WordPress site + official media API",
+   "binding": "official board agenda/minutes pages and official wp-json media index host the PDFs",
    "document_range": {
     "start": "2021-07-26",
     "end": "2024-06-03"
@@ -298,11 +298,253 @@
    "missing_intervals": [
     {
      "start": "2024-12-01",
+     "end": "2024-12-01",
+     "reason": "first indexed meeting is 2024-12-02"
+    },
+    {
+     "start": "2026-11-03",
      "end": "2026-12-01",
-     "reason": "archive stops 2024-06-03"
+     "reason": "last indexed meeting is 2026-11-02"
     }
    ],
-   "limit": "Agenda page exposes only 3 non-meeting PDFs; minutes stop in 2024."
+   "limit": "Official media API recovered 77 meeting PDFs; multiple search terms were needed because the HTML pages are incomplete. No page capture or screening.",
+   "meetings": [
+    {
+     "date": "2024-12-02",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2024/12/Board-Meeting-Minutes-December-2-2024.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2024/11/Electronic-December-2-2024-Board-Packet-1.pdf"
+    },
+    {
+     "date": "2025-01-13",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/02/Board-Meeting-Minutes-January-132025.pdf",
+     "packet": null
+    },
+    {
+     "date": "2025-02-03",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/02/Board-Meeting-Minutes-February-32025.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2025/01/Electronic-Board-Packet-February-3-2025-combined.pdf"
+    },
+    {
+     "date": "2025-02-18",
+     "type": "Special",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/01/February-18-2025-SpecialBoardAgenda.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/02/Board-Meeting-Minutes-Feb-18th-2025.pdf",
+     "packet": null
+    },
+    {
+     "date": "2025-03-03",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/02/March-3rd-2025-BoardAgenda.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/03/Board-Meeting-Minutes-March-32025.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2025/03/Electronic-Board-Packet-March-3-2025.pdf"
+    },
+    {
+     "date": "2025-03-10",
+     "type": "Special",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/02/Special-Meeting-March-10-2025-Board-Agenda.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/03/Special-Board-Meeting-Minutes-March-10-2025.pdf",
+     "packet": null
+    },
+    {
+     "date": "2025-03-11",
+     "type": "Special",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/03/Special-Meeting-March-11-2025-BoardAgenda.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/03/Special-Board-Meeting-Minutes-March-11-2025.pdf",
+     "packet": null
+    },
+    {
+     "date": "2025-03-13",
+     "type": "Special",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/03/Special-Meeting-March-13-2025-Board-Agenda.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/03/Special-Board-Meeting-Minutes-March-13-2025.pdf",
+     "packet": null
+    },
+    {
+     "date": "2025-04-07",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/04/School-Board-Meeting-Minutes-April-72025.pdf",
+     "packet": null
+    },
+    {
+     "date": "2025-05-12",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/06/CCV-School-Board-Regular-Board-Minutes-May-12th-2025.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2025/05/Electronic-Board-Packet-May-12-2025.pdf"
+    },
+    {
+     "date": "2025-06-02",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/05/Agenda-June-2-2025.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/06/Board-Meeting-Minutes-June-22025.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2025/05/Electronic-Board-Packet-June-2-2025.pdf"
+    },
+    {
+     "date": "2025-07-15",
+     "type": "Workshop",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/06/Work-Session-July-15-2025-BoardAgenda.pdf",
+     "minutes": null,
+     "packet": null
+    },
+    {
+     "date": "2025-08-04",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": null,
+     "packet": "https://ccvschools.com/wp-content/uploads/2025/07/Electronic-Board-Packet-August-4-2025.pdf"
+    },
+    {
+     "date": "2025-08-06",
+     "type": "Special",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/07/Special-Session-August-6-2025-Board-Agenda.pdf",
+     "minutes": null,
+     "packet": null
+    },
+    {
+     "date": "2025-08-19",
+     "type": "Workshop",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/08/Work-Session-August-19-2025-Agenda.pdf",
+     "minutes": null,
+     "packet": null
+    },
+    {
+     "date": "2025-09-08",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/08/Board-Agenda-September-8-2025.pdf",
+     "minutes": null,
+     "packet": "https://ccvschools.com/wp-content/uploads/2025/09/Electronic-Board-Packet-September-8-2025-1.pdf"
+    },
+    {
+     "date": "2025-10-06",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/10/Board-Agenda-October-6-2025.pdf",
+     "minutes": null,
+     "packet": "https://ccvschools.com/wp-content/uploads/2025/10/Electronic-Board-Packet-October-6-2025-1.pdf"
+    },
+    {
+     "date": "2025-11-03",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/09/Board-Agenda-November-3-2025.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/11/Board-Meeting-Minutes-November-32025.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2025/11/Electronic-Board-Packet-November-3-2025.pdf"
+    },
+    {
+     "date": "2025-12-01",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/11/Board-Agenda-December-1-2025.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2026/01/School-Board-Meeting-Minutes-December-1st-2025.pdf",
+     "packet": null
+    },
+    {
+     "date": "2025-12-11",
+     "type": "Special",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/12/Special-Session-December-11-2025-Board-Agenda.docx-Google-Docs.pdf",
+     "minutes": null,
+     "packet": null
+    },
+    {
+     "date": "2026-01-12",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2026/01/School-Board-Minutes-Jan12th-2026.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/01/Electronic-Board-Packet-January-12-2026.pdf"
+    },
+    {
+     "date": "2026-02-02",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2026/02/Feb-2nd-2026-School-Board-Minutes.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/01/Electronic-Board-Packet-February-2-2026.pdf"
+    },
+    {
+     "date": "2026-03-02",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2026/01/March-2-2026-School-Board-Agenda.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2026/04/Board-Meeting-Minutes-March-22026.pdf",
+     "packet": null
+    },
+    {
+     "date": "2026-04-06",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2026/05/Meeting-Minutes-April-6-2026.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/02/Electronic-Board-Packet-April-6-2026.pdf"
+    },
+    {
+     "date": "2026-05-04",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2026/04/Board-Agenda-May-4-2026.pdf",
+     "minutes": null,
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/05/Electronic-Board-Packet-May-42026.pdf"
+    },
+    {
+     "date": "2026-06-01",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2026/06/Board-Agenda-June-1-2026.pdf",
+     "minutes": null,
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/06/Electronic-Board-Packet-June-1-2026.pdf"
+    },
+    {
+     "date": "2026-06-15",
+     "type": "Special",
+     "agenda": null,
+     "minutes": null,
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/06/Electronic-Special-Session-June-15-2026-1.pdf"
+    },
+    {
+     "date": "2026-08-03",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2026/08/Regular-Board-Minutes-August-3rd-2026.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/08/Electronic-Board-Packet-August-3-2026-signed.pdf"
+    },
+    {
+     "date": "2026-08-13",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2026/08/School-Board-Minutes-August-13th-2026.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/07/Electronic-Board-Packet-August-132026.pdf"
+    },
+    {
+     "date": "2026-09-14",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2026/10/Board-Meeting-Minutes-September-142026.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/09/Electronic-Board-Packet-September-14-2026.pdf"
+    },
+    {
+     "date": "2026-10-05",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2026/10/Board-Agenda-October-5-2026.pdf",
+     "minutes": null,
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/10/Electronic-Board-Packet-October-52026.pdf"
+    },
+    {
+     "date": "2026-11-02",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2026/10/Board-Agenda-November-2-2026.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2026/11/Regular-Board-Minutes-November-2nd2026.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/10/Electronic-Board-Packet-November-2-2026.pdf"
+    }
+   ],
+   "interval": {
+    "start": "2024-12-02",
+    "end": "2026-11-02"
+   },
+   "totals": {
+    "meetings": 32,
+    "agendas": 19,
+    "minutes": 21,
+    "packets": 20
+   },
+   "documents_in_window": 77
   },
   {
    "body_id": "us-co-school-0804650",
