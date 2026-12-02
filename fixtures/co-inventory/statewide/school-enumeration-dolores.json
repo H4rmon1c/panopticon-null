@@ -9,29 +9,35 @@
   {
    "url": "https://doloresschools.org/school-board/",
    "page_sha256": "sha256:8ab5143a59392affca309943c7f4977c90bdad8d0d26cc1e29dd362808f201bd",
-   "retrieved_at": "2026-12-01T23:45:00Z"
+   "retrieved_at": "2026-12-02T03:40:00Z"
   },
   {
    "url": "https://doloresschools.org/board-agenda-minutes/",
    "page_sha256": "sha256:41e35ae5014e4166810c6fa67a6305af3e8cbe64a5f93d64f9ab46a3f8d2cb94",
-   "retrieved_at": "2026-12-01T23:46:00Z"
+   "retrieved_at": "2026-12-02T03:41:00Z"
   }
  ],
  "target_window": {
   "start": "2024-12-01",
   "end": "2026-12-01"
  },
- "policy_note": "Regular meetings are the 2nd Monday, excluding July, per the district page.",
+ "policy_note": "Regular meetings are the 2nd Monday excluding July, per the district page; actual dates vary and are taken from the official descriptors.",
  "meetings": [
   {
    "date": "2024-12-04",
    "type": "Regular",
    "agenda": "https://doloresschools.org/wp-content/uploads/2024/12/December-4th-2024-Regular-Meeting.pdf",
+   "minutes": null
+  },
+  {
+   "date": "2024-12-04",
+   "type": "Special",
+   "agenda": null,
    "minutes": "https://doloresschools.org/wp-content/uploads/2025/01/Minutes-December-4th-2024-Regular-Meeting.pdf"
   },
   {
    "date": "2025-01-13",
-   "type": "Other",
+   "type": "Regular",
    "agenda": "https://doloresschools.org/wp-content/uploads/2025/01/January-13th-2025-Board-Meeting.pdf",
    "minutes": "https://doloresschools.org/wp-content/uploads/2025/02/Minutes-January-13th-2025-Board-Meeting.pdf"
   },
@@ -60,13 +66,6 @@
    "minutes": null
   },
   {
-   "date": "2025-02-24",
-   "type": "Other",
-   "agenda": null,
-   "minutes": null,
-   "other": "https://doloresschools.org/wp-content/uploads/2025/02/February-24th-2025-Work-Session.pdf"
-  },
-  {
    "date": "2025-03-10",
    "type": "Regular",
    "agenda": "https://doloresschools.org/wp-content/uploads/2025/03/March-10th-2025-Regular-Board-Meeting.pdf",
@@ -76,12 +75,6 @@
    "date": "2025-03-10",
    "type": "Workshop",
    "agenda": "https://doloresschools.org/wp-content/uploads/2025/04/April-28th-2025-Workshop.pdf",
-   "minutes": null
-  },
-  {
-   "date": "2025-03-24",
-   "type": "Other",
-   "agenda": "https://doloresschools.org/wp-content/uploads/2025/03/Posting-Copy-of-March-24th-2025-Work-session.pdf",
    "minutes": null
   },
   {
@@ -105,41 +98,37 @@
   {
    "date": "2025-05-13",
    "type": "Other",
-   "agenda": null,
-   "minutes": null,
-   "other": "https://doloresschools.org/wp-content/uploads/2025/05/May-13th-2025-Board-Work-Session.pdf"
+   "agenda": "https://doloresschools.org/wp-content/uploads/2025/05/May-13th-2025-Board-Work-Session.pdf",
+   "minutes": null
   },
   {
    "date": "2025-05-15",
    "type": "Other",
-   "agenda": null,
-   "minutes": null,
-   "other": "https://doloresschools.org/wp-content/uploads/2025/05/May-13th-2025-Board-Work-Session.pdf"
+   "agenda": "https://doloresschools.org/wp-content/uploads/2025/05/May-13th-2025-Board-Work-Session.pdf",
+   "minutes": null
   },
   {
    "date": "2025-05-23",
    "type": "Other",
-   "agenda": null,
-   "minutes": null,
-   "other": "https://doloresschools.org/wp-content/uploads/2025/05/May-13th-2025-Board-Work-Session.pdf"
+   "agenda": "https://doloresschools.org/wp-content/uploads/2025/05/May-13th-2025-Board-Work-Session.pdf",
+   "minutes": null
   },
   {
    "date": "2025-05-27",
-   "type": "Workshop",
+   "type": "Special",
    "agenda": "https://doloresschools.org/wp-content/uploads/2025/05/Posting-Copy-of-May-27th-2025-Special-Meeting-and-Workshop.pdf",
    "minutes": null
   },
   {
    "date": "2025-06-16",
-   "type": "Other",
-   "agenda": null,
-   "minutes": null,
-   "other": "https://doloresschools.org/wp-content/uploads/2025/06/June-16th-2025-Board-Work-Session.pdf"
+   "type": "Regular",
+   "agenda": "https://doloresschools.org/wp-content/uploads/2025/10/May-12th-2025-Regular-Meeting.pdf",
+   "minutes": null
   },
   {
    "date": "2025-06-16",
-   "type": "Regular",
-   "agenda": "https://doloresschools.org/wp-content/uploads/2025/10/May-12th-2025-Regular-Meeting.pdf",
+   "type": "Special",
+   "agenda": "https://doloresschools.org/wp-content/uploads/2025/06/June-16th-2025-Board-Work-Session.pdf",
    "minutes": null
   },
   {
@@ -155,36 +144,16 @@
    "minutes": null
   },
   {
-   "date": "2025-08-25",
-   "type": "Other",
-   "agenda": null,
-   "minutes": null,
-   "other": "https://doloresschools.org/wp-content/uploads/2025/08/August-25th-2025-Work-session.pdf"
-  },
-  {
    "date": "2025-09-03",
    "type": "Special",
    "agenda": "https://doloresschools.org/wp-content/uploads/2025/09/September-3rd-2025-Special-Meeting.pdf",
    "minutes": null
   },
   {
-   "date": "2025-09-08",
-   "type": "Regular",
-   "agenda": "https://doloresschools.org/wp-content/uploads/2025/09/September-8th-2025-Regular-Meeting.pdf",
-   "minutes": null
-  },
-  {
    "date": "2025-09-22",
-   "type": "Workshop",
+   "type": "Special",
    "agenda": "https://doloresschools.org/wp-content/uploads/2025/09/September-22nd-2025-Special-Meeting_Workshop.pdf",
    "minutes": null
-  },
-  {
-   "date": "2025-10-13",
-   "type": "Other",
-   "agenda": null,
-   "minutes": "https://doloresschools.org/wp-content/uploads/2025/12/Minutes-October-13th-2025-Audit-Work-Session.pdf",
-   "other": "https://doloresschools.org/wp-content/uploads/2025/10/October-13th-2025-Audit-Work-Session.pdf"
   },
   {
    "date": "2025-10-13",
@@ -194,7 +163,7 @@
   },
   {
    "date": "2025-11-10",
-   "type": "Regular",
+   "type": "Special",
    "agenda": "https://doloresschools.org/wp-content/uploads/2025/11/posting-November-10th-2025-Regular-Meeting.pdf",
    "minutes": "https://doloresschools.org/wp-content/uploads/2025/12/Minutes-November-10th-2025-Regular-Meeting.pdf"
   },
@@ -218,9 +187,15 @@
   },
   {
    "date": "2026-01-26",
+   "type": "Special",
+   "agenda": null,
+   "minutes": "https://doloresschools.org/wp-content/uploads/2026/03/Minutes-January-26-2026-Workshop.pdf"
+  },
+  {
+   "date": "2026-01-26",
    "type": "Workshop",
    "agenda": "https://doloresschools.org/wp-content/uploads/2026/01/January-26-2026-Workshop.pdf",
-   "minutes": "https://doloresschools.org/wp-content/uploads/2026/03/Minutes-January-26-2026-Workshop.pdf"
+   "minutes": null
   },
   {
    "date": "2026-02-09",
@@ -235,24 +210,10 @@
    "minutes": "https://doloresschools.org/wp-content/uploads/2026/04/Minutes-March-9th-2026-Regular-Meeting.pdf"
   },
   {
-   "date": "2026-03-30",
-   "type": "Other",
-   "agenda": null,
-   "minutes": null,
-   "other": "https://doloresschools.org/wp-content/uploads/2026/03/March-30th-2026-Work-Session.pdf"
-  },
-  {
    "date": "2026-04-13",
    "type": "Regular",
    "agenda": "https://doloresschools.org/wp-content/uploads/2026/04/April-13th-2026-Regular-Meeting.pdf",
    "minutes": "https://doloresschools.org/wp-content/uploads/2026/08/Minutes-April-13th-2026-Regular-Meeting.pdf"
-  },
-  {
-   "date": "2026-04-27",
-   "type": "Other",
-   "agenda": null,
-   "minutes": null,
-   "other": "https://doloresschools.org/wp-content/uploads/2026/04/April-27th-2026-Work-Session.pdf"
   },
   {
    "date": "2026-05-11",
@@ -264,12 +225,6 @@
    "date": "2026-05-21",
    "type": "Special",
    "agenda": "https://doloresschools.org/wp-content/uploads/2026/05/May-21st-2026-Special-Meeting.pdf",
-   "minutes": null
-  },
-  {
-   "date": "2026-05-22",
-   "type": "Special",
-   "agenda": "https://doloresschools.org/wp-content/uploads/2026/05/May-22nd-2026-Special.pdf",
    "minutes": null
   },
   {
@@ -303,19 +258,6 @@
    "minutes": null
   },
   {
-   "date": "2026-08-10",
-   "type": "Regular",
-   "agenda": "https://doloresschools.org/wp-content/uploads/2026/08/August-10th-2026-Regular-Meeeting.pdf",
-   "minutes": "https://doloresschools.org/wp-content/uploads/2026/09/Minutes-August-10th-2026-Regular-Meeeting.pdf"
-  },
-  {
-   "date": "2026-09-14",
-   "type": "Other",
-   "agenda": null,
-   "minutes": null,
-   "other": "https://doloresschools.org/wp-content/uploads/2026/09/September-14th-2026-Work-Session.pdf"
-  },
-  {
    "date": "2026-09-14",
    "type": "Regular",
    "agenda": "https://doloresschools.org/wp-content/uploads/2026/09/September-14th-2026-Regular-Meeting.pdf",
@@ -330,8 +272,14 @@
   {
    "date": "2026-10-12",
    "type": "Regular",
-   "agenda": "https://doloresschools.org/wp-content/uploads/2026/10/October-12th-2026-Regular-Meeting.pdf",
+   "agenda": null,
    "minutes": "https://doloresschools.org/wp-content/uploads/2026/11/Minutes-October-12th-2026-Regular-Meeting.pdf"
+  },
+  {
+   "date": "2026-10-12",
+   "type": "Special",
+   "agenda": "https://doloresschools.org/wp-content/uploads/2026/10/October-12th-2026-Regular-Meeting.pdf",
+   "minutes": null
   },
   {
    "date": "2026-10-26",
@@ -344,25 +292,227 @@
    "type": "Regular",
    "agenda": "https://doloresschools.org/wp-content/uploads/2026/11/November-9th-2026-Regular-Meeting.pdf",
    "minutes": null
+  }
+ ],
+ "cancelled": [
+  {
+   "date": "2025-09-08",
+   "type": "Regular",
+   "basis": "strikethrough/cancelled notice on the official archive"
+  }
+ ],
+ "monthly_counts": {
+  "2024-12": {
+   "Regular": 1,
+   "Special": 1,
+   "Workshop": 0,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2025-01": {
+   "Regular": 1,
+   "Special": 1,
+   "Workshop": 0,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2025-02": {
+   "Regular": 2,
+   "Special": 0,
+   "Workshop": 1,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2025-03": {
+   "Regular": 1,
+   "Special": 0,
+   "Workshop": 1,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2025-04": {
+   "Regular": 1,
+   "Special": 0,
+   "Workshop": 1,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2025-05": {
+   "Regular": 1,
+   "Special": 1,
+   "Workshop": 0,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 3
+  },
+  "2025-06": {
+   "Regular": 1,
+   "Special": 2,
+   "Workshop": 0,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2025-08": {
+   "Regular": 1,
+   "Special": 0,
+   "Workshop": 0,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2025-09": {
+   "Regular": 0,
+   "Special": 2,
+   "Workshop": 0,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2025-10": {
+   "Regular": 1,
+   "Special": 0,
+   "Workshop": 0,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2025-11": {
+   "Regular": 0,
+   "Special": 1,
+   "Workshop": 0,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2025-12": {
+   "Regular": 1,
+   "Special": 0,
+   "Workshop": 0,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2026-01": {
+   "Regular": 1,
+   "Special": 1,
+   "Workshop": 2,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2026-02": {
+   "Regular": 1,
+   "Special": 0,
+   "Workshop": 0,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2026-03": {
+   "Regular": 1,
+   "Special": 0,
+   "Workshop": 0,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2026-04": {
+   "Regular": 1,
+   "Special": 0,
+   "Workshop": 0,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2026-05": {
+   "Regular": 1,
+   "Special": 1,
+   "Workshop": 0,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2026-06": {
+   "Regular": 1,
+   "Special": 1,
+   "Workshop": 1,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2026-07": {
+   "Regular": 0,
+   "Special": 0,
+   "Workshop": 1,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2026-08": {
+   "Regular": 0,
+   "Special": 0,
+   "Workshop": 1,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2026-09": {
+   "Regular": 1,
+   "Special": 0,
+   "Workshop": 0,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2026-10": {
+   "Regular": 1,
+   "Special": 2,
+   "Workshop": 1,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  },
+  "2026-11": {
+   "Regular": 1,
+   "Special": 0,
+   "Workshop": 0,
+   "Retreat": 0,
+   "Budget": 0,
+   "Other": 0
+  }
+ },
+ "missing_regular_months": [
+  "2025-09",
+  "2025-11",
+  "2026-08"
+ ],
+ "missing_intervals": [
+  {
+   "start": "2024-12-01",
+   "end": "2024-12-03",
+   "reason": "first indexed meeting is 2024-12-04"
   },
   {
-   "date": "2026-11-20",
-   "type": "Other",
-   "agenda": null,
-   "minutes": null,
-   "other": "https://doloresschools.org/wp-content/uploads/2026/11/November-20th-2026-Holiday-Party.pdf"
+   "start": "2026-11-10",
+   "end": "2026-12-01",
+   "reason": "last indexed meeting is 2026-11-09"
   }
  ],
  "totals": {
-  "meetings": 53,
+  "meetings": 45,
   "agendas": 41,
-  "minutes": 20,
-  "both": 18
+  "minutes": 18,
+  "both": 14,
+  "cancelled": 1
  },
- "missing_regular_months": [
-  "2025-01"
- ],
- "note": "Index-level enumeration only. No source review covers document acquisition; no PDF was captured or screened. Missing regular months are gaps to investigate, not no-meeting findings.",
+ "correction": "Supersedes the earlier 53-meeting parse: January 13, 2025 is a Regular meeting (misclassified as Other), the November 20, 2026 entry is a holiday party (not a meeting), and the September 8, 2025 Regular meeting is cancelled on the official archive.",
+ "note": "Index-level enumeration only. No source review covers document acquisition; no PDF was captured or screened.",
  "blockers": [
   "no recorded source review for doloresschools.org board PDFs"
  ]

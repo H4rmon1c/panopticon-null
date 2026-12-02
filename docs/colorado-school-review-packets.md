@@ -82,11 +82,11 @@ Official board pages, both 200, robots allows the paths:
 - Current: `https://doloresschools.org/school-board/`
 - Archive: `https://doloresschools.org/board-agenda-minutes/`
 
-Enumerated **53 meetings** in 2024-12-01…2026-12-01: **41 agendas, 20 minutes,
-18 with both**. Listed interval **2024-12-04…2026-11-20**. Missing intervals:
-`2024-12-01…2024-12-03` and `2026-11-21…2026-12-01` (not exposed). The page
-states regular meetings are the 2nd Monday excluding July; **2025-01 has no
-regular meeting document** — a gap to investigate, not a no-meeting finding.
+Enumerated **45 meetings** in 2024-12-01…2026-12-01: **41 agendas, 18 minutes,
+14 with both**. Interval **2024-12-04…2026-11-09**. Missing intervals:
+`2024-12-01…2024-12-03` and `2026-11-10…2026-12-01` (not exposed). January 2025
+is **not** a gap: January 13 is a Regular meeting. September 8, 2025 is a
+cancelled Regular; 2025-09, 2025-11 and 2026-08 have no Regular document.
 
 **Only the source review is missing.** Robots allows the board pages; the 120
 document links are on the official district host. Once a review covers the
