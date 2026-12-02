@@ -17,6 +17,55 @@
    "binding": "official district page hosts the PDFs",
    "meetings": [
     {
+     "date": "2025-07-21",
+     "type": "Special",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/July-21-2025-Special-Meeting-Minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/July-21-2025-Special-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2025-08-11",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Aug.-11-2025-Rgular-Meeting-Minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Aug.-11-2025-Regular-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2025-08-25",
+     "type": "Special",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Aug.-25-2025-Special-Meeting-Minutes-signed-1.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/August-25-2025-Special-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2025-09-08",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Sept.-8-2025-Regular-Meeting-Minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Sept.-8-2025-Regular-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2025-09-22",
+     "type": "Special",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Sept.-22-2025-Special-Meeting-Minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Sept.-22-2025-Special-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2025-10-13",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Oct.-13-2025-Regular-Meeting-Minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Oct.-13-2025-Regular-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2025-10-27",
+     "type": "Special",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Oct.-27-2025-Special-Meeting-minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Oct.-27-2025-Special-Meeting-Packet.pdf"
+    },
+    {
      "date": "2025-11-10",
      "type": "Regular",
      "agenda": null,
@@ -34,28 +83,28 @@
      "date": "2025-12-15",
      "type": "Special",
      "agenda": null,
-     "minutes": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Dec.-15-2025-Special-Meeting-Minutes-signed.pdf",
      "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Dec.-15-2025-Special-Meeting-Minutes-signed.pdf"
     },
     {
      "date": "2026-01-12",
      "type": "Regular",
      "agenda": null,
-     "minutes": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Jan.-12-2026-Regular-Meeting-Minutes-signed.pdf",
      "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Jan.-12-2026-Regular-Meeting-Minutes-signed.pdf"
     },
     {
      "date": "2026-01-26",
      "type": "Special",
      "agenda": null,
-     "minutes": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Jan.-26-2026-Special-Meeting-Minutes-signed.pdf",
      "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Jan.-26-2026-Special-Meeting-Packet.pdf"
     },
     {
      "date": "2026-02-09",
      "type": "Regular",
      "agenda": null,
-     "minutes": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Feb.-9-2026-Regular-Meeting-Minutes-signed.pdf",
      "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Feb.-9-2026-Regular-Meeting-Minutes-signed.pdf"
     },
     {
@@ -68,14 +117,14 @@
     {
      "date": "2026-03-23",
      "type": "Special",
-     "agenda": null,
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/March-23-2026-Special-Meeting-Agenda.pdf",
      "minutes": null,
      "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/March-23-2026-Special-Meeting-Agenda.pdf"
     },
     {
      "date": "2026-04-13",
      "type": "Regular",
-     "agenda": null,
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/April-13-2026-Regular-Meeting-Agenda.pdf",
      "minutes": null,
      "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/April-13-2026-Regular-Meeting-Agenda.pdf"
     },
@@ -181,14 +230,14 @@
      "date": "2026-11-10",
      "type": "Regular",
      "agenda": null,
-     "minutes": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Nov.-10-2026-Regular-Meeting-minutes-signed-1.pdf",
      "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Nov.-10-2026-Regular-Meeting-minutes-signed-1.pdf"
     },
     {
      "date": "2026-11-10",
      "type": "Special",
      "agenda": null,
-     "minutes": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Nov.-10-2026-Special-Meeting-minutes-signed.pdf",
      "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Nov.-10-2026-Special-Meeting-minutes-signed.pdf"
     },
     {
@@ -214,23 +263,24 @@
     }
    ],
    "interval": {
-    "start": "2025-11-10",
+    "start": "2025-07-21",
     "end": "2026-11-30"
    },
    "totals": {
-    "meetings": 28,
-    "agendas": 15,
-    "packets": 27,
-    "minutes": 5
+    "meetings": 35,
+    "agendas": 17,
+    "packets": 34,
+    "minutes": 18
    },
    "missing_intervals": [
     {
      "start": "2024-12-01",
-     "end": "2025-11-09",
-     "reason": "no archive link; page begins at 2025-11-10"
+     "end": "2025-07-20",
+     "reason": "official page exposes only current year; WordPress media API exposes 2025-07-21 onward"
     }
    ],
-   "limit": "No pagination or prior-year archive exposed by the page."
+   "limit": "Page has no prior-year archive; official wp-json media API recovers 2025-07-21 onward only. 2024-12-01\u20262025-07-20 remains unavailable.",
+   "documents_in_window": 76
   },
   {
    "body_id": "us-co-school-0803180",
