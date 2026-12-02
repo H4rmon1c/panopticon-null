@@ -1,0 +1,56 @@
+# Owner source-review request — smallest executable unlock
+
+Date: 2026-12-02. One decision requested. A chat message or silence is **not** a
+source-policy attestation; the review must be recorded in the private store with
+`pnull source review record`.
+
+## Recommendation: Dolores RE-4a board scope
+
+Dolores is closer to capture than the shared `ccdhhdb.colorado.gov` tenant: the
+meetings are already enumerated, the host is official, robots allows the board
+paths, and only the source review is missing.
+
+| Item | Value |
+| --- | --- |
+| Body | Dolores RE-4a |
+| Body ID | `us-co-school-0803390` |
+| Current page | `https://doloresschools.org/school-board/` |
+| Archive page | `https://doloresschools.org/board-agenda-minutes/` |
+| Document prefix | `https://doloresschools.org/wp-content/uploads/` (only agenda/minute PDFs linked from the two pages) |
+| Evidence | Both pages HTTP 200; robots allows the board paths (it disallows only `/calendar/action~*`); 120 document links, 53 meetings, 41 agendas, 20 minutes, 18 with both |
+| Enumerated interval | 2024-12-04…2026-11-20 |
+| Missing | 2024-12-01…12-03 and 2026-11-21…12-01 not exposed; no regular-meeting document for 2025-01 |
+| Proposed limits | HTML 2 MiB, PDF 20 MiB, ≥120 s between requests, one document per invocation; expiry is the owner’s choice |
+| Remaining uncertainty | Whether every special meeting is listed; whether any PDF is scanned (unknown until capture); no proof of continuous coverage |
+
+## Why not ccdhhdb first
+
+`ccdhhdb.colorado.gov` redirects to a SENSE Colorado page. The packet binds five
+body IDs (`Colorado Commission on the Aging`, `Colorado Traumatic Brain Injury
+Board`, `Child Support Commission`, `Communication Services for People with
+Disabilities Enterprise`, `State Board of Human Services`), but the page does not
+prove five separate meeting indexes. Each binding must be established
+separately, and no meeting has been enumerated. It is a larger unlock only after
+that work.
+
+## Repository procedure to record the review
+
+1. Add the exact source to a state config (e.g. `configs/states/co-schools.toml`)
+   with `id`, `url`, `source_type = "html_page"`, `official_discovery_url`,
+   `minimum_interval_seconds`, `maximum_bytes`, `robots_status`, `terms_note`.
+2. Capture robots through the DNS-safe layer:
+   `pnull source review capture <source_id>`
+3. Record the human review:
+   `pnull source review record <source_id> --reviewer <name> --note "<terms checked; 404/paths noted>" --expires <YYYY-MM-DD>`
+4. The record refuses without a capture in the last 24 hours. It binds the source
+   config digest, hosts, endpoint patterns, robots digest/receipt, reviewer,
+   note, expiry, interval, and restrictions.
+
+## What still blocks a first capture run
+
+- **Private store:** required to persist receipts, canonical records, and any
+  promotion. A review alone permits retrieval; it does not provide storage.
+- **OCR:** not required to enumerate or capture text PDFs. It becomes necessary
+  only if captured packets are scanned/mixed and must be screened completely.
+- **Release export:** separate scope; the 12 release-endpoint reviews cover the
+  five-case snapshot, not this school source.
