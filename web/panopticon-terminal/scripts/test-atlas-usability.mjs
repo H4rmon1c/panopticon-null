@@ -107,3 +107,24 @@ test('connections shortcut exposes the map and updates its return control', () =
   assert.equal(toggle['aria-pressed'], 'true'); assert.equal(toggle.textContent, 'Back to decisions'); assert.equal(resized, true);
   context.setAtlasView(false); assert.equal(body.dataset.atlasView, 'records');
 });
+
+test('homepage decision cards stay bound to the released snapshot', () => {
+  const home = load('home.html');
+  const snapshot = JSON.parse(readFileSync(new URL('../public/public-snapshot.json', import.meta.url), 'utf8'));
+  const cardPattern = /<a class="record" href="\.\/decisions\/([a-z0-9-]+)\.html">([\s\S]*?)<\/a>/g;
+  const cards = [...home.matchAll(cardPattern)].map((match) => ({ slug: match[1], html: match[2] }));
+  const released = new Set(snapshot.case_releases.map((release) => release.case_id));
+  assert.equal(cards.length, released.size, 'homepage shows one card per released decision');
+  assert.deepEqual(new Set(cards.map((card) => card.slug)), released);
+  assert.match(home, /<a class="record" href="\.\/research\.html">/, 'homepage keeps the preliminary-research card');
+  const months = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
+  for (const card of cards) {
+    const entity = snapshot.entities.find((item) => item.type === 'DECISION' && item.slug === card.slug);
+    assert.ok(entity, `homepage card ${card.slug} has a released decision`);
+    const date = String(entity.updated_at ?? entity.date ?? '');
+    assert.match(date, /^\d{4}-\d{2}-\d{2}$/, `homepage card ${card.slug} decision date`);
+    const label = `${months[Number(date.slice(5, 7)) - 1]} ${date.slice(0, 4)}`;
+    assert.ok(card.html.includes(label), `homepage card ${card.slug} shows its record date label ${label}`);
+    assert.ok(card.html.includes('RELEASED RECORD'), `homepage card ${card.slug} is labeled as a released record`);
+  }
+});
