@@ -1,0 +1,1647 @@
+<!DOCTYPE html>
+<html  lang="en" dir="ltr">
+  <head>
+        <script src="https://use.typekit.net/vvp7pty.js"></script>
+    <script>try{Typekit.load({ async: true });}catch(e){}</script>
+    <meta charset="utf-8" />
+<link rel="canonical" href="https://dwr.colorado.gov/public-information/boards-and-commissions" />
+<meta name="robots" content="index, follow" />
+<meta name="google-site-verification" content="6qIxMBu2EC4va9KdscpnvaW6RlbAU7n-qDl5Ihe6iEY" />
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/sites/g/files/lrnvjt4371/themes/site/ci_xy/favicon.ico" type="image/vnd.microsoft.icon" />
+
+    <title>Boards and Commissions | Division of Water Resources</title>
+
+        
+    <link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4371/files/css/css_e0-J_Tb9ByCgeAmzD3kZSs1VJ1HtTH2brmy5tNtjx3Y.css?delta=0&amp;language=en&amp;theme=ci_xy&amp;include=eJyFkdFuwyAMRX-IhM_Zo2XATWgBI-wszd-PpFtbLZr2gi7HF-RrowgpxHIlr9ysFxn9IsoZugTPgQyeLSu5C7cMlDEmmLGERA2Ucj2eXeIdHLa2gW57wbNxzCrasELFhlMXs9gnHF7wD2cdPKcll3_rg65sfAQMORbQlfAm9rgMj8te1JkyAVeNXMT-BrvjvtkpscM0SM8Qy2T8jULsAwD0nlvoRvtU46VxUSrBdEA2tKViGvGKdzMxT4n6WMg-ZFcfqNQyttt7tfALvyX7_utFxqXUxaUoMwUj7CMmyL01hN5mz3pG45HOyCZ9Q9ahkFHXDRNmKssZ7IlJzGekVexxjpnDksj87P25A3siX9pG6yg" />
+<link rel="stylesheet" media="all" href="/modules/contrib/bootstrap_paragraphs/css/bootstrap-paragraphs-columns.min.css?tp1fvs" />
+<link rel="stylesheet" media="all" href="/modules/contrib/bootstrap_paragraphs/css/bootstrap-paragraphs-columns-two.min.css?tp1fvs" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4371/files/css/css_7dCh511HVio2RPD8TjQvA1y8qv7tsq-pXIXKnjNf_R8.css?delta=3&amp;language=en&amp;theme=ci_xy&amp;include=eJyFkdFuwyAMRX-IhM_Zo2XATWgBI-wszd-PpFtbLZr2gi7HF-RrowgpxHIlr9ysFxn9IsoZugTPgQyeLSu5C7cMlDEmmLGERA2Ucj2eXeIdHLa2gW57wbNxzCrasELFhlMXs9gnHF7wD2cdPKcll3_rg65sfAQMORbQlfAm9rgMj8te1JkyAVeNXMT-BrvjvtkpscM0SM8Qy2T8jULsAwD0nlvoRvtU46VxUSrBdEA2tKViGvGKdzMxT4n6WMg-ZFcfqNQyttt7tfALvyX7_utFxqXUxaUoMwUj7CMmyL01hN5mz3pG45HOyCZ9Q9ahkFHXDRNmKssZ7IlJzGekVexxjpnDksj87P25A3siX9pG6yg" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4371/files/css/css_t-9SfbGaL0W6vaJx2wEBd8GdBwvXt0CN_tSU08HCesU.css?delta=4&amp;language=en&amp;theme=ci_xy&amp;include=eJyFkdFuwyAMRX-IhM_Zo2XATWgBI-wszd-PpFtbLZr2gi7HF-RrowgpxHIlr9ysFxn9IsoZugTPgQyeLSu5C7cMlDEmmLGERA2Ucj2eXeIdHLa2gW57wbNxzCrasELFhlMXs9gnHF7wD2cdPKcll3_rg65sfAQMORbQlfAm9rgMj8te1JkyAVeNXMT-BrvjvtkpscM0SM8Qy2T8jULsAwD0nlvoRvtU46VxUSrBdEA2tKViGvGKdzMxT4n6WMg-ZFcfqNQyttt7tfALvyX7_utFxqXUxaUoMwUj7CMmyL01hN5mz3pG45HOyCZ9Q9ahkFHXDRNmKssZ7IlJzGekVexxjpnDksj87P25A3siX9pG6yg" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4371/files/css/css_WYaXYWiVQjDMyUFyZ6ITzxET74aluOp1rXClG85XBis.css?delta=5&amp;language=en&amp;theme=ci_xy&amp;include=eJyFkdFuwyAMRX-IhM_Zo2XATWgBI-wszd-PpFtbLZr2gi7HF-RrowgpxHIlr9ysFxn9IsoZugTPgQyeLSu5C7cMlDEmmLGERA2Ucj2eXeIdHLa2gW57wbNxzCrasELFhlMXs9gnHF7wD2cdPKcll3_rg65sfAQMORbQlfAm9rgMj8te1JkyAVeNXMT-BrvjvtkpscM0SM8Qy2T8jULsAwD0nlvoRvtU46VxUSrBdEA2tKViGvGKdzMxT4n6WMg-ZFcfqNQyttt7tfALvyX7_utFxqXUxaUoMwUj7CMmyL01hN5mz3pG45HOyCZ9Q9ahkFHXDRNmKssZ7IlJzGekVexxjpnDksj87P25A3siX9pG6yg" />
+
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/10246","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"gtag":{"tagId":"G-9BNYCBZT3C","consentMode":false,"otherIds":["G-5NEHPXMJQ4"],"events":[],"additionalConfigInfo":[]},"ajaxPageState":{"libraries":"eJyFUkFywyAM_BA2z-mRkUEhJIAYJMfJ7yu7beLG0-kFVruLBhYBM4pL9YJeqFvPPPqZhYpT6DwFNHC0LDidqBeHBVJ2Z6ghY3eCpW3HTunuJuj94eSxCp7MRCQsHZp9Itc6atskO7FRoxv2HSNEWVIzu2PQISo486vX8CL_cLbBU55L_VcfZCHjk4NQUnWyIFzZbsXwVWxil-QzOk1mbvZXtcpyxoKOmiSqbN-J1XF_7C7PvqcmP3zMNEEeWLNLNX6TnJO_Dms2PQVU6xVD0u9w4D31oG3tE42nTlWwBnPSHRZkKmh3eORbNJEo6p09o_2Cij5AsBfo171a6UALRBt1ea9HuMDd7GINfW6QxxczzrXNU058xmCYfILsij4FnD5Wgz5S45ad4QfrfNkJGI1MaohQsM5HYs1NA7olXNhu61gozBnNz9S-huvAfAJ1Uzbd","theme":"ci_xy","theme_token":null},"ajaxTrustedUrl":{"\/search\/search":true},"ckeditorAccordion":{"accordionStyle":{"collapseAll":1,"keepRowsOpen":1,"animateAccordionOpenAndClose":1,"openTabsWithHash":1,"allowHtmlInTitles":0}},"bootstrap":{"forms_has_error_value_toggle":1,"popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click","tooltip_enabled":1,"tooltip_animation":1,"tooltip_container":"body","tooltip_delay":"0","tooltip_html":0,"tooltip_placement":"auto left","tooltip_selector":"","tooltip_trigger":"hover"},"TBMegaMenu":{"TBElementsCounter":{"column":null},"theme":"ci_xy","d3126ed9-982b-4ea6-8013-ab98c4736edd":{"arrows":"1"}},"googlePSE":{"language":"en","displayWatermark":0},"user":{"uid":0,"permissionsHash":"22bd30c0d60e6ed9ba1318d16dac73d96a3a7eb270dbfdc55c3421276f8a0f5d"}}</script>
+<script src="/sites/g/files/lrnvjt4371/files/js/js_b9_lm8aCZWT3gcmMA-aSNT2ATGXr9C-44OgPe78HIts.js?scope=header&amp;delta=0&amp;language=en&amp;theme=ci_xy&amp;include=eJxlkFFywyAMRC-EzXH6yQiQqWJAjFDi5PbFSZ2k6Y-0-1bD7OCZtatAs_5Qrgk6qqTmiWzjxheUN6LMWamZQA5ioep0Q1i7vZvpYe6hKIWMrqOem_3j9li_saDjpsS120-wX1xvr2pTD0JND54ye8hT11ummn5hzxTWaW8rFHGcrhhJWRyEwBLHs_ap5kW4KtZolrFhw84F7Zue-yWZxJxG59DRPuRQX6AoBWQ9UoVk0xiffoYTXI16VzBBwXq2HjqaDf3CUtzrQ_-RH7mCovM"></script>
+<script src="https://kit.fontawesome.com/29dcdba56a.js" defer crossorigin="anonymous"></script>
+<script src="/modules/contrib/google_tag/js/gtag.js?tp1fvs"></script>
+
+  </head>
+  <body class="path-node page-node-type-page has-glyphicons">
+    <div class="site-wrapper">
+      <a href="#main-content" class="visually-hidden focusable skip-link">
+        Skip to main content
+      </a>
+      
+        <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+
+<header>
+    
+  <div class="region region-co-branding">
+      
+
+
+  
+   
+<section id="block-views-block-alert-bar-block-1" class="block block-views block-views-blockalert-bar-block-1 clearfix color__ice" aria-label="Announcement" role="region">
+    
+        
+
+          <div class="views-element-container form-group"><div class="view view-alert-bar view-id-alert_bar view-display-id-block_1 js-view-dom-id-ce44bd313194321d832b1aaba8d4cd9308369c35b5fd0ffde94c17505d10b57a">
+  
+    
+  
+    
+    
+
+      <div class="view-content">
+          <div class="views-row"><div class="views-field views-field-field-alert-summary"><div class="field-content"><p>Effective November 16, DWR has relocated its Main Office to 1525 Sherman St, Suite 600, Denver, CO, 80203 (appointment required)</p></div></div></div>
+
+    </div>
+  
+          </div>
+</div>
+
+    </section>
+
+    <div class="container">
+        <section id="block-googletranslatev2" class="block block-block-content block-block-contentce2a82d9-2097-45f4-94d7-68d7607c4464 clearfix">
+  
+    
+
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><div class="gtranslate_control">
+  <span class="gtranslate_placeholder">Select Language</span>
+  <div class="gtranslate_wrapper" style="display: none;"></div>
+</div>
+<script>
+// Check whether GTranslate previously stored a language selection in its cookie.
+window.gtranslateLanguageSelected = document.cookie.split(';').some(function (cookie) {
+  var item = cookie.trim();
+
+  if (item.indexOf('googtrans=') !== 0) {
+    return false;
+  }
+
+  var languages = decodeURIComponent(item.substring('googtrans='.length)).split('/');
+  return !!languages[2];
+});
+
+// Configure the GTranslate widget to render inside the hidden wrapper.
+window.gtranslateSettings = {"default_language":"en","wrapper_selector":".gtranslate_wrapper"};
+</script>
+<script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
+<script>
+(function () {
+  // Reveal the real dropdown and remove the temporary loading label.
+  function showDropdown(wrapper, placeholder) {
+    wrapper.style.display = '';
+    placeholder.style.display = 'none';
+  }
+
+  // Add and select the initial "Select Language" option for new visitors.
+  function addPlaceholderOption(select) {
+    var option = select.querySelector('option[value=""]');
+
+    if (!option) {
+      option = document.createElement('option');
+      option.value = '';
+      option.textContent = 'Select Language';
+      option.disabled = true;
+      option.hidden = true;
+      select.insertBefore(option, select.firstChild);
+    }
+
+    select.value = '';
+  }
+
+  // Wait for GTranslate to create its select element before configuring it.
+  function prepareLanguageDropdown() {
+    var wrapper = document.querySelector('.gtranslate_wrapper');
+    var placeholder = document.querySelector('.gtranslate_placeholder');
+    var select = wrapper && wrapper.querySelector('select.gt_selector');
+
+    if (!select) {
+      window.setTimeout(prepareLanguageDropdown, 50);
+      return;
+    }
+
+    var checks = 0;
+
+    // Poll briefly because GTranslate can restore a saved language asynchronously.
+    function useFinalSelection() {
+      var value = select.value || '';
+      var languages = value.split('|');
+      var selectedLanguage = languages.length > 1 ? languages[1] : value;
+
+      // Show a restored non-English language as soon as GTranslate selects it.
+      if (selectedLanguage && selectedLanguage !== 'en') {
+        showDropdown(wrapper, placeholder);
+        return;
+      }
+
+      checks += 1;
+
+      if (checks < 30) {
+        window.setTimeout(useFinalSelection, 100);
+        return;
+      }
+
+      // Preserve an existing selection; otherwise show the initial placeholder.
+      if (window.gtranslateLanguageSelected) {
+        showDropdown(wrapper, placeholder);
+      }
+      else {
+        addPlaceholderOption(select);
+        showDropdown(wrapper, placeholder);
+      }
+    }
+
+    useFinalSelection();
+  }
+
+  prepareLanguageDropdown();
+})();
+</script></div>
+      
+  </section>
+
+
+    </div>
+  </div>
+
+      <div class="header">
+    <div class="row">
+      <div class="container">
+        <div class="col-sm-7">
+            <div class="region region-global-header">
+                  <a class="header__logo navbar-btn" href="/" aria-label="Division of Water Resources" title="Division of Water Resources" rel="home">
+        <img class="header__logo--image" src="/sites/g/files/lrnvjt4371/files/logo.svg" alt="Division of Water Resources" />
+      </a>
+      
+  </div>
+
+        </div>
+        <div class="col-sm-5">
+          <div class="header__search googlesearch">
+            <div id="block-searchform" role="search" class="block block-search block-search-form-block">
+  
+    
+      <div class="search-block-form form-group"><form class="search-block-form google-cse" data-drupal-selector="search-block-form" action="/search/search" method="get" id="search-block-form" accept-charset="UTF-8">
+  <div class="form-item js-form-item form-type-search js-form-type-search form-item-keys js-form-item-keys form-no-label form-group">
+      <label for="edit-keys" class="control-label sr-only">Search</label>
+  
+  
+  <div class="input-group"><input title="Enter the terms you wish to search for." data-drupal-selector="edit-keys" class="form-search form-control" placeholder="Search" type="search" id="edit-keys" name="keys" value="" size="40" maxlength="128" data-toggle="tooltip" /><span class="input-group-btn"><button  type="submit" value="Search" class="button js-form-submit form-submit btn" >Search</button></span></div>
+
+  
+  
+  </div>
+<div class="form-actions form-group js-form-wrapper form-wrapper" data-drupal-selector="edit-actions" id="edit-actions"></div>
+
+</form>
+</div>
+
+  </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+                                                                          <div class="top-nav-wrapper">
+          <div class="top-nav color__brand-dark-blue">
+            <div class="container">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <div class="region region-navigation">
+    <section id="block-ci-xy-mainnavigation" class="block block-tb-megamenu block-tb-megamenu-menu-blockmain clearfix">
+  
+    
+
+      <nav  class="tbm tbm-main tbm-arrows" id="d3126ed9-982b-4ea6-8013-ab98c4736edd" data-breakpoint="1024" aria-label="Main">
+      <button class="tbm-button" type="button">
+      <div class="tbm-button-hamburger-menu-text">Menu</div>
+      <span class="tbm-button-container">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+    <div class="tbm-collapse ">
+    <ul  class="tbm-nav level-0 items-5" >
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us" class="tbm-link level-1">
+                About Us
+          </a>
+                <button aria-controls="menu-item-d0652061d6590f97f2410eb23cd2471f" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle About Us  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-d0652061d6590f97f2410eb23cd2471f">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-2">
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us/contact-us" class="tbm-link level-2">
+                Contact Us
+          </a>
+                <button aria-controls="menu-item-49e5cee0d763355ee9f665a3881532a0" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Contact Us  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-49e5cee0d763355ee9f665a3881532a0">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-8">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us/contact-us/denver-office" class="tbm-link level-3">
+                Denver Office Contacts
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us/contact-us/division-1-greeley-contacts" class="tbm-link level-3">
+                Division 1 Greeley Contacts
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us/contact-us/division-2-pueblo-contacts" class="tbm-link level-3">
+                Division 2 Pueblo Contacts
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us/contact-us/division-3-alamosa-contacts" class="tbm-link level-3">
+                Division 3 Alamosa Contacts
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us/contact-us/division-4-montrose-contacts" class="tbm-link level-3">
+                Division 4 Montrose Contacts
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us/contact-us/division-5-glenwood-springs-contacts" class="tbm-link level-3">
+                Division 5 Glenwood Springs Contacts
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us/contact-us/division-6-steamboat-springs-contacts" class="tbm-link level-3">
+                Division 6 Steamboat Springs Contacts
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us/contact-us/division-7-durango-contacts" class="tbm-link level-3">
+                Division 7 Durango Contacts
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us/help" class="tbm-link level-2">
+                Help
+          </a>
+                <button aria-controls="menu-item-d049fa25f9353ffa28602aad0b895bba" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Help  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-d049fa25f9353ffa28602aad0b895bba">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-2">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us/help/site-index" class="tbm-link level-3">
+                Site Index
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://drive.google.com/file/d/0B-bDzxQjaZmhS1ltVU1RWnlCTk0/view?usp=sharing&amp;resourcekey=0-ul4QEqzaRVepjSoxHpe3jg" class="tbm-link level-3">
+                Water Dictionary
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/division-offices" class="tbm-link level-1">
+                Division Offices
+          </a>
+                <button aria-controls="menu-item-d119c7421c1e3d8f687b20a94f349914" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Division Offices  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-d119c7421c1e3d8f687b20a94f349914">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-7">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/division-offices/division-1-office" class="tbm-link level-2">
+                Division 1 Office
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/division-offices/division-2-office" class="tbm-link level-2">
+                Division 2 Office
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/division-offices/division-3-office" class="tbm-link level-2">
+                Division 3 Office
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/division-offices/division-4-office" class="tbm-link level-2">
+                Division 4 Office
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/division-offices/division-5-office" class="tbm-link level-2">
+                Division 5 Office
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/division-offices/division-6-office" class="tbm-link level-2">
+                Division 6 Office
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/division-offices/division-7-office" class="tbm-link level-2">
+                Division 7 Office
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                                
+  <li  class="tbm-item level-1 tbm-item--has-dropdown active active-trail" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/public-information" class="tbm-link level-1 active-trail">
+                Public Information
+          </a>
+                <button aria-controls="menu-item-4c515ba6cf3cab7194bbb71e0bceb131" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Public Information  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-4c515ba6cf3cab7194bbb71e0bceb131">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-13">
+                                
+  <li  class="tbm-item level-2 tbm-item--has-flyout active active-trail" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/public-information/boards-and-commissions" class="tbm-link level-2 active-trail">
+                Boards &amp; Commissions
+          </a>
+                <button aria-controls="menu-item-176852bc947d5f18529a42a38c136d69" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Boards &amp; Commissions  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-176852bc947d5f18529a42a38c136d69">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-2">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/public-information/boards-commissions/board-of-examiners-meetings" class="tbm-link level-3">
+                Board of Examiners Meetings
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/public-information/boards-commissions/ground-water-commission-meetings" class="tbm-link level-3">
+                Ground Water Commission Meetings
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://cdss.colorado.gov/" class="tbm-link level-2">
+                Colorado Decision Support System
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://dwr.state.co.us/Tools" class="tbm-link level-2">
+                Data Search Tools
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://dwr.state.co.us/eforms" class="tbm-link level-2">
+                eForms Dashboard
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://dwr.colorado.gov/public-information/geothermal" class="tbm-link level-2">
+                Geothermal
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://dwr.colorado.gov/services/data-information/gis" class="tbm-link level-2">
+                GIS &amp; Maps
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/public-information/policies-and-guidelines" class="tbm-link level-2">
+                Guidance Documents
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://dwr.colorado.gov/services/data-information/imaged-documents" class="tbm-link level-2">
+                Imaged Documents
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/events" class="tbm-link level-2">
+                Meetings &amp; Events
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/category/news-article" class="tbm-link level-2">
+                News &amp; Announcements
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/public-information/notification-lists" class="tbm-link level-2">
+                Notification Lists
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://dwr.colorado.gov/rules-rulemaking" class="tbm-link level-2">
+                Rules &amp; Rulemaking
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/public-information/southern-high-plains-study" class="tbm-link level-2">
+                Southern High Plains Study
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services" class="tbm-link level-1">
+                Services
+          </a>
+                <button aria-controls="menu-item-f0a39c6441ea3f20b3315fbbce26e71d" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Services  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-f0a39c6441ea3f20b3315fbbce26e71d">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-6">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services/dam-safety" class="tbm-link level-2">
+                Dam Safety
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services/data-information" class="tbm-link level-2">
+                Data &amp; Information
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services/flow-measurement" class="tbm-link level-2">
+                Flow Measurement
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services/water-administration" class="tbm-link level-2">
+                Water Administration
+          </a>
+                <button aria-controls="menu-item-ec4e2ac425c92b09cc53b857c4432ce9" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Water Administration  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-ec4e2ac425c92b09cc53b857c4432ce9">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-8">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services/water-administration/augmentation-plans" class="tbm-link level-3">
+                Augmentation Plans
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services/water-administration/drought-and-swsi" class="tbm-link level-3">
+                Drought &amp; Surface Water Supply Index
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services/water-administration/interstate-compacts" class="tbm-link level-3">
+                Interstate Compacts
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services/water-administration/land-divisions-and-water-supply" class="tbm-link level-3">
+                Land Divisions &amp; Water Supply
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services/water-administration/pond-management-restoration-projects" class="tbm-link level-3">
+                Pond Management &amp; Restoration Projects
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services/water-administration/rainwater-storm-water-graywater" class="tbm-link level-3">
+                Rainwater, Storm Water &amp; Graywater
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services/water-administration/water-supply-plans-and-administrative-approvals" class="tbm-link level-3">
+                SWSPs &amp; Administrative Approvals
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services/water-administration/water-rights" class="tbm-link level-3">
+                Water Rights
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services/well-construction-inspection" class="tbm-link level-2">
+                Well Construction &amp; Inspection
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services/well-permitting" class="tbm-link level-2">
+                Well Permitting
+          </a>
+                <button aria-controls="menu-item-7320a25abf3ad10d0d76796e9d85c339" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Well Permitting  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-7320a25abf3ad10d0d76796e9d85c339">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-2">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services/well-permitting/denver-basin" class="tbm-link level-3">
+                Denver Basin
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services/well-permitting/designated-basins" class="tbm-link level-3">
+                Designated Basins
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-1" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://dwr.state.co.us/eforms" class="tbm-link level-1">
+                eForms Login
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+  </nav>
+
+<script>
+if (window.matchMedia("(max-width: 1024px)").matches) {
+  document.getElementById("d3126ed9-982b-4ea6-8013-ab98c4736edd").classList.add('tbm--mobile');
+}
+
+
+</script>
+
+  </section>
+
+
+  </div>
+
+            </div>
+          </div>
+        </div>
+      </header>
+
+
+<div style="display:none;">
+  0
+</div>
+
+  
+
+  <div id="xyBackground">
+
+    <main tabindex="-1" class="main-container container js-quickedit-main-content">
+
+      
+
+
+
+      <div class="row">
+                              <nav aria-label="Breadcrumb">
+    <ol class="breadcrumb">
+              <li >
+                      <a href="/">Home</a>
+                  </li>
+              <li >
+                      <a href="/public-information">Public Information</a>
+                  </li>
+              <li  class="active">
+                      <span aria-current="page">Boards and Commissions</span>
+                  </li>
+          </ol>
+  </nav>
+
+
+                <div id="main-content"></div>
+
+                                    <div class="col-sm-12">
+                      <div class="region region-header">
+      
+  <h1>
+Boards and Commissions
+</h1>
+
+
+  </div>
+
+                </div>
+                                      <div class="wrap">
+                                                <section class="col-sm-12">
+                                                              <div class="highlighted">  <div class="region region-highlighted">
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+  </div>
+</div>
+                                                                                                                        
+                                                                          
+
+  <div class="region region-content" >
+      
+<div class="page full clearfix">
+
+  
+    
+
+  
+  <div>
+    
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2><span style="font-size:24px;">Board of Examiners of Water Well and Ground Heat Exchanger Contractors (BOE)&nbsp;</span></h2><p>The Board of Examiners (BOE) has general supervision and authority over the construction and abandonment of wells and ground heat exchangers, and the installation of pumping equipment with the ability to adopt and revise related rules. &nbsp;BOE has authority to examine for, deny, approve, revoke, suspend, and renew the licenses of applicants and disseminate information to pump installation contractors, well construction, and ground heat exchanger contractors in order to protect and preserve the groundwater resources of the state. &nbsp;See the&nbsp;<a href="https://drive.google.com/file/d/1mMoJtXfZelYXrgc35-7lWH5FeMY1t8NJ/view?usp=sharing" target="_blank" data-entity-type="external"><strong>Statutory Duties of the Board of Examiners</strong></a>&nbsp;for additional details.&nbsp;&nbsp;</p><p>Well Construction Rule 5.2.3.1 (effective January 1, 2026) requires the Board to approve and maintain a list of <a href="https://docs.google.com/spreadsheets/d/199lsBNHn-VZNNLKzvYPs-1zZJ2TAcySkgpTuGGPIAjQ/edit?usp=sharing" target="_blank"><strong>Administratively-defined aquifers</strong></a>. &nbsp;The list can be filtered to a particular County or Counties and can also be searched using Edit&gt;Find and replace (Ctrl+H).</p><p><a class="ck-anchor" id="licensing-continuing-ed"></a></p></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><dl class="ckeditor-accordion"><dt><span style="font-size:18px;">Guidance Documents - Formal Directives</span></dt><dd><p><iframe style="border-width:0;height:600px;width:100%;" src="https://dwr.state.co.us/tools/LFWidget/GuidanceDocuments?topic=%22Board%20of%20Examiners%22" title="Searchable table of Guidance Documents - Formal Directives"></iframe></p><p>&nbsp;</p></dd><dt><span style="font-size:18px;">Licensing &amp; Continuing Education</span></dt><dd><h4>Contractor Licensing&nbsp;&nbsp;</h4><p>Well drillers and pump installers in Colorado are required to maintain a current license.&nbsp; The State Board of Examiners of Water Well and Ground Heat Exchanger Contractors updates the list of licensed contractors on a quarterly basis. Contractors may be licensed for one or more types of construction or installation.</p><ul><li data-list-item-id="edd6e0ee5c03c3e1acc1eb5530defbfa9"><a href="/services/well-construction-inspection#licensed-contractors" target="_self" title="Well Construction &amp;amp; Inspection"><span style="font-family:Trebuchet MS,Helvetica,sans-serif;"><strong>Licensed&nbsp;Contractor Lists</strong></span></a><span style="font-family:Trebuchet MS,Helvetica,sans-serif;">&nbsp;(Currently Licensed)</span></li><li data-list-item-id="e7d1a6a2fae62ba47d3e1346050fc8f3d"><a href="https://docs.google.com/forms/d/e/1FAIpQLSdcfy9jAStvfB1rH-l6GYBr-GdMDEtCZIL7ooYimtCoY07S4g/viewform?usp=sf_link" target="_blank"><span style="font-family:Trebuchet MS,Helvetica,sans-serif;"><strong>Identify&nbsp;Employees Directly Employed by a Licensee</strong></span></a><span style="font-family:Trebuchet MS,Helvetica,sans-serif;">&nbsp;(For Contractors Only, Required by BOE Administration Rule 6.1.3)</span></li></ul><p>&nbsp;</p><h4>Licensing Requirements</h4><p>Contractors who wish to become a licensed water well construction, ground heat exchanger, and/or pump installation contractor may follow the links below for licensing procedures.<br>&nbsp;</p><h5><strong>Licensure Applications &amp; Instructions:</strong></h5><ul><li class="ck-list-marker-bold" data-list-item-id="efff1574196a2ebfb3453e3b7a146a635"><a href="https://dwr.state.co.us/eforms?&amp;search=GWS-26" target="_blank"><strong>Contractor License Application</strong></a></li><li class="ck-list-marker-bold" data-list-item-id="e9e1df8e359db16d9a9925599fe8b2fc1"><a href="http://drive.google.com/file/d/1IEaVLpC83WD4811rLQfxFrqrjq3g64oK/view?usp=sharing" target="_blank"><strong>Contractor Licensing Process</strong></a></li><li class="ck-list-marker-bold" data-list-item-id="e4087da7a386a92f56381bb4a23fa9404"><a href="http://www.ngwa.org/" target="_blank"><strong>NGWA Textbooks and Study Guides</strong></a></li><li class="ck-list-marker-bold" data-list-item-id="e0d2cbb4770d308086ef9a6bc45367806"><a href="https://drive.google.com/file/d/1ZK4mxMAOnSKc9AwTizHtBuV-VHCFHgGw/view?usp=sharing" target="_blank"><strong>Verification of Employment and Experience</strong></a></li></ul><p>&nbsp;</p><p>Additional information&nbsp;may be found under the Rules &amp; Regulations section of this page within the BOE Administration Rules, 2 CCR 402-14 (Rules and Regulations For Administration of Licensing, Financial Responsibility, Continuing Education and Remedial Action)</p><p>&nbsp;</p><h5><strong>Post Licensure Forms &amp; Instructions:</strong></h5><ul><li class="ck-list-marker-bold" data-list-item-id="e694305f0c6cd34396692340d31d94df6"><a href="https://dwr.state.co.us/eforms?&amp;search=GWS-28" target="_blank"><strong>Contractor Bond Form</strong></a></li><li class="ck-list-marker-bold" data-list-item-id="e4aebaca02f15273f8ce06462e3bd28e8"><a href="https://drive.google.com/file/d/1exy5Vbf71Sn_uWQ6zeW9MJK7Q9ohg3-q/view?usp=sharing" target="_blank"><strong>Final Instructions for Completion of the Licensing Process</strong></a></li><li class="ck-list-marker-bold" data-list-item-id="e8b7708b2ef4f90dc9954f6a7b555b001"><a href="https://drive.google.com/file/d/1Is53h9vi4ZWw_yVNy5hdnFg7WuLqIG8a/view?usp=sharing" target="_blank"><strong>Instructions for Certificate of Deposit</strong></a></li><li class="ck-list-marker-bold" data-list-item-id="e971fa18f908c2da0f9e21603ed4b05b1"><a href="https://drive.google.com/file/d/1VIMieJwOcUsvHhg75TZ34aLZyQrYmnHW/view?usp=sharing" target="_blank"><strong>Letter of Credit</strong></a></li><li class="ck-list-marker-bold" data-list-item-id="ed1bbb12f92352475112e60fd1c0a4f88"><a href="https://dwr.state.co.us/eforms?&amp;search=GWS-30A" target="_blank"><strong>Rig Registration - Well Construction and/or Pump Installation</strong></a></li></ul><p>&nbsp;</p><h4>License Renewal - Continuing Education</h4><p>Senate Bill 03-045 established continuing education requirements for well construction and pump installation license renewal. The Board of Examiners and Colorado Water Well Contractors Association (CWWCA)&nbsp;considers continuing education an important component of the profession’s protection of the groundwater resources and public health of Colorado. Even in this long-standing profession, technology, methods and procedures have evolved rapidly over the last 10 –15 years. Thus, it is imperative that the contractors accessing our most valuable and limited resource have the latest knowledge to protect this state’s groundwater and the public health of its citizens. Continuing education provides the foundation for this knowledge. The continuing education program enacted will be developed through a partnership between the Board of Examiners and CWWCA.</p><p>Additional information on continuing education may be found under the Rules &amp; Regulations section of this page within the BOE Administration Rules, 2 CCR 402-14 (Rules and Regulations For Administration of Licensing, Financial Responsibility, Continuing Education and Remedial Action)</p><p>&nbsp;</p><h4><strong>Important Links:</strong></h4><ul><li class="ck-list-marker-bold" data-list-item-id="ead03acb1e32a455199096fc0eb2476ce"><a href="https://docs.google.com/spreadsheets/d/1oWRW4GgKsRy8Wwlzs7QReichz8AUV6d_sUXZywQkODU/edit?usp=sharing" target="_blank"><strong>Continuing Education Course (2027)</strong></a></li><li class="ck-list-marker-bold" data-list-item-id="e32313daa31ffeda96d866696e27617d2"><a href="https://docs.google.com/spreadsheets/d/1spO00E832U82bApweZuuv55_b8a_g102RzHflcOj1Sc/edit?usp=sharing" target="_blank"><strong>Continuing Education Courses (2026)</strong></a></li><li class="ck-list-marker-bold" data-list-item-id="e38c5caf33c2f709782d9684c49286298"><a href="https://drive.google.com/file/d/1QeLlFhtTEHP13RtnizC5V2QNWHyEWAtw/view?usp=sharing" target="_blank" data-entity-type="external"><strong>Colorado Statutes - Title 37 Article 91 Water Well and Ground Heat Exchanger Contractors</strong></a></li><li data-list-item-id="ea400e09544b817b79788d9cfe9da8a12"><a href="https://drive.google.com/file/d/1Jd-Q15siQQF0u3YiraGDjYdT-Gk8P9hB/view?usp=sharing" target="_blank" title><strong>Types of Sponsors Concerning Continuing Education</strong></a><strong>&nbsp;</strong>&nbsp;</li></ul><p>&nbsp;</p><h4><strong>Forms:</strong></h4><ul><li class="ck-list-marker-bold" data-list-item-id="ed9c2feebea435d5fe4494873be8fd6e5"><a href="https://drive.google.com/file/d/10wW76PTlTi_KykKey_PuumTPb9W9DtXr/view?usp=sharing" target="_blank"><strong>Request for a Program or Course Accreditation</strong></a><strong>&nbsp;</strong></li></ul></dd><dt><span style="font-size:18px;">Rules &amp; Regulations &nbsp;</span>&nbsp;&nbsp;</dt><dd><ul><li class="ck-list-marker-bold" data-list-item-id="ec3b471b4f1de1431e09ddb65a946a97d"><a href="https://dwr.colorado.gov/services/well-construction-inspection#admin-rules" target="_blank"><strong>BOE Admin Rules (2 CCR 402-14)</strong></a></li><li class="ck-list-marker-bold" data-list-item-id="ecb31075a334e7628696984e878eec7b3"><a href="/services/well-construction-inspection#water-well-construction-rules" title="Well Construction &amp;amp; Inspection"><strong>Water Well Construction Rules (2 CCR 402-2)</strong></a></li></ul></dd></dl></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__3col">
+      
+
+
+
+
+
+
+    
+        
+    
+   
+    
+
+
+    
+    
+    
+    
+    
+
+    <div class="icon-card-top"> <div class="paragraph__card paragraph paragraph--type--card-icon paragraph--view-mode--default color__brand-tree-green">
+        <div class="paragraph__column">
+            <div class="paragraph__title">
+                <h3><h3>
+            </div>
+            
+                                     <a class="paragraph__card--icon-link" href="https://dwr.state.co.us/eforms?department=1">
+                                                                               <div class="paragraph__card--icon-text">
+                    
+            <div class="field field--name-field-text field--type-string field--label-hidden field--item">BOE Licensing Forms</div>
+      
+                </div>
+            </a>
+                  </div>
+    </div>
+</div>
+
+    </div><div class="paragraph--type--bp-columns__3col">
+      
+
+
+
+
+
+
+    
+        
+    
+   
+    
+
+
+    
+    
+    
+    
+    
+
+    <div class="icon-card-top"> <div class="paragraph__card paragraph paragraph--type--card-icon paragraph--view-mode--default color__brand-tree-green">
+        <div class="paragraph__column">
+            <div class="paragraph__title">
+                <h3><h3>
+            </div>
+            
+                                     <a class="paragraph__card--icon-link" href="/public-information/boards-commissions/board-of-examiners-meetings">
+                                                                               <div class="paragraph__card--icon-text">
+                    
+            <div class="field field--name-field-text field--type-string field--label-hidden field--item">BOE Meeting Information</div>
+      
+                </div>
+            </a>
+                  </div>
+    </div>
+</div>
+
+    </div><div class="paragraph--type--bp-columns__3col">
+      
+
+
+
+
+
+
+    
+        
+    
+   
+    
+
+
+    
+    
+    
+    
+    
+
+    <div class="icon-card-top"> <div class="paragraph__card paragraph paragraph--type--card-icon paragraph--view-mode--default color__brand-tree-green">
+        <div class="paragraph__column">
+            <div class="paragraph__title">
+                <h3><h3>
+            </div>
+            
+                                     <a class="paragraph__card--icon-link" href="/services/well-construction-inspection">
+                                                                               <div class="paragraph__card--icon-text">
+                    
+            <div class="field field--name-field-text field--type-string field--label-hidden field--item">Well Construction &amp; Inspection</div>
+      
+                </div>
+            </a>
+                  </div>
+    </div>
+</div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2>Colorado Ground Water Commission (CGWC)</h2><p>The Colorado Ground Water Commission is a regulatory and an adjudicatory body authorized by the General Assembly to manage and control groundwater resources within eight Designated Groundwater Basins in eastern Colorado. &nbsp;Designated Basins are areas in the eastern plains with very little surface water, where users rely primarily on groundwater as their source of water supply. &nbsp;The General Assembly has granted the Ground Water Commission authority under Title 37, Article 90 of the Colorado Revised Statutes (Groundwater Management Act) to adjudicate water rights and issue large capacity well permits. &nbsp;Ground Water Management Districts (GWMDs) are local districts that have additional administrative authority within their boundaries. &nbsp;Small capacity wells are administered by the State Engineer (Division of Water Resources).<br>&nbsp;</p></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><dl class="ckeditor-accordion"><dt><span style="font-size:18px;">Authority &amp; Duties</span></dt><dd><p>The Ground Water Commission is authorized to establish Designated Groundwater Basins pursuant to Section 37-90-106, Colorado Revised Statutes. "Designated Groundwater" is defined as groundwater that is not adjacent to continuously flowing natural streams or would not be available or required for the fulfillment of decreed surface rights. Additionally, the Ground Water Commission has the authority to create Ground Water Management Districts within predetermined designated groundwater basins. The Ground Water Commission has established eight designated basins and thirteen Ground Water Management Districts within such basins.<br>&nbsp;</p><p>The Groundwater Management Act gives the Ground Water Commission authority to issue well permits for large capacity wells, enforce permit conditions, approve changes in water rights, issue determinations of a right to an allocation of groundwater in a Denver Basin aquifer, administer designated groundwater rights, issue orders, and adopt necessary rules and policies among other actions. &nbsp;The Ground Water Commission has adopted the Designated Basin Rules to assist in its administration of designated groundwater, which are accessible in the links section below.</p><p><br>The Ground Water Commission also has the authority to conduct adjudicatory hearings. The Ground Water Commission has delegated to its hearing officer cases involving objections to applications and other situations as it may assign, relieving the Ground Water Commission from initial hearing procedures and decisions. The Ground Water Commission may hear or review appeals to the hearing officer’s decisions and acts as final administrative authority. Decisions of the Ground Water Commission may be appealed to the district court in the county where the water right is located.</p><p><br>The Ground Water Commission has delegated most functions to the State Engineer, its ex officio Executive Director (and by extension to staff of the State Engineer’s office that then acts as staff for the Ground Water Commission). &nbsp;Functions that the Ground Water Commission has not delegated to the State Engineer are the determination of designated groundwater basins, the creation of ground water management districts, the adoption of policy, and the approval of variances from rules. &nbsp;Actions of the State Engineer or staff can be appealed to the Ground Water Commission.<br>&nbsp;</p><h4><strong>Important Links</strong></h4><ul><li class="ck-list-marker-bold" data-list-item-id="e30a7593adc31dc51b5443e8a1be1cd82"><a href="https://dnrftp.state.co.us/DWR/Hearings/" target="_blank" tabindex="-1"><strong>Ground Water &amp; State Engineer Hearings Files</strong></a></li><li class="ck-list-marker-bold" data-list-item-id="e1fb41533b433773c1e65177932f5ae75"><a href="https://drive.google.com/file/d/1FObeEmF9ag_jz7qWAjWlwTcbDLoxFGEN/view?usp=sharing" target="_blank" tabindex="-1"><strong>Guide to Hearings before the Ground Water Commission</strong></a></li></ul><p>&nbsp;</p></dd><dt><span style="font-size:18px;">Rules &amp; Regulations</span></dt><dd><ul><li class="ck-list-marker-bold" data-list-item-id="e6c438d0f67431ae349531c54405f6f33"><a href="https://dwr.colorado.gov/services/well-permitting/designated-basins#rulemaking" data-entity-type="external"><strong>Designated Basins Rulemaking</strong></a></li><li class="ck-list-marker-bold" data-list-item-id="e666fa440e1629fb9b9f00d0c8752c13c"><a href="https://dwr.colorado.gov/services/well-permitting/designated-basins#rulemaking" data-entity-type="external"><strong>Designated Basin Rules (2 CCR 410-1)</strong></a></li><li class="ck-list-marker-bold" data-list-item-id="e91b08d5f01dadf65e1777cb0bd01a364"><a href="https://dnrweblink.state.co.us/dwr/0/edoc/3383285/DWR_3383285.pdf?searchid=a23a75ca-f1d8-4978-bd63-9a51e5605383" target="_blank"><strong>Procedural Rules- CGWC Hearings (2 CCR 410-2)</strong></a></li><li class="ck-list-marker-bold" data-list-item-id="ed793d32a2077d4de5caf38561fd5b509"><a href="https://dwr.colorado.gov/services/well-permitting/designated-basins#rulemaking" data-entity-type="external"><strong>Small Capacity Permit Rules (2 CCR 402-4)</strong></a></li></ul></dd></dl><p>&nbsp;</p></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__2col">
+      
+
+
+
+
+
+
+    
+        
+    
+   
+    
+
+
+    
+    
+    
+    
+    
+
+    <div class="icon-card-top"> <div class="paragraph__card paragraph paragraph--type--card-icon paragraph--view-mode--default color__brand-tree-green">
+        <div class="paragraph__column">
+            <div class="paragraph__title">
+                <h3><h3>
+            </div>
+            
+                                     <a class="paragraph__card--icon-link" href="/public-information/boards-commissions/ground-water-commission-meetings">
+                                                                               <div class="paragraph__card--icon-text">
+                    
+            <div class="field field--name-field-text field--type-string field--label-hidden field--item">CGWC Meeting Information</div>
+      
+                </div>
+            </a>
+                  </div>
+    </div>
+</div>
+
+    </div><div class="paragraph--type--bp-columns__2col">
+      
+
+
+
+
+
+
+    
+        
+    
+   
+    
+
+
+    
+    
+    
+    
+    
+
+    <div class="icon-card-top"> <div class="paragraph__card paragraph paragraph--type--card-icon paragraph--view-mode--default color__brand-tree-green">
+        <div class="paragraph__column">
+            <div class="paragraph__title">
+                <h3><h3>
+            </div>
+            
+                                     <a class="paragraph__card--icon-link" href="/services/well-permitting/designated-basins">
+                                                                               <div class="paragraph__card--icon-text">
+                    
+            <div class="field field--name-field-text field--type-string field--label-hidden field--item">Designated Basins Guidance</div>
+      
+                </div>
+            </a>
+                  </div>
+    </div>
+</div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+  
+  </div>
+
+</div>
+
+
+  </div>
+
+                          </section>
+                                  </div>
+      </div>
+    </main>
+  </div>
+<footer>
+                  <div class="footer__content-footer color__grey-sand">
+              <div class="container">
+                    <div class="region region-footer">
+    <section id="block-blockmainfooter" class="block block-block-content block-block-content8e0f4fc5-1848-4e37-892d-08efb5472307 clearfix">
+  
+    
+
+      
+      <div>
+
+
+
+
+
+    
+    
+
+
+  
+  
+<!-- Color Conditionals -->
+
+  <div class="paragraph paragraph--type--bp-columns-two-uneven paragraph--view-mode--default color__grey-sand paragraph--style--66-33">
+  <div class="paragraph__column  ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><p>Division of Water Resources&nbsp; |&nbsp; 1525 Sherman Street, Suite 600&nbsp; |&nbsp;&nbsp;Denver, CO 80203</p><p data-prosemirror-content-type="node" data-prosemirror-node-name="paragraph" data-prosemirror-node-block="true" data-pm-slice="1 1 []">Contact Us: Phone: (303) 866-3581 | Online: <a style="color:blue;" href="https://dwr.state.co.us/Portal/dwr/AskDWR">AskDWR</a></p><p>Visit the <a style="color:blue;" href="https://dnr.colorado.gov/accessibility">DNR Accessibility page</a> for accommodations</p></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+   
+
+</div>
+  
+  </section>
+
+<section id="block-socialmedialinks" class="block-social-media-links block block-social-media-links-block clearfix">
+  
+    
+
+      
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-sm-4"> 
+          <ul class="social-media-links--platforms platforms inline horizontal">
+                          <li>
+                <a href="https://www.youtube.com/channel/UCrzcv8j994NEzLYfCIo4Ffg"  >
+                  <span class='fab fa-youtube fa-2x'></span>
+                </a>
+
+                              </li>
+                          <li>
+                <a href="https://www.linkedin.com/company/colorado-division-of-water-resources"  >
+                  <span class='fab fa-linkedin fa-2x'></span>
+                </a>
+
+                              </li>
+                      </ul>
+        </div>
+    </div>
+</div>
+  </section>
+
+
+  </div>
+
+                  <div style="display:none">
+                    <p>placeholder</p>
+                    </div>
+
+              </div>
+          </div>
+          
+          <div class="global__footer-color color__grey-sand">
+          <div class="footer__global-footer">
+              <div class="container">
+                  <div class="row">
+                      <div class="col-lg-9">
+                          <ul class="footer__global-footer--links">
+                              <li>&#169; 2026 State of Colorado</li>
+                              <li><a href="https://data.colorado.gov/stories/s/fjyf-bdat">Transparency Online</a></li>
+                              <li><a href="https://www.colorado.gov/general-notices">General Notices</a></li>
+                          </ul>
+                      </div>
+                      <div class="col-lg-3">
+                          <div class="footer__logo">
+                              <a class="logo--cogov" aria-label="Colorado Official State Web Portal" href="https://www.colorado.gov">Colorado Official State Web Portal</a>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </footer>
+
+
+
+  </div>
+
+    </div>
+        <div id="disable_messages-debug-div" style="display:none;">
+      <pre></pre>
+    </div>
+    <script src="/sites/g/files/lrnvjt4371/themes/site/ci_xy/js/jquery-3.7.1.min.js?v=3.7.1"></script>
+<script src="/sites/g/files/lrnvjt4371/files/js/js_U8T7nDvyC7l3uZZZn3PmQg8b1ibV4oXCFol59d3tykQ.js?scope=footer&amp;delta=1&amp;language=en&amp;theme=ci_xy&amp;include=eJxlkFFywyAMRC-EzXH6yQiQqWJAjFDi5PbFSZ2k6Y-0-1bD7OCZtatAs_5Qrgk6qqTmiWzjxheUN6LMWamZQA5ioep0Q1i7vZvpYe6hKIWMrqOem_3j9li_saDjpsS120-wX1xvr2pTD0JND54ye8hT11ummn5hzxTWaW8rFHGcrhhJWRyEwBLHs_ap5kW4KtZolrFhw84F7Zue-yWZxJxG59DRPuRQX6AoBWQ9UoVk0xiffoYTXI16VzBBwXq2HjqaDf3CUtzrQ_-RH7mCovM"></script>
+<script src="/modules/contrib/ckeditor_accordion/js/accordion.frontend.min.js?tp1fvs"></script>
+<script src="/sites/g/files/lrnvjt4371/files/js/js_uFGB1wSbt0Qj1ZryTEyvW34CdK4qbuIzCer0WLRfofM.js?scope=footer&amp;delta=3&amp;language=en&amp;theme=ci_xy&amp;include=eJxlkFFywyAMRC-EzXH6yQiQqWJAjFDi5PbFSZ2k6Y-0-1bD7OCZtatAs_5Qrgk6qqTmiWzjxheUN6LMWamZQA5ioep0Q1i7vZvpYe6hKIWMrqOem_3j9li_saDjpsS120-wX1xvr2pTD0JND54ye8hT11ummn5hzxTWaW8rFHGcrhhJWRyEwBLHs_ap5kW4KtZolrFhw84F7Zue-yWZxJxG59DRPuRQX6AoBWQ9UoVk0xiffoYTXI16VzBBwXq2HjqaDf3CUtzrQ_-RH7mCovM"></script>
+
+    <script type="text/javascript">
+      /*<![CDATA[*/
+      (function() {
+      var sz = document.createElement('script'); sz.type = 'text/javascript'; sz.async = true;
+      sz.src = 'https://siteimproveanalytics.com/js/siteanalyze_6340083.js';
+      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz, s);
+      })();
+      /*]]>*/
+    </script>
+  </body>
+  </html>

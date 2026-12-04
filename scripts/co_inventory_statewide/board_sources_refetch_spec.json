@@ -1,0 +1,119 @@
+[
+ {
+  "lgid": "us-co-board-911-services-enterprise",
+  "name": "911 Services Enterprise",
+  "ua": "browser",
+  "identity_url": "https://puc.colorado.gov/sites/puc/files/documents/911SE_Bylaws_MB_MG_Signed%20%282%29%20%282%29.pdf",
+  "records_url": "https://puc.colorado.gov/sites/puc/files/documents/911SE_Bylaws_MB_MG_Signed%20%282%29%20%282%29.pdf",
+  "robots_url": "https://puc.colorado.gov/robots.txt",
+  "expected_sha256": "sha256:ae8fc30e29beba24ee9e51f7c0ff181bc0c096369b72244367da2f2a896ff309"
+ },
+ {
+  "lgid": "us-co-board-advisory-committee-on-governmental-accounting",
+  "name": "Governmental Accounting, Advisory Committee on",
+  "ua": "browser",
+  "identity_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-47",
+  "records_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-47",
+  "robots_url": "https://www.colorado.gov/robots.txt",
+  "expected_sha256": "sha256:bce1e767a54a4f331ac9e441f48e9c225feee23272120cc832b2a9ea8f4739cc"
+ },
+ {
+  "lgid": "us-co-board-black-historical-and-cultural-studies-advisory-committee",
+  "name": "Black Historical and Cultural Studies Advisory Committee",
+  "ua": "browser",
+  "identity_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-52",
+  "records_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-52",
+  "robots_url": "https://www.colorado.gov/robots.txt",
+  "expected_sha256": "sha256:454e6fda9aa9a27f6835c5a57b26b778496460af1ab16cfdb33a9fd09f7b52e0"
+ },
+ {
+  "lgid": "us-co-board-colorado-sexual-assault-forensic-medical-evidence-review-board",
+  "name": "Colorado Sexual Assault Forensic Medical Evidence Review Board",
+  "ua": "browser",
+  "identity_url": "https://leg.colorado.gov/bills/SB25-304",
+  "records_url": "https://leg.colorado.gov/bills/SB25-304",
+  "robots_url": "https://leg.colorado.gov/robots.txt",
+  "expected_sha256": "sha256:bebc1ed902c62d969ee43667e80bff5f4b67d4a4a62cb72a986f16e7b2e55afa"
+ },
+ {
+  "lgid": "us-co-board-commission-on-property-tax",
+  "name": "Commission on Property Tax",
+  "ua": "browser",
+  "identity_url": "https://leg.colorado.gov/committees/2025A/year-round/CommissiononPropertyTax",
+  "records_url": "https://leg.colorado.gov/committees/2025A/year-round/CommissiononPropertyTax",
+  "robots_url": "https://leg.colorado.gov/robots.txt",
+  "expected_sha256": "sha256:302f9f86b9202b505b6f9bf676baa277e45d781eabeb7674c8f9f79d0811c2aa"
+ },
+ {
+  "lgid": "us-co-board-community-rail-safety-advisory-committee",
+  "name": "Community Rail Safety Advisory Committee",
+  "ua": "browser",
+  "identity_url": "https://puc.colorado.gov/sites/puc/files/documents/Community%20Agenda%209.24.24%20%281%29.pdf",
+  "records_url": "https://puc.colorado.gov/sites/puc/files/documents/Community%20Agenda%209.24.24%20%281%29.pdf",
+  "robots_url": "https://puc.colorado.gov/robots.txt",
+  "expected_sha256": "sha256:c15962bcdeac7ce2cbafa2eb6ed9727ddca3e2c23bd8e27a8c117113471da1c6"
+ },
+ {
+  "lgid": "us-co-board-coordinating-council-for-the-interstate-compact-on-educational-opportunity-for-military-children",
+  "name": "Coordinating Council for the Interstate Compact on Educational Opportunity for Military Children",
+  "ua": "browser",
+  "identity_url": "https://www.colorado.gov/governor/news/8996-gov-polis-announces-boards-and-commissions-appointments",
+  "records_url": "https://www.colorado.gov/governor/news/8996-gov-polis-announces-boards-and-commissions-appointments",
+  "robots_url": "https://www.colorado.gov/robots.txt",
+  "expected_sha256": "sha256:3f7a138789226804ac4953a18c95e868ed44dd56a3063c4105e7a7e66f12061f"
+ },
+ {
+  "lgid": "us-co-board-geologic-storage-stewardship-enterprise",
+  "name": "Geologic Storage Stewardship Enterprise",
+  "ua": "browser",
+  "identity_url": "https://leg.colorado.gov/sites/default/files/documents/2025A/bills/2025a_1165_01.pdf",
+  "records_url": "https://leg.colorado.gov/sites/default/files/documents/2025A/bills/2025a_1165_01.pdf",
+  "robots_url": "https://leg.colorado.gov/robots.txt",
+  "expected_sha256": "sha256:8e65f150caf8b0e12ba174fe59e89f4705c98a2316fb4c695677b055053c3477"
+ },
+ {
+  "lgid": "us-co-board-governor-s-board-of-ethics",
+  "name": "Ethics, Governor's Board of",
+  "ua": "browser",
+  "identity_url": "https://leg.colorado.gov/sites/default/files/images/olls/1994a_sl_216.pdf",
+  "records_url": "https://leg.colorado.gov/sites/default/files/images/olls/1994a_sl_216.pdf",
+  "robots_url": "https://leg.colorado.gov/robots.txt",
+  "expected_sha256": "sha256:650f525f60cf5b9bd0adf7843732e98d464dd1a1f414e0f016f1969d62bf715b"
+ },
+ {
+  "lgid": "us-co-board-independent-state-elected-official-pay-commission",
+  "name": "Independent State Elected Official Pay Commission",
+  "ua": "browser",
+  "identity_url": "https://dhr.colorado.gov/sites/dhr/files/documents/Independent%20State%20Elected%20Official%20Pay%20Report%202025%20Final_0.pdf",
+  "records_url": "https://dhr.colorado.gov/sites/dhr/files/documents/Independent%20State%20Elected%20Official%20Pay%20Report%202025%20Final_0.pdf",
+  "robots_url": "https://dhr.colorado.gov/robots.txt",
+  "expected_sha256": "sha256:142d6ba722c7ad53c6fd02d5194e733eb10597b43025269b4181d02616d997b0"
+ },
+ {
+  "lgid": "us-co-board-rural-and-frontier-hospital-capital-needs-task-force",
+  "name": "Rural and Frontier Hospital Capital Needs Task Force",
+  "ua": "browser",
+  "identity_url": "https://leg.colorado.gov/bills/hb25-1223",
+  "records_url": "https://leg.colorado.gov/bills/hb25-1223",
+  "robots_url": "https://leg.colorado.gov/robots.txt",
+  "expected_sha256": "sha256:da0f3e08ca1017f81cc8022243e8ad6223536602aaaff43508752eba99919e69"
+ },
+ {
+  "lgid": "us-co-board-uninsured-employer-board",
+  "name": "Uninsured Employer Board",
+  "ua": "browser",
+  "identity_url": "https://cdle.colorado.gov/injured-workers/colorado-uninsured-employer-fund",
+  "records_url": "https://cdle.colorado.gov/injured-workers/colorado-uninsured-employer-fund",
+  "robots_url": "https://cdle.colorado.gov/robots.txt",
+  "expected_sha256": "sha256:29c9127743409f9293052e39b8b5fe13efab58135d557a5f4d0c13dcc843299a"
+ },
+ {
+  "lgid": "us-co-board-workers-compensation-cost-containment-board",
+  "name": "Workers\u2019 Compensation Cost Containment Board",
+  "ua": "browser",
+  "identity_url": "https://cdle.colorado.gov/sites/cdle/files/Premium_Cost_Containment_Rules_of_Procedure_Prior_to_2017.pdf",
+  "records_url": "https://cdle.colorado.gov/sites/cdle/files/Premium_Cost_Containment_Rules_of_Procedure_Prior_to_2017.pdf",
+  "robots_url": "https://cdle.colorado.gov/robots.txt",
+  "expected_sha256": "sha256:c5b5eb0906ddb2a3c867210f7c25c5ca11bb5948633cd39a914644dabdd311f7"
+ }
+]

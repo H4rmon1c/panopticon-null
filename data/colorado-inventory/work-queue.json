@@ -1,6 +1,6 @@
 {
  "schema_version": "pnull-work-queue-v1",
- "updated_at": "2026-12-04T13:30:00Z",
+ "updated_at": "2026-12-04T18:15:00Z",
  "batches": [
   {
    "id": "baseline-reproduction",
@@ -134,6 +134,18 @@
    "held": 0,
    "unresolved": 1,
    "notes": "20 unresolved batch-1 candidates worked individually: 19 verified (HTTP 200 + every significant name token on the official page or official record; robots preserved), 1 unresolved (Poudre Fire Authority, HTTP 403 on all paths from this egress). 8 verified record endpoints carried as records_source. Codes 81/85 remain explicitly unresolved (raw DOLA rows: 81=Confluence ECD SD 68260, 85=Front Range Passenger Rail 67661). Evidence: fixtures/co-inventory/statewide/authority-verifications-b2.json + raw fetch files. docs/colorado-authorities-batch2.md."
+  },
+  {
+   "id": "unlinked-board-sources",
+   "status": "complete",
+   "register": "Governor's Boards and Commissions Directory 2026-12-01 (23 unlinked rows) + independent official records",
+   "bodies_added": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "unresolved": 1,
+   "notes": "23 previously unlinked board bodies investigated against independent official sources: 19 exact-name verified (official page/record, HTTP 200, every significant name token), 3 verified with a documented register-vs-official name variant (Examiners 'Heath'/'Heat'; School Safety 'Research'/'Resource' Center; CBI 'Commission'/'Committee' per Executive Order B 2024 002), 1 unresolved (Colorado River Adaptive Management Work Group; the federal Glen Canyon Dam AMWG is a distinct entity). Bodies are not re-added (already in boards-directory.json); this links them to official sources. Evidence: fixtures/co-inventory/statewide/board-official-sources.json + board-sources-verify*.json + board-sources-bodies/. docs/colorado-unlinked-boards-sources.md."
   }
  ],
  "next_batch": {

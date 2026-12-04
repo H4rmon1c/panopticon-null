@@ -35,6 +35,7 @@ ARTIFACTS = {
     "lookback_shortlist": "data/colorado-inventory/lookback-shortlist.json",
     "statewide_additions": "data/colorado-inventory/statewide-additions.json",
     "authorities": "data/colorado-inventory/authorities.json",
+    "board_official_sources": "fixtures/co-inventory/statewide/board-official-sources.json",
     "public_snapshot": "web/panopticon-terminal/public/public-snapshot.json",
     "research_signals": "web/panopticon-terminal/public/research-signals.json",
     "geography": "web/panopticon-terminal/geography/colorado-jurisdictions.json",
@@ -67,6 +68,7 @@ def build() -> dict:
     school_audit = loaded["school_records_audit"]
     dola_types = loaded["dola_type_reconciliation"]
     lookback = loaded["lookback_shortlist"]
+    board_official_sources = loaded["board_official_sources"]
 
     classes = []
     for register in registers:
@@ -201,6 +203,12 @@ def build() -> dict:
                     "unlinked_bodies": board_packet["triage"]["unlinked_bodies"]["count"],
                 },
             },
+            "unlinked_boards": {
+                "unlinked_in_register": board_official_sources["totals"]["unlinked_in_register"],
+                "with_independent_official_source": board_official_sources["totals"]["verified"] + board_official_sources["totals"]["verified_name_variant"],
+                "name_variants_documented": board_official_sources["totals"]["verified_name_variant"],
+                "unresolved": board_official_sources["totals"]["unresolved"],
+            },
             "dola_types": {
                 "rows": dola_types["totals"]["dola_rows"],
                 "classified_type_codes": dola_types["totals"]["classified_type_codes"],
@@ -228,7 +236,7 @@ def build() -> dict:
             "the live DOLA lgTypeId dictionary is unavailable; 2 current type codes remain unclassified (81 Confluence Early Childhood Development Special District, 85 Front Range Passenger Rail District)",
             "of the 26 unique authority/intergovernmental DOLA candidate rows, 25 are individually verified (authorities.json) and 1 remains unresolved (Poudre Fire Authority, official site HTTP 403 from this egress, re-verified 2026-12-04)",
             "the first measured lookback is blocked: 0 of 28 candidate record sources is permitted (0 measured body-months)",
-            "88 board pages and 25 candidate links are robots-blocked; 23 board bodies have no official link",
+            "88 board pages and 25 candidate links are robots-blocked; of the 23 previously unlinked board bodies, 22 now have independent official sources (19 exact-name, 3 documented name variants); 1 remains unresolved (Colorado River Adaptive Management Work Group)",
             "0 of 11 motion sidecars is a released atlas decision",
             "private capture store, OCR sandbox, and bwrap are absent in this checkout; no live collection or OCR repair was run",
             "two C.R.S. PDFs were hashed but not committed (size); section extracts are committed",

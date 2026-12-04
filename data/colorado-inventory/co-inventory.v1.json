@@ -69,6 +69,11 @@
    "bytes": 23540,
    "sha256": "sha256:2775badf280ce2bcdaa99bc1d0c5e953625fef5e50188d61eb7ac23cc3313096"
   },
+  "board_official_sources": {
+   "path": "fixtures/co-inventory/statewide/board-official-sources.json",
+   "bytes": 29905,
+   "sha256": "sha256:a97b77d76b5891161e24f80c7979b084dedf3ddf3ece43944145443cd3d35f9a"
+  },
   "public_snapshot": {
    "path": "web/panopticon-terminal/public/public-snapshot.json",
    "bytes": 315500,
@@ -255,6 +260,12 @@
     "unlinked_bodies": 23
    }
   },
+  "unlinked_boards": {
+   "unlinked_in_register": 23,
+   "with_independent_official_source": 22,
+   "name_variants_documented": 3,
+   "unresolved": 1
+  },
   "dola_types": {
    "rows": 3813,
    "classified_type_codes": 34,
@@ -282,7 +293,7 @@
   "the live DOLA lgTypeId dictionary is unavailable; 2 current type codes remain unclassified (81 Confluence Early Childhood Development Special District, 85 Front Range Passenger Rail District)",
   "of the 26 unique authority/intergovernmental DOLA candidate rows, 25 are individually verified (authorities.json) and 1 remains unresolved (Poudre Fire Authority, official site HTTP 403 from this egress, re-verified 2026-12-04)",
   "the first measured lookback is blocked: 0 of 28 candidate record sources is permitted (0 measured body-months)",
-  "88 board pages and 25 candidate links are robots-blocked; 23 board bodies have no official link",
+  "88 board pages and 25 candidate links are robots-blocked; of the 23 previously unlinked board bodies, 22 now have independent official sources (19 exact-name, 3 documented name variants); 1 remains unresolved (Colorado River Adaptive Management Work Group)",
   "0 of 11 motion sidecars is a released atlas decision",
   "private capture store, OCR sandbox, and bwrap are absent in this checkout; no live collection or OCR repair was run",
   "two C.R.S. PDFs were hashed but not committed (size); section extracts are committed",

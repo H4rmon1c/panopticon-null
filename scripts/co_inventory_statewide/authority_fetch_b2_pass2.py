@@ -43,6 +43,9 @@ def same_reg_domain(a: str, b: str) -> bool:
     return a == b or a.endswith("." + b) or b.endswith("." + a)
 
 
+MAX_BYTES_OVERRIDE = 30 * 1024 * 1024
+
+
 def fetch(url: str, ua: str) -> dict:
     parts = urlsplit(url)
     host = (parts.hostname or "").lower()
@@ -93,6 +96,7 @@ def fetch(url: str, ua: str) -> dict:
                 result.update({"error": f"redirect left registrable domain: {loc}", "http": status})
                 return result
             result["redirects"].append({"status": status, "to": nxt})
+            result["final_url"] = nxt
             url, parts = nxt, urlsplit(nxt)
             path = parts.path or "/"
             if parts.query:
@@ -102,8 +106,9 @@ def fetch(url: str, ua: str) -> dict:
             wait_host(host)
             continue
         break
-    if len(body) > MAX_BYTES:
-        body = body[:MAX_BYTES]
+    cap = MAX_BYTES_OVERRIDE
+    if len(body) > cap:
+        body = body[:cap]
         result["truncated"] = True
     result.update({
         "http": status,

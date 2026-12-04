@@ -1,0 +1,610 @@
+{
+ "schema_version": "pnull-board-official-sources-v1",
+ "note": "Independent official sources for the 23 unlinked board bodies in board-records-review-packet.json (triage.unlinked_bodies). verified = HTTP 200 and every significant register-name token on the official page/record (space-tolerant for kerned PDF text). verified_name_variant = one documented token difference between the register and the official establishing record. Raw fetch evidence: board-sources-verify.json, board-sources-verify-B.json, board-sources-verify-C.json and the cited body files.",
+ "retrieved_at": "2026-12-04T17:30:00Z",
+ "totals": {
+  "unlinked_in_register": 23,
+  "verified": 19,
+  "verified_name_variant": 3,
+  "unresolved": 1
+ },
+ "rows": [
+  {
+   "board_id": "us-co-board-911-services-enterprise",
+   "name": "911 Services Enterprise",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 3,
+   "matched": 3,
+   "identity": {
+    "requested_url": "https://puc.colorado.gov/sites/puc/files/documents/911SE_Bylaws_MB_MG_Signed%20%282%29%20%282%29.pdf",
+    "final_url": "https://puc.colorado.gov/sites/g/files/lrnvjt4556/files/documents/911SE_Bylaws_MB_MG_Signed%20%282%29%20%282%29.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:ae8fc30e29beba24ee9e51f7c0ff181bc0c096369b72244367da2f2a896ff309",
+    "bytes": 233076,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "note": "canonical URL after redirect: https://puc.colorado.gov/sites/g/files/lrnvjt4556/files/documents/911SE_Bylaws_MB_MG_Signed%20%282%29%20%282%29.pdf"
+   },
+   "records": {
+    "requested_url": "https://puc.colorado.gov/sites/puc/files/documents/911SE_Bylaws_MB_MG_Signed%20%282%29%20%282%29.pdf",
+    "final_url": "https://puc.colorado.gov/sites/puc/files/documents/911SE_Bylaws_MB_MG_Signed%20%282%29%20%282%29.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:ae8fc30e29beba24ee9e51f7c0ff181bc0c096369b72244367da2f2a896ff309",
+    "bytes": 233076,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify-D.json"
+  },
+  {
+   "board_id": "us-co-board-advisory-committee-on-governmental-accounting",
+   "name": "Governmental Accounting, Advisory Committee on",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 5,
+   "matched": 5,
+   "identity": {
+    "requested_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-47",
+    "final_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-47",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:c1726599dde876fb988c72854e9cb9f571d5c3f522d31d17ae4aef42ebb301fc",
+    "bytes": 205962,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "note": null
+   },
+   "records": {
+    "requested_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-47",
+    "final_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-47",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:c1726599dde876fb988c72854e9cb9f571d5c3f522d31d17ae4aef42ebb301fc",
+    "bytes": 205962,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify-E2.json"
+  },
+  {
+   "board_id": "us-co-board-black-historical-and-cultural-studies-advisory-committee",
+   "name": "Black Historical and Cultural Studies Advisory Committee",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 6,
+   "matched": 6,
+   "identity": {
+    "requested_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-52",
+    "final_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-52",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:f18957283c6d5c23be1a21b750543bf4d76aef25fa083d2d46077d7b7743f4b1",
+    "bytes": 206374,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "note": null
+   },
+   "records": {
+    "requested_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-52",
+    "final_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-52",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:f18957283c6d5c23be1a21b750543bf4d76aef25fa083d2d46077d7b7743f4b1",
+    "bytes": 206374,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify-E2.json"
+  },
+  {
+   "board_id": "us-co-board-colorado-energy-research-authority",
+   "name": "Energy Research Authority, Colorado",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 4,
+   "matched": 4,
+   "identity": {
+    "requested_url": "https://leg.colorado.gov/sites/default/files/14energy_legis.pdf",
+    "final_url": "https://leg.colorado.gov/sites/default/files/14energy_legis.pdf",
+    "http": 200,
+    "content_type": null,
+    "sha256": "sha256:16cd525b7d45b6911a6f42d7f916da495e8bf3bbf74f03a8031d3b1dd4604aa8",
+    "bytes": 253950,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": null,
+   "evidence": "curl 2026-12-04 (leg bill page / official PDF)"
+  },
+  {
+   "board_id": "us-co-board-colorado-river-adaptive-management-work-group",
+   "name": "Colorado River Adaptive Management Work Group",
+   "state": "unresolved",
+   "name_variant": null,
+   "name_tokens": 6,
+   "matched": 0,
+   "identity": null,
+   "records": null,
+   "reason": "no official record naming the body located 2026-12-04; the federal Glen Canyon Dam Adaptive Management Work Group (USBR) is a distinct entity and was not conflated"
+  },
+  {
+   "board_id": "us-co-board-colorado-sexual-assault-forensic-medical-evidence-review-board",
+   "name": "Colorado Sexual Assault Forensic Medical Evidence Review Board",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 8,
+   "matched": 8,
+   "identity": {
+    "requested_url": "https://leg.colorado.gov/bills/SB25-304",
+    "final_url": "https://leg.colorado.gov/bills/SB25-304",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:526614fe5855bfa12e4dfb2a4f92608ffb90f16d76c5eb2e65567de7bc364d7e",
+    "bytes": 122741,
+    "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+    "note": null
+   },
+   "records": {
+    "requested_url": "https://leg.colorado.gov/bills/SB25-304",
+    "final_url": "https://leg.colorado.gov/bills/SB25-304",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:526614fe5855bfa12e4dfb2a4f92608ffb90f16d76c5eb2e65567de7bc364d7e",
+    "bytes": 122741,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify-E2.json"
+  },
+  {
+   "board_id": "us-co-board-commission-on-property-tax",
+   "name": "Commission on Property Tax",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 4,
+   "matched": 4,
+   "identity": {
+    "requested_url": "https://leg.colorado.gov/committees/2025A/year-round/CommissiononPropertyTax",
+    "final_url": "https://leg.colorado.gov/committees/2025A/year-round/CommissiononPropertyTax",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e5dcd4f15ca9f09768abaa899786319b5e093496787d9fabf4b55faefac48fde",
+    "bytes": 64413,
+    "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+    "note": null
+   },
+   "records": {
+    "requested_url": "https://leg.colorado.gov/committees/2025A/year-round/CommissiononPropertyTax",
+    "final_url": "https://leg.colorado.gov/committees/2025A/year-round/CommissiononPropertyTax",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e5dcd4f15ca9f09768abaa899786319b5e093496787d9fabf4b55faefac48fde",
+    "bytes": 64413,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify-E2.json"
+  },
+  {
+   "board_id": "us-co-board-community-rail-safety-advisory-committee",
+   "name": "Community Rail Safety Advisory Committee",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 5,
+   "matched": 5,
+   "identity": {
+    "requested_url": "https://puc.colorado.gov/sites/puc/files/documents/Community%20Agenda%209.24.24%20%281%29.pdf",
+    "final_url": "https://puc.colorado.gov/sites/g/files/lrnvjt4556/files/documents/Community%20Agenda%209.24.24%20%281%29.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:c15962bcdeac7ce2cbafa2eb6ed9727ddca3e2c23bd8e27a8c117113471da1c6",
+    "bytes": 163911,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "note": "canonical URL after redirect: https://puc.colorado.gov/sites/g/files/lrnvjt4556/files/documents/Community%20Agenda%209.24.24%20%281%29.pdf"
+   },
+   "records": {
+    "requested_url": "https://puc.colorado.gov/sites/puc/files/documents/Community%20Agenda%209.24.24%20%281%29.pdf",
+    "final_url": "https://puc.colorado.gov/sites/puc/files/documents/Community%20Agenda%209.24.24%20%281%29.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:c15962bcdeac7ce2cbafa2eb6ed9727ddca3e2c23bd8e27a8c117113471da1c6",
+    "bytes": 163911,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify-D.json"
+  },
+  {
+   "board_id": "us-co-board-coordinating-council-for-the-interstate-compact-on-educational-opportunity-for-military-children",
+   "name": "Coordinating Council for the Interstate Compact on Educational Opportunity for Military Children",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 9,
+   "matched": 9,
+   "identity": {
+    "requested_url": "https://www.colorado.gov/governor/news/8996-gov-polis-announces-boards-and-commissions-appointments",
+    "final_url": "https://www.colorado.gov/governor/news/8996-gov-polis-announces-boards-and-commissions-appointments",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:9d4138256fc7ce372500532dbc332441ca606e2acca3abb5df8f1490f65d999d",
+    "bytes": 116356,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "note": null
+   },
+   "records": {
+    "requested_url": "https://www.colorado.gov/governor/news/8996-gov-polis-announces-boards-and-commissions-appointments",
+    "final_url": "https://www.colorado.gov/governor/news/8996-gov-polis-announces-boards-and-commissions-appointments",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:9d4138256fc7ce372500532dbc332441ca606e2acca3abb5df8f1490f65d999d",
+    "bytes": 116356,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify-E2.json"
+  },
+  {
+   "board_id": "us-co-board-examiners-of-water-well-and-ground-heath-exchanger-contractors",
+   "name": "Examiners of Water Well and Ground Heath Exchanger Contractors",
+   "state": "verified_name_variant",
+   "name_variant": "register typo: 'Heath' (directory) vs official 'Heat' (DWR page; C.R.S. 37-91-103)",
+   "name_tokens": 7,
+   "matched": 6,
+   "identity": {
+    "requested_url": "https://dwr.colorado.gov/public-information/boards-and-commissions",
+    "final_url": "https://dwr.colorado.gov/public-information/boards-and-commissions",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e441f81fda447432bf2de7768ce1602de45cdf78816a66bc6dfb31e86028a345",
+    "bytes": 68485,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://dwr.colorado.gov/public-information/boards-and-commissions",
+    "final_url": "https://dwr.colorado.gov/public-information/boards-and-commissions",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e441f81fda447432bf2de7768ce1602de45cdf78816a66bc6dfb31e86028a345",
+    "bytes": 68485,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify-B.json"
+  },
+  {
+   "board_id": "us-co-board-forensic-services-commission-colorado-bureau-of-investigation",
+   "name": "Colorado Bureau of Investigation, Forensic Services Commission",
+   "state": "verified_name_variant",
+   "name_variant": "register 'Forensic Services Commission' vs official 'Forensic Services Committee' (Executive Order B 2024 002; cbi.colorado.gov)",
+   "name_tokens": 6,
+   "matched": 5,
+   "identity": {
+    "requested_url": "https://spl.cde.state.co.us/artemis/goserials/go4311internet/go43112024002internet.pdf",
+    "final_url": "https://spl.cde.state.co.us/artemis/goserials/go4311internet/go43112024002internet.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:b282b7b51e61940274bfd3e66b5830d30bbcd78799a55d4ff24e7751957eea22",
+    "bytes": 95261,
+    "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)"
+   },
+   "records": {
+    "requested_url": "https://spl.cde.state.co.us/artemis/goserials/go4311internet/go43112024002internet.pdf",
+    "final_url": "https://spl.cde.state.co.us/artemis/goserials/go4311internet/go43112024002internet.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:b282b7b51e61940274bfd3e66b5830d30bbcd78799a55d4ff24e7751957eea22",
+    "bytes": 95261,
+    "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify-C.json"
+  },
+  {
+   "board_id": "us-co-board-geologic-storage-stewardship-enterprise",
+   "name": "Geologic Storage Stewardship Enterprise",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 4,
+   "matched": 4,
+   "identity": {
+    "requested_url": "https://leg.colorado.gov/sites/default/files/documents/2025A/bills/2025a_1165_01.pdf",
+    "final_url": "https://content.leg.colorado.gov/sites/default/files/documents/2025A/bills/2025a_1165_01.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:8e65f150caf8b0e12ba174fe59e89f4705c98a2316fb4c695677b055053c3477",
+    "bytes": 304796,
+    "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+    "note": "canonical URL after redirect: https://content.leg.colorado.gov/sites/default/files/documents/2025A/bills/2025a_1165_01.pdf"
+   },
+   "records": {
+    "requested_url": "https://leg.colorado.gov/sites/default/files/documents/2025A/bills/2025a_1165_01.pdf",
+    "final_url": "https://leg.colorado.gov/sites/default/files/documents/2025A/bills/2025a_1165_01.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:8e65f150caf8b0e12ba174fe59e89f4705c98a2316fb4c695677b055053c3477",
+    "bytes": 304796,
+    "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify-D.json"
+  },
+  {
+   "board_id": "us-co-board-governor-s-board-of-ethics",
+   "name": "Ethics, Governor's Board of",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 4,
+   "matched": 4,
+   "identity": {
+    "requested_url": "https://leg.colorado.gov/sites/default/files/images/olls/1994a_sl_216.pdf",
+    "final_url": "https://content.leg.colorado.gov/sites/default/files/images/olls/1994a_sl_216.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:650f525f60cf5b9bd0adf7843732e98d464dd1a1f414e0f016f1969d62bf715b",
+    "bytes": 19196,
+    "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+    "note": "canonical URL after redirect: https://content.leg.colorado.gov/sites/default/files/images/olls/1994a_sl_216.pdf"
+   },
+   "records": {
+    "requested_url": "https://leg.colorado.gov/sites/default/files/images/olls/1994a_sl_216.pdf",
+    "final_url": "https://leg.colorado.gov/sites/default/files/images/olls/1994a_sl_216.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:650f525f60cf5b9bd0adf7843732e98d464dd1a1f414e0f016f1969d62bf715b",
+    "bytes": 19196,
+    "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify-D.json"
+  },
+  {
+   "board_id": "us-co-board-independent-judicial-discipline-adjudicative-board",
+   "name": "Independent Judicial Discipline Adjudicative Board",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 5,
+   "matched": 5,
+   "identity": {
+    "requested_url": "https://leg.colorado.gov/bills/hcr23-1001",
+    "final_url": "https://leg.colorado.gov/bills/hcr23-1001",
+    "http": 200,
+    "content_type": null,
+    "sha256": "sha256:57f3552763cad491355b55ebf1e2fe3f33856960ae53c30e20599d753f045bac",
+    "bytes": 125656,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": null,
+   "evidence": "curl 2026-12-04 (leg bill page / official PDF)"
+  },
+  {
+   "board_id": "us-co-board-independent-state-elected-official-pay-commission",
+   "name": "Independent State Elected Official Pay Commission",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 6,
+   "matched": 6,
+   "identity": {
+    "requested_url": "https://dhr.colorado.gov/sites/dhr/files/documents/Independent%20State%20Elected%20Official%20Pay%20Report%202025%20Final_0.pdf",
+    "final_url": "https://dhr.colorado.gov/sites/g/files/lrnvjt4651/files/documents/Independent%20State%20Elected%20Official%20Pay%20Report%202025%20Final_0.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:142d6ba722c7ad53c6fd02d5194e733eb10597b43025269b4181d02616d997b0",
+    "bytes": 269170,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "note": "canonical URL after redirect: https://dhr.colorado.gov/sites/g/files/lrnvjt4651/files/documents/Independent%20State%20Elected%20Official%20Pay%20Report%202025%20Final_0.pdf"
+   },
+   "records": {
+    "requested_url": "https://dhr.colorado.gov/sites/dhr/files/documents/Independent%20State%20Elected%20Official%20Pay%20Report%202025%20Final_0.pdf",
+    "final_url": "https://dhr.colorado.gov/sites/dhr/files/documents/Independent%20State%20Elected%20Official%20Pay%20Report%202025%20Final_0.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:142d6ba722c7ad53c6fd02d5194e733eb10597b43025269b4181d02616d997b0",
+    "bytes": 269170,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify-D.json"
+  },
+  {
+   "board_id": "us-co-board-public-guardianship-commission",
+   "name": "Public Guardianship Commission",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 3,
+   "matched": 3,
+   "identity": {
+    "requested_url": "https://colorado-opg.org/wp-content/uploads/simple-file-list/Published/2-Board-Meeting-Notices-and-Agendas/OPG-Commission-Meeting-Notice-and-Agenda-Archive/2022-05-31-OPG-Commision-Special-Meeting-Notice-and-Agenda.pdf",
+    "final_url": "https://colorado-opg.org/wp-content/uploads/simple-file-list/Published/2-Board-Meeting-Notices-and-Agendas/OPG-Commission-Meeting-Notice-and-Agenda-Archive/2022-05-31-OPG-Commision-Special-Meeting-Notice-and-Agenda.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:c2ae39f9dd9b1ec69694b63ce0864437a308b7eff97b057bdb40139d45188600",
+    "bytes": 218776,
+    "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)"
+   },
+   "records": {
+    "requested_url": "https://colorado-opg.org/wp-content/uploads/simple-file-list/Published/2-Board-Meeting-Notices-and-Agendas/OPG-Commission-Meeting-Notice-and-Agenda-Archive/2022-05-31-OPG-Commision-Special-Meeting-Notice-and-Agenda.pdf",
+    "final_url": "https://colorado-opg.org/wp-content/uploads/simple-file-list/Published/2-Board-Meeting-Notices-and-Agendas/OPG-Commission-Meeting-Notice-and-Agenda-Archive/2022-05-31-OPG-Commision-Special-Meeting-Notice-and-Agenda.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:c2ae39f9dd9b1ec69694b63ce0864437a308b7eff97b057bdb40139d45188600",
+    "bytes": 218776,
+    "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify-C.json"
+  },
+  {
+   "board_id": "us-co-board-regional-planning-roundtable-commission",
+   "name": "Regional Planning Roundtable Commission",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 4,
+   "matched": 4,
+   "identity": {
+    "requested_url": "https://dlg.colorado.gov/regional-roundtables",
+    "final_url": "https://dlg.colorado.gov/regional-roundtables",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:6e43b5a2df6b458a3cf633f863828ead19ad08adecde58ae03ac37394bfbac37",
+    "bytes": 168145,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "note": null
+   },
+   "records": {
+    "requested_url": "https://dlg.colorado.gov/regional-roundtables",
+    "final_url": "https://dlg.colorado.gov/regional-roundtables",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:6e43b5a2df6b458a3cf633f863828ead19ad08adecde58ae03ac37394bfbac37",
+    "bytes": 168145,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify-E2.json"
+  },
+  {
+   "board_id": "us-co-board-rocky-mountain-low-level-radioactive-waste-compact",
+   "name": "Rocky Mountain Low-Level Radioactive Waste Compact",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 7,
+   "matched": 7,
+   "identity": {
+    "requested_url": "https://www.rmllwb.us/",
+    "final_url": "https://www.rmllwb.us/",
+    "http": 200,
+    "content_type": "text/html;charset=utf-8",
+    "sha256": "sha256:26025f021cf68fc3637f669a721c59c54c256a20d2474601aa66c096ca6b2247",
+    "bytes": 146160,
+    "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)"
+   },
+   "records": {
+    "requested_url": "https://www.rmllwb.us/",
+    "final_url": "https://www.rmllwb.us/",
+    "http": 200,
+    "content_type": "text/html;charset=utf-8",
+    "sha256": "sha256:26025f021cf68fc3637f669a721c59c54c256a20d2474601aa66c096ca6b2247",
+    "bytes": 146160,
+    "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify.json"
+  },
+  {
+   "board_id": "us-co-board-rural-and-frontier-hospital-capital-needs-task-force",
+   "name": "Rural and Frontier Hospital Capital Needs Task Force",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 7,
+   "matched": 7,
+   "identity": {
+    "requested_url": "https://leg.colorado.gov/bills/hb25-1223",
+    "final_url": "https://leg.colorado.gov/bills/hb25-1223",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:0a7db1c8c9f68adbcf05ccaf2398fa3f3e8845b283d7708e6b8ce38578db4312",
+    "bytes": 117274,
+    "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+    "note": null
+   },
+   "records": {
+    "requested_url": "https://leg.colorado.gov/bills/hb25-1223",
+    "final_url": "https://leg.colorado.gov/bills/hb25-1223",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:0a7db1c8c9f68adbcf05ccaf2398fa3f3e8845b283d7708e6b8ce38578db4312",
+    "bytes": 117274,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify-E2.json"
+  },
+  {
+   "board_id": "us-co-board-school-safety-research-center-advisory-board",
+   "name": "School Safety Research Center Advisory Board",
+   "state": "verified_name_variant",
+   "name_variant": "register 'Research Center' vs official 'School Safety Resource Center' (C.R.S. 24-33.5-1801; oss.colorado.gov)",
+   "name_tokens": 6,
+   "matched": 5,
+   "identity": {
+    "requested_url": "https://oss.colorado.gov/about-us/advisory-board",
+    "final_url": "https://oss.colorado.gov/about-us/advisory-board",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:adfdc73272d46d09ccf6811b5453ed3d8af7403ed015d709440889dac778a318",
+    "bytes": 78474,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "note": null
+   },
+   "records": {
+    "requested_url": "https://oss.colorado.gov/about-us/advisory-board",
+    "final_url": "https://oss.colorado.gov/about-us/advisory-board",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:adfdc73272d46d09ccf6811b5453ed3d8af7403ed015d709440889dac778a318",
+    "bytes": 78474,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify-E2.json"
+  },
+  {
+   "board_id": "us-co-board-small-business-recovery-loan-program-oversight-board",
+   "name": "Small Business Recovery Loan Program Oversight Board",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 7,
+   "matched": 7,
+   "identity": {
+    "requested_url": "https://leg.colorado.gov/bills/hb20-1413",
+    "final_url": "https://leg.colorado.gov/bills/hb20-1413",
+    "http": 200,
+    "content_type": null,
+    "sha256": "sha256:f0cfccf41c46a57e110d38a72e3dc48785601f17351d3d9a1da3a6b872907971",
+    "bytes": 119700,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": null,
+   "evidence": "curl 2026-12-04 (leg bill page / official PDF)"
+  },
+  {
+   "board_id": "us-co-board-uninsured-employer-board",
+   "name": "Uninsured Employer Board",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 3,
+   "matched": 3,
+   "identity": {
+    "requested_url": "https://cdle.colorado.gov/injured-workers/colorado-uninsured-employer-fund",
+    "final_url": "https://cdle.colorado.gov/dwc/injured-workers/colorado-uninsured-employer-fund",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:3b6669244ae8f48ef9ba11764ff07583732293a4f79d8537465fa26fe759eb71",
+    "bytes": 125299,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "note": "canonical URL after redirect: https://cdle.colorado.gov/dwc/injured-workers/colorado-uninsured-employer-fund"
+   },
+   "records": {
+    "requested_url": "https://cdle.colorado.gov/injured-workers/colorado-uninsured-employer-fund",
+    "final_url": "https://cdle.colorado.gov/dwc/injured-workers/colorado-uninsured-employer-fund",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:3b6669244ae8f48ef9ba11764ff07583732293a4f79d8537465fa26fe759eb71",
+    "bytes": 125299,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "note": "canonical URL after redirect: https://cdle.colorado.gov/dwc/injured-workers/colorado-uninsured-employer-fund"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify-E2.json"
+  },
+  {
+   "board_id": "us-co-board-workers-compensation-cost-containment-board",
+   "name": "Workers\u2019 Compensation Cost Containment Board",
+   "state": "verified",
+   "name_variant": null,
+   "name_tokens": 5,
+   "matched": 5,
+   "identity": {
+    "requested_url": "https://cdle.colorado.gov/sites/cdle/files/Premium_Cost_Containment_Rules_of_Procedure_Prior_to_2017.pdf",
+    "final_url": "https://cdle.colorado.gov/sites/g/files/lrnvjt4661/files/Premium_Cost_Containment_Rules_of_Procedure_Prior_to_2017.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:c5b5eb0906ddb2a3c867210f7c25c5ca11bb5948633cd39a914644dabdd311f7",
+    "bytes": 104698,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "note": "canonical URL after redirect: https://cdle.colorado.gov/sites/g/files/lrnvjt4661/files/Premium_Cost_Containment_Rules_of_Procedure_Prior_to_2017.pdf"
+   },
+   "records": {
+    "requested_url": "https://cdle.colorado.gov/sites/cdle/files/Premium_Cost_Containment_Rules_of_Procedure_Prior_to_2017.pdf",
+    "final_url": "https://cdle.colorado.gov/sites/cdle/files/Premium_Cost_Containment_Rules_of_Procedure_Prior_to_2017.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:c5b5eb0906ddb2a3c867210f7c25c5ca11bb5948633cd39a914644dabdd311f7",
+    "bytes": 104698,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "evidence": "fixtures/co-inventory/statewide/board-sources-verify-D.json"
+  }
+ ]
+}

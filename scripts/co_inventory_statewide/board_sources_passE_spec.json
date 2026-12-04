@@ -1,0 +1,18 @@
+[
+ {
+  "lgid": "us-co-board-regional-planning-roundtable-commission",
+  "name": "Regional Planning Roundtable Commission",
+  "ua": "browser",
+  "identity_url": "https://dlg.colorado.gov/regional-roundtables",
+  "records_url": "https://dlg.colorado.gov/regional-roundtables",
+  "robots_url": null
+ },
+ {
+  "lgid": "us-co-board-school-safety-research-center-advisory-board",
+  "name": "School Safety Research Center Advisory Board",
+  "ua": "browser",
+  "identity_url": "https://oss.colorado.gov/about-us/advisory-board",
+  "records_url": "https://oss.colorado.gov/about-us/advisory-board",
+  "robots_url": null
+ }
+]

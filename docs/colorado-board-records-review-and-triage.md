@@ -101,3 +101,13 @@ python3 scripts/co_inventory_statewide/build_board_review_packet.py
 python3 scripts/co_inventory_statewide/build_board_review_packet.py --check
 python3 scripts/co_inventory_statewide/test_board_review_packet.py
 ```
+
+## 6. Addendum (2026-12-04)
+
+The 23 `unlinked_bodies` were investigated against independent official sources:
+**22 resolved** (19 exact-name, 3 documented name variants), **1 unresolved**
+(Colorado River Adaptive Management Work Group). See
+[colorado-unlinked-boards-sources.md](colorado-unlinked-boards-sources.md) and
+`fixtures/co-inventory/statewide/board-official-sources.json`. These sources are
+content-verified, not policy-reviewed; the owner-attestation workflow above still
+governs capture.

@@ -1,0 +1,303 @@
+{
+ "pass": "E2",
+ "entries": [
+  {
+   "lgid": "us-co-board-advisory-committee-on-governmental-accounting",
+   "name": "Governmental Accounting, Advisory Committee on",
+   "roles": {
+    "identity": {
+     "requested_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-47",
+     "final_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-47",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=UTF-8",
+     "bytes": 205991,
+     "sha256": "sha256:5154053b03f3a8abbef32a282a70622500c3028e1a3323f463771e16ab868e47",
+     "server": "nginx",
+     "date": "Fri, 04 Dec 2026 20:30:20 GMT",
+     "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.colorado.gov_governor_news_gov-polis-announces-boards-and-commissions-appointments-47.bin"
+    },
+    "records": {
+     "requested_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-47",
+     "final_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-47",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=UTF-8",
+     "bytes": 205991,
+     "sha256": "sha256:5154053b03f3a8abbef32a282a70622500c3028e1a3323f463771e16ab868e47",
+     "server": "nginx",
+     "date": "Fri, 04 Dec 2026 20:30:20 GMT",
+     "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.colorado.gov_governor_news_gov-polis-announces-boards-and-commissions-appointments-47.bin"
+    }
+   }
+  },
+  {
+   "lgid": "us-co-board-black-historical-and-cultural-studies-advisory-committee",
+   "name": "Black Historical and Cultural Studies Advisory Committee",
+   "roles": {
+    "identity": {
+     "requested_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-52",
+     "final_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-52",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=UTF-8",
+     "bytes": 206374,
+     "sha256": "sha256:f18957283c6d5c23be1a21b750543bf4d76aef25fa083d2d46077d7b7743f4b1",
+     "server": "nginx",
+     "date": "Fri, 04 Dec 2026 20:30:23 GMT",
+     "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.colorado.gov_governor_news_gov-polis-announces-boards-and-commissions-appointments-52.bin"
+    },
+    "records": {
+     "requested_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-52",
+     "final_url": "https://www.colorado.gov/governor/news/gov-polis-announces-boards-and-commissions-appointments-52",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=UTF-8",
+     "bytes": 206374,
+     "sha256": "sha256:f18957283c6d5c23be1a21b750543bf4d76aef25fa083d2d46077d7b7743f4b1",
+     "server": "nginx",
+     "date": "Fri, 04 Dec 2026 20:30:23 GMT",
+     "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.colorado.gov_governor_news_gov-polis-announces-boards-and-commissions-appointments-52.bin"
+    }
+   }
+  },
+  {
+   "lgid": "us-co-board-colorado-sexual-assault-forensic-medical-evidence-review-board",
+   "name": "Colorado Sexual Assault Forensic Medical Evidence Review Board",
+   "roles": {
+    "identity": {
+     "requested_url": "https://leg.colorado.gov/bills/SB25-304",
+     "final_url": "https://leg.colorado.gov/bills/SB25-304",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 122741,
+     "sha256": "sha256:526614fe5855bfa12e4dfb2a4f92608ffb90f16d76c5eb2e65567de7bc364d7e",
+     "server": "Heroku",
+     "date": "Fri, 04 Dec 2026 20:30:24 GMT",
+     "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___leg.colorado.gov_bills_SB25-304.bin"
+    },
+    "records": {
+     "requested_url": "https://leg.colorado.gov/bills/SB25-304",
+     "final_url": "https://leg.colorado.gov/bills/SB25-304",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 122741,
+     "sha256": "sha256:526614fe5855bfa12e4dfb2a4f92608ffb90f16d76c5eb2e65567de7bc364d7e",
+     "server": "Heroku",
+     "date": "Fri, 04 Dec 2026 20:30:24 GMT",
+     "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___leg.colorado.gov_bills_SB25-304.bin"
+    }
+   }
+  },
+  {
+   "lgid": "us-co-board-commission-on-property-tax",
+   "name": "Commission on Property Tax",
+   "roles": {
+    "identity": {
+     "requested_url": "https://leg.colorado.gov/committees/2025A/year-round/CommissiononPropertyTax",
+     "final_url": "https://leg.colorado.gov/committees/2025A/year-round/CommissiononPropertyTax",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 64413,
+     "sha256": "sha256:e5dcd4f15ca9f09768abaa899786319b5e093496787d9fabf4b55faefac48fde",
+     "server": "Heroku",
+     "date": "Fri, 04 Dec 2026 20:30:27 GMT",
+     "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___leg.colorado.gov_committees_2025A_year-round_CommissiononPropertyTax.bin"
+    },
+    "records": {
+     "requested_url": "https://leg.colorado.gov/committees/2025A/year-round/CommissiononPropertyTax",
+     "final_url": "https://leg.colorado.gov/committees/2025A/year-round/CommissiononPropertyTax",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 64413,
+     "sha256": "sha256:e5dcd4f15ca9f09768abaa899786319b5e093496787d9fabf4b55faefac48fde",
+     "server": "Heroku",
+     "date": "Fri, 04 Dec 2026 20:30:27 GMT",
+     "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___leg.colorado.gov_committees_2025A_year-round_CommissiononPropertyTax.bin"
+    }
+   }
+  },
+  {
+   "lgid": "us-co-board-coordinating-council-for-the-interstate-compact-on-educational-opportunity-for-military-children",
+   "name": "Coordinating Council for the Interstate Compact on Educational Opportunity for Military Children",
+   "roles": {
+    "identity": {
+     "requested_url": "https://www.colorado.gov/governor/news/8996-gov-polis-announces-boards-and-commissions-appointments",
+     "final_url": "https://www.colorado.gov/governor/news/8996-gov-polis-announces-boards-and-commissions-appointments",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=UTF-8",
+     "bytes": 116356,
+     "sha256": "sha256:9d4138256fc7ce372500532dbc332441ca606e2acca3abb5df8f1490f65d999d",
+     "server": "nginx",
+     "date": "Fri, 04 Dec 2026 20:30:28 GMT",
+     "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.colorado.gov_governor_news_8996-gov-polis-announces-boards-and-commissions-appointments.bin"
+    },
+    "records": {
+     "requested_url": "https://www.colorado.gov/governor/news/8996-gov-polis-announces-boards-and-commissions-appointments",
+     "final_url": "https://www.colorado.gov/governor/news/8996-gov-polis-announces-boards-and-commissions-appointments",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=UTF-8",
+     "bytes": 116356,
+     "sha256": "sha256:9d4138256fc7ce372500532dbc332441ca606e2acca3abb5df8f1490f65d999d",
+     "server": "nginx",
+     "date": "Fri, 04 Dec 2026 20:30:28 GMT",
+     "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.colorado.gov_governor_news_8996-gov-polis-announces-boards-and-commissions-appointments.bin"
+    }
+   }
+  },
+  {
+   "lgid": "us-co-board-regional-planning-roundtable-commission",
+   "name": "Regional Planning Roundtable Commission",
+   "roles": {
+    "identity": {
+     "requested_url": "https://dlg.colorado.gov/regional-roundtables",
+     "final_url": "https://dlg.colorado.gov/regional-roundtables",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 168145,
+     "sha256": "sha256:6e43b5a2df6b458a3cf633f863828ead19ad08adecde58ae03ac37394bfbac37",
+     "server": "nginx",
+     "date": "Fri, 04 Dec 2026 20:30:32 GMT",
+     "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___dlg.colorado.gov_regional-roundtables.bin"
+    },
+    "records": {
+     "requested_url": "https://dlg.colorado.gov/regional-roundtables",
+     "final_url": "https://dlg.colorado.gov/regional-roundtables",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 168145,
+     "sha256": "sha256:6e43b5a2df6b458a3cf633f863828ead19ad08adecde58ae03ac37394bfbac37",
+     "server": "nginx",
+     "date": "Fri, 04 Dec 2026 20:30:32 GMT",
+     "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___dlg.colorado.gov_regional-roundtables.bin"
+    }
+   }
+  },
+  {
+   "lgid": "us-co-board-rural-and-frontier-hospital-capital-needs-task-force",
+   "name": "Rural and Frontier Hospital Capital Needs Task Force",
+   "roles": {
+    "identity": {
+     "requested_url": "https://leg.colorado.gov/bills/hb25-1223",
+     "final_url": "https://leg.colorado.gov/bills/hb25-1223",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 117274,
+     "sha256": "sha256:0a7db1c8c9f68adbcf05ccaf2398fa3f3e8845b283d7708e6b8ce38578db4312",
+     "server": "Heroku",
+     "date": "Fri, 04 Dec 2026 20:30:33 GMT",
+     "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___leg.colorado.gov_bills_hb25-1223.bin"
+    },
+    "records": {
+     "requested_url": "https://leg.colorado.gov/bills/hb25-1223",
+     "final_url": "https://leg.colorado.gov/bills/hb25-1223",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 117274,
+     "sha256": "sha256:0a7db1c8c9f68adbcf05ccaf2398fa3f3e8845b283d7708e6b8ce38578db4312",
+     "server": "Heroku",
+     "date": "Fri, 04 Dec 2026 20:30:33 GMT",
+     "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___leg.colorado.gov_bills_hb25-1223.bin"
+    }
+   }
+  },
+  {
+   "lgid": "us-co-board-school-safety-research-center-advisory-board",
+   "name": "School Safety Research Center Advisory Board",
+   "roles": {
+    "identity": {
+     "requested_url": "https://oss.colorado.gov/about-us/advisory-board",
+     "final_url": "https://oss.colorado.gov/about-us/advisory-board",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 78474,
+     "sha256": "sha256:adfdc73272d46d09ccf6811b5453ed3d8af7403ed015d709440889dac778a318",
+     "server": "nginx",
+     "date": "Fri, 04 Dec 2026 20:30:34 GMT",
+     "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___oss.colorado.gov_about-us_advisory-board.bin"
+    },
+    "records": {
+     "requested_url": "https://oss.colorado.gov/about-us/advisory-board",
+     "final_url": "https://oss.colorado.gov/about-us/advisory-board",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 78474,
+     "sha256": "sha256:adfdc73272d46d09ccf6811b5453ed3d8af7403ed015d709440889dac778a318",
+     "server": "nginx",
+     "date": "Fri, 04 Dec 2026 20:30:34 GMT",
+     "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___oss.colorado.gov_about-us_advisory-board.bin"
+    }
+   }
+  },
+  {
+   "lgid": "us-co-board-uninsured-employer-board",
+   "name": "Uninsured Employer Board",
+   "roles": {
+    "identity": {
+     "requested_url": "https://cdle.colorado.gov/injured-workers/colorado-uninsured-employer-fund",
+     "final_url": "https://cdle.colorado.gov/dwc/injured-workers/colorado-uninsured-employer-fund",
+     "redirects": [
+      {
+       "status": 301,
+       "to": "https://cdle.colorado.gov/dwc/injured-workers/colorado-uninsured-employer-fund"
+      }
+     ],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 125299,
+     "sha256": "sha256:3b6669244ae8f48ef9ba11764ff07583732293a4f79d8537465fa26fe759eb71",
+     "server": "nginx",
+     "date": "Fri, 04 Dec 2026 20:30:40 GMT",
+     "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___cdle.colorado.gov_dwc_injured-workers_colorado-uninsured-employer-fund.bin"
+    },
+    "records": {
+     "requested_url": "https://cdle.colorado.gov/injured-workers/colorado-uninsured-employer-fund",
+     "final_url": "https://cdle.colorado.gov/dwc/injured-workers/colorado-uninsured-employer-fund",
+     "redirects": [
+      {
+       "status": 301,
+       "to": "https://cdle.colorado.gov/dwc/injured-workers/colorado-uninsured-employer-fund"
+      }
+     ],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 125299,
+     "sha256": "sha256:3b6669244ae8f48ef9ba11764ff07583732293a4f79d8537465fa26fe759eb71",
+     "server": "nginx",
+     "date": "Fri, 04 Dec 2026 20:30:40 GMT",
+     "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___cdle.colorado.gov_dwc_injured-workers_colorado-uninsured-employer-fund.bin"
+    }
+   }
+  }
+ ]
+}
