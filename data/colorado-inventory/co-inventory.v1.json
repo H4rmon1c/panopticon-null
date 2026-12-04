@@ -74,6 +74,11 @@
    "bytes": 29905,
    "sha256": "sha256:a97b77d76b5891161e24f80c7979b084dedf3ddf3ece43944145443cd3d35f9a"
   },
+  "ccdhhdb_tenant_sources": {
+   "path": "fixtures/co-inventory/statewide/ccdhhdb-tenant-sources.json",
+   "bytes": 5171,
+   "sha256": "sha256:db08387f451c36676c4b0ef96535fa5109683e15c77dc9fa5d1b911f3564658d"
+  },
   "public_snapshot": {
    "path": "web/panopticon-terminal/public/public-snapshot.json",
    "bytes": 315500,
@@ -259,6 +264,11 @@
     "candidate_link_robots_blocked": 25,
     "unlinked_bodies": 23
    }
+  },
+  "ccdhhdb_tenant_independent_sources": {
+   "boards_bound_to_tenant": 5,
+   "with_independent_official_source": 5,
+   "single_host_could_cover_three_boards": "cdhs.colorado.gov"
   },
   "unlinked_boards": {
    "unlinked_in_register": 23,

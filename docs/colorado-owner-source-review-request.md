@@ -81,3 +81,24 @@ binary, sandbox/tools, and private store exist.
   only if captured packets are scanned/mixed and must be screened completely.
 - **Release export:** separate scope; the 12 release-endpoint reviews cover the
   five-case snapshot, not this school source.
+
+## Addendum (2026-12-04) — independent sources for the ccdhhdb tenant boards
+
+Each of the five boards bound to the `ccdhhdb.colorado.gov` tenant now has an
+independent official source (HTTP 200, full register-name match, preserved
+bytes + SHA-256) in
+`fixtures/co-inventory/statewide/ccdhhdb-tenant-sources.json`:
+
+| Board | Independent source |
+|---|---|
+| Aging, Colorado Commission on the | cdhs.colorado.gov commission page |
+| Brain Injury Board, Colorado Traumatic | SL 02-324 (leg.colorado.gov) |
+| Child Support Commission | cdhs.colorado.gov commission page (monthly meetings, member list) |
+| Communication Services for People with Disabilities Enterprise | sensecolorado.gov about-us + /enterprise-board |
+| Human Services, State Board of | cdhs.colorado.gov department page |
+
+**Owner choice:** the single `ccdhhdb.colorado.gov` review (one scope, five
+bindings) remains the smallest unlock; alternatively, one `cdhs.colorado.gov`
+tenant review now covers **three** of the five boards, with the other two on
+leg.colorado.gov and sensecolorado.gov. Both routes are fully specified in the
+evidence file; either may be recorded with `pnull source review record`.

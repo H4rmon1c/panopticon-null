@@ -1,6 +1,6 @@
 {
  "schema_version": "pnull-work-queue-v1",
- "updated_at": "2026-12-04T18:15:00Z",
+ "updated_at": "2026-12-04T22:20:00Z",
  "batches": [
   {
    "id": "baseline-reproduction",
@@ -146,6 +146,17 @@
    "held": 0,
    "unresolved": 1,
    "notes": "23 previously unlinked board bodies investigated against independent official sources: 19 exact-name verified (official page/record, HTTP 200, every significant name token), 3 verified with a documented register-vs-official name variant (Examiners 'Heath'/'Heat'; School Safety 'Research'/'Resource' Center; CBI 'Commission'/'Committee' per Executive Order B 2024 002), 1 unresolved (Colorado River Adaptive Management Work Group; the federal Glen Canyon Dam AMWG is a distinct entity). Bodies are not re-added (already in boards-directory.json); this links them to official sources. Evidence: fixtures/co-inventory/statewide/board-official-sources.json + board-sources-verify*.json + board-sources-bodies/. docs/colorado-unlinked-boards-sources.md."
+  },
+  {
+   "id": "ccdhhdb-tenant-independent-sources",
+   "status": "complete",
+   "register": "board-records-review-packet.json (ccdhhdb.colorado.gov tenant, 5 body bindings) + official CDHS/SENSE/leg records",
+   "bodies_added": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "notes": "All 5 boards bound to the ccdhhdb.colorado.gov tenant now have independent official sources (HTTP 200, full register-name match, preserved bytes + SHA-256): Commission on the Aging and Child Support Commission and State Board of Human Services (cdhs.colorado.gov), Traumatic Brain Injury Board (SL 02-324, leg.colorado.gov), CSPD Enterprise (sensecolorado.gov). One cdhs.colorado.gov tenant review could cover 3 boards. The ccdhhdb tenant row itself remains unverified (redirects to SENSE Colorado). Evidence: fixtures/co-inventory/statewide/ccdhhdb-tenant-sources.json + ccdhhdb-tenant-bodies/."
   }
  ],
  "next_batch": {

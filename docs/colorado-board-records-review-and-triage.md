@@ -111,3 +111,13 @@ The 23 `unlinked_bodies` were investigated against independent official sources:
 `fixtures/co-inventory/statewide/board-official-sources.json`. These sources are
 content-verified, not policy-reviewed; the owner-attestation workflow above still
 governs capture.
+
+## 7. Addendum (2026-12-04)
+
+The shared `ccdhhdb.colorado.gov` tenant (five body bindings, `likely_index`)
+now has an independent official source recorded for **every** bound board
+(3 of 5 on cdhs.colorado.gov, 1 on leg.colorado.gov, 1 on sensecolorado.gov) —
+see `fixtures/co-inventory/statewide/ccdhhdb-tenant-sources.json`. The owner
+may review either the ccdhhdb scope or the per-board scopes; the ccdhhdb
+tenant row itself remains unverified (redirects to SENSE Colorado; the page
+does not prove five separate meeting indexes).

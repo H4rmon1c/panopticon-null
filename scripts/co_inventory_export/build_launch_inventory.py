@@ -36,6 +36,7 @@ ARTIFACTS = {
     "statewide_additions": "data/colorado-inventory/statewide-additions.json",
     "authorities": "data/colorado-inventory/authorities.json",
     "board_official_sources": "fixtures/co-inventory/statewide/board-official-sources.json",
+    "ccdhhdb_tenant_sources": "fixtures/co-inventory/statewide/ccdhhdb-tenant-sources.json",
     "public_snapshot": "web/panopticon-terminal/public/public-snapshot.json",
     "research_signals": "web/panopticon-terminal/public/research-signals.json",
     "geography": "web/panopticon-terminal/geography/colorado-jurisdictions.json",
@@ -69,6 +70,7 @@ def build() -> dict:
     dola_types = loaded["dola_type_reconciliation"]
     lookback = loaded["lookback_shortlist"]
     board_official_sources = loaded["board_official_sources"]
+    ccdhhdb_tenant_sources = loaded["ccdhhdb_tenant_sources"]
 
     classes = []
     for register in registers:
@@ -202,6 +204,11 @@ def build() -> dict:
                     "candidate_link_robots_blocked": board_packet["triage"]["candidate_link_robots_blocked"]["count"],
                     "unlinked_bodies": board_packet["triage"]["unlinked_bodies"]["count"],
                 },
+            },
+            "ccdhhdb_tenant_independent_sources": {
+                "boards_bound_to_tenant": len(ccdhhdb_tenant_sources["rows"]),
+                "with_independent_official_source": sum(1 for r in ccdhhdb_tenant_sources["rows"] if r["matched"] == r["name_tokens"]),
+                "single_host_could_cover_three_boards": "cdhs.colorado.gov",
             },
             "unlinked_boards": {
                 "unlinked_in_register": board_official_sources["totals"]["unlinked_in_register"],
