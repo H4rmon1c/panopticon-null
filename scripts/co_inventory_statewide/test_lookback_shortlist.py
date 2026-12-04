@@ -40,13 +40,32 @@ class Tests(unittest.TestCase):
         self.assertEqual(summary["school_meeting_indexes"], 0)
         self.assertEqual(summary["school_district_calendars"], 4)
         self.assertEqual(summary["school_blocked_pages"], 1)
-        self.assertEqual(summary["school_enumerated_meetings"], 2)
+        self.assertEqual(summary["school_enumerated_meetings"], 6)
+        self.assertEqual(summary["bodies_with_enumerated_meetings"], 6)
         self.assertEqual(summary["documents_screened"], 0)
-        dolores = [c for c in self.report["candidates"]
-                   if c.get("body_bindings") and c["body_bindings"][0]["id"] == "us-co-school-0803390"]
-        self.assertEqual(len(dolores), 1)
-        self.assertEqual(dolores[0]["observed_meetings"], 45)
-        self.assertEqual(dolores[0]["stage"], "meetings_enumerated_not_screened")
+
+    def test_enumerated_district_meeting_counts(self):
+        expected = {
+            "us-co-school-0803390": 45,   # Dolores RE-4a (corrected 53 -> 45)
+            "us-co-school-0806210": 27,   # Steamboat RE-2 (unbound BoardBook tenant)
+            "us-co-school-0805190": 35,   # Lake County R-1 (API-recovered)
+            "us-co-school-0803180": 32,   # Cripple Creek-Victor RE-1 (API-recovered)
+            "us-co-school-0805370": 58,   # St Vrain Valley RE 1J
+            "us-co-school-0806600": 33,   # Big Sandy 100J (minutes only)
+        }
+        found = {}
+        for candidate in self.report["candidates"]:
+            if candidate["kind"] != "school_enumerated_meetings":
+                continue
+            for body in candidate.get("body_bindings") or []:
+                if body["id"] in expected:
+                    found[body["id"]] = candidate.get("observed_meetings")
+        self.assertEqual(found, expected)
+        for candidate in self.report["candidates"]:
+            if candidate["kind"] == "school_enumerated_meetings":
+                self.assertEqual(candidate["stage"], "meetings_enumerated_not_screened")
+                self.assertFalse(candidate["policy_reviewed"])
+                self.assertEqual(candidate["screened_documents"], 0)
 
     def test_measurement_protocol_is_complete(self):
         fields = self.report["measurement_protocol"]["fields"]

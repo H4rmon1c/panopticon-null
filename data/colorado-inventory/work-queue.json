@@ -1,6 +1,6 @@
 {
  "schema_version": "pnull-work-queue-v1",
- "updated_at": "2026-12-02T03:25:00Z",
+ "updated_at": "2026-12-04T13:30:00Z",
  "batches": [
   {
    "id": "baseline-reproduction",
@@ -110,18 +110,30 @@
    "lookback_intervals": 0,
    "decisions_promoted": 0,
    "held": 0,
-   "notes": "3,813 DOLA rows classified with the official type table (36 present codes, 34 classified); 2 current codes (81 Front Range Passenger Rail District, 85 Confluence Early Childhood Development Special District) remain unclassified without the live dictionary; 27 authority/intergovernmental candidates recorded, 0 bodies added; 10 named non-active rows and 56 shared hosts preserved; institutional/geography identity overlap 0."
+   "notes": "3,813 DOLA rows classified with the official type table (36 present codes, 34 classified); 2 current codes (81 Confluence Early Childhood Development Special District, 85 Front Range Passenger Rail District) remain unclassified without the live dictionary; 27 authority/intergovernmental candidates recorded, 0 bodies added; 10 named non-active rows and 56 shared hosts preserved; institutional/geography identity overlap 0. Batch 2 (2026-12-04) verified 19 of the 20 unresolved candidates against official pages/records; Poudre Fire Authority remains unresolved (HTTP 403)."
   },
   {
    "id": "first-lookback-shortlist",
    "status": "blocked_no_source_review",
-   "register": "28 candidate record sources (23 board likely indexes + 5 verified school sources)",
+   "register": "34 candidate record sources (23 board likely indexes + 11 school: 4 calendars, 1 blocked page, 6 enumerated archives)",
    "bodies_added": 0,
    "documents_screened": 0,
    "lookback_intervals": 0,
    "decisions_promoted": 0,
    "held": 0,
-   "notes": "Target 2024-12-01..2026-12-01 (24 months). 0/28 sources permitted; 0 body-months measured; 0 completed body lookbacks. One shared-tenant review (ccdhhdb.colorado.gov, 5 bodies) or the CODOT group (3 sources) starts the first measurement. The 12 release-endpoint reviews are not meeting indexes. Measurement protocol and per-source blockers are in data/colorado-inventory/lookback-shortlist.json."
+   "notes": "Target 2024-12-01..2026-12-01 (24 months). 0/34 sources permitted; 0 body-months measured; 0 completed body lookbacks. 203 school meetings enumerated (Dolores 45, Steamboat 27 unbound, Lake 35, Cripple Creek-Victor 32, St Vrain 58, Big Sandy 33); 0 captured, 0 screened. The 12 release-endpoint reviews (expiry 2026-12-09T22:30:23Z) are not meeting indexes. Measurement protocol and per-source blockers are in data/colorado-inventory/lookback-shortlist.json."
+  },
+  {
+   "id": "authority-batch2",
+   "status": "complete",
+   "register": "DOLA 7rar-v5z8 candidate rows (27 rows / 26 unique LGIDs) + official county/city/town records",
+   "bodies_added": 19,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "unresolved": 1,
+   "notes": "20 unresolved batch-1 candidates worked individually: 19 verified (HTTP 200 + every significant name token on the official page or official record; robots preserved), 1 unresolved (Poudre Fire Authority, HTTP 403 on all paths from this egress). 8 verified record endpoints carried as records_source. Codes 81/85 remain explicitly unresolved (raw DOLA rows: 81=Confluence ECD SD 68260, 85=Front Range Passenger Rail 67661). Evidence: fixtures/co-inventory/statewide/authority-verifications-b2.json + raw fetch files. docs/colorado-authorities-batch2.md."
   }
  ],
  "next_batch": {

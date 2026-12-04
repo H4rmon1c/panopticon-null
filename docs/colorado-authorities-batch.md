@@ -1,5 +1,11 @@
 # Authority / intergovernmental batch — December 2, 2026
 
+> **Superseded accounting (2026-12-04):** batch 2
+> ([colorado-authorities-batch2.md](colorado-authorities-batch2.md)) verified 19 of the
+> 20 unresolved candidates listed below. The only remaining unresolved candidate is
+> Poudre Fire Authority (HTTP 403). This document is preserved as the dated batch-1
+> record.
+
 Source: the 27 authority/intergovernmental candidate rows from the
 [DOLA type reconciliation](co-dola-lgtype-classification.md), deduplicated to
 **26 unique LGIDs**. DOLA is not an authority register and has no statewide

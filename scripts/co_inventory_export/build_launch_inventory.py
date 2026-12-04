@@ -120,17 +120,19 @@ def build() -> dict:
             "publisher": None,
             "version": None,
             "denominator": None,
-            "represented": 0,
+            "represented": authorities["totals"]["bodies_added"],
             "excluded": 0,
-            "unresolved": None,
-            "artifact": "institutional-bodies.json",
-            "note": "no reliable denominator; examples listed but not counted",
+            "unresolved": authorities["totals"]["unresolved_candidates"],
+            "artifact": "authorities.json",
+            "note": ("no reliable denominator; 26 unique DOLA candidate rows: 25 individually "
+                     "verified against official pages/records, 1 unresolved (Poudre Fire Authority, "
+                     "HTTP 403); type codes 81/85 remain unclassified"),
         }
     )
 
     return {
         "schema_version": SCHEMA,
-        "generated_at": "2026-12-02T03:15:00Z",
+        "generated_at": "2026-12-04T12:00:00Z",
         "baseline": {
             "main": "ddadf89c926b3390123976c6c74d040eae3aa00c",
             "inventory_branch": "co-inventory",
@@ -223,7 +225,8 @@ def build() -> dict:
             "3,595 DOLA district rows are provisional; 10 carry a non-active source status",
             "no body has a complete screened date window; no lookback is established",
             "36 deduplicated board records sources are content-verified but await owner source-policy attestation (policy-reviewed 0)",
-            "the live DOLA lgTypeId dictionary is unavailable; 2 current type codes (81, 85) remain unclassified and 27 authority candidates were not added",
+            "the live DOLA lgTypeId dictionary is unavailable; 2 current type codes remain unclassified (81 Confluence Early Childhood Development Special District, 85 Front Range Passenger Rail District)",
+            "of the 26 unique authority/intergovernmental DOLA candidate rows, 25 are individually verified (authorities.json) and 1 remains unresolved (Poudre Fire Authority, official site HTTP 403 from this egress, re-verified 2026-12-04)",
             "the first measured lookback is blocked: 0 of 28 candidate record sources is permitted (0 measured body-months)",
             "88 board pages and 25 candidate links are robots-blocked; 23 board bodies have no official link",
             "0 of 11 motion sidecars is a released atlas decision",

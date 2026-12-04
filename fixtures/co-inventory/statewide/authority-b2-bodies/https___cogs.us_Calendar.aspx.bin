@@ -1,0 +1,3185 @@
+1f933
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	<meta http-equiv="Content-type" content="text/html; charset=UTF-8" />
+<!-- Google Tag Manager for GA4 -->
+				<script>(function(w,d,s,l,i){w.GAMeasurementID='G-HSKC8M9Y6L';w[l]=w[l]||[];w[l].push({'gtm.start':
+				new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+				j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+				'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+				})(window,document,'script','cpDataLayerGA4','GTM-K73C5PS');</script>
+				<!-- End Google Tag Manager for GA4 -->
+				<script type='text/javascript'>
+					var enableTelemetry = 'false'
+					var aiConfig = {
+					instrumentationKey: '1cde048e-3185-4906-aa46-c92a7312b60f'						
+					}
+					var appInsights = window.appInsights || function (a) { function b(a) { c[a] = function () { var b = arguments; c.queue.push(function () { c[a].apply(c, b) }) } } var c = { config: a }, d = document, e = window; setTimeout(function () { var b = d.createElement('script'); b.src = a.url || 'https://js.monitor.azure.com/scripts/a/ai.0.js', d.getElementsByTagName('script')[0].parentNode.appendChild(b) }); try { c.cookie = d.cookie } catch (a) { } c.queue = []; for (var f = ['Event', 'Exception', 'Metric', 'PageView', 'Trace', 'Dependency']; f.length;)b('track' + f.pop()); if (b('setAuthenticatedUserContext'), b('clearAuthenticatedUserContext'), b('startTrackEvent'), b('stopTrackEvent'), b('startTrackPage'), b('stopTrackPage'), b('flush'), !a.disableExceptionTracking) { f = 'onerror', b('_' + f); var g = e[f]; e[f] = function (a, b, d, e, h) { var i = g && g(a, b, d, e, h); return !0 !== i && c['_' + f](a, b, d, e, h), i } } return c }(aiConfig);
+					window.appInsights = appInsights, appInsights.queue && 0 === appInsights.queue.length;
+					// Add telemetry initializer
+					appInsights.queue.push(function() {
+						appInsights.context.addTelemetryInitializer(function(envelope) {
+							var telemetryItem = envelope.data.baseData;
+							// To check the telemetry item’s type:
+							if (!false)
+							{
+								//If the telemetry is not enabled, we still want to capture Google map custom event, so only allow that
+								if (envelope.name.indexOf('.Event') == -1)
+									return false;
+							}
+						});
+					});						
+					appInsights.trackPageView();
+				</script>
+	<script>
+		function populateAntiForgery(token) {
+			var input = document.createElement("input");
+			input.name = "__RequestVerificationToken";
+			input.type = "hidden";
+			input.value = token;
+			var absPat = /^https?:\/\/|^\/\//i;
+			var forms = document.getElementsByTagName("form");
+			for (var i = 0; i < forms.length; i++) {
+				if (forms[i].method == "post" &&
+					!forms[i].querySelector('[name="__RequestVerificationToken"]') &&
+					!absPat.test(forms[i].getAttribute("action"))) {
+					forms[i].appendChild(input.cloneNode());
+				}
+			}
+		}
+
+		function getAntiForgeryToken(callback, error) {
+			var xhr = new XMLHttpRequest();
+			xhr.open("GET", "/antiforgery");
+			xhr.addEventListener("load", function() {
+				try {
+					if (this.status !== 200) {
+						throw Error("Invalid status. Could not retrieve antiforgery token.");
+					}
+					var obj = JSON.parse(this.responseText);
+					callback(obj.token);
+				} catch (e) {
+					typeof error === "function" && error(e);
+				}
+			});
+			xhr.send();
+		}
+
+		getAntiForgeryToken(function(token) {
+			if (document.readyState === "complete"
+				|| document.readyState === "loaded" 
+				|| document.readyState === "interactive") {
+				populateAntiForgery(token);
+				return;
+			}
+			document.addEventListener("DOMContentLoaded", function() {
+				populateAntiForgery(token);
+			}, false);
+		}, console.error);
+	</script>
+			
+
+	<script type="text/javascript">
+		window.departmentHeader = {};
+		window.pageSectionTracker = {};
+		window.isResponsiveEnabled = true;
+		window.isRemoveSetHeights= true;
+		if (window.isRemoveSetHeights) {
+			document.documentElement.className += ' removeSetHeights';
+		}
+		window.mainMenuMediaQuery = 'screen and (max-width: 40em)';
+		window.isMobileBrowserIncludingTablets = false;
+		window.fixedResponsiveMenu = false;
+		window.fullWidthResponsiveMenu = false;
+		window.responsiveMenuHeight = '';
+		window.responsiveMenuFontSize = '';
+		window.isContentAdvisor = false;
+		(function () {
+			window.setSizeCookie = function () {
+				document.cookie = "dpi=" + window.devicePixelRatio + "; path=/";
+				document.cookie = "viewportWidth=" + window.innerWidth + "; path=/";
+				document.cookie = "viewportHeight=" + window.innerHeight + "; path=/";
+				if (screen && screen.width && screen.height) {
+					document.cookie = "screenWidth=" + screen.width + "; path=/";
+					document.cookie = "screenHeight=" + screen.height + "; path=/";
+				}
+				document.cookie = "responsiveGhost=1; path=/";
+			};
+
+			setSizeCookie();
+		}());
+	</script>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<script async src="https://docaccess.com/docbox.js"></script>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src=https://www.googletagmanager.com/gtag/js?id=G-6318TF5J4M></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6318TF5J4M');
+</script>
+
+	
+	
+	<meta name="theme-color" content="#002855">
+	<link rel="icon" href="/images/favicon.ico" type="image/x-icon" />
+	<link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon" />
+	<title>Calendar • Glenwood Springs, CO • CivicEngage</title>
+
+	<script src="/Assets/Scripts/jQuery/jquery-3.7.1.min.js"></script>
+	<script src="/Assets/Scripts/jQuery/jquery-migrate-3.6.0.min.js" type="text/javascript"></script>
+	
+
+	<!--[if IE 6]><script language="JavaScript" type="text/javascript"> var isie6 = true; </script><![endif]-->
+	<!--[if IE 7]><script language="JavaScript" type="text/javascript"> var isie7 = true; </script><![endif]-->
+	<!--[if IE 8]><script language="JavaScript" type="text/javascript"> var isie8 = true; </script><![endif]-->
+	<!--[if IE 9]><script language="JavaScript" type="text/javascript"> var isie8 = true; </script><![endif]-->
+	<script type="text/javascript"><!--
+	var intCountryCode = 840;
+	var order = '';
+//--></script>
+	
+<link href="/-681783051.css" rel="stylesheet" type="text/css" />	<link href="/-2140275272.css" rel="stylesheet" type="text/css" />	<link href="/31179680.css" rel="stylesheet" type="text/css" />
+
+	<link rel="stylesheet" type="text/css" href="/Assets/Styles/Print.css" media="print">
+	<script type="text/javascript">
+		window.Pages = window.Pages || {};
+		// FrontEnd RWD initialization
+		window.Pages.rwdReady = $.Deferred();
+		window.Pages.toolBarDeferred = $.Deferred();
+		window.Pages.rwdSetupComplete = $.Deferred();
+		window.Pages.megaMenuLoaded = $.Deferred();
+		window.Pages.angularToolbarComplete = $.Deferred();
+		window.Pages.frontEndToolbarComplete = $.Deferred();
+	</script>
+	
+
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+		
+	
+	<link rel="stylesheet" href="/App_Themes/CP/nmenu.css" type="text/css">
+
+    
+	<!-- Dynamic Header Scripts -->
+	
+	<!--Reference Stylesheet-->
+	
+    
+		<!--Dynamic Header Styles-->
+	<style type="text/css">
+	
+	</style>
+	
+	
+	
+
+<script src="/-1992112027.js" type="text/javascript"></script>
+
+	<script src="/739942322.js" type="text/javascript"></script>
+	
+	
+
+	<!--[if lte IE 8]><link rel="stylesheet" type="text/css" href="/App_Themes/ie8.css"><![endif]-->
+	<!--[if lte IE 7]><link rel="stylesheet" type="text/css" href="/App_Themes/ie7.css"><![endif]-->
+	<!--[if lte IE 6]><link rel="stylesheet" type="text/css" href="/App_Themes/ie6.css"><![endif]-->
+	<!--[if lt IE 9]><script type="text/javascript" src="/Scripts/html5.js"></script><![endif]-->
+
+	<script type="text/javascript">
+		setEditorVariables(false, 840);
+		function getPrintPreviewType() { return 0; } function printPreview() {pPreview(getPrintPreviewType()); }
+	</script>
+	<script src="/Assets/Scripts/AlpineJS/3.14.1/alpine.min.js" type="text/javascript" defer="defer"></script>
+</head>
+<body class="wide " >
+
+    <script>jQuery(document).click(function (event) {
+	var target = jQuery(event.target);
+	if (target.attr('src') && target.parents('.image').length && target.parents('.widget').length) {
+		var text = target.attr('title');
+		
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Image',
+				eventAction: 'Image - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.is('button') || target.hasClass('button') || target.parents().hasClass('button')) {
+		var text = "";
+		if (target.parents('.button')[0]) {
+			text = target.parents('.button').first().text();
+		} else if (target.text().length) {
+			text = target.text();
+		} else if (target.attr('title').length) {
+			text = target.attr('title');
+		}
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Button',
+				eventAction: 'Button - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.widgetCustomHtml').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Custom Html',
+				eventAction: 'Custom Html Clicked',
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.editor').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Editor',
+				eventAction: 'Editor Link Clicked',
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.GraphicLinks').length) {
+		var text = "";
+		var targetGraphicLink = target;
+		if (target.hasClass('widgetGraphicLinksLink')) {
+			targetGraphicLink = jQuery(target.children()[0]);
+		}
+		if (targetGraphicLink.hasClass('text')) {
+			text = targetGraphicLink.text();
+		} else if (targetGraphicLink.attr('src').length) {
+			if (targetGraphicLink.attr('alt').length) {
+				text = targetGraphicLink.attr('alt');
+			} else {
+				text = targetGraphicLink.attr('src');
+			}
+		} else {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Graphic Links',
+				eventAction: 'Graphic Link - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.InfoAdvanced').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Info Advanced',
+				eventAction: 'Info Advanced Clicked',
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.list').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'List',
+				eventAction: 'List Clicked',
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.megaMenuItem').length || target.parents('.topMenuItem').length) {
+		var megaMenuText = jQuery('.topMenuItem.mouseover').find('span').text();
+		var breadCrumbs = [];
+		jQuery('.breadCrumbs > li').each(function () {
+			 breadCrumbs.push(this.textContent);
+		});
+		var pageTitle = breadCrumbs.join('>');
+		var subTitleText = target.parents('.megaMenuItem').children('.widgetTitle').children().text();
+		var text = "";
+		if (pageTitle) {
+			text += pageTitle + " | ";
+		} else {
+			text += document.title + ' - ';
+		}
+		if (target.text() == "" && megaMenuText == "") {
+			text += "N/A";
+		} else if (target.text().length && megaMenuText.length) {
+			if (megaMenuText == target.text()) {
+				text += megaMenuText;
+			} else {
+				text += megaMenuText + " - " + subTitleText + " - " + target.text();
+			}
+		} else if (target.text() == "") {
+			text += megaMenuText;
+		} else {
+			text += target.text();
+		}
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Mega Menu',
+				eventAction: 'Mega Menu : ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.widgetNewsFlash').length && target.parents('.widgetItem').length) {
+		var text = jQuery(target.parents('.widgetItem')[0]).find('.widgetTitle').children().text();
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'News Flash',
+				eventAction: 'News Flash - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.hasClass('widgetQuickLinksLink') || target.find('.widgetQuickLinksLink').length) {
+		var text = target.text();
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Quick Links',
+				eventAction: 'Quick Links - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.attr('src') && target.parents('.cpSlideshow').length) {
+		var text = target.attr('title');
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Slideshow',
+				eventAction: 'Slideshow - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.widgetText').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Text',
+				eventAction: 'Text Link Clicked',
+				eventLabel: window.location.href
+			});
+	}
+});</script>
+	<div id="popoverModal" class="cp-PopOver cp-PopOver--modal cp-AdminWrap" style="position: fixed; display: none;">
+	<div class="cp-PopOver-header">
+		<h3 class="cp-PopOver-title"></h3>
+		<button class="cp-Btn cp-PopOver-close" onclick="closePopOverModal(event)">
+			<svg class="cp-Icon--close" alt="close" title="close">
+				<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#iconClose"></use>
+			</svg>
+		</button>
+	</div>
+	<div id="cpPopOverBody" class="cp-PopOver-body">
+		<form id="cpPopOverForm" name="cpPopOverForm" novalidate></form>
+	</div>
+	<div id="cpPopOverFooter" class="cp-PopOver-footer">
+		<div class="cp-BtnGroup" id="actionButtons">
+			<!-- Action buttons will be dynamically added here -->
+		</div>
+	</div>
+</div>
+    <div id="fb-root"></div>
+<div id=skipToContentLinks>
+<a href="#contentarea" target="_self" class="skipToContentLink">Skip to Main Content</a>
+</div>
+    <form id="frmReferenceFormForTelerikEditorDialogs"></form>
+
+        <input type="hidden" id="GoogleMapsKey" value="AIzaSyDWUuE-ifkbhxblF920N8MjpBdTg1Wt784" />
+
+
+
+    <input type="hidden" id="cpcDomain" value="https://cp-civicplusuniversity2.civicplus.com">
+    <input type="hidden" id="hdnStructureID" value="8" />
+    <input type="hidden" id="hdnContentCollectionID" value="760c99d9-604f-4a5f-a462-0fb632138ffd" />
+    <input type="hidden" id="hdnWorkingCopyID" value="00000000-0000-0000-0000-000000000000" />
+    <input type="hidden" id="hdnThemeID" value="24" />
+    <input type="hidden" id="pageIsFrontEnd" value="true" />
+    <input type="hidden" id="pageModuleID" value="58" />
+    <input type="hidden" id="pagePageID" />
+
+        <input type="hidden" id="hdnModuleID" value="58" />
+    <div id="stickyPlaceholder"></div>
+    <div id="outer-wrap" class="outer-wrap">
+        <div id="inner-wrap" class="inner-wrap">
+                <div id="divToolbars" class="cpToolbars newCP mui-fixed" style="">
+                    
+<style>
+@import url(https://fonts.googleapis.com/css?family=Open+Sans+Condensed:700); 
+.alertText .customAlert {
+    color: #EAEAEA;
+    display: inline-block;
+    font-family: 'Open Sans Condensed', sans-serif; 
+    text-transform: uppercase;
+    font-weight: bold;
+    height: 27px;
+    left: 57px;
+    line-height: 27px;
+    overflow: hidden;
+    position: absolute;
+    top: 15px;
+    white-space: nowrap;
+    width: 268px;
+}
+</style>
+  <div id="1_divAlertBar" class="alertToolbar cpToolbar" style="background: #222222;">
+    <div id="1_divAlertToolbarInner" class="alertToolbarInner" style="font-size: 16px;">
+        <a href="/AlertCenter.aspx" id="1_lnkAlertText" class="alertText" style="border-right: 1px solid #000000;">
+            <img src="/Common/Images/AlertCenter/alertBarBlink.svg" id="1_imgDot" alt="Emergency Alert" class="redDot" />
+            <span id="1_customAlert" class="customAlert">Alert</span>
+        </a>
+        <span id="1_spnAlertContainer" class="alertContainer"><a href="/AlertCenter.aspx?AID=Planned-Pile-Burns-near-Oasis-Creek-on-S-89" target="_self" class="alert" style="border-left: 1px solid #635e65; border-right: 1px solid #000000;background: #030303 url(/Common/images/AlertCenter/alertBarBlackTextBckg.png) repeat-x; color: #FFFFFF;">
+	Planned Pile Burns near Oasis Creek on Saturday, December 5
+	<span style="color: #FC4C2F;">Read On...</span>
+</a>
+</span>
+    </div>
+  </div>
+  <div id="1_divAlertBarEmpty" class="alertBarEmpty"></div>
+  
+
+
+
+                </div>
+            <div id="bodyWrapper">
+                <div id="mainNavHolderMobile" class="mainNavHolderMobile"></div>
+                
+<div data-cpRole="structuralContainer" id="bodyContainerTS">
+<!-- Header Container --><header data-cpRole="structuralContainer" id="headerContainerTS" class="fixedTopTS">
+<div class="siteWrap6"><div data-cpRole="banner" id="bannerLogoTS" class="bannerLogoTS empty">
+
+
+
+
+				<a id="bannerLogoTS-83" style="			display: block; text-align: center;
+" class="bannerObject" href="/" target="_self"><img alt="Home Page" class="bannerObject" height="112" src="/ImageRepository/Document?documentID=8536" width="299" /></a>
+</div><div data-cpRole="contentContainer" id="searchTS">	<div id="ccaa0315d7-221c-4347-8117-6ee220c9f4f2" data-containerid="aa0315d7-221c-4347-8117-6ee220c9f4f2" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile" data-contentcontainerbreakpoint="40">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col7 first" style="" data-widgetcontainerid="8e50fd6d-702b-4e90-8d69-60008b8a9267">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col7 first last id4645ddd8-4839-46ef-8caa-be70d59cdabe" style="" data-widgetcontainerid="4645ddd8-4839-46ef-8caa-be70d59cdabe">	
+<div data-widget-id="016cbfce-f2b1-40b4-b065-4fa3811659c0" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidget016cbfce-f2b1-40b4-b065-4fa3811659c0" class="widget widgetGraphicLinks skin69 widgetOptionSet4 wide" data-elementqueryclasses='{"wide-narrow":"min-width:1em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid5 ">
+		<nav class="widgetGraphicLinksNav" aria-labelledby="GraphicLinkHeaderText">
+				<div class="row   wide">
+					<!--
+--><div class="col col1 first "><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks"><a class="widgetDesc widgetGraphicLinksLink" href="/youtube" target="_self">
+
+<img src="/ImageRepository/Document?documentID=8509" 
+     class="graphicButtonLink" alt="YouTube" 
+     onmouseover="this.src='/ImageRepository/Document?documentID=8509'" 
+	onmouseout="this.src='/ImageRepository/Document?documentID=8509'"
+     onfocus="this.src='/ImageRepository/Document?documentID=8509'" 
+	onblur="this.src='/ImageRepository/Document?documentID=8509'"> 
+</a></li><!--
+--></ul></div><!----><div class="col col1  "><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks"><a class="widgetDesc widgetGraphicLinksLink" href="/facebook" target="_self">
+
+<img src="/ImageRepository/Document?documentID=8500" 
+     class="graphicButtonLink" alt="Facebook" 
+     onmouseover="this.src='/ImageRepository/Document?documentID=8500'" 
+	onmouseout="this.src='/ImageRepository/Document?documentID=8500'"
+     onfocus="this.src='/ImageRepository/Document?documentID=8500'" 
+	onblur="this.src='/ImageRepository/Document?documentID=8500'"> 
+</a></li><!--
+--></ul></div><!----><div class="col col1  "><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks"><a class="widgetDesc widgetGraphicLinksLink" href="/instagram" target="_self">
+
+<img src="/ImageRepository/Document?documentID=8501" 
+     class="graphicButtonLink" alt="Instagram" 
+     onmouseover="this.src='/ImageRepository/Document?documentID=8501'" 
+	onmouseout="this.src='/ImageRepository/Document?documentID=8501'"
+     onfocus="this.src='/ImageRepository/Document?documentID=8501'" 
+	onblur="this.src='/ImageRepository/Document?documentID=8501'"> 
+</a></li><!--
+--></ul></div><!----><div class="col col1  "><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks"><a class="widgetDesc widgetGraphicLinksLink" href="/nextdoor" target="_self">
+
+<img src="/ImageRepository/Document?documentID=8503" 
+     class="graphicButtonLink" alt="Nextdoor" 
+     onmouseover="this.src='/ImageRepository/Document?documentID=8503'" 
+	onmouseout="this.src='/ImageRepository/Document?documentID=8503'"
+     onfocus="this.src='/ImageRepository/Document?documentID=8503'" 
+	onblur="this.src='/ImageRepository/Document?documentID=8503'"> 
+</a></li><!--
+--></ul></div><!----><div class="col col1  last"><ul class="semanticList"><!--
+--></ul></div><!--				-->
+				</div>
+			</nav>
+		</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+</div>
+
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col1" style="" data-widgetcontainerid="4ebb2a9c-2b49-468a-9b80-3ab7ec6094ea">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col1 first last id62e6ad46-768c-4fff-9e78-a31c2773ea03" style="" data-widgetcontainerid="62e6ad46-768c-4fff-9e78-a31c2773ea03">	
+
+<div class="widget widgetSpacer" id="d2b13934-1315-458b-9a2a-782832974208"></div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col4" style="" data-widgetcontainerid="1251834e-c28a-43a0-930e-e496ed4e88f1">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col4 first last id33168b60-3ada-416b-ba34-7bd96f93ff62" style="" data-widgetcontainerid="33168b60-3ada-416b-ba34-7bd96f93ff62">	
+<div data-widget-id="4e0a09cc-c255-443a-81ef-061e2da65870" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidget4e0a09cc-c255-443a-81ef-061e2da65870" class="widget widgetGraphicLinks skin70 widgetOptionSet4 wide" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid1 ">
+		<nav class="widgetGraphicLinksNav" aria-labelledby="GraphicLinkHeaderText">
+				<ul class="semanticList">
+					<!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/ada" target="_self" class="fancyButton fancyButton316 " >
+		<span>
+			<span><span class="text">Accessibility</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton316.fancyButton:link,.fancyButton316.fancyButton:visited, .fancyButton316div.fancyButton{
+	background-color: #002855;
+	height: 65px;
+	background-repeat: no-repeat;
+	background-position: left top;
+transition: all .3s ease-in-out;
+box-shadow: 0px 3px 6px rgba(5, 55, 98, 0.16);
+}
+.fancyButton316.fancyButton:hover,.fancyButton316.fancyButton:focus,.fancyButton316.fancyButton:active,.fancyButton316.fancyButton.hover{
+	background-color: rgb(136, 59, 32);
+	background-repeat: no-repeat;
+	background-position: left top;
+box-shadow: 0px 6px 10px rgba(5, 55, 98, 0.16);
+}
+.fancyButton316.fancyButton:link > span,.fancyButton316.fancyButton:visited > span, .fancyButton316div.fancyButton > span{
+}
+.fancyButton316.fancyButton:hover > span,.fancyButton316.fancyButton:focus > span,.fancyButton316.fancyButton:active > span,.fancyButton316.fancyButton.hover > span{
+}
+.fancyButton316.fancyButton .text{
+	color: #ffffff;
+	font-family: "Arial";
+	padding-top: .5em;
+	padding-bottom: .5em;
+	padding-right: .5em;
+	padding-left: .5em;
+	font-style: normal;
+	text-decoration: none;
+	padding-top: .5em;
+	padding-bottom: .5em;
+	padding-right: .5em;
+	padding-left: .5em;
+	background-repeat: no-repeat;
+	background-position: left top;
+height: 65px;
+line-height: 1.2;
+}
+.fancyButton316.fancyButton:hover .text,.fancyButton316.fancyButton:focus .text,.fancyButton316.fancyButton:active .text,.fancyButton316.fancyButton.hover .text{
+	text-decoration: underline;
+	background-repeat: no-repeat;
+	background-position: left top;
+
+
+}
+</style>
+
+ </li><!--
+				-->
+				</ul>
+			</nav>
+		</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+</div>
+
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col1" style="" data-widgetcontainerid="fb411061-ec7b-42b8-83f5-92c0ca40ab33">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col1 first last id580c2c97-95a5-44d6-92cd-03765069e0eb" style="" data-widgetcontainerid="580c2c97-95a5-44d6-92cd-03765069e0eb">	
+
+<div class="widget widgetSpacer" id="14a37b46-0593-4f04-827c-a37b788b549c"></div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col11 last" style="" data-widgetcontainerid="d77d48d3-53d2-46fc-8dbe-64d6ef500b8c">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col11 first last id69979e11-c4c2-4f70-82c5-84d2aabb2d41" style="" data-widgetcontainerid="69979e11-c4c2-4f70-82c5-84d2aabb2d41">	
+<div data-widget-id="f9f66545-ae74-4672-aa32-2afdad2d1ac0" data-widget-controller-path="/Layout/WidgetSearch">
+	
+	<script defer type="text/javascript" src="/Common/Controls/jquery-ui-1.14.2/jquery-ui.min.js"></script>
+	<script defer src="/Areas/Layout/Assets/Scripts/Search.js" type="text/javascript"></script>
+	<script defer type="text/javascript">
+
+		$(document).ready(function () {
+			try {
+				// Minimum characters required before performing a search/autocomplete
+				var minPrefixLength = 3;
+				var autoCompleteDebounceDelay = 500;
+				var searchFieldSelector = "#searchField" + 'f9f66545-ae74-4672-aa32-2afdad2d1ac0';
+				var checkboxSelector = "#ysnSearchOnlyDept" + 'f9f66545-ae74-4672-aa32-2afdad2d1ac0';
+				var buttonSelector = ".widgetSearchButton" + 'f9f66545-ae74-4672-aa32-2afdad2d1ac0';
+				var autoCompleteCache = {};
+				var autoCompleteCacheKeys = [];
+				var autoCompleteCacheLimit = 25;
+				var currentAutoCompleteRequest = null;
+				var currentAutoCompleteRequestKey = null;
+				var autoCompleteDebounceTimer = null;
+				var autoCompleteDebounceKey = null;
+				var pendingAutoCompleteResponses = [];
+
+				function normalizeAutoCompleteTerm(term) {
+					return $.trim((term || "") + "").replace(/\s+/g, " ");
+				}
+
+				function shouldSearch(term) {
+					return normalizeAutoCompleteTerm(term).length >= minPrefixLength;
+				}
+
+				function getAutoCompleteUrl() {
+					return '/Search/AutoComplete' + ($(checkboxSelector).is(':checked') || false? '?departmentId=0' : '');
+				}
+
+				function getAutoCompleteCacheKey(requestUrl, term) {
+					return requestUrl + "|" + term.toLowerCase();
+				}
+
+				function cacheAutoCompleteResult(cacheKey, data) {
+					if (!Object.prototype.hasOwnProperty.call(autoCompleteCache, cacheKey)) {
+						autoCompleteCacheKeys.push(cacheKey);
+						if (autoCompleteCacheKeys.length > autoCompleteCacheLimit) {
+							delete autoCompleteCache[autoCompleteCacheKeys.shift()];
+						}
+					}
+					autoCompleteCache[cacheKey] = data;
+				}
+
+				function respondToPendingAutoComplete(data) {
+					var responses = pendingAutoCompleteResponses;
+					pendingAutoCompleteResponses = [];
+					for (var i = 0; i < responses.length; i++) {
+						responses[i](data);
+					}
+				}
+
+				function cancelPendingAutoComplete() {
+					clearTimeout(autoCompleteDebounceTimer);
+					autoCompleteDebounceKey = null;
+					if (currentAutoCompleteRequest != null) {
+						currentAutoCompleteRequest.abort();
+						currentAutoCompleteRequest = null;
+					}
+					currentAutoCompleteRequestKey = null;
+					respondToPendingAutoComplete([]);
+				}
+
+				function createWidgetAutoCompleteSource(options) {
+					return function (request, response) {
+						var term = normalizeAutoCompleteTerm(request.term);
+						if (!options.shouldSearch(term)) {
+							response([]);
+							return;
+						}
+
+						var requestUrl = options.url();
+						var cacheKey = getAutoCompleteCacheKey(requestUrl, term);
+						if (Object.prototype.hasOwnProperty.call(autoCompleteCache, cacheKey)) {
+							response(autoCompleteCache[cacheKey]);
+							if (options.success) {
+								options.success(autoCompleteCache[cacheKey]);
+							}
+							return;
+						}
+
+						if (currentAutoCompleteRequestKey === cacheKey || autoCompleteDebounceKey === cacheKey) {
+							pendingAutoCompleteResponses.push(response);
+							return;
+						}
+
+						cancelPendingAutoComplete();
+						autoCompleteDebounceKey = cacheKey;
+						pendingAutoCompleteResponses.push(response);
+						autoCompleteDebounceTimer = setTimeout(function () {
+							autoCompleteDebounceKey = null;
+							currentAutoCompleteRequestKey = cacheKey;
+							currentAutoCompleteRequest = $.ajax({
+								url: requestUrl,
+								dataType: "json",
+								timeout: options.timeout,
+								data: {
+									term: term,
+								},
+								success: function (data) {
+									if (currentAutoCompleteRequestKey === cacheKey) {
+										cacheAutoCompleteResult(cacheKey, data);
+										respondToPendingAutoComplete(data);
+										if (options.success) {
+											options.success(data);
+										}
+									}
+								},
+								error: function (xmlhttprequest, textstatus, message) {
+									if (textstatus === "abort") {
+										return;
+									}
+
+									if (options.error) {
+										options.error(xmlhttprequest, textstatus, message);
+									}
+
+									respondToPendingAutoComplete([]);
+								},
+								complete: function (xmlhttprequest) {
+									if (currentAutoCompleteRequest === xmlhttprequest) {
+										currentAutoCompleteRequest = null;
+										currentAutoCompleteRequestKey = null;
+									}
+								}
+							});
+						}, options.delay);
+					};
+				}
+
+				// click handler for search buttons
+				$(buttonSelector).click(function (e) {
+					e.preventDefault();
+					var $btn = $(this);
+					var $field = $btn.siblings(".widgetSearchBox");
+					var term = $field.val() + "";
+					if (!shouldSearch(term)) {
+						// do nothing until user types enough characters
+						$field.focus();
+						return;
+					}
+
+					if ($(checkboxSelector).is(':checked') || false)
+					{
+						doWidgetSearch($.trim(term), Number(0));
+					}
+					else {
+						doWidgetSearch($.trim(term), 0);
+					}
+				});
+
+				// enter key handler for the search field
+				$(searchFieldSelector).keypress(function (e) {
+					var code = e.which || e.keyCode;
+					if (code === 13) {
+						e.preventDefault();
+						var $this = $(this);
+						var term = $this.val() + "";
+						if (!shouldSearch(term)) {
+							// do nothing until user types enough characters
+							$this.focus();
+							return false;
+						}
+
+						if ($(checkboxSelector).is(':checked') || false) {
+							doWidgetSearch($.trim(term), Number(0));
+						} else {
+							doWidgetSearch($.trim(term), 0);
+						}
+						return false;
+					}
+					return true;
+				});
+
+				// autocomplete: set minLength and guard source
+				if (true) {
+					var $searchField = $(searchFieldSelector).autocomplete({
+						minLength: minPrefixLength,
+						source: createWidgetAutoCompleteSource({
+							delay: autoCompleteDebounceDelay,
+							timeout: 10000,
+							shouldSearch: shouldSearch,
+							url: getAutoCompleteUrl,
+							success: function () {
+								$('.autoCompleteError').remove();
+							},
+							error: function (xmlhttprequest, textstatus, message) {
+								if (textstatus === "timeout") {
+									if ($(searchFieldSelector).siblings('.autoCompleteError').length == 0)
+										$('<span class="autoCompleteError"><p class="alert error">Search autocomplete is currently not responding. Please try again later.</p></span>').insertAfter($(searchFieldSelector));
+								}
+							}
+						}),
+						html: true,
+						delay: 0,
+						select: function (event, ui) {
+							$(this).val(ui.item.value);
+							$(this).next().click();
+						}
+					});
+
+					$searchField.data("ui-autocomplete")._renderItem = function (ul, item) {
+						return $("<li class=\"itemList\"></li>")
+							.data("ui-autocomplete-item", item)
+							.append("<a>" + item.label + "</a>")
+							.appendTo(ul);
+					};
+				}
+
+				// keep searchBtnApplyQuery consistent with prefix rule
+				window.searchBtnApplyQuery = function() {
+					var $field = $(searchFieldSelector);
+					var term = $field.val() + "";
+					if (shouldSearch(term)) {
+						// update href for the icon/button (if present)
+						var btn = document.getElementById("btnSearchIcon");
+						if (btn) btn.href = "/Search?searchPhrase=" + encodeURIComponent($.trim(term));
+					} else {
+						var btn = document.getElementById("btnSearchIcon");
+						if (btn) btn.href = "#";
+					}
+				};
+			}
+			catch(e) {} //we're going to eat this error. Autocomplete won't work but we dont wan't to break anything else on the page.
+		});
+	</script>
+
+	<section id="widgetPreviewSearch" class="widget widgetSearch skin64 widgetOptionSet39" style="display: block;" aria-label="Search">
+				<!-- For the button right and inside -->
+		<div class="widgetBody buttonRightInside">
+			<input class="widgetSearchBox widgetSearchBoxf9f66545-ae74-4672-aa32-2afdad2d1ac0" cp5ph="true" id="searchFieldf9f66545-ae74-4672-aa32-2afdad2d1ac0" name="searchField" onchange="searchBtnApplyQuery();" placeholder="Search..." type="text" value="" />
+						<a href="/Search/Results" id="btnSearchIcon" class="widgetSearchButton widgetSearchButtonf9f66545-ae74-4672-aa32-2afdad2d1ac0" role="button"><img alt="Search" class="imageHover" data-hover="/ImageRepository/Document?documentID=8499" data-image="/ImageRepository/Document?documentID=8498" src="/ImageRepository/Document?documentID=8498" /></a>
+
+			<label class="searchLabel" aria-hidden="true" for="searchFieldf9f66545-ae74-4672-aa32-2afdad2d1ac0">Search</label>
+		</div>
+
+	</section>
+
+
+<style scoped>
+	  
+		.widgetSearch ::-webkit-input-placeholder {
+		color: #454545;
+	  }
+		.widgetSearch :-moz-placeholder { /* Firefox 18- */
+	   color: #454545;
+	}
+		.widgetSearch ::-moz-placeholder {  /* Firefox 19+ */
+	   color: #454545;
+	}
+	.widgetSearch :-ms-input-placeholder {
+	   color: #454545;
+	}
+	
+
+	.widgetSearch .widgetBody .widgetSearchBoxf9f66545-ae74-4672-aa32-2afdad2d1ac0
+	{
+		color: #333333;
+		background-color: #FFFFFF;
+height: 65px;
+border: 0 none;
+box-shadow: 0px 3px 6px rgba(5, 55, 98, 0.16);
+font-family: Poppins;
+font-size: 14px;
+padding-left: 1.6em;
+	}
+	.widgetSearch .widgetBody .widgetSearchButtonf9f66545-ae74-4672-aa32-2afdad2d1ac0
+	{
+		
+	}
+	.widgetSearch .widgetSearch-onlyDeptf9f66545-ae74-4672-aa32-2afdad2d1ac0
+	{
+		display: inline-block;
+		color: #333;
+		
+		
+		 padding-top: 10px;
+	}
+	#ysnSearchOnlyDeptf9f66545-ae74-4672-aa32-2afdad2d1ac0
+	{
+		position: relative;
+		top: .125em;
+	}
+
+</style>
+
+<link rel="stylesheet" href="/Common/Controls/jquery-ui-1.14.2/jquery-ui.min.css">
+<link rel="stylesheet" href="/Common/Controls/jquery-ui-1.14.2/jquery-ui.theme.min.css">
+
+
+
+<script type="text/javascript">
+	//Updates search icons href to have the correct queryString
+	function searchBtnApplyQuery() {
+		document.getElementById("btnSearchIcon").href = "/Search?searchPhrase=" + document.getElementById("searchFieldf9f66545-ae74-4672-aa32-2afdad2d1ac0").value;
+	}
+</script>
+
+</div>
+
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div><nav data-cpRole="nav" id="mainNav" class="siteNav mainNav" role="navigation">
+<ol id="mainNavMenu" data-parent="1" class="rootNavMenu" role="menu"><!--
+--><li id="MainItem9" class="topMenuItem" role="none" data-pageid="9" data-displaymegamenu="True"><!--
+			--><!--
+			--> <a role = "menuitem"  aria-haspopup=true aria-expanded='false' aria-controls="mainNavMegaMenu9" id = "mainNavHowDoI" class="navMainItem mainNavItem mainNavItem1 " href="/9/How-Do-I" target = "_self" >   How Do I..  </a>			<!--
+			--><!--
+			--></li><!----><li id="MainItem35" class="topMenuItem" role="none" data-pageid="35" data-displaymegamenu="True"><!--
+			--><!--
+			--> <a role = "menuitem"  aria-haspopup=true aria-expanded='false' aria-controls="mainNavMegaMenu35" id = "mainNavOpenGov" class="navMainItem mainNavItem mainNavItem2 " href="/35/Open-Gov" target = "_self" >   Open Gov  </a>			<!--
+			--><!--
+			--></li><!----><li id="MainItem101" class="topMenuItem" role="none" data-pageid="101" data-displaymegamenu="True"><!--
+			--><!--
+			--> <a role = "menuitem"  aria-haspopup=true aria-expanded='false' aria-controls="mainNavMegaMenu101" id = "mainNavLeadership" class="navMainItem mainNavItem mainNavItem3 " href="/101/Leadership" target = "_self" >   Leadership  </a>			<!--
+			--><!--
+			--></li><!----><li id="MainItem27" class="topMenuItem" role="none" data-pageid="27" data-displaymegamenu="True"><!--
+			--><!--
+			--> <a role = "menuitem"  aria-haspopup=true aria-expanded='false' aria-controls="mainNavMegaMenu27" id = "mainNavDepartments" class="navMainItem mainNavItem mainNavItem4 " href="/27/Departments" target = "_self" >   Departments  </a>			<!--
+			--><!--
+			--></li><!----><li id="MainItem31" class="topMenuItem" role="none" data-pageid="31" data-displaymegamenu="True"><!--
+			--><!--
+			--> <a role = "menuitem"  aria-haspopup=true aria-expanded='false' aria-controls="mainNavMegaMenu31" id = "mainNavCommunity" class="navMainItem mainNavItem mainNavItem5 " href="/31/Community" target = "_self" >   Community  </a>			<!--
+			--><!--
+			--></li><!---->
+</ol>
+
+
+	<script type="text/javascript">
+		(function () {
+			function setupMenu() {
+				const menuID = 'mainNavMenu';
+				const menuType = MAIN_MENU;
+
+				//setup menu manager properties for main menu
+				if (!menuManager.mobileMainNav && true)
+					menuManager.adjustMainItemsWidth('#' + menuID);
+				menuManager.isMainMenuEditable = false;
+				menuManager.mainMenuMaxSubMenuLevels = 4;
+				menuManager.setMOMMode(2, menuType);
+
+				//Init main menu
+				const setupDraggable = menuManager.isMainMenuEditable;
+				const urlToGetHiddenMenus = '/Pages/MenuMain/HiddenMainSubMenus?pageID=1&moduleID=58&themeID=24&menuContainerID=mainNav';
+
+				menuManager.setupMenu(menuID, 'mainNav', menuType, setupDraggable, urlToGetHiddenMenus);
+				menuManager.mainMenuInit = true;
+				menuManager.mainMenuTextResizer = true;
+				if (1.00 > 0)
+					menuManager.mainMenuTextResizerRatio = 1.00;
+				if (window.isResponsiveEnabled)
+					menuManager.mainMenuReady.resolve();
+
+			}
+
+			if (document.readyState === "complete"
+				|| document.readyState === "loaded"
+				|| document.readyState === "interactive") {
+				setupMenu();
+				return;
+			}
+
+			document.addEventListener("DOMContentLoaded", setupMenu);
+		})();
+	</script>
+
+
+<aside data-cpRole="megaMenu" id="megaMenu" class="megaMenu" style="display: none;"><input type="hidden" id="megaMenuPopupDirection" value="0"><input type="hidden" id="megaMenuWidthReference" value="1"><aside role="menu" data-cpRole="contentContainer" id="mainNavMegaMenu9" class="contentTop mainNavMegaMenu megaMenuContainer pageID_9 hidden" data-orientation="horizontal">	<div id="cc4f3e7858-ffa9-4fd5-9112-11af5dc1db01" data-containerid="4f3e7858-ffa9-4fd5-9112-11af5dc1db01" class="pageContent cpGrid cpGrid24 showInMobile">
+				                
+
+
+
+	</div>
+</aside><aside role="menu" data-cpRole="contentContainer" id="mainNavMegaMenu35" class="contentTop mainNavMegaMenu megaMenuContainer pageID_35 hidden" data-orientation="horizontal">	<div id="cc9bba83d0-330b-495e-beea-23f90af14e36" data-containerid="9bba83d0-330b-495e-beea-23f90af14e36" class="pageContent cpGrid cpGrid24 showInMobile">
+				                
+
+
+
+	</div>
+</aside><aside role="menu" data-cpRole="contentContainer" id="mainNavMegaMenu101" class="contentTop mainNavMegaMenu megaMenuContainer pageID_101 hidden" data-orientation="horizontal">	<div id="cc84b19dc2-4096-43b1-b008-c1340e8a71a7" data-containerid="84b19dc2-4096-43b1-b008-c1340e8a71a7" class="pageContent cpGrid cpGrid24 showInMobile">
+				                
+
+
+
+	</div>
+</aside><aside role="menu" data-cpRole="contentContainer" id="mainNavMegaMenu27" class="contentTop mainNavMegaMenu megaMenuContainer pageID_27 hidden" data-orientation="horizontal">	<div id="cc4d7f116f-43c0-4d9b-99eb-53cde256a53c" data-containerid="4d7f116f-43c0-4d9b-99eb-53cde256a53c" class="pageContent cpGrid cpGrid24 showInMobile">
+				                
+
+
+
+	</div>
+</aside><aside role="menu" data-cpRole="contentContainer" id="mainNavMegaMenu31" class="contentTop mainNavMegaMenu megaMenuContainer pageID_31 hidden" data-orientation="horizontal">	<div id="cc27e021b8-7804-42a5-8752-6f281235273a" data-containerid="27e021b8-7804-42a5-8752-6f281235273a" class="pageContent cpGrid cpGrid24 showInMobile">
+				                
+
+
+
+	</div>
+</aside></aside></nav></div>
+</header><!-- Banner --><div data-cpRole="structuralContainer" id="bannerContainerTS" class="noOverflowTS">
+<div data-cpRole="banner" id="banner1"><div data-cpRole="structuralContainer" id="bannerSizingTS">
+<div data-cpRole="structuralContainer" id="bannerContentTS">
+<div class="siteWrap"><div data-cpRole="contentContainer" id="contentTS">	<div id="cca343e86d-dd1b-4a5e-a3b7-7d3840e0ad39" data-containerid="a343e86d-dd1b-4a5e-a3b7-7d3840e0ad39" class="pageContent cpGrid cpGrid24 showInMobile">
+				                
+
+
+
+	</div>
+</div></div>
+</div>
+</div>
+
+
+
+
+		<div id="bannerImagesJSON84" class="hidden"></div>
+		<div id="bannerSlideshowControls_banner1" class="bannerSlideshowControlsNew none " style="display:none">
+			<a id="arrowPrev_banner1" tabindex="0" class="arrowNew prev" aria-label="Banner Arrow Previous"><svg style=" " class=""><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#iconSlideshowArrowLeft"></use></svg></a>
+			<a id="arrowNext_banner1" tabindex="0" class="arrowNew next" aria-label="Banner Arrow Next"><svg style=" " class=""><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#iconSlideshowArrowRight"></use></svg></a>
+		</div>
+			<script type="text/javascript">
+				$(window).on("load", function () {
+					$.when(window.Pages.rwdSetupComplete)
+						.done(function () {
+							renderExternalBannerSlideshow('banner1',
+								{"BannerOptionID":84,"ThemeID":24,"SlotName":"banner1","Name":"Default","IsDefault":true,"BannerMode":2,"SlideShowSlideTiming":"5","SlideshowTransition":0,"SlideShowTransitionTiming":"1","ImageScale":true,"ImageAlignment":1,"ImageScroll":true,"MuteSound":true,"VideoType":0,"Status":40,"SlideshowControlsPosition":0,"SlideshowControlsAlignment":0,"SlideshowBannerControlsColorScheme":0,"DisplayVideoPauseButton":false,"VideoPauseButtonAlignment":1,"VideoPauseButtonControlsAlignment":0,"VideoPauseButtonStyle":"#FFFFFF","VideoPauseButtonBackgroundStyle":"#000000","VideoPauseButtonAlignmentClass":"alignRight viewport","DisplaySlideshowPauseButton":true,"SlideshowControlsColor":"#FFFFFF","SlideshowControlsBackgroundColor":"#000000","SlideshowPauseButtonClass":"isHidden","BannerImages":[{"BannerImageID":156,"BannerOptionID":84,"FileName":"/ImageRepository/Document?documentID=8496","Height":550,"Width":2200,"StartingOn":null,"StoppingOn":null,"IsLink":false,"LinkAddress":null,"Sequence":1,"RecordStatus":0,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/","AltText":""}],"BannerVideos":[],"RecordStatus":0,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/"},
+								'/App_Themes/2022 - Simple/Images/',
+								'Rotating');
+						});
+				});
+			</script>
+
+</div>
+</div><!-- Content container --><div data-cpRole="structuralContainer" id="mainContainerTS">
+<div class="siteWrap4"><div data-cpRole="structuralContainer" id="mainWrapTS" class="mainWrap" role="main">
+<div data-cpRole="structuralContainer" id="outerContentWrapTS" class="outerContentWrap">
+<div data-cpRole="structuralContainer" id="contentWrapTS" class="contentWrap">
+<div data-cpRole="breadCrumbs" id="breadCrumbs" class="breadCrumbContainer">		<ol class="semanticList breadCrumbs">
+			<li><a class="breadCrumb" href="/">Home</a></li><li><a href class="breadCrumb" aria-current="page">Calendar</a></li>
+		</ol>
+
+	   
+    
+</div>
+<div data-cpRole="mainContentContainer" id="moduleContent">
+
+<div id="ctl00_ctl00_MainContent_BodyWrapper">
+	
+	<script type="text/javascript"><!--
+	var isie6 = false, isie7 = false, isie6or7 = false;
+	var intCountryCode = 840;
+
+	function setUrlLength(editor) {
+		//Toggle Image Context Menu Items
+		setMenuItems(editor);
+		//setContentBackgroundColor(editor);
+		removeIEParagraphs(editor);
+	}
+	function setUrlLengthAndToolToggle(editor) {
+		var minToolsGroups = 2; // Number of MinimumSetOfTools tools groups.
+		
+		// Hide the MinimumSetOfTools on load.
+		var toolbar = editor.get_toolContainer(); // Get toolbar container.
+		var toolgroups = toolbar.getElementsByTagName("UL"); // Get all toolgroups containers.
+		
+		for (var i = toolgroups.length - 1; i >= minToolsGroups; i--)			toolgroups[i].style.display = "none";
+		
+		if (editor.isIE) {
+			var elem = editor.get_element();
+			elem.style.height = "430px";
+ 			elem.style.minHeight = "430px";
+		}
+		
+		// Toggle Image Context Menu Items.
+		setMenuItems(editor);
+		//setContentBackgroundColor(editor);
+		removeIEParagraphs(editor);
+	}
+//--></script><!--[if IE 6]><script type="text/javascript">isie6 = true; isie6or7 = true;</script><![endif]-->
+<!--[if IE 7]><script type="text/javascript">isie7 = true; isie6or7 = true;</script><![endif]-->
+
+	
+
+	<form name="aspnetForm" method="post" action="./Calendar.aspx" id="aspnetForm" style="display:inline;" onsubmit="return headerValidationCallback();" enctype="multipart/form-data" autocomplete="off">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="g6r0+XQ0JITyYRa8zbhrf0Wv6/CWZz2FzjvMe5Vsn9E9u89/tr+074j0kl0U3+s/g5LWgOFSKrFJ+yJrLxgLX6B0b8BQJxkM0UedOQ+DUfAoWQhkawBzBpVklUmJ7tru6IyFBhHcBRcZ6mnMQ6ux2OEg3ghhfiMpO0a5aLHGaHMm3PsnDv/KW//90QGnQsQkoj1nlsck/zEWoIU5lYjjPo32J54E06hbd3nY0zycqRQdKhwJ+3KYBcE/j9f1KDefH/EofrrcA9pjoyygGd4thC4fO38msPX+hf29WRUp9OcZgdPT/a9z7f08EIuDAGni7VK0CKCbc8xuISutIYmzKcGxsyA9UT9Bb1BwuNhcsTAZis730BsEoOcLHtuEk7g0YYousC9HauO3zPrIx6iZuB+JbOXmfprXz/l5uv1sOzTr/C2pXYaz/U6C4FI2uGCh4Lgz0Xdl3RKSGl842AITh5NoME2C9ta56r25TvnrQ/15XvfddpBg/2AITWoR01awDVgdTsJYjIt1h3uktZ/hSsD1C87FWzvqRsVGTCLcvhzy2D7tjyRjA6LxXi04hot30z3h4YFLCdRKDtJLA4C5uAFDdtyhKjyfjtIc4C1iooeUQLGLsY29rC8mqrzloKIxwLK3vO5JEHx+zHnfZ3t7hsgkbU8KNjJ4ZZgFFaD/yBVl0Ld6AtEdqcZyPBMpciAjK8nhDDjK6sY+1uoOwz8SZf0THc6UXddQYbl4WZTnJQOXECKMeTLgFkSXqPK4IO/tlm+H4zerPgFXYmJ2068GAgyw2Td/3Wc/Jq+1Uf6TX39DsCKvxkNk3ty2zGoAjf06jGEVI/ctWa+e2WWdyD0zSrOS/JbEh45Wvj37CJ3KVYUgTfHEwrNQ5GSuzdxLhMd9z81fVQKxLsQCx/Zxe0eB7x1u6F1o24SiPL72DIf53XogFftgqBdcGlOTtMzyvPumEBqzqG9AN7vqOK9qFpoE6yvolzwfrGNaPmm9Ast6PQyp7Fv5Z0XCMlC0cnZ7EExdhw1zu11l/BuVYHfPCfZc6MNRPmPDdOgIySgOmA6XBnyvVnHO2eXWnNcjQ8UFPPJcx+MCE7drg/sk2p1PPItbbKXFLCDwIg4q1tlG7YG32lN/+WM7cu5/PX0yBm0Isf+1VdW7mrIDzmvjtcpB1Ns6fRG/Eis293CvQrAnQVkY9Pz8mhVFnAEOhUQdjzY6nj6lmQyztlu+gR3gS5KWEQ6v/pWYqdyg+wpLAm48XQiy3giUr8Zu7oOcBJwPanG7r7J9pv9zpe7+3xg8BUGn9iqXxolF1z1gkqNPE7KUCWhQX5X7qnf9INKxBx+KrxfrmG3ktoaFUIMbTqh2aHu7VIP7BzzsQIche2E47u8MgollzFcsW482URH8be9cAGkM1gPKAf1vzu477CTpmmS/G6LoMZGAIDSX8FT+5iR3WFdzAdmwDnpXjqZNzNHLTxWnslMwWgl5QOkWFuHkxiQF07c3XSCAHb7aNOYOgP71YJz4RXCN4ku7ouiEkeGaG/IMD25GOJrriIfc+IhA1kDfPEjfJQlnSmCUoTZTJXmlr2t1WK2JbX8wMY/pr937FQ2W1FSsC5bb3Nipdb3jzoirlXMQ2dhwyDSr1v+HqcJaEIJwDbRfq3gs9KSiKUDDgealISu3k6KrCRRIQP60GyVMgzueGPcJkVaJk6raUIU+L0MYCEfISEVO8WhujtAYH2qKy/tjARVazk7k+7yej9Gh6tay1kGgzQETmejdMOhH8Fcl79j/oxI8qRiOIvmlvvHwSwCCAWf0Vro+wwnY0W+nUPkvpgv9D9/m9Dj4WOqI9zyvyiM3vpuo4kTyZxNgqqlZN189SYEJwYzAqQTpsspmMnOgo2LNmaBkZPahN6sqlxsVpnkuv0+gAncMTr18BRB0Bckx3uzLUdzTrdiVALoQYgCeXQ67vs5Zg9GVzF9VOX8BIYFJREsAn8F22iUM3zyY1BGTCEniXQ81UBR7ilhrk4cK0lu2Q2SZbNK3pdATHkhZhJ+fiuwRnf1LP/LAylHyGlblTPdcNcKLfT9p63GJ0atg0AaPcs2pCg/FO89i5C+177/ZU46iatJAbAW3RPpCFpv547YfCkh7BiX7NB+T4q6904QrWAmnOmkskV2LJNBybTxLSg04k2mtqJpJH7V/wKeUiacvdZl8kGU/F33N8FTtFt3pR3JKm9w+py8KRdRcEcvj8piFHYsst6dkMZAsqot0wk0pIv3ioUgzK1361dKYAD2Tcq3XeV7TFHSYi4c7AlCuX27ulzGjC6YE3eiJNWyIbeMp3IFRvGdDPTNMs0vhOhsVjCIEQe84tGsbykjKxx6fXGFnUp80+MITpaEi6BrPdZXdhK6pIGNeli1y6X+ogYCkPnmaWWfgzPPU1PwQeBhpQHoCuoK3AnvOJDAZAWO81BaWC5vHHrG+Cw8Ep+FgI3jxD8JaXLKodB6n6CH1qQLGbAK0dfF0kokGQdy03NpKlH5nEGAPgHFw0A1DaWScMS12DQyAu/lgdVzu6CBNJJZjlg9xcTMBHIMSKOyYHb9fGCP1kDgNhMcer3E+C8lC1yLNdpD5GIp2Vws9+7tm/kQTnyKVd8O7BVMQOuplVEUJ/Otai230AVcXW0GwsYExiGwxE58I/oCv9KdmlcGIe+e6qzCQztMtB3M0FIDNuMhMwzw4sH5ZXaATDVKq4mLjfm4xxeOQGT9c4NKaLAyfRXqPIefBp7HIXSyaj29cwrpUrOWokRQC5Vi914o1+lhfn2Wi8XvCeJZZSfbh7fsF0IiIIrdcTWlYnFcn5dfTjg6snpb3Il5a9nMSTG4cMOf4/wJTCJY/o+bUQz5VrFMeQD7TFXYH3tVtCBQoO4CwcWR4K/HaFZTnmyGFQe25qzJrmyq7uN2W0NM+PL+cLwP+UX/NWbJuuSWAr+W52uXyHxdM1ZSr0G4QSlR3Uq9dBC6dopvogzfhD45Y1FOda3z0ieT5VwUTT3YqVL1RVMyGylCpanX2EbyA/ipbayX3eM5nXx/zoF+6h66QjYpcQrjOGr0gaYNr2lDHQlrwK3a63SEPe4VjuFLbqHUNE41Dz18DibzP4tf90MUIhV3XQEWeNp67AlfOPIHf33MQaAlUPa2U" />
+
+
+<script src="/ScriptResource.axd?d=9LiQfHzCayiHqXhrLu58Tc-L1jXZFfyC25IUPgN15gYaLrgKC1xWOK8O8WG5VdkaJhQMw0JpacVN23f7ad6OyExeVMC4c-yVxnrfWASwJ44lNquCWksPIb_R7XVzIGrObMzaWz4uGGSiI2xQ6XmoC4Hu1ZnWZTUArUNMEzhlLTSE2dZwxe4CNIgvzj4Az4FJKmq6qHQ6BBxh9946jnAoj0Rk0FcONwUKLO60zwaR0JThMiuZrEA6C8aMKbebg19g0_VNPA8TMw87nqkuAwdOGBcbqZ5sDegxIix5Y2_LVVuWtXc6welSL32Hcj_27Zyd_kc7_uhhcQ_muhm9698hvv1s2Hh1DO99x_i2vmI-A1uYHFYsWyldVPKgwl7heQD8iVIaBtXVug8wX1Se8xysEVopGigCNlLJQNTXnpJmoaWtpLsywvUws64V7d702GfAXbwGIv72DH2p1sxmsqeEgK3ngeE19X7oJod7XwWPfK-qF8ObNYhhMMloTwWYJ9lV2DGI4yNf7oWpbgpRUAN7zZt_aX3nY3hl8L-1klgZiokLONikePtorQYaQ8OxbHfPWmSOXJhij5VECB6xFna_CnvItUvIBg2Ah8FEAldtKdjQ8Ok7Vf8jr0bhhrHbbiFqwU484xiX-xUAIZuFg55pGc5YhrCT8Mid6FmtwwGFyga3YixWK7FFExkJjf3lbQhZ1To-f9oaUrud5p2JuL19F32MfEUU8W6psBjzGC9cVj_tBuUT3__HcdzpvQ0LrdlogK84iXbXrdczpgDBAkQmoS3MyQUS3l8cnHk75Ddq1AXoySatVSttMYkVgSs-l4jYPdZsES56sH-suhM4AEVLBQ2" type="text/javascript"></script>
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="B66867E1" />
+		<!--for archiving purpose-->
+		<input name="ysnNotifyMe" type="hidden">
+		<input name="strPage" type="hidden">
+		<input name="intArchMainCatID" type="hidden">
+		<input name="intArchMainItemID" type="hidden">
+		 
+		<script type="text/javascript">
+			Sys.WebForms.PageRequestManager.getInstance().add_beginRequest(beginRequest);
+			Sys.WebForms.PageRequestManager.getInstance().add_pageLoaded(pageLoaded);
+		</script>
+		
+		<div id="modulecontent" name="modulecontent.aspx" style="padding-top: 0px;">
+<div id="contentarea" ></div>
+
+<script src="/Assets/Scripts/RssBehavior.js"></script>
+<script src="/common/modules/Calendar/Calendar.js"></script>
+<script src="/Scripts/jquery.urlToLink.min.js"></script>
+
+<link href="/Common/Modules/Calendar/CalendarSite.css" rel="stylesheet" />
+
+
+<link href="/141947727.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" type="text/css" href="/common/modules/Calendar/print.css" media="print">
+
+<div id="CalendarContent" class="newCP moduleContentNew">
+	<div class="printHeader">
+		
+	</div>
+	
+	
+	
+	<div id="featured">
+	
+			
+		
+</div>
+	
+	<div id="aboveContent" style="display: none;"></div>
+	<div id="contentDiv" class="contentMain listView selfClear" style="margin-right:0px;">
+		<div id="ctl00_ctl00_MainContent_ModuleContent_ctl00_contentUpdatePanelListView">
+	
+				<div id="ctl00_ctl00_MainContent_ModuleContent_ctl00_header" class="header" style="">
+					  <div class="text">
+	  <h1>
+Calendar	  </h1>
+<p style="padding-left:5px">View All Calendars is the default. Choose Select a Calendar to view a specific calendar. Subscribe to calendar notifications by clicking on the Notify Me&reg; button, and you will automatically be alerted about the latest events in our community.</p>  </div>
+
+					<div id="subheader" class="nav">
+						<nav aria-label="Calendar View">
+							<ul class="tabs">
+								<li id="ctl00_ctl00_MainContent_ModuleContent_ctl00_liListView" class="active">
+									<a id="ctl00_ctl00_MainContent_ModuleContent_ctl00_lnkListView" href="/calendar.aspx?view=list&amp;CID=0"><span>List</span></a>
+								</li>
+								<li id="ctl00_ctl00_MainContent_ModuleContent_ctl00_liWeekView" class="">
+									<a id="ctl00_ctl00_MainContent_ModuleContent_ctl00_lnkWeekView" href="/calendar.aspx?view=week&amp;CID=0"><span>Week</span></a>
+								</li>
+								<li id="ctl00_ctl00_MainContent_ModuleContent_ctl00_liMonthView" class="">
+									<a id="ctl00_ctl00_MainContent_ModuleContent_ctl00_lnkMonthView" href="/calendar.aspx?view=month&amp;CID=0"><span>Month</span></a>
+								</li>
+							</ul>
+						</nav>
+						<nav aria-label="Miscellaneous Links">
+							<ul class="misc">
+								
+								
+								<li>
+									<a class="reserveFacility" href="/Facilities" aria-label="Find a Facility">
+					  <svg aria-hidden="true"><use href="#iconFacility"></use></svg>
+										<span> Find a Facility</span>
+									</a>
+								</li>
+								<li id="ctl00_ctl00_MainContent_ModuleContent_ctl00_liNotifyMe">
+									<a aria-label="Notify Me" href="/list.aspx?Mode=Subscribe#calendar">
+					  <svg aria-hidden="true"><use href="#iconEmail"></use></svg>
+										<span id="ctl00_ctl00_MainContent_ModuleContent_ctl00_lnkNotifyMe"> Notify Me</span></a>
+								</li>
+								
+								<li>
+									<a id="ctl00_ctl00_MainContent_ModuleContent_ctl00_lnkPrint" aria-label="Print" onclick="printView(&#39;list&#39;); return false;" href="/">
+										<svg aria-hidden="true"><use href="#iconPrint"></use></svg>
+										<span> Print</span>
+									</a>
+								</li>
+								<li id="ctl00_ctl00_MainContent_ModuleContent_ctl00_liICal">
+									<a id="ctl00_ctl00_MainContent_ModuleContent_ctl00_lnkiCal" aria-label="Subscribe To ICalendar" href="/iCalendar.aspx">
+					  <svg aria-hidden="true"><use href="#iconSubscribeEvent"></use></svg>
+										<span> Subscribe to iCalendar</span>
+									</a>
+								</li>
+								<li id="ctl00_ctl00_MainContent_ModuleContent_ctl00_liRSS"><a href="/rss.aspx#calendar" title="View RSS Feeds" aria-label="View RSS Feeds for Calendar">
+									<svg aria-hidden="true"><use href="#iconRSS"></use></svg>
+								</a></li>
+							</ul>
+						</nav>
+						<section aria-label="Calendar Module Search">
+							<div class="search">
+								<h2>Search Calendars by:</h2>
+								<div class="inputs">
+										<div class="calendarDateInput">
+		<label class="calendarInputLabel" for="startDateFromAmsul">Start Date</label>		<span class="date">		<input  MaxLength="10" data-cp-datetimepicker='{"wrapInsideDiv": true}' Width="100%" title="Start Date" id="startDateFromAmsul" type="text" onkeydown="handleKeydown(event);"  placeholder="Start Date"  value="">
+		</span>	</div>	<div class="calendarDateInput">		<label class="calendarInputLabel" for="endDateFromAmsul">End Date</label>		<span class="date">		<input  MaxLength="10" data-cp-datetimepicker='{"wrapInsideDiv": true}' Width="100%" title="End Date" id="endDateFromAmsul" type="text" onkeydown="handleKeydown(event);"  placeholder="End Date"  value="">
+		</span>	</div>	<div class="calendarSearchInput">		<label class="calendarInputLabel" for="searchTerm">Enter Search Terms</label>		<input placeholder="Word or Phrase" onkeydown="handleKeydown(event);" title="Search Terms" id="searchTerm" type="text" ">
+	</div>	<span class="showPastEvents"><input id="showPastEvents" class="pastEvents" type="checkbox"  onclick="checkShowPastEvents(this.checked)"/>
+	<label id="showPastEventsLabel" for="showPastEvents" class="moduleContentNew pastEvents">Show Past Events</label></span>
+
+									<a href="#" id="a_calendar" data-cp-toggle="dropdown" class="button" role="button" tabindex="0" aria-haspopup="true" aria-expanded="false" aria-controls="calendarSelectors"><span>Select a Calendar</span></a>
+									<div id="calendarSelectors" class="calendarList" style="display: none;" aria-labelledby="a_calendar" tabindex="-1">
+										<fieldset>
+											<legend class="visuallyhidden">Select Calendar/Calendars to filter</legend>
+											<ol>
+    <li>
+        <label for="allCalendars">
+            <input type="checkbox" onkeypress="return this.onclick();" onclick="checkAllCalendars(this.checked);" title="All Calendars" id="allCalendars" checked>
+            All Calendars
+        </label>
+    </li>
+	<li>
+  <label for="chkCalendarID_27">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_27" name="chkCalendarID" title="CalendarID" value="27" checked="checked">
+Airport Board
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.27" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_14">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_14" name="chkCalendarID" title="CalendarID" value="14" checked="checked">
+All Calendar Items
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.14" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_38">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_38" name="chkCalendarID" title="CalendarID" value="38" checked="checked">
+Arts and Culture Board
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.38" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_28">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_28" name="chkCalendarID" title="CalendarID" value="28" checked="checked">
+City Council
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.28" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_44">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_44" name="chkCalendarID" title="CalendarID" value="44" checked="checked">
+Closures/Holiday Closures
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.44" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_42">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_42" name="chkCalendarID" title="CalendarID" value="42" checked="checked">
+Community Broadband
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.42" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_45">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_45" name="chkCalendarID" title="CalendarID" value="45" checked="checked">
+Community Events
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.45" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_32">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_32" name="chkCalendarID" title="CalendarID" value="32" checked="checked">
+Downtown Development Authority Board
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.32" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_36">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_36" name="chkCalendarID" title="CalendarID" value="36" checked="checked">
+Financial Advisory Board
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.36" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_29">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_29" name="chkCalendarID" title="CalendarID" value="29" checked="checked">
+Historic Preservation Commission
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.29" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_40">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_40" name="chkCalendarID" title="CalendarID" value="40" checked="checked">
+Housing Commission
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.40" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_43">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_43" name="chkCalendarID" title="CalendarID" value="43" checked="checked">
+Liquor and Marijuana Hearings
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.43" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_30">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_30" name="chkCalendarID" title="CalendarID" value="30" checked="checked">
+Parks and Recreation Commission
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.30" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_33">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_33" name="chkCalendarID" title="CalendarID" value="33" checked="checked">
+Planning and Zoning Commission
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.33" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_34">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_34" name="chkCalendarID" title="CalendarID" value="34" checked="checked">
+River Commission
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.34" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_49">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_49" name="chkCalendarID" title="CalendarID" value="49" checked="checked">
+Rural Fire Protection District
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.49" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_31">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_31" name="chkCalendarID" title="CalendarID" value="31" checked="checked">
+Tourism Management Board
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.31" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_26">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_26" name="chkCalendarID" title="CalendarID" value="26" checked="checked">
+Transportation Commission
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.26" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_41">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_41" name="chkCalendarID" title="CalendarID" value="41" checked="checked">
+Urban Renewal Authority
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.41" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_23">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_23" name="chkCalendarID" title="CalendarID" value="23" checked="checked">
+Victim's & Witnesses Assistance & Law Enforcement
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.23" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_46">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_46" name="chkCalendarID" title="CalendarID" value="46" checked="checked">
+Volunteer Firefighter Pension Board
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.46" data-add-item-behavior="1" data-modify-item-behavior="1" />	<li>
+  <label for="chkCalendarID_47">
+		<input type="checkbox" onkeypress="return this.onclick();" onclick="boxChanged(this.checked);" id="chkCalendarID_47" name="chkCalendarID" title="CalendarID" value="47" checked="checked">
+Workforce Housing Fund Advisory Board
+	  </label>
+	</li>
+<input type="hidden" name="RssBehavior.47" data-add-item-behavior="1" data-modify-item-behavior="1" /></ol>
+<script type="text/javascript">	numCheckable = 22;	numChecked = 22;	document.getElementById('allCalendars').checked = (numChecked == numCheckable);</script>
+										</fieldset>
+									</div>
+									<label for="searchButton" class="visuallyHidden">Search</label>
+									<input id="searchButton" type="image" onkeypress="this.onclick();" onclick="calendarSearch();" class="searchButton" alt="Search" title="Calendar Search" src="/Common/images/SearchButton.png">
+								</div>
+							</div>
+						</section>
+					</div>
+				</div>
+				<div class="list calendarViewList">
+<div class="side">
+	<div class="calendar">
+	<button type="button" id="calendarSelectMonth" data-cp-toggle="dropdown" class="calendarDropdownTrigger" aria-expanded="false" aria-haspopup="true" aria-controls="monthPopout" title="Select month">December</button>
+	<div id="monthPopout" class="miniPopout monthPopout" style="display:none;">
+		<div class="miniPopoutTop">
+			<div class="miniPopoutBtm">
+				<ol>
+				<li><button type="button" onclick="changeDate(2026,1, 'list','0', 'calendarSelectMonth');">January</button></li>
+				<li><button type="button" onclick="changeDate(2026,2, 'list','0', 'calendarSelectMonth');">February</button></li>
+				<li><button type="button" onclick="changeDate(2026,3, 'list','0', 'calendarSelectMonth');">March</button></li>
+				<li><button type="button" onclick="changeDate(2026,4, 'list','0', 'calendarSelectMonth');">April</button></li>
+				<li><button type="button" onclick="changeDate(2026,5, 'list','0', 'calendarSelectMonth');">May</button></li>
+				<li><button type="button" onclick="changeDate(2026,6, 'list','0', 'calendarSelectMonth');">June</button></li>
+				<li><button type="button" onclick="changeDate(2026,7, 'list','0', 'calendarSelectMonth');">July</button></li>
+				<li><button type="button" onclick="changeDate(2026,8, 'list','0', 'calendarSelectMonth');">August</button></li>
+				<li><button type="button" onclick="changeDate(2026,9, 'list','0', 'calendarSelectMonth');">September</button></li>
+				<li><button type="button" onclick="changeDate(2026,10, 'list','0', 'calendarSelectMonth');">October</button></li>
+				<li><button type="button" onclick="changeDate(2026,11, 'list','0', 'calendarSelectMonth');">November</button></li>
+				<li><span class="selectedOption">December</span></li>
+				</ol>
+			</div>
+		</div>
+	</div>
+	<button type="button" id="prevMonth" aria-label="Go to previous month" onclick="changeDate(2026,11,'list','0', 'prevMonth');" class="prevMonth"><img  src="/Common/images/Calendar/MiniCalendarPrev.png" alt=""></button>
+	<button type="button" id="nextMonth" aria-label="Go to next month" onclick="changeDate(2027,1,'list','0', 'nextMonth');" class="nextMonth"><img  src="/Common/images/Calendar/MiniCalendarNext.png" alt=""></button>
+	<button type="button" id="calendarSelectYear" data-cp-toggle="dropdown" class="selectYear calendarDropdownTrigger" aria-expanded="false" aria-haspopup="listbox" aria-controls="yearPopout" title="Select year">2026</button>
+	<div id="yearPopout" class="miniPopout yearPopout" style="display:none;">
+		<div class="miniPopoutTop">
+			<div class="miniPopoutBtm">
+				<ol>
+					<li><button type="button" onclick="changeDate(2021,12,'list','0', 'calendarSelectYear');">2021</button></li>
+					<li><button type="button" onclick="changeDate(2022,12,'list','0', 'calendarSelectYear');">2022</button></li>
+					<li><button type="button" onclick="changeDate(2023,12,'list','0', 'calendarSelectYear');">2023</button></li>
+					<li><button type="button" onclick="changeDate(2024,12,'list','0', 'calendarSelectYear');">2024</button></li>
+					<li><button type="button" onclick="changeDate(2025,12,'list','0', 'calendarSelectYear');">2025</button></li>
+					<li><span class="selectedOption">2026</span></li>
+					<li><button type="button" onclick="changeDate(2027,12,'list','0', 'calendarSelectYear');">2027</button></li>
+					<li><button type="button" onclick="changeDate(2028,12,'list','0', 'calendarSelectYear');">2028</button></li>
+					<li><button type="button" onclick="changeDate(2029,12,'list','0', 'calendarSelectYear');">2029</button></li>
+					<li><button type="button" onclick="changeDate(2030,12,'list','0', 'calendarSelectYear');">2030</button></li>
+				</ol>
+			</div>
+		</div>
+	</div>
+<!-- BEGIN CALENDAR DISPLAY ***** -->	<table summary="Calendar Display" role="grid" aria-labelledby="calendarSelectMonth">
+		<thead role="rowgroup">
+			<tr role="row">
+				<th role="columnheader" scope="col"><abbr title="Sunday">Su</abbr></th>
+				<th role="columnheader" scope="col"><abbr title="Monday">M</abbr></th>
+				<th role="columnheader" scope="col"><abbr title="Tuesday">Tu</abbr></th>
+				<th role="columnheader" scope="col"><abbr title="Wednesday">W</abbr></th>
+				<th role="columnheader" scope="col"><abbr title="Thursday">Th</abbr></th>
+				<th role="columnheader" scope="col"><abbr title="Friday">F</abbr></th>
+				<th role="columnheader" scope="col"><abbr title="Saturday">Sa</abbr></th>
+			</tr>
+		</thead>
+		<tbody role="rowgroup">
+		<tr role="row">			<td role="gridcell" class="not" aria-colindex="1" aria-rowindex="1"><time datetime="2026-11-29">29</time></td>			<td role="gridcell" class="not" aria-colindex="2" aria-rowindex="1"><time datetime="2026-11-30">30</time></td>			<td role="gridcell" aria-colindex="3" aria-rowindex="1"><a tabindex="0" href='/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=1'> <time datetime="2026-12-1">1</time></a></td>			<td role="gridcell" aria-colindex="4" aria-rowindex="1"><a tabindex="-1" href='/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=2'> <time datetime="2026-12-2">2</time></a></td>			<td role="gridcell" aria-colindex="5" aria-rowindex="1"><a tabindex="-1" href='/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=3'> <time datetime="2026-12-3">3</time></a></td>			<td role="gridcell" aria-colindex="6" aria-rowindex="1" class="today"><span><time datetime="2026-12-4">4</time></span></td>			<td role="gridcell" aria-colindex="7" aria-rowindex="1"><time datetime="2026-12-5">5</time></td>		</tr>		<tr role="row">			<td role="gridcell" aria-colindex="1" aria-rowindex="2"><time datetime="2026-12-6">6</time></td>			<td role="gridcell" aria-colindex="2" aria-rowindex="2"><a tabindex="-1" href='/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=7'> <time datetime="2026-12-7">7</time></a></td>			<td role="gridcell" aria-colindex="3" aria-rowindex="2"><a tabindex="-1" href='/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=8'> <time datetime="2026-12-8">8</time></a></td>			<td role="gridcell" aria-colindex="4" aria-rowindex="2"><a tabindex="-1" href='/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=9'> <time datetime="2026-12-9">9</time></a></td>			<td role="gridcell" aria-colindex="5" aria-rowindex="2"><a tabindex="-1" href='/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=10'> <time datetime="2026-12-10">10</time></a></td>			<td role="gridcell" aria-colindex="6" aria-rowindex="2"><time datetime="2026-12-11">11</time></td>			<td role="gridcell" aria-colindex="7" aria-rowindex="2"><time datetime="2026-12-12">12</time></td>		</tr>		<tr role="row">			<td role="gridcell" aria-colindex="1" aria-rowindex="3"><time datetime="2026-12-13">13</time></td>			<td role="gridcell" aria-colindex="2" aria-rowindex="3"><time datetime="2026-12-14">14</time></td>			<td role="gridcell" aria-colindex="3" aria-rowindex="3"><a tabindex="-1" href='/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=15'> <time datetime="2026-12-15">15</time></a></td>			<td role="gridcell" aria-colindex="4" aria-rowindex="3"><a tabindex="-1" href='/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=16'> <time datetime="2026-12-16">16</time></a></td>			<td role="gridcell" aria-colindex="5" aria-rowindex="3"><a tabindex="-1" href='/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=17'> <time datetime="2026-12-17">17</time></a></td>			<td role="gridcell" aria-colindex="6" aria-rowindex="3"><time datetime="2026-12-18">18</time></td>			<td role="gridcell" aria-colindex="7" aria-rowindex="3"><time datetime="2026-12-19">19</time></td>		</tr>		<tr role="row">			<td role="gridcell" aria-colindex="1" aria-rowindex="4"><time datetime="2026-12-20">20</time></td>			<td role="gridcell" aria-colindex="2" aria-rowindex="4"><time datetime="2026-12-21">21</time></td>			<td role="gridcell" aria-colindex="3" aria-rowindex="4"><a tabindex="-1" href='/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=22'> <time datetime="2026-12-22">22</time></a></td>			<td role="gridcell" aria-colindex="4" aria-rowindex="4"><time datetime="2026-12-23">23</time></td>			<td role="gridcell" aria-colindex="5" aria-rowindex="4"><time datetime="2026-12-24">24</time></td>			<td role="gridcell" aria-colindex="6" aria-rowindex="4"><time datetime="2026-12-25">25</time></td>			<td role="gridcell" aria-colindex="7" aria-rowindex="4"><time datetime="2026-12-26">26</time></td>		</tr>		<tr role="row">			<td role="gridcell" aria-colindex="1" aria-rowindex="5"><time datetime="2026-12-27">27</time></td>			<td role="gridcell" aria-colindex="2" aria-rowindex="5"><time datetime="2026-12-28">28</time></td>			<td role="gridcell" aria-colindex="3" aria-rowindex="5"><time datetime="2026-12-29">29</time></td>			<td role="gridcell" aria-colindex="4" aria-rowindex="5"><time datetime="2026-12-30">30</time></td>			<td role="gridcell" aria-colindex="5" aria-rowindex="5"><time datetime="2026-12-31">31</time></td>			<td role="gridcell" class="not" aria-colindex="6" aria-rowindex="5"><time datetime="2027-1-1">1</time></td>			<td role="gridcell" class="not" aria-colindex="7" aria-rowindex="5"><time datetime="2027-1-2">2</time></td>		</tr>		</tbody>
+	</table>
+<!-- END CALENDAR DISPLAY ***** -->	</div>
+	<nav aria-labelledby="calendar-nav-header">		<h3 class="jump" id="calendar-nav-header">Jump To Category:</h3>
+		<ol id="jumpList">
+					<li><a href="?CID=38"><img src="/common/images/Calendar/calendarcoloroverlay.png" aria-hidden="true" alt="" style="background:#333333;"> <span>Arts and Culture Board (1)</span></a></li>
+					<li><a href="?CID=28"><img src="/common/images/Calendar/calendarcoloroverlay.png" aria-hidden="true" alt="" style="background:#333333;"> <span>City Council (2)</span></a></li>
+					<li><a href="?CID=32"><img src="/common/images/Calendar/calendarcoloroverlay.png" aria-hidden="true" alt="" style="background:#333333;"> <span>Downtown Development Authority Board (1)</span></a></li>
+					<li><a href="?CID=36"><img src="/common/images/Calendar/calendarcoloroverlay.png" aria-hidden="true" alt="" style="background:#333333;"> <span>Financial Advisory Board (1)</span></a></li>
+					<li><a href="?CID=29"><img src="/common/images/Calendar/calendarcoloroverlay.png" aria-hidden="true" alt="" style="background:#333333;"> <span>Historic Preservation Commission (1)</span></a></li>
+					<li><a href="?CID=33"><img src="/common/images/Calendar/calendarcoloroverlay.png" aria-hidden="true" alt="" style="background:#333333;"> <span>Planning and Zoning Commission (1)</span></a></li>
+					<li><a href="?CID=49"><img src="/common/images/Calendar/calendarcoloroverlay.png" aria-hidden="true" alt="" style="background:#333333;"> <span>Rural Fire Protection District (1)</span></a></li>
+					<li><a href="?CID=31"><img src="/common/images/Calendar/calendarcoloroverlay.png" aria-hidden="true" alt="" style="background:#333333;"> <span>Tourism Management Board (1)</span></a></li>
+					<li><a href="?CID=23"><img src="/common/images/Calendar/calendarcoloroverlay.png" aria-hidden="true" alt="" style="background:#333333;"> <span>Victim's & Witnesses Assistance & Law Enforcement (1)</span></a></li>
+					<li><a href="?CID=47"><img src="/common/images/Calendar/calendarcoloroverlay.png" aria-hidden="true" alt="" style="background:#333333;"> <span>Workforce Housing Fund Advisory Board (1)</span></a></li>
+		</ol>
+	</nav> <select id="jumpSelect" style="display:none;" title="Calendar">
+  <option selected="selected" value=""> - </option> <option value="?CID=38">Arts and Culture Board (1)</option>
+ <option value="?CID=28">City Council (2)</option>
+ <option value="?CID=32">Downtown Development Authority Board (1)</option>
+ <option value="?CID=36">Financial Advisory Board (1)</option>
+ <option value="?CID=29">Historic Preservation Commission (1)</option>
+ <option value="?CID=33">Planning and Zoning Commission (1)</option>
+ <option value="?CID=49">Rural Fire Protection District (1)</option>
+ <option value="?CID=31">Tourism Management Board (1)</option>
+ <option value="?CID=23">Victim's & Witnesses Assistance & Law Enforcement (1)</option>
+ <option value="?CID=47">Workforce Housing Fund Advisory Board (1)</option>
+ </select>
+	</div>
+	<div class="calendars">
+		<div id="CID38" class="calendar">			<div>
+				<h2 class="title">Arts and Culture Board</h2>
+			</div>			<ol>
+				<li>
+					<h3>					 <a id="eventTitle_2830" href="/Calendar.aspx?EID=2830&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(2830, 4, 12, 2026, 0); return false;"><span> Arts and Culture Board Meeting at 6:00 PM</span></a></h3>
+</a></h3>
+<div class="subHeader"><div class="date">December&nbsp;15,&nbsp;2026,&nbsp;6:00 PM&thinsp;-&thinsp;7:30 PM</div><div class="eventLocation fr-element fr-view">@ <div class="name"> Community Arts Center / Centro Comunitario de los Artes &gt; Turbine Hall</div></div></div>
+<div class="hidden" itemscope itemtype="http://schema.org/Event"><span itemprop="name"> Arts and Culture Board Meeting at 6:00 PM</span><span itemprop="startDate" class="hidden">2026-12-15T18:00:00</span><p itemprop="description">Meetings will be held in person.</p>
+<span itemprop="location" itemscope itemtype="http://schema.org/Place">
+<span itemprop="name"> Community Arts Center / Centro Comunitario de los Artes &gt; Turbine Hall</span><span class="hidden" itemprop="address" itemscope itemtype="http://schema.org/PostalAddress"><span itemprop="streetAddress"> 601 E 6th St</span><span itemprop="addressLocality">Glenwood Springs</span><span itemprop="addressRegion">CO</span><span itemprop="postalCode">81601</span></span></span></div><p>Meetings will be held in person.</p>
+<a aria-labelledby="eventTitle_2830 calendarEvent2830"id="calendarEvent2830" href="/Calendar.aspx?EID=2830&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(2830, 4, 12, 2026, 0); return false;">More Details</a>
+				</li>
+			</ol>
+		</div>
+		<div id="CID28" class="calendar">			<div>
+				<h2 class="title">City Council</h2>
+			</div>			<ol>
+				<li>
+					<h3>					 <a id="eventTitle_2866" href="/Calendar.aspx?EID=2866&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(2866, 4, 12, 2026, 0); return false;"><span>City Council Work Session at 3:00 PM</span></a></h3>
+</a></h3>
+<div class="subHeader"><div class="date">December&nbsp;17,&nbsp;2026,&nbsp;3:00 PM&thinsp;-&thinsp;6:00 PM</div><div class="eventLocation fr-element fr-view">@ <div class="name">City Hall / Ayuntamiento &gt; City Council Chambers / C&#225;maras del Ayuntamiento</div></div></div>
+<div class="hidden" itemscope itemtype="http://schema.org/Event"><span itemprop="name">City Council Work Session at 3:00 PM</span><span itemprop="startDate" class="hidden">2026-12-17T15:00:00</span><p itemprop="description">Work Sessions will be held in person.</p>
+<span itemprop="location" itemscope itemtype="http://schema.org/Place">
+<span itemprop="name">City Hall / Ayuntamiento &gt; City Council Chambers / C&#225;maras del Ayuntamiento</span><span class="hidden" itemprop="address" itemscope itemtype="http://schema.org/PostalAddress"><span itemprop="streetAddress">101 West 8th Street</span><span itemprop="addressLocality">Glenwood Springs</span><span itemprop="addressRegion">CO</span><span itemprop="postalCode">81601</span></span></span></div><p>Work Sessions will be held in person.</p>
+<a aria-labelledby="eventTitle_2866 calendarEvent2866"id="calendarEvent2866" href="/Calendar.aspx?EID=2866&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(2866, 4, 12, 2026, 0); return false;">More Details</a>
+				</li>
+				<li>
+					<h3>					 <a id="eventTitle_2890" href="/Calendar.aspx?EID=2890&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(2890, 4, 12, 2026, 0); return false;"><span>City Council Meeting at 6:15 PM</span></a></h3>
+</a></h3>
+<div class="subHeader"><div class="date">December&nbsp;17,&nbsp;2026,&nbsp;6:15 PM&thinsp;-&thinsp;11:00 PM</div><div class="eventLocation fr-element fr-view">@ <div class="name">City Hall / Ayuntamiento &gt; City Council Chambers / C&#225;maras del Ayuntamiento</div></div></div>
+<div class="hidden" itemscope itemtype="http://schema.org/Event"><span itemprop="name">City Council Meeting at 6:15 PM</span><span itemprop="startDate" class="hidden">2026-12-17T18:15:00</span><p itemprop="description">Meetings will be held in person. There is also an option to join the meeting by Zoom. </p>
+<span itemprop="location" itemscope itemtype="http://schema.org/Place">
+<span itemprop="name">City Hall / Ayuntamiento &gt; City Council Chambers / C&#225;maras del Ayuntamiento</span><span class="hidden" itemprop="address" itemscope itemtype="http://schema.org/PostalAddress"><span itemprop="streetAddress">101 West 8th Street</span><span itemprop="addressLocality">Glenwood Springs</span><span itemprop="addressRegion">CO</span><span itemprop="postalCode">81601</span></span></span></div><p>Meetings will be held in person. There is also an option to join the meeting by Zoom. </p>
+<a aria-labelledby="eventTitle_2890 calendarEvent2890"id="calendarEvent2890" href="/Calendar.aspx?EID=2890&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(2890, 4, 12, 2026, 0); return false;">More Details</a>
+				</li>
+			</ol>
+		</div>
+		<div id="CID32" class="calendar">			<div>
+				<h2 class="title">Downtown Development Authority Board</h2>
+			</div>			<ol>
+				<li>
+					<h3>					 <a id="eventTitle_2914" href="/Calendar.aspx?EID=2914&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(2914, 4, 12, 2026, 0); return false;"><span>Downtown Development Authority Board Meeting at 11:30 AM </span></a></h3>
+</a></h3>
+<div class="subHeader"><div class="date">December&nbsp;15,&nbsp;2026,&nbsp;11:30 AM&thinsp;-&thinsp;1:30 PM</div><div class="eventLocation fr-element fr-view">@ <div class="name">City Hall / Ayuntamiento &gt; City Council Chambers / C&#225;maras del Ayuntamiento</div></div></div>
+<div class="hidden" itemscope itemtype="http://schema.org/Event"><span itemprop="name">Downtown Development Authority Board Meeting at 11:30 AM </span><span itemprop="startDate" class="hidden">2026-12-15T11:30:00</span><p itemprop="description">Meetings will be held in person.</p>
+<span itemprop="location" itemscope itemtype="http://schema.org/Place">
+<span itemprop="name">City Hall / Ayuntamiento &gt; City Council Chambers / C&#225;maras del Ayuntamiento</span><span class="hidden" itemprop="address" itemscope itemtype="http://schema.org/PostalAddress"><span itemprop="streetAddress">101 West 8th Street</span><span itemprop="addressLocality">Glenwood Springs</span><span itemprop="addressRegion">CO</span><span itemprop="postalCode">81601</span></span></span></div><p>Meetings will be held in person.</p>
+<a aria-labelledby="eventTitle_2914 calendarEvent2914"id="calendarEvent2914" href="/Calendar.aspx?EID=2914&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(2914, 4, 12, 2026, 0); return false;">More Details</a>
+				</li>
+			</ol>
+		</div>
+		<div id="CID36" class="calendar">			<div>
+				<h2 class="title">Financial Advisory Board</h2>
+			</div>			<ol>
+				<li>
+					<h3>					 <a id="eventTitle_2938" href="/Calendar.aspx?EID=2938&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(2938, 4, 12, 2026, 0); return false;"><span>Financial Advisory Board Meeting at 7:30 AM - RESCHEDULED</span></a></h3>
+</a></h3>
+<div class="subHeader"><div class="date">December&nbsp;16,&nbsp;2026,&nbsp;7:30 AM&thinsp;-&thinsp;9:30 AM</div><div class="eventLocation fr-element fr-view">@ <div class="name">City Hall / Ayuntamiento &gt; City Council Chambers / C&#225;maras del Ayuntamiento</div></div></div>
+<div class="hidden" itemscope itemtype="http://schema.org/Event"><span itemprop="name">Financial Advisory Board Meeting at 7:30 AM - RESCHEDULED</span><span itemprop="startDate" class="hidden">2026-12-16T07:30:00</span><p itemprop="description">Meetings will be held in person.</p>
+<span itemprop="location" itemscope itemtype="http://schema.org/Place">
+<span itemprop="name">City Hall / Ayuntamiento &gt; City Council Chambers / C&#225;maras del Ayuntamiento</span><span class="hidden" itemprop="address" itemscope itemtype="http://schema.org/PostalAddress"><span itemprop="streetAddress">101 West 8th Street</span><span itemprop="addressLocality">Glenwood Springs</span><span itemprop="addressRegion">CO</span><span itemprop="postalCode">81601</span></span></span></div><p>Meetings will be held in person.</p>
+<a aria-labelledby="eventTitle_2938 calendarEvent2938"id="calendarEvent2938" href="/Calendar.aspx?EID=2938&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(2938, 4, 12, 2026, 0); return false;">More Details</a>
+				</li>
+			</ol>
+		</div>
+		<div id="CID29" class="calendar">			<div>
+				<h2 class="title">Historic Preservation Commission</h2>
+			</div>			<ol>
+				<li>
+					<h3>					 <a id="eventTitle_2962" href="/Calendar.aspx?EID=2962&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(2962, 4, 12, 2026, 0); return false;"><span>Historic Preservation Commission </span></a></h3>
+</a></h3>
+<div class="subHeader"><div class="date">December&nbsp;7,&nbsp;2026,&nbsp;5:15 PM&thinsp;-&thinsp;7:15 PM</div><div class="eventLocation fr-element fr-view">@ <div class="name">City Hall / Ayuntamiento &gt; City Council Chambers / C&#225;maras del Ayuntamiento</div></div></div>
+<div class="hidden" itemscope itemtype="http://schema.org/Event"><span itemprop="name">Historic Preservation Commission </span><span itemprop="startDate" class="hidden">2026-12-07T17:15:00</span><p itemprop="description">Meeting will be held in person</p>
+<span itemprop="location" itemscope itemtype="http://schema.org/Place">
+<span itemprop="name">City Hall / Ayuntamiento &gt; City Council Chambers / C&#225;maras del Ayuntamiento</span><span class="hidden" itemprop="address" itemscope itemtype="http://schema.org/PostalAddress"><span itemprop="streetAddress">101 West 8th Street</span><span itemprop="addressLocality">Glenwood Springs</span><span itemprop="addressRegion">CO</span><span itemprop="postalCode">81601</span></span></span></div><p>Meeting will be held in person</p>
+<a aria-labelledby="eventTitle_2962 calendarEvent2962"id="calendarEvent2962" href="/Calendar.aspx?EID=2962&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(2962, 4, 12, 2026, 0); return false;">More Details</a>
+				</li>
+			</ol>
+		</div>
+		<div id="CID33" class="calendar">			<div>
+				<h2 class="title">Planning and Zoning Commission</h2>
+			</div>			<ol>
+				<li>
+					<h3>					 <a id="eventTitle_2815" href="/Calendar.aspx?EID=2815&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(2815, 4, 12, 2026, 0); return false;"><span>Planning and Zoning Commission Meeting at 6:00 PM</span></a></h3>
+</a></h3>
+<div class="subHeader"><div class="date">December&nbsp;22,&nbsp;2026,&nbsp;6:00 PM</div><div class="eventLocation fr-element fr-view">@ <div class="name">City Hall / Ayuntamiento &gt; City Council Chambers / C&#225;maras del Ayuntamiento</div></div></div>
+<div class="hidden" itemscope itemtype="http://schema.org/Event"><span itemprop="name">Planning and Zoning Commission Meeting at 6:00 PM</span><span itemprop="startDate" class="hidden">2026-12-22T18:00:00</span><p itemprop="description">Meetings will be held in person. There is also an option to join the meeting by Zoom.</p>
+<span itemprop="location" itemscope itemtype="http://schema.org/Place">
+<span itemprop="name">City Hall / Ayuntamiento &gt; City Council Chambers / C&#225;maras del Ayuntamiento</span><span class="hidden" itemprop="address" itemscope itemtype="http://schema.org/PostalAddress"><span itemprop="streetAddress">101 West 8th Street</span><span itemprop="addressLocality">Glenwood Springs</span><span itemprop="addressRegion">CO</span><span itemprop="postalCode">81601</span></span></span></div><p>Meetings will be held in person. There is also an option to join the meeting by Zoom.</p>
+<a aria-labelledby="eventTitle_2815 calendarEvent2815"id="calendarEvent2815" href="/Calendar.aspx?EID=2815&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(2815, 4, 12, 2026, 0); return false;">More Details</a>
+				</li>
+			</ol>
+		</div>
+		<div id="CID49" class="calendar">			<div>
+				<h2 class="title">Rural Fire Protection District</h2>
+			</div>			<ol>
+				<li>
+					<h3>					 <a id="eventTitle_3118" href="/Calendar.aspx?EID=3118&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(3118, 4, 12, 2026, 0); return false;"><span>Rural Fire Protection District Board Meeting</span></a></h3>
+</a></h3>
+<div class="subHeader"><div class="date">December&nbsp;8,&nbsp;2026,&nbsp;4:00 PM&thinsp;-&thinsp;6:00 PM</div><div class="eventLocation fr-element fr-view">@ <div class="name"><p>Fire Station No. 2</p></div></div></div>
+<div class="hidden" itemscope itemtype="http://schema.org/Event"><span itemprop="name">Rural Fire Protection District Board Meeting</span><span itemprop="startDate" class="hidden">2026-12-08T16:00:00</span><p itemprop="description">Meetings will be held in person.</p>
+<span itemprop="location" itemscope itemtype="http://schema.org/Place">
+<span itemprop="name"><p>Fire Station No. 2</p></span><span class="hidden" itemprop="address" itemscope itemtype="http://schema.org/PostalAddress"><span itemprop="streetAddress">806 Cooper Ave.</span><span itemprop="addressLocality">Glenwood Springs</span><span itemprop="addressRegion">CO</span><span itemprop="postalCode">81601</span></span></span></div><p>Meetings will be held in person.</p>
+<a aria-labelledby="eventTitle_3118 calendarEvent3118"id="calendarEvent3118" href="/Calendar.aspx?EID=3118&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(3118, 4, 12, 2026, 0); return false;">More Details</a>
+				</li>
+			</ol>
+		</div>
+		<div id="CID31" class="calendar">			<div>
+				<h2 class="title">Tourism Management Board</h2>
+			</div>			<ol>
+				<li>
+					<h3>					 <a id="eventTitle_3035" href="/Calendar.aspx?EID=3035&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(3035, 4, 12, 2026, 0); return false;"><span>Tourism Management Board Meeting at 12:00 PM</span></a></h3>
+</a></h3>
+<div class="subHeader"><div class="date">December&nbsp;10,&nbsp;2026,&nbsp;12:00 PM&thinsp;-&thinsp;2:00 PM</div><div class="eventLocation fr-element fr-view">@ <div class="name">City Hall / Ayuntamiento &gt; City Council Chambers / C&#225;maras del Ayuntamiento</div></div></div>
+<div class="hidden" itemscope itemtype="http://schema.org/Event"><span itemprop="name">Tourism Management Board Meeting at 12:00 PM</span><span itemprop="startDate" class="hidden">2026-12-10T12:00:00</span><p itemprop="description">Meetings will be held in person.</p>
+<span itemprop="location" itemscope itemtype="http://schema.org/Place">
+<span itemprop="name">City Hall / Ayuntamiento &gt; City Council Chambers / C&#225;maras del Ayuntamiento</span><span class="hidden" itemprop="address" itemscope itemtype="http://schema.org/PostalAddress"><span itemprop="streetAddress">101 West 8th Street</span><span itemprop="addressLocality">Glenwood Springs</span><span itemprop="addressRegion">CO</span><span itemprop="postalCode">81601</span></span></span></div><p>Meetings will be held in person.</p>
+<a aria-labelledby="eventTitle_3035 calendarEvent3035"id="calendarEvent3035" href="/Calendar.aspx?EID=3035&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(3035, 4, 12, 2026, 0); return false;">More Details</a>
+				</li>
+			</ol>
+		</div>
+		<div id="CID23" class="calendar">			<div>
+				<h2 class="title">Victim's & Witnesses Assistance & Law Enforcement</h2>
+			</div>			<ol>
+				<li>
+					<h3>					 <a id="eventTitle_3154" href="/Calendar.aspx?EID=3154&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(3154, 4, 12, 2026, 0); return false;"><span>Victim's and Witnesses Assistance and Law Enforcement Board Meeting at 7:30 AM</span></a></h3>
+</a></h3>
+<div class="subHeader"><div class="date">December&nbsp;9,&nbsp;2026,&nbsp;7:30 AM&thinsp;-&thinsp;9:00 AM</div><div class="eventLocation fr-element fr-view">@ <div class="name">City Hall / Ayuntamiento &gt; City Council Chambers / C&#225;maras del Ayuntamiento</div></div></div>
+<div class="hidden" itemscope itemtype="http://schema.org/Event"><span itemprop="name">Victim's and Witnesses Assistance and Law Enforcement Board Meeting at 7:30 AM</span><span itemprop="startDate" class="hidden">2026-12-09T07:30:00</span><p itemprop="description">Meetings will be held in person.</p>
+<span itemprop="location" itemscope itemtype="http://schema.org/Place">
+<span itemprop="name">City Hall / Ayuntamiento &gt; City Council Chambers / C&#225;maras del Ayuntamiento</span><span class="hidden" itemprop="address" itemscope itemtype="http://schema.org/PostalAddress"><span itemprop="streetAddress">101 West 8th Street</span><span itemprop="addressLocality">Glenwood Springs</span><span itemprop="addressRegion">CO</span><span itemprop="postalCode">81601</span></span></span></div><p>Meetings will be held in person.</p>
+<a aria-labelledby="eventTitle_3154 calendarEvent3154"id="calendarEvent3154" href="/Calendar.aspx?EID=3154&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(3154, 4, 12, 2026, 0); return false;">More Details</a>
+				</li>
+			</ol>
+		</div>
+		<div id="CID47" class="calendar">			<div>
+				<h2 class="title">Workforce Housing Fund Advisory Board</h2>
+			</div>			<ol>
+				<li>
+					<h3>					 <a id="eventTitle_3059" href="/Calendar.aspx?EID=3059&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(3059, 4, 12, 2026, 0); return false;"><span>Workforce Housing Fund Advisory Board Meeting at 4:15 PM</span></a></h3>
+</a></h3>
+<div class="subHeader"><div class="date">December&nbsp;8,&nbsp;2026,&nbsp;4:15 PM&thinsp;-&thinsp;5:45 PM</div><div class="eventLocation fr-element fr-view">@ <div class="name">City Hall / Ayuntamiento &gt; City Council Chambers / C&#225;maras del Ayuntamiento</div></div></div>
+<div class="hidden" itemscope itemtype="http://schema.org/Event"><span itemprop="name">Workforce Housing Fund Advisory Board Meeting at 4:15 PM</span><span itemprop="startDate" class="hidden">2026-12-08T16:15:00</span><p itemprop="description">Meetings will be held in person.</p>
+<span itemprop="location" itemscope itemtype="http://schema.org/Place">
+<span itemprop="name">City Hall / Ayuntamiento &gt; City Council Chambers / C&#225;maras del Ayuntamiento</span><span class="hidden" itemprop="address" itemscope itemtype="http://schema.org/PostalAddress"><span itemprop="streetAddress">101 West 8th Street</span><span itemprop="addressLocality">Glenwood Springs</span><span itemprop="addressRegion">CO</span><span itemprop="postalCode">81601</span></span></span></div><p>Meetings will be held in person.</p>
+<a aria-labelledby="eventTitle_3059 calendarEvent3059"id="calendarEvent3059" href="/Calendar.aspx?EID=3059&month=12&year=2026&day=4&calType=0" onkeypress="return this.onclick();" onclick="eventDetails(3059, 4, 12, 2026, 0); return false;">More Details</a>
+				</li>
+			</ol>
+		</div>
+	</div>
+</div>
+
+			
+</div>
+	</div>
+	<div id="ctl00_ctl00_MainContent_ModuleContent_ctl00_contentUpdatePanel">
+	
+			
+			
+		
+</div>
+
+  <!-- SVG Icon -->
+  <div style="display: none;">
+	  <svg xmlns="http://www.w3.org/2000/svg" style="display:none;">
+	  <symbol id="iconFacility" viewBox="0 0 24 24">
+		<title>Facility</title>
+		<path fill="currentColor" d="M5,3V21H11V17.5H13V21H19V3H5M7,5H9V7H7V5M11,5H13V7H11V5M15,5H17V7H15V5M7,9H9V11H7V9M11,9H13V11H11V9M15,9H17V11H15V9M7,13H9V15H7V13M11,13H13V15H11V13M15,13H17V15H15V13M7,17H9V19H7V17M15,17H17V19H15V17Z"></path>
+	  </symbol>
+	  <symbol id="iconSubmitEvent" viewBox="0 0 24 24">
+		<title>Submit Event</title>
+		<path fill="currentColor" d="M19,19H5V8H19M19,3H18V1H16V3H8V1H6V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5A2,2 0 0,0 19,3M16.53,11.06L15.47,10L10.59,14.88L8.47,12.76L7.41,13.82L10.59,17L16.53,11.06Z"></path>
+	  </symbol>
+	  <symbol id="iconPrint" viewBox="0 0 24 24">
+		<title>Print</title>
+		<path fill="currentColor" d="M18,3H6V7H18M19,12A1,1 0 0,1 18,11A1,1 0 0,1 19,10A1,1 0 0,1 20,11A1,1 0 0,1 19,12M16,19H8V14H16M19,8H5A3,3 0 0,0 2,11V17H6V21H18V17H22V11A3,3 0 0,0 19,8Z"></path>
+	  </symbol>
+	  <symbol id="iconEmail" viewBox="0 0 24 24">
+		<title>Email</title>
+		<path fill="currentColor" d="M20,8L12,13L4,8V6L12,11L20,6M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4Z"></path>
+	  </symbol>
+	  <symbol id="iconSubscribeEvent" viewBox="0 0 24 24">
+		<title>Event Subscription</title>
+		<path fill="currentColor" d="M19,20V9H5V20H19M16,2H18V4H19A2,2 0 0,1 21,6V20A2,2 0 0,1 19,22H5A2,2 0 0,1 3,20V6A2,2 0 0,1 5,4H6V2H8V4H16V2M12,18.17L11.42,17.64C9.36,15.77 8,14.54 8,13.03C8,11.8 8.97,10.83 10.2,10.83C10.9,10.83 11.56,11.15 12,11.66C12.44,11.15 13.1,10.83 13.8,10.83C15.03,10.83 16,11.8 16,13.03C16,14.54 14.64,15.77 12.58,17.64L12,18.17Z"></path>
+	  </symbol>
+	  <symbol id="iconRSS" viewBox="0 0 24 24">
+		<title>View RSS Feeds</title>
+		<path fill="currentColor" d="M6.18,15.64A2.18,2.18 0 0,1 8.36,17.82C8.36,19 7.38,20 6.18,20C5,20 4,19 4,17.82A2.18,2.18 0 0,1 6.18,15.64M4,4.44A15.56,15.56 0 0,1 19.56,20H16.73A12.73,12.73 0 0,0 4,7.27V4.44M4,10.1A9.9,9.9 0 0,1 13.9,20H11.07A7.07,7.07 0 0,0 4,12.93V10.1Z" ></path>
+	  </symbol>
+	  <symbol id="iconCalendar" viewBox="0 0 24 24">
+		<title>Select on Calendar</title>
+		<path fill="currentColor" d="M9,10H7V12H9V10M13,10H11V12H13V10M17,10H15V12H17V10M19,3H18V1H16V3H8V1H6V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5A2,2 0 0,0 19,3M19,19H5V8H19V19Z"></path>
+	  </symbol>
+	  <symbol id="iconExpand" viewBox="0 0 24 24">
+		<title>Expand</title>
+		<path fill="currentColor" d="M12,18.17L8.83,15L7.42,16.41L12,21L16.59,16.41L15.17,15M12,5.83L15.17,9L16.58,7.59L12,3L7.41,7.59L8.83,9L12,5.83Z"></path>
+	  </symbol>
+	  <symbol id="iconCollapse" viewBox="0 0 24 24">
+		<title>Collapse</title>
+		<path fill="currentColor" d="M16.59,5.41L15.17,4L12,7.17L8.83,4L7.41,5.41L12,10M7.41,18.59L8.83,20L12,16.83L15.17,20L16.58,18.59L12,14L7.41,18.59Z" />
+	  </symbol>
+	  <symbol id="iconChevronPrev" viewBox="0 0 24 24">
+		<title>Previous</title>
+		<path fill="currentColor" d="M15.41,16.58L10.83,12L15.41,7.41L14,6L8,12L14,18L15.41,16.58Z" />
+	  </symbol>
+	  <symbol id="iconChevronNext" viewBox="0 0 24 24">
+		<title>Next</title>
+		<path fill="currentColor" d="M8.59,16.58L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.58Z" />
+	  </symbol>
+	  <symbol id="iconChevronDown" viewBox="0 0 24 24">
+		<title>Down</title>
+		<path fill="currentColor" d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z" />
+	  </symbol>
+	  <symbol id="iconChevronUp" viewBox="0 0 24 24">
+		<title>Up</title>
+		<path fill="currentColor" d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z" />
+	  </symbol>
+	  <symbol id="iconMap" viewBox="0 0 24 24">
+		<title>Map</title>
+		<path fill="currentColor" d="M15.5,12C18,12 20,14 20,16.5C20,17.38 19.75,18.21 19.31,18.9L22.39,22L21,23.39L17.88,20.32C17.19,20.75 16.37,21 15.5,21C13,21 11,19 11,16.5C11,14 13,12 15.5,12M15.5,14A2.5,2.5 0 0,0 13,16.5A2.5,2.5 0 0,0 15.5,19A2.5,2.5 0 0,0 18,16.5A2.5,2.5 0 0,0 15.5,14M14,6.11L8,4V15.89L9,16.24V16.5C9,17.14 9.09,17.76 9.26,18.34L8,17.9L2.66,19.97L2.5,20A0.5,0.5 0 0,1 2,19.5V4.38C2,4.15 2.15,3.97 2.36,3.9L8,2L14,4.1L19.34,2H19.5A0.5,0.5 0 0,1 20,2.5V11.81C18.83,10.69 17.25,10 15.5,10C15,10 14.5,10.06 14,10.17V6.11Z"></path>
+	  </symbol>
+	  <symbol id="iconShare" viewBox="0 0 24 24">
+		<title>Share</title>
+		<path fill="currentColor" d="M12 2C6.5 2 2 6.5 2 12S6.5 22 12 22 22 17.5 22 12 17.5 2 12 2M14 16V13C10.39 13 7.81 14.43 6 17C6.72 13.33 8.94 9.73 14 9V6L19 11L14 16Z" />
+	  </symbol>
+	  <symbol id="iconShowMore" viewBox="0 0 24 24">
+		<title>Show more</title>
+		 <path fill="currentColor" d="M15.5,12C18,12 20,14 20,16.5C20,17.38 19.75,18.21 19.31,18.9L22.39,22L21,23.39L17.88,20.32C17.19,20.75 16.37,21 15.5,21C13,21 11,19 11,16.5C11,14 13,12 15.5,12M15.5,14A2.5,2.5 0 0,0 13,16.5A2.5,2.5 0 0,0 15.5,19A2.5,2.5 0 0,0 18,16.5A2.5,2.5 0 0,0 15.5,14M19,8H5V19H9.5C9.81,19.75 10.26,20.42 10.81,21H5C3.89,21 3,20.1 3,19V5C3,3.89 3.89,3 5,3H6V1H8V3H16V1H18V3H19A2,2 0 0,1 21,5V13.03C20.5,12.22 19.8,11.54 19,11V8Z" />
+	  </symbol>
+
+	<svg>
+  </div>
+  <!-- SVG Icon -->
+
+<!-- SVG Icon Agenda -->
+  <div style="display: none;">
+	  <svg xmlns="http://www.w3.org/2000/svg" style="display:none;">
+	  <symbol id="iconAgenda" svg viewBox="0 0 24 24">
+			<title>Agenda</title>
+			<path fill="currentColor" d="M19,3H14.82C14.25,1.44 12.53,0.64 11,1.2C10.14,1.5 9.5,2.16 9.18,3H5A2,2 0 0,0 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5A2,2 0 0,0 19,3M12,3A1,1 0 0,1 13,4A1,1 0 0,1 12,5A1,1 0 0,1 11,4A1,1 0 0,1 12,3M7,7H17V5H19V19H5V5H7V7M17,11H7V9H17V11M15,15H7V13H15V15Z" />	  </symbol>
+		</symbol>
+	<svg>
+  </div>
+  <!-- SVG Icon -->
+
+	
+	<div id="aboveFooter" style="display: none;"></div>
+	
+</div>
+<input type="hidden" name="ShowInRssFeed" value="false" />
+<input type="hidden" name="RssConfigurationEnabled" value="False" />
+<input name="calendarView" type="hidden" value="" />
+<input name="eventID" type="hidden" />
+<input name="showMoreExpandedDays" type="hidden" />
+
+<script type="text/javascript">
+	$(window).on("load", function () {
+		$('.icalDescription').urlToLink({ target: '_blank' });
+	});
+
+	var currentTextBox = null;
+	var currentDatePicker = null;
+
+	function hidePopup() {
+		return currentDatePicker && currentDatePicker.hidePopup();
+	}
+
+	//This method is called to handle the onclick and onfocus client side events for the texbox
+	function showPopup(sender, e) {
+		//this is a reference to the texbox which raised the event
+		//see the methods exposed through the $telerik static client library here - http://www.telerik.com/help/aspnet-ajax/telerik-static-client-library.html
+		var textBox = sender.tagName === "INPUT" ? sender : $telerik.getPreviousHtmlNode(sender);
+
+		// hide previous pop-up if open
+		textBox !== currentTextBox && hidePopup();
+
+		currentTextBox = textBox;
+	}
+
+	function dismissHook(e) {
+		return (e.keyCode === 27 || e.keyCode === 9) && hidePopup();
+	}
+
+	function handleKeydown(e) {
+		dismissHook(e) || searchTextHook(e);
+	}
+
+	//this handler is used to set the text of the TextBox to the value of selected from the popup
+	function dateSelected(sender, args) {
+		if (currentTextBox != null) {
+			//currentTextBox is the currently selected TextBox. Its value is set to the newly selected
+			//value of the picker
+			currentTextBox.value = args.get_newValue();
+		}
+	}
+
+	//this function is used to parse the date entered or selected by the user
+	function parseDate(sender, e) {
+		if (currentDatePicker != null) {
+			var date = currentDatePicker.get_dateInput().parseDate(sender.value);
+			var dateInput = currentDatePicker.get_dateInput();
+
+			if (date == null) {
+				date = currentDatePicker.get_selectedDate();
+			}
+
+			var formattedDate = dateInput.get_dateFormatInfo().FormatDate(date, dateInput.get_displayDateFormat());
+			sender.value = formattedDate;
+		}
+	}
+
+	function clearPostBack() {
+		Sys.WebForms.PageRequestManager.getInstance().remove_endRequest(clearPostBack);
+		$('.icalDescription').urlToLink({ target: '_blank' });
+	}
+
+	function redrawContentCalendar() {
+		Sys.WebForms.PageRequestManager.getInstance().add_endRequest(clearPostBack);
+		if (document.aspnetForm.calendarView.value == 'list' || document.aspnetForm.calendarView.value == '')
+			raiseAsyncPostbackCalendar('ctl00_ctl00_MainContent_ModuleContent_ctl00_contentUpdatePanelListView', 0, '');
+		else
+			raiseAsyncPostbackCalendar('ctl00_ctl00_MainContent_ModuleContent_ctl00_contentUpdatePanel', 0, '');
+
+		blockMenuSpawn = false;
+	}
+
+	function previousFeaturedItem(view) {
+		document.aspnetForm.calendarView.value = view;
+		raiseAsyncPostbackCalendar('featured', 0, 'drawFeaturedPrev');
+	}
+
+	function nextFeaturedItem(view) {
+		document.aspnetForm.calendarView.value = view;
+		raiseAsyncPostbackCalendar('featured', 0, 'drawFeaturedNext');
+	}
+</script>
+
+</div>
+<script type="text/javascript">order+='ModuleContent\n'</script>
+
+		<div id="ctl00_ctl00_MainContent_ctl00_liveEditPopupWindow" class="modalContainer modalContainerCP" style="display: none;">
+	<div id="ctl00_liveEditTitleBar" class="modalTitleLeft"><h3 id="ctl00_LiveEditModalTitle" class="modalTitle">Live Edit</h3><a id="ctl00_LiveEditCloseButton" class="modalClose" aria-label="Close this modal" href="/" title="Close this window"><svg viewBox='0 0 25 25' id='modalIconClose'><polygon style='fill:currentcolor' points='18.806,6.98 18.075,6.248 12.532,11.792 6.989,6.248 6.257,6.98 11.786,12.508 6.212,18.084 6.943,18.815 12.532,13.224 18.12,18.815 18.851,18.084 13.277,12.508'></polygon></svg></a></div><div id="ctl00_liveEditContentLeft" class="modalContentLeft"><div id="ctl00_liveEditContentRight" class="modalContentRight"><div id="ctl00_liveEditContent" class="modalContent"><iframe style="display: none; border: none;" src="about:blank" id="liveEditDialog" title="Live Edit Dialog" name="liveEditDialog"></iframe></div></div></div><div id="ctl00_liveEditFooter" class="modalBottomLeft"><div id="ctl00_liveEditfooterbar" class="modalBottomRight"><div id="ctl00_liveEditfooterbar1" class="modalBottom"></div></div></div>
+</div><input type="submit" name="ctl00$ctl00$MainContent$ctl00_liveEditSpawnWindow" value="" id="ctl00_ctl00_MainContent_ctl00_liveEditSpawnWindow" disabled="disabled" aria-hidden="true" style="display: none;" />
+	
+
+<script type="text/javascript">
+//<![CDATA[
+Sys.Application.add_init(function() {
+    $create(AjaxControlToolkit.ModalPopupBehavior, {"BackgroundCssClass":"modalBackground","CancelControlID":"ctl00_LiveEditCloseButton","PopupControlID":"ctl00_ctl00_MainContent_ctl00_liveEditPopupWindow","PopupDragHandleControlID":"ctl00_liveEditTitleBar","dynamicServicePath":"/Calendar.aspx","id":"editItemBehavior"}, null, null, $get("ctl00_ctl00_MainContent_ctl00_liveEditSpawnWindow"));
+});
+//]]>
+</script>
+</form>
+	<form id="aspnetSearchForm" name="aspnetSearchForm" style="display:none;" action="/Search.aspx" method="get">
+		<input name="SearchString" type = "hidden" value ="" />
+	</form>
+	
+	
+	
+	</div>
+	 
+</div>	
+
+</div>
+</div>
+</div></div>
+</div><!-- GBs --><div data-cpRole="structuralContainer" id="gbsContainerTS">
+<div class="siteWrap3"><div data-cpRole="contentContainer" id="gbsTS">	<div id="ccb8e53f9d-e36a-490b-a0e0-cb94bee8de31" data-containerid="b8e53f9d-e36a-490b-a0e0-cb94bee8de31" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile" data-contentcontainerbreakpoint="75">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col10 first" style="" data-widgetcontainerid="ff0869a8-af35-44dd-ac4b-224b77c4a748">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col10 first last id04f30561-9d68-42ab-8f8f-939afdfb4680" style="" data-widgetcontainerid="04f30561-9d68-42ab-8f8f-939afdfb4680">	
+<div data-widget-id="cd2cbceb-f5f2-4ea1-9ca1-949fcda9b2bf" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidgetcd2cbceb-f5f2-4ea1-9ca1-949fcda9b2bf" class="widget widgetGraphicLinks skin67 widgetOptionSet4 wide" data-elementqueryclasses='{"wide-narrow":"min-width:24em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid3 ">
+		<nav class="widgetGraphicLinksNav" aria-labelledby="GraphicLinkHeaderText">
+				<div class="row   wide">
+					<!--
+--><div class="col col1 first "><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/129/Agendas-Minutes" target="_self" class="fancyButton fancyButton305 " >
+		<span>
+			<span><span class="text"><span class="textStyle1">Agendas &amp; Minutes</span>Agendas y Actas</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton305.fancyButton:link,.fancyButton305.fancyButton:visited, .fancyButton305div.fancyButton{
+	background-image: url('/ImageRepository/Document?documentID=8520');
+	background-repeat: no-repeat;
+	background-position: center 130px ;
+transition: all .3s ease-in-out;}
+.fancyButton305.fancyButton:hover,.fancyButton305.fancyButton:focus,.fancyButton305.fancyButton:active,.fancyButton305.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=8521');
+	background-repeat: no-repeat;
+	background-position: center 130px ;
+}
+.fancyButton305.fancyButton:link > span,.fancyButton305.fancyButton:visited > span, .fancyButton305div.fancyButton > span{
+}
+.fancyButton305.fancyButton:hover > span,.fancyButton305.fancyButton:focus > span,.fancyButton305.fancyButton:active > span,.fancyButton305.fancyButton.hover > span{
+}
+.fancyButton305.fancyButton .text{
+	color: #002855;
+	font-size: 1em;
+	font-family: "Lato";
+	padding-top: 170px;
+	font-style: normal;
+	text-decoration: none;
+	padding-top: 170px;
+	background-image: url('/ImageRepository/Document?documentID=8792');
+	background-repeat: no-repeat;
+	background-position: center 18px ;
+transition: all .3s ease-in-out;
+line-height: 1.3;
+}
+.fancyButton305.fancyButton:hover .text,.fancyButton305.fancyButton:focus .text,.fancyButton305.fancyButton:active .text,.fancyButton305.fancyButton.hover .text{
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: center top;
+
+
+}
+.fancyButton305.fancyButton .textStyle1{
+	color: #454545;
+	font-size: 1.35em;
+	font-family: Lato;
+	font-weight: 700;
+	text-decoration: none;
+display: block;}
+.fancyButton305.fancyButton:hover .textStyle1, .fancyButton305.fancyButton.hover .textStyle1{
+	text-decoration: underline;
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!----><div class="col col1  "><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/jobs" target="_self" class="fancyButton fancyButton306 " >
+		<span>
+			<span><span class="text"><span class="textStyle1">Jobs</span>Empleos</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton306.fancyButton:link,.fancyButton306.fancyButton:visited, .fancyButton306div.fancyButton{
+	background-image: url('/ImageRepository/Document?documentID=8520');
+	background-repeat: no-repeat;
+	background-position: center 130px ;
+transition: all .3s ease-in-out;}
+.fancyButton306.fancyButton:hover,.fancyButton306.fancyButton:focus,.fancyButton306.fancyButton:active,.fancyButton306.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=8521');
+	background-repeat: no-repeat;
+	background-position: center 130px ;
+}
+.fancyButton306.fancyButton:link > span,.fancyButton306.fancyButton:visited > span, .fancyButton306div.fancyButton > span{
+}
+.fancyButton306.fancyButton:hover > span,.fancyButton306.fancyButton:focus > span,.fancyButton306.fancyButton:active > span,.fancyButton306.fancyButton.hover > span{
+}
+.fancyButton306.fancyButton .text{
+	color: #002855;
+	font-size: 1em;
+	font-family: "Lato";
+	padding-top: 170px;
+	font-style: normal;
+	text-decoration: none;
+	padding-top: 170px;
+	background-image: url('/ImageRepository/Document?documentID=8793');
+	background-repeat: no-repeat;
+	background-position: center 18px ;
+transition: all .3s ease-in-out;
+line-height: 1.3;
+}
+.fancyButton306.fancyButton:hover .text,.fancyButton306.fancyButton:focus .text,.fancyButton306.fancyButton:active .text,.fancyButton306.fancyButton.hover .text{
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: center top;
+
+
+}
+.fancyButton306.fancyButton .textStyle1{
+	color: #454545;
+	font-size: 1.35em;
+	font-family: Lato;
+	font-weight: 700;
+	text-decoration: none;
+display: block;}
+.fancyButton306.fancyButton:hover .textStyle1, .fancyButton306.fancyButton.hover .textStyle1{
+	text-decoration: underline;
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!----><div class="col col1  last"><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="https://www.municode.com/library/co/glenwood_springs/codes/municipal_code" target="_self" class="fancyButton fancyButton307 " >
+		<span>
+			<span><span class="text"><span class="textStyle1">Municipal Code</span>Código Municipal</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton307.fancyButton:link,.fancyButton307.fancyButton:visited, .fancyButton307div.fancyButton{
+	background-image: url('/ImageRepository/Document?documentID=8520');
+	background-repeat: no-repeat;
+	background-position: center 130px ;
+transition: all .3s ease-in-out;}
+.fancyButton307.fancyButton:hover,.fancyButton307.fancyButton:focus,.fancyButton307.fancyButton:active,.fancyButton307.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=8521');
+	background-repeat: no-repeat;
+	background-position: center 130px ;
+}
+.fancyButton307.fancyButton:link > span,.fancyButton307.fancyButton:visited > span, .fancyButton307div.fancyButton > span{
+}
+.fancyButton307.fancyButton:hover > span,.fancyButton307.fancyButton:focus > span,.fancyButton307.fancyButton:active > span,.fancyButton307.fancyButton.hover > span{
+}
+.fancyButton307.fancyButton .text{
+	color: #002855;
+	font-size: 1em;
+	font-family: "Lato";
+	padding-top: 170px;
+	font-style: normal;
+	text-decoration: none;
+	padding-top: 170px;
+	background-image: url('/ImageRepository/Document?documentID=8791');
+	background-repeat: no-repeat;
+	background-position: center 18px ;
+transition: all .3s ease-in-out;
+line-height: 1.3;
+}
+.fancyButton307.fancyButton:hover .text,.fancyButton307.fancyButton:focus .text,.fancyButton307.fancyButton:active .text,.fancyButton307.fancyButton.hover .text{
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: center top;
+
+
+}
+.fancyButton307.fancyButton .textStyle1{
+	color: #454545;
+	font-size: 1.35em;
+	font-family: Lato;
+	font-weight: 700;
+	text-decoration: none;
+display: block;}
+.fancyButton307.fancyButton:hover .textStyle1, .fancyButton307.fancyButton.hover .textStyle1{
+	text-decoration: underline;
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!--				-->
+				</div>
+			</nav>
+		</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+</div>
+
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col7" style="" data-widgetcontainerid="ae43b66c-fccc-46a0-996a-a028a9d83506">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col7 first last id4924556b-41fb-4ae4-afce-81c57d2dccbe" style="" data-widgetcontainerid="4924556b-41fb-4ae4-afce-81c57d2dccbe">	
+<div data-widget-id="e494caab-dc4c-41e8-9313-9b087c1b6a2f" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidgete494caab-dc4c-41e8-9313-9b087c1b6a2f" class="widget widgetGraphicLinks skin67 widgetOptionSet4 wide" data-elementqueryclasses='{"wide-narrow":"min-width:20em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid2 ">
+		<nav class="widgetGraphicLinksNav" aria-labelledby="GraphicLinkHeaderText">
+				<div class="row   wide">
+					<!--
+--><div class="col col1 first "><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/pay" target="_self" class="fancyButton fancyButton254 " >
+		<span>
+			<span><span class="text"><span class="textStyle1">Make a Payment<br></span>Haga un Pagó</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton254.fancyButton:link,.fancyButton254.fancyButton:visited, .fancyButton254div.fancyButton{
+	background-image: url('/ImageRepository/Document?documentID=8520');
+	background-repeat: no-repeat;
+	background-position: center 130px ;
+transition: all .3s ease-in-out;}
+.fancyButton254.fancyButton:hover,.fancyButton254.fancyButton:focus,.fancyButton254.fancyButton:active,.fancyButton254.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=8521');
+	background-repeat: no-repeat;
+	background-position: center 130px ;
+}
+.fancyButton254.fancyButton:link > span,.fancyButton254.fancyButton:visited > span, .fancyButton254div.fancyButton > span{
+}
+.fancyButton254.fancyButton:hover > span,.fancyButton254.fancyButton:focus > span,.fancyButton254.fancyButton:active > span,.fancyButton254.fancyButton.hover > span{
+}
+.fancyButton254.fancyButton .text{
+	color: #002855;
+	font-size: 1em;
+	font-family: "Lato";
+	padding-top: 170px;
+	font-style: normal;
+	text-decoration: none;
+	padding-top: 170px;
+	background-image: url('/ImageRepository/Document?documentID=8517');
+	background-repeat: no-repeat;
+	background-position: center 18px ;
+transition: all .3s ease-in-out;
+line-height: 1.3;
+}
+.fancyButton254.fancyButton:hover .text,.fancyButton254.fancyButton:focus .text,.fancyButton254.fancyButton:active .text,.fancyButton254.fancyButton.hover .text{
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: center top;
+
+
+}
+.fancyButton254.fancyButton .textStyle1{
+	color: #454545;
+	font-size: 1.35em;
+	font-family: Lato;
+	font-weight: 700;
+	text-decoration: none;
+display: block;}
+.fancyButton254.fancyButton:hover .textStyle1, .fancyButton254.fancyButton.hover .textStyle1{
+	text-decoration: underline;
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!----><div class="col col1  last"><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="https://cogs.vueworks.com/citizenvue" target="_self" class="fancyButton fancyButton255 " >
+		<span>
+			<span><span class="text"><span class="textStyle1">Report a Concern<br></span>Reporta una Inquietud</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton255.fancyButton:link,.fancyButton255.fancyButton:visited, .fancyButton255div.fancyButton{
+	background-image: url('/ImageRepository/Document?documentID=8520');
+	background-repeat: no-repeat;
+	background-position: center 130px ;
+transition: all .3s ease-in-out;}
+.fancyButton255.fancyButton:hover,.fancyButton255.fancyButton:focus,.fancyButton255.fancyButton:active,.fancyButton255.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=8521');
+	background-repeat: no-repeat;
+	background-position: center 130px ;
+}
+.fancyButton255.fancyButton:link > span,.fancyButton255.fancyButton:visited > span, .fancyButton255div.fancyButton > span{
+}
+.fancyButton255.fancyButton:hover > span,.fancyButton255.fancyButton:focus > span,.fancyButton255.fancyButton:active > span,.fancyButton255.fancyButton.hover > span{
+}
+.fancyButton255.fancyButton .text{
+	color: #002855;
+	font-size: 1em;
+	font-family: "Lato";
+	padding-top: 170px;
+	font-style: normal;
+	text-decoration: none;
+	padding-top: 170px;
+	background-image: url('/ImageRepository/Document?documentID=8519');
+	background-repeat: no-repeat;
+	background-position: center 18px ;
+transition: all .3s ease-in-out;
+line-height: 1.3;
+}
+.fancyButton255.fancyButton:hover .text,.fancyButton255.fancyButton:focus .text,.fancyButton255.fancyButton:active .text,.fancyButton255.fancyButton.hover .text{
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: center top;
+
+
+}
+.fancyButton255.fancyButton .textStyle1{
+	color: #454545;
+	font-size: 1.35em;
+	font-family: Lato;
+	font-weight: 700;
+	text-decoration: none;
+display: block;}
+.fancyButton255.fancyButton:hover .textStyle1, .fancyButton255.fancyButton.hover .textStyle1{
+	text-decoration: underline;
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!--				-->
+				</div>
+			</nav>
+		</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+</div>
+
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col7 last" style="" data-widgetcontainerid="4dedeb8e-36c1-4750-9f69-12fa4daf7e43">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col7 first last id6255a74c-72e7-4dd5-b5d7-8615213b9463" style="" data-widgetcontainerid="6255a74c-72e7-4dd5-b5d7-8615213b9463">	
+<div data-widget-id="11409a07-fce7-4107-9357-5aef616018b9" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidget11409a07-fce7-4107-9357-5aef616018b9" class="widget widgetGraphicLinks skin67 widgetOptionSet4 wide" data-elementqueryclasses='{"wide-narrow":"min-width:20em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid2 ">
+		<nav class="widgetGraphicLinksNav" aria-labelledby="GraphicLinkHeaderText">
+				<div class="row   wide">
+					<!--
+--><div class="col col1 first "><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/info" target="_blank" class="fancyButton fancyButton298 "  aria-label="News &amp; Alerts Noticias y Alertas Opens in new window">
+		<span>
+			<span><span class="text"><span class="textStyle1">News &amp; Alerts<br></span>Noticias y Alertas</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton298.fancyButton:link,.fancyButton298.fancyButton:visited, .fancyButton298div.fancyButton{
+	background-image: url('/ImageRepository/Document?documentID=8520');
+	background-repeat: no-repeat;
+	background-position: center 130px ;
+transition: all .3s ease-in-out;}
+.fancyButton298.fancyButton:hover,.fancyButton298.fancyButton:focus,.fancyButton298.fancyButton:active,.fancyButton298.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=8521');
+	background-repeat: no-repeat;
+	background-position: center 130px ;
+}
+.fancyButton298.fancyButton:link > span,.fancyButton298.fancyButton:visited > span, .fancyButton298div.fancyButton > span{
+}
+.fancyButton298.fancyButton:hover > span,.fancyButton298.fancyButton:focus > span,.fancyButton298.fancyButton:active > span,.fancyButton298.fancyButton.hover > span{
+}
+.fancyButton298.fancyButton .text{
+	color: #002855;
+	font-size: 1em;
+	font-family: "Lato";
+	padding-top: 170px;
+	font-style: normal;
+	text-decoration: none;
+	padding-top: 170px;
+	background-image: url('/ImageRepository/Document?documentID=8518');
+	background-repeat: no-repeat;
+	background-position: center 18px ;
+transition: all .3s ease-in-out;
+line-height: 1.3;
+}
+.fancyButton298.fancyButton:hover .text,.fancyButton298.fancyButton:focus .text,.fancyButton298.fancyButton:active .text,.fancyButton298.fancyButton.hover .text{
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: center top;
+
+
+}
+.fancyButton298.fancyButton .textStyle1{
+	color: #454545;
+	font-size: 1.35em;
+	font-family: Lato;
+	font-weight: 700;
+	text-decoration: none;
+display: block;}
+.fancyButton298.fancyButton:hover .textStyle1, .fancyButton298.fancyButton.hover .textStyle1{
+	text-decoration: underline;
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!----><div class="col col1  last"><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/directory" target="_self" class="fancyButton fancyButton299 " >
+		<span>
+			<span><span class="text"><span class="textStyle1">Staff Directory<br></span>Reporta una Inquietud</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton299.fancyButton:link,.fancyButton299.fancyButton:visited, .fancyButton299div.fancyButton{
+	background-image: url('/ImageRepository/Document?documentID=8520');
+	background-repeat: no-repeat;
+	background-position: center 130px ;
+transition: all .3s ease-in-out;}
+.fancyButton299.fancyButton:hover,.fancyButton299.fancyButton:focus,.fancyButton299.fancyButton:active,.fancyButton299.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=8521');
+	background-repeat: no-repeat;
+	background-position: center 130px ;
+}
+.fancyButton299.fancyButton:link > span,.fancyButton299.fancyButton:visited > span, .fancyButton299div.fancyButton > span{
+}
+.fancyButton299.fancyButton:hover > span,.fancyButton299.fancyButton:focus > span,.fancyButton299.fancyButton:active > span,.fancyButton299.fancyButton.hover > span{
+}
+.fancyButton299.fancyButton .text{
+	color: #002855;
+	font-size: 1em;
+	font-family: "Lato";
+	padding-top: 170px;
+	font-style: normal;
+	text-decoration: none;
+	padding-top: 170px;
+	background-image: url('/ImageRepository/Document?documentID=8522');
+	background-repeat: no-repeat;
+	background-position: center 18px ;
+transition: all .3s ease-in-out;
+line-height: 1.3;
+}
+.fancyButton299.fancyButton:hover .text,.fancyButton299.fancyButton:focus .text,.fancyButton299.fancyButton:active .text,.fancyButton299.fancyButton.hover .text{
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: center top;
+
+
+}
+.fancyButton299.fancyButton .textStyle1{
+	color: #454545;
+	font-size: 1.35em;
+	font-family: Lato;
+	font-weight: 700;
+	text-decoration: none;
+display: block;}
+.fancyButton299.fancyButton:hover .textStyle1, .fancyButton299.fancyButton.hover .textStyle1{
+	text-decoration: underline;
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!--				-->
+				</div>
+			</nav>
+		</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+</div>
+
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div></div>
+</div><!-- Calendar/Carousel --><!-- <div data-cpRole="structuralContainer" id="homeContainer1">
+    <div class="siteWrap2">
+      <div data-cpRole="contentContainer" id="homeContent1a"></div>
+    </div>
+  </div> --><!-- Footer --><footer data-cpRole="structuralContainer" id="footerContainerTS"><div class="inner">
+<div class="siteWrap5"><div data-cpRole="contentContainer" id="footerTS">	<div id="cc57388068-9162-4a35-96e5-24c01a01571d" data-containerid="57388068-9162-4a35-96e5-24c01a01571d" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile" data-contentcontainerbreakpoint="60">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col5 first" style="" data-widgetcontainerid="c8adc4f0-17af-4a27-b427-90e0173ac65f">				
+	<div class="row nest first wide">
+	
+	<div class="inner col col5 first last id9eb5d594-b051-4ad7-949f-1775eac27aa4" style="" data-widgetcontainerid="9eb5d594-b051-4ad7-949f-1775eac27aa4">	
+    <div data-widget-id="c4ab3371-98c5-45eb-bac6-4df110976
+6d82
+e18" data-widget-controller-path="/InfoAdvanced/Widget">
+
+
+
+
+
+	<section id="divInfoAdvc4ab3371-98c5-45eb-bac6-4df110976e18" class="widget widgetInfoAdvanced skin71 widgetOptionSet5 wide" data-modulewidgettype="infoAdv" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-label="Info Advanced">
+			<header class="widgetHeader" id="headerc4ab3371-98c5-45eb-bac6-4df110976e18">
+		<div class="">
+								</div>
+	</header>
+	<div class="widgetBody  cpGrid cpGrid1 ">
+		<div class="row  wide">
+					<div class="col col1 first last">
+						<ol class="pageStyles semanticList">
+
+<li class="InfoAdvanced widgetItem fr-view">
+	<p><a href="/"><img src="/ImageRepository/Document?documentId=8513" class="fr-dib" alt="City of Glenwood Springs Colorado"></a></p>
+</li>						</ol>
+					</div>
+		</div>
+	</div>
+	<div class="widgetFooter">
+
+	</div>
+
+	</section>
+
+
+
+<script type="text/javascript">
+	//Render slideshow if info advacned items contain one.
+	$(document).ready(function (e) {
+		$('#divInfoAdvc4ab3371-98c5-45eb-bac6-4df110976e18 .InfoAdvanced.widgetItem').each(function () {
+			renderSlideshowIfApplicable($(this));		
+		});
+	});
+</script></div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+	<div class="row nest last wide">
+	
+	<div class="inner col col5 first last idbe2a5e78-ee4a-45de-bad1-7d667d0933fa" style="" data-widgetcontainerid="be2a5e78-ee4a-45de-bad1-7d667d0933fa">	
+ 
+	<div data-widget-id='e9aefb9a-cd7b-4854-aa00-18055a265fc9' data-moduleName="customHtml" id='widgetCustomHtmle9aefb9a-cd7b-4854-aa00-18055a265fc9' class="widget widgetCustomHtml skin71 narrow" >
+	<div class="widgetBody pageStyles" id="widgetBodye9aefb9a-cd7b-4854-aa00-18055a265fc9">
+		<div id="customHtmle9aefb9a-cd7b-4854-aa00-18055a265fc9"><div><style>
+  .cpBylineTS {
+    text-align: center;
+    line-height: 1.2;
+  }
+  
+  .cpBylineIconTS {
+    fill: currentColor;
+    width: 39px;
+    height: 26px;
+    display: inline;
+    vertical-align: middle;
+  }
+</style>
+
+<div class="widgetItem cpBylineTS">
+  <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100" class="cpBylineIconTS">
+    <path class="c" d="M73.4,23.2h-19v16.7h19c2.8,0,5,2.2,5,5c0,2.8-2.2,5-5,5h-19v28.4h5.5l11.3-11.7h2.2c11.9,0,21.6-9.7,21.6-21.6C95,33,85.3,23.2,73.4,23.2"></path>
+    <path class="p" d="M45.8,66.5H26.6C14.7,66.5,5,56.8,5,44.9C5,33,14.7,23.2,26.6,23.2h19.1v16.7H26.6c-2.8,0-5,2.2-5,5c0,2.8,2.2,5,5,5h19.1V66.5z"></path>
+  </svg>
+  <span class="cpBylineTextTS">Government Websites by <a href="https://connect.civicplus.com/referral">CivicPlus&reg;</a></span>
+</div>
+</div></div>
+	</div>
+
+	</div>
+
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col1" style="" data-widgetcontainerid="55f47121-9d4b-42fc-80cb-d51b05e49a2d">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col1 first last ide4c0f957-1e37-4350-a5b1-6bd0e0732c9c" style="" data-widgetcontainerid="e4c0f957-1e37-4350-a5b1-6bd0e0732c9c">	
+
+<div class="widget widgetSpacer" id="04348aa2-286a-4e9d-9981-048e6e626b4b"></div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col5" style="" data-widgetcontainerid="3315fdc2-60d1-48c4-810e-d964868dbacb">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col5 first last idde33d91a-0cef-4e1e-8d6c-8c8c2d5142cf" style="" data-widgetcontainerid="de33d91a-0cef-4e1e-8d6c-8c8c2d5142cf">	
+    <div data-widget-id="4a9cb463-d081-4e20-aa13-e91a877e49de" data-widget-controller-path="/InfoAdvanced/Widget">
+
+
+
+
+
+	<section id="divInfoAdv4a9cb463-d081-4e20-aa13-e91a877e49de" class="widget widgetInfoAdvanced skin68 widgetOptionSet5 wide" data-modulewidgettype="infoAdv" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-labelledby="header4a9cb463-d081-4e20-aa13-e91a877e49de">
+			<header class="widgetHeader" id="header4a9cb463-d081-4e20-aa13-e91a877e49de">
+		<div class="">
+					<h3 >Contact Us</h3>
+								</div>
+	</header>
+	<div class="widgetBody  cpGrid cpGrid1 ">
+		<div class="row  wide">
+					<div class="col col1 first last">
+						<ol class="pageStyles semanticList">
+
+<li class="InfoAdvanced widgetItem fr-view">
+	<p>Glenwood Springs City Hall<br>101 W 8th Street<br>Glenwood Springs, CO 81601</p><p><br></p><p>City Hall Phone: <a href="tel:9703846400">970-384-6400</a></p><p>City Hall Hours: 7:30 AM to 5:30 PM,&nbsp;<br>Mondays-Thursdays (closed Fridays)</p><hr><p>Police Department Hours: 7:30 AM-4 PM<br>Mondays-Fridays</p><p>Police Department Phone: 970-384-6500</p>
+</li>						</ol>
+					</div>
+		</div>
+	</div>
+	<div class="widgetFooter">
+
+	</div>
+
+	</section>
+
+
+
+<script type="text/javascript">
+	//Render slideshow if info advacned items contain one.
+	$(document).ready(function (e) {
+		$('#divInfoAdv4a9cb463-d081-4e20-aa13-e91a877e49de .InfoAdvanced.widgetItem').each(function () {
+			renderSlideshowIfApplicable($(this));		
+		});
+	});
+</script></div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col4" style="" data-widgetcontainerid="86d0b329-a0cd-43ff-b09c-ff37e3365819">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col4 first last iddb03ee51-b35c-414e-8fbd-802a16fb6e45" style="" data-widgetcontainerid="db03ee51-b35c-414e-8fbd-802a16fb6e45">	
+	<div data-widget-id="4138537b-05d6-4559-9482-166dbd43955c" data-widget-controller-path="/QuickLinks/Widget">
+
+
+
+
+
+
+
+
+	<section id="widgetQuicklink4138537b-05d6-4559-9482-166dbd43955c" class="widget widgetQuickLinks skin68 widgetOptionSet25 narrow" data-modulewidgettype="quickLinks" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-labelledby="quickLinksHeader4138537b-05d6-4559-9482-166dbd43955c">
+			<header class="widgetHeader" id="quickLinksHeader4138537b-05d6-4559-9482-166dbd43955c">
+		<div class="">
+					<h3><a  style="" href="/QuickLinks.aspx?CID=15" >Site Help</a></h3>
+						</div>
+	</header>
+	<div class="widgetBody cpGrid cpGrid1 ">
+        <div class="row  narrow">
+				<div class="col col1 first last">
+					<ol class="semanticList">
+
+
+
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/" target="_self" aria-label="Home - Our Websites" rel="">Home</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+
+
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/accessibility" target="_self" aria-label="Accessibility - Our Websites" rel="">Accessibility</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+
+
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/sitemap.aspx" target="_self" aria-label="Site Map - Our Websites" rel="">Site Map</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+
+
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/myaccount" target="_self" aria-label="Sign In - Our Websites" rel="">Sign In</a>
+        <div class="widgetMeta"></div>
+    </li>
+					</ol>
+				</div>
+		</div>
+        
+	</div>
+	<div class="widgetFooter">
+	</div>
+	<div class="addItemModal hidden">
+		<div class="url hidden">/QuickLinks.aspx</div>
+	</div>
+
+	</section>
+</div>
+
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col4" style="" data-widgetcontainerid="0407a5ff-fb99-48b7-9f2e-abe4ee0cc5fb">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col4 first last id6e38ebd4-f27f-4cba-a149-f47b47d15f79" style="" data-widgetcontainerid="6e38ebd4-f27f-4cba-a149-f47b47d15f79">	
+	<div data-widget-id="db5557fd-fe1b-4d21-ad1a-5cd659a18b97" data-widget-controller-path="/QuickLinks/Widget">
+
+
+
+
+
+
+
+
+	<section id="widgetQuicklinkdb5557fd-fe1b-4d21-ad1a-5cd659a18b97" class="widget widgetQuickLinks skin68 widgetOptionSet25 narrow" data-modulewidgettype="quickLinks" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-labelledby="quickLinksHeaderdb5557fd-fe1b-4d21-ad1a-5cd659a18b97">
+			<header class="widgetHeader" id="quickLinksHeaderdb5557fd-fe1b-4d21-ad1a-5cd659a18b97">
+		<div class="">
+					<h3><a  style="" href="/QuickLinks.aspx?CID=14" >Informational Links</a></h3>
+						</div>
+	</header>
+	<div class="widgetBody cpGrid cpGrid1 ">
+        <div class="row  narrow">
+				<div class="col col1 first last">
+					<ol class="semanticList">
+
+
+
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/331/Public-Record-Request" target="_self" aria-label="Colorado Open Records Act (CORA) Requests - Helpful Links" rel="">Colorado Open Records Act (CORA) Requests</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+
+
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="http://www.gscbn.com" target="_blank" aria-label="Community Broadband - Helpful Links opens in new window" rel="noopener">Community Broadband</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+
+
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="http://www.glenwoodrec.com" target="_blank" aria-label="Parks &amp; Recreation - Helpful Links opens in new window" rel="noopener">Parks & Recreation</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+
+
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="http://www.glenwoodfire.com" target="_self" aria-label="Glenwood Fire - Helpful Links" rel="">Glenwood Fire</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+
+
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/174" target="_blank" aria-label="Glenwood Police - Helpful Links opens in new window" rel="noopener">Glenwood Police</a>
+        <div class="widgetMeta"></div>
+    </li>
+					</ol>
+				</div>
+		</div>
+        
+	</div>
+	<div class="widgetFooter">
+	</div>
+	<div class="addItemModal hidden">
+		<div class="url hidden">/QuickLinks.aspx</div>
+	</div>
+
+	</section>
+</div>
+
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col5 last" style="" data-widgetcontainerid="b35000f7-589c-4bc0-8df7-a7cd4ec36ddf">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col5 first last id0a1fc178-87af-4afd-a08f-ed646f4d288d" style="" data-widgetcontainerid="0a1fc178-87af-4afd-a08f-ed646f4d288d">	
+	<div data-widget-id="e472b808-037d-4e71-88c7-98336edcd477" data-widget-controller-path="/QuickLinks/Widget">
+
+
+
+
+
+
+
+
+	<section id="widgetQuicklinke472b808-037d-4e71-88c7-98336edcd477" class="widget widgetQuickLinks skin68 widgetOptionSet25 narrow" data-modulewidgettype="quickLinks" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-labelledby="quickLinksHeadere472b808-037d-4e71-88c7-98336edcd477">
+			<header class="widgetHeader" id="quickLinksHeadere472b808-037d-4e71-88c7-98336edcd477">
+		<div class="">
+					<h3><a  style="" href="/QuickLinks.aspx?CID=85" >Social Media</a></h3>
+						</div>
+	</header>
+	<div class="widgetBody cpGrid cpGrid1 ">
+        <div class="row  narrow">
+				<div class="col col1 first last">
+					<ol class="semanticList">
+
+
+
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/facebook" target="_self" aria-label="Facebook - Social Media" rel="">Facebook</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+
+
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/instagram" target="_self" aria-label="Instagram - Social Media" rel="">Instagram</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+
+
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/youtube" target="_self" aria-label="YouTube - Social Media" rel="">YouTube</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+
+
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/nextdoor" target="_self" aria-label="NextDoor - Social Media" rel="">NextDoor</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+
+
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="https://www.whatsapp.com/channel/0029VaPumbH0VycJzNK8p21T" target="_blank" aria-label="WhatsApp - Social Media opens in new window" rel="noopener">WhatsApp</a>
+        <div class="widgetMeta"></div>
+    </li>
+					</ol>
+				</div>
+		</div>
+        
+	</div>
+	<div class="widgetFooter">
+	</div>
+	<div class="addItemModal hidden">
+		<div class="url hidden">/QuickLinks.aspx</div>
+	</div>
+
+	</section>
+</div>
+
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div></div></div>
+</footer>
+</div>
+
+            </div>
+        </div>
+    </div>
+
+
+<link href="/745732998.css" rel="stylesheet" type="text/css" />
+
+<div id="SplashMessageWrapper" class="cp-Splash-wrapper">
+	<div role="dialog" aria-labelledby="cp-Splash-title" aria-describedby="editorContentDesc" aria-modal="true" tabindex="-1" id="SplashMessage" class="hidden cp-Splash cp-Splash--modal is-open">
+		<div class="cp-Splash-header">
+			<h2 class="cp-Splash-title" id="cp-Splash-title">Loading</h2>
+			<button class="cp-Splash-Btn cp-Splash-close" aria-label="Close this modal" title="Close this window">
+				<svg id="iconClose" viewBox="0 0 25 25">
+					<polygon style="fill:currentcolor"
+							 points="18.806,6.98 18.075,6.248 12.532,11.792 6.989,6.248 6.257,6.98 11.786,12.508 6.212,18.084 6.943,18.815 12.532,13.224 18.12,18.815 18.851,18.084 13.277,12.508"></polygon>
+				</svg>
+			</button>
+		</div>
+		<div class="cp-Splash-body">
+			<div class="cp-Splash-Prose editorContent fr-view" id="editorContentDesc">
+				<!-- Content from the Froala Editor will go here. -->
+				Loading
+			</div>
+		</div>
+		<div class="cp-Splash-footer">
+			<button class="cp-Splash-Btn cp-Splash-Btn--NoShow">Do Not Show Again</button>
+			<button class="cp-Splash-Btn cp-Splash-Btn--Close">Close</button>
+		</div>
+	</div>
+</div>
+
+<script src="/Assets/Scripts/APIClient.js"></script>
+<script src="/Assets/Mystique/Shared/Scripts/Moment/Moment.min.js"></script>
+<script src="/Assets/Scripts/SplashModal/SplashModalRender.js"></script>
+<script>
+
+		$(document).ready(function () {
+			var filter = {
+				targetId: '',
+				targetType: 0
+			}
+
+			new SplashModalRender().triggerRender(filter);
+		});
+</script>
+
+	
+	
+
+
+
+
+
+
+    <script src="/-1442400649.js" type="text/javascript"></script>
+    <!--Fixed Nav Adjustment -->
+<script>
+$(window).load(function() {
+var toolbarHeight = ($('#divToolbars').height() + $('#cp-Toolbars').height()) + 'px';
+$('#structuralContainer2').css('margin-top', toolbarHeight);
+});
+</script>
+<!--End Fixed Nav Adjustment -->
+
+<!-- Fixed Nav Adjustment -->
+<script>
+  function getValueTS(elem, attr) {
+    const val = elem.css(attr);
+    if (val === undefined) return undefined;
+    const num = parseInt(val, 10);
+    if (num === NaN) return undefined;
+    return num;
+  }
+
+  function clampTS(number, min, max) {
+    return Math.min(Math.max(number, min), max);
+  }
+
+  function isPageEditingTS() {
+    return (
+      $("#doneEditing").length > 0 || // In live edit
+      typeof DesignCenter !== "undefined" // In theme manager
+    );
+  }
+
+  const bgColorRegexTS = /rgba\((\d+), (\d+), (\d+), (\d*\.?\d*)\)/;
+  function isTransparentTS(elem) {
+    const bg = elem.css('background-color');
+    if (typeof bg !== "string" || !bg.startsWith('rgba(')) return false;
+    const matchState = bg.match(bgColorRegexTS);
+    if (!matchState || matchState.length !== 5) return false;
+    const alpha = parseFloat(matchState[4], 10);
+    if (!(alpha >= 0 && alpha < 1)) return false;
+    return true;
+  }
+
+  function iterateLeftpads(cb) {
+    const containersTS = $("[class^='siteWrap'],[class*=' siteWrap']");
+    for (let i = 0; i < containersTS.length; i++) {
+      const containerTS = containersTS[i];
+      // Skip the body container and anything with data-skip-leftpad
+      if (
+        containerTS.id !== "bodyContainerTS" &&
+        containerTS.getAttribute('data-skip-leftpad') === null
+      ) {
+        cb(containerTS);
+      }
+    }
+  }
+
+  const anchor = $("#divToolbars");
+
+  // Outer banner padding (push banner down)
+  const outerSizingTS = $("#bannerContainerTS");
+  // Inner banner padding (push banner content down) - Transparent header OR on attaching headers
+  const innerSizingTS = $("#bannerSizingTS");
+  const bodyContainerTS = $("#bodyContainerTS");
+
+  const forceUnfixClassTS = "forceUnfixTS";
+
+  const fixedTopTS = $(".fixedTopTS");
+  const fixedBottomTS = $(".fixedBottomTS");
+  const fixedLeftTS = $(".fixedLeftTS");
+
+  var initialTopTS;
+  var topAttachTS;
+  if (fixedTopTS && fixedTopTS.length === 1) {
+    initialTopTS = getValueTS(fixedTopTS, 'top');
+    const attachment = fixedTopTS.attr('data-attach');
+    if (attachment) topAttachTS = $("#" + attachment);
+    if (!topAttachTS || topAttachTS.length !== 1) topAttachTS = undefined;
+  }
+
+  function resizeAdjustmentTS() {
+    const editing = isPageEditingTS();
+
+    // Fixed top script
+    (function () {
+      if (!fixedTopTS || fixedTopTS.length !== 1 || initialTopTS === undefined) return;
+
+      if (editing) {
+        fixedTopTS[0].classList.add(forceUnfixClassTS);
+      } else {
+        fixedTopTS[0].classList.remove(forceUnfixClassTS);
+      }
+
+      const topPosition = fixedTopTS.css('position');
+      if (topPosition === 'fixed') {
+        if (topAttachTS) {
+          scrollAdjustmentTS();
+        } else {
+          const anchorHeight = anchor.outerHeight() - 1;
+          fixedTopTS.css('top', anchorHeight + initialTopTS);
+        }
+      } else {
+        fixedTopTS.css('top', initialTopTS);
+      }
+
+      if (topPosition === 'fixed' || topPosition === 'absolute') {
+        // Bump the banner content down
+        if (isTransparentTS(fixedTopTS)) {
+          innerSizingTS.css('padding-top', initialTopTS + fixedTopTS.outerHeight() - 1);
+          outerSizingTS.css('padding-top', '');
+
+          try {
+            window.Pages.onResizeHandlersExecute();
+          } catch (e) { }
+        } else {
+          outerSizingTS.css('padding-top', fixedTopTS.outerHeight() - 1);
+          innerSizingTS.css('padding-top', '');
+        }
+      } else {
+        innerSizingTS.css('padding-top', '');
+        outerSizingTS.css('padding-top', '');
+      }
+    })();
+
+    // Fixed bottom script
+    (function () {
+      if (!fixedBottomTS || fixedBottomTS.length === 0) return;
+
+      // If the widget has gone narrow, force unfix
+      if (editing || fixedBottomTS.outerHeight() > 200) {
+        fixedBottomTS[0].classList.add(forceUnfixClassTS);
+      } else {
+        fixedBottomTS[0].classList.remove(forceUnfixClassTS);
+      }
+
+      if (fixedBottomTS.css('position') === 'fixed') {
+        bodyContainerTS.css('padding-bottom', fixedBottomTS.outerHeight());
+      } else {
+        bodyContainerTS.css('padding-bottom', '');
+      }
+    })();
+
+    // Fixed left script
+    (function () {
+      if (!fixedLeftTS || fixedLeftTS.length === 0) return;
+
+      if (editing) {
+        fixedLeftTS[0].classList.add(forceUnfixClassTS);
+      } else {
+        fixedLeftTS[0].classList.remove(forceUnfixClassTS);
+      }
+
+      if (fixedLeftTS.css('position') === 'fixed') {
+        const anchorHeight = anchor.outerHeight() - 1;
+        fixedLeftTS.css('top', anchorHeight);
+        const leftBoundingTS = fixedLeftTS[0].getBoundingClientRect();
+        iterateLeftpads(function (containerTS) {
+          const containerBoundingTS = containerTS.getBoundingClientRect();
+          if (containerBoundingTS.left <= leftBoundingTS.right) {
+            $(containerTS).css('padding-left', leftBoundingTS.width + 16);
+          }
+        });
+      } else {
+        fixedLeftTS.css('top', '');
+        iterateLeftpads(function (containerTS) {
+          $(containerTS).css('padding-left', '');
+        });
+      }
+    })();
+  }
+
+  function scrollAdjustmentTS() {
+    if (!fixedTopTS || fixedTopTS.length !== 1 || !topAttachTS || topAttachTS.length !== 1) return;
+    const topPosition = fixedTopTS.css('position');
+    if (topPosition === 'fixed' || topPosition === 'absolute') {
+      const anchorBounding = anchor[0].getBoundingClientRect();
+      const attachBounding = topAttachTS[0].getBoundingClientRect();
+      const scrollTop = $(window).scrollTop();
+
+      fixedTopTS.css('top', Math.max(anchorBounding.bottom - 1, attachBounding.bottom));
+    } else {
+      fixedTopTS.css('top', initialTopTS);
+    }
+  }
+
+  $(window).load(function () {
+    setTimeout(function () {
+      resizeAdjustmentTS();
+    }, 350);
+
+    $(window).scroll(function () {
+      scrollAdjustmentTS();
+    });
+
+    var adjustTimeoutTS;
+    $(window).resize(function () {
+      clearTimeout(adjustTimeoutTS);
+      adjustTimeoutTS = setTimeout(function () {
+        resizeAdjustmentTS();
+      }, 350);
+    });
+
+    $.when(window.Pages.angularToolbarComplete).done(function () {
+      resizeAdjustmentTS();
+    });
+  });
+</script>
+<!-- End Fixed Nav Adjustment -->
+
+	
+<!-- Global site tag (gtag.js) - Google Analytics -->
+
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'UA-201607988-1');
+</script>
+<!--End Google Analytics-->
+
+<!----------Google Translate (Mobile Friendly)--------->
+
+
+
+<style>#google-translate-container {float: right;padding: 3px 5px 0px 0px;}.goog-te-combo,.goog-te-banner *,.goog-te-ftab *,.goog-te-menu *,.goog-te-menu2 *,.goog-te-balloon * {font-family: arial;font-size: 10pt;background-image: url("https://theme.zdassets.com/theme_assets/958586/bae8aa24db8d43595871692a9d259186f2db3fb4.png");background-position: 3px 4px;background-size: 22px;background-repeat: no-repeat;text-indent: 20px;background-color: #fff;color: #000 !important;}.goog-logo-link {display: none !important;}.goog-te-gadget {color: transparent !important;}.goog-te-gadget .goog-te-combo {margin: 2px 0 !important;border-radius: 15px !important;}.goog-te-combo{border: 1px solid !important;border-color: #bcc9d7 #96a3b1 #96a3b1 #bcc9d7 !important;border-radius: 0 !important;height:32px; !important;padding: 0 1px 0 .25rem !important;}
+
+#launcher-wrapper {bottom: 50px !important;}
+
+</style>
+
+<div id="google-translate-container">
+
+<div id="google_translate_element" style="position: fixed; bottom: 0px; right: 90px; z-index: 5;"></div>
+
+</div>
+
+<script>
+
+function googleTranslateElementInit() {
+var el = document.getElementById("google_translate_element");
+if (el && el.innerHTML.trim() !== "") {
+    return;
+}
+
+
+new google.translate.TranslateElement({ pageLanguage: "en" }, "google_translate_element");
+
+// begin accessibility compliance
+
+$('img.goog-te-gadget-icon').attr('alt','Google Translate');
+
+$('div#goog-gt-tt div.logo img').attr('alt','translate');
+
+$('div#goog-gt-tt .original-text').css('text-align','left');
+
+$('.goog-te-gadget-simple .goog-te-menu-value span').css('color','#000000');
+
+$('.goog-te-combo').attr('aria-label','google translate languages');
+
+$('svg.goog-te-spinner').attr('title','Google Translate Spinner');
+
+$('.goog-te-gadget-simple .goog-te-menu-value span').css('color','#000000');
+
+}
+
+$(function() {
+
+$.getScript("//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit");
+
+});
+
+</script>
+
+
+
+<!--------------End Google Translate----------------->
+
+<script type="text/javascript">!function(){var b=function(){window.__AudioEyeSiteHash = "8d9ed78e5cce623de8c03dda0c60d3e6"; var a=document.createElement("script");a.src="https://wsmcdn.audioeye.com/aem.js";a.type="text/javascript";a.setAttribute("async","");document.getElementsByTagName("body")[0].appendChild(a)};"complete"!==document.readyState?window.addEventListener?window.addEventListener("load",b):window.attachEvent&&window.attachEvent("onload",b):b()}();</script>
+
+<script async src="https://docaccess.com/docbox.js"></script>
+
+<script async defer src="https://tools.luckyorange.com/core/lo.js?site-id=34fb4098"></script>
+
+
+    <script type="text/javascript">
+        $(function () {
+            document.cookie = "responsiveGhost=0; path=/";
+        });
+        $(window).on("load", function () {
+            $('body').addClass('doneLoading').removeClass('hideContent');
+
+            if ($('#404Content').length > 0)
+                $('div#bodyWrapper').css('padding', '0px');
+        });
+    </script>
+
+    <noscript>
+        <style>
+            body.hideContent {
+                opacity: 1 !important;
+            }
+        </style>
+    </noscript>
+
+        
+<div style="display: none;">
+	<svg xmlns="http://www.w3.org/2000/svg" style="display:none;">
+
+		<symbol id="iconArrow--left" viewbox="0 0 25 25">
+			<title>Arrow Left</title>
+			<polygon style="fill:currentcolor" points="18.044,25 19.498,23.545 8.409,12.454 19.408,1.455 17.954,0 5.502,12.452"></polygon>
+		</symbol>
+
+		<symbol id="iconArrow--right" viewbox="0 0 25 25">
+			<title>Arrow Right</title>
+			<polygon style="fill:currentcolor" points="6.957,0 5.502,1.455 16.591,12.546 5.592,23.545 7.047,25 19.498,12.548"></polygon>
+		</symbol>
+
+	</svg>
+</div>
+    <script type="text/javascript">loadCSS('//fonts.googleapis.com/css?family=Lato:100,100italic,300,300italic,700,700italic,900,900italic,italic,regular|Merriweather+Sans:300,700,800,regular|Poppins:200,200italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic,italic,regular|');</script>
+    
+
+    <div class="hidden activeWidgetSkinComponentsOnPageJson">[]</div>
+        <div style="display: none;">
+            <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+                <symbol id="iconSlideshowArrowLeft" viewBox="0 0 22.68 40">
+                    <title>Slideshow Left Arrow</title>
+                    <g>
+                        <path style="fill:currentcolor;" d="M20,40a2.67,2.67,0,0,1-1.9-.79L.79,21.9a2.68,2.68,0,0,1,0-3.79L18.1.79a2.68,2.68,0,1,1,3.79,3.79L6.47,20,21.89,35.42A2.68,2.68,0,0,1,20,40Z"></path>
+                    </g>
+                </symbol>
+                <symbol id="iconSlideshowArrowRight" viewBox="0 0 22.68 40">
+                    <title>Slideshow Right Arrow</title>
+                    <g>
+                        <path style="fill:currentcolor;" d="M2.68,0a2.67,2.67,0,0,1,1.9.79L21.89,18.1a2.68,2.68,0,0,1,0,3.79L4.58,39.21A2.68,2.68,0,0,1,.79,35.42L16.21,20,.79,4.58A2.68,2.68,0,0,1,2.68,0Z"></path>
+                    </g>
+                </symbol>
+            </svg>
+        </div>
+    
+	
+	
+
+    <div id="root-picker-outlet"></div>
+</body>
+</html>
+
+0
+

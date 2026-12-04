@@ -1,5 +1,14 @@
 # First measured lookback — tractable-source shortlist and blockers
 
+> **Update (2026-12-04):** the shortlist now includes all six enumerated school
+> archives: Dolores RE-4a (45), Steamboat RE-2 (27, unbound tenant), Lake County R-1
+> (35), Cripple Creek-Victor RE-1 (32), St Vrain Valley RE 1J (58), Big Sandy 100J
+> (33) — **203 meetings enumerated, 0 captured, 0 screened**. Candidate sources rose
+> 30 → 34 (23 board + 11 school: 4 calendars, 1 blocked page, 6 enumerations).
+> The Steamboat row shares body id `us-co-school-0806210` with the Ridgway R-2
+> calendar row; its binding is annotated as pending collector reconciliation.
+> The table below is the dated 2026-12-02 record.
+
 Date: 2026-12-02. Artifact:
 [`data/colorado-inventory/lookback-shortlist.json`](../data/colorado-inventory/lookback-shortlist.json)
 (schema `pnull-lookback-shortlist-v1`), built by

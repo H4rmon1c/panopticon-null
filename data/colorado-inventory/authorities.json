@@ -1,22 +1,26 @@
 {
  "schema_version": "pnull-authorities-v1",
- "generated_from": {
-  "reconciliation": {
+ "generated_from": [
+  {
    "path": "data/colorado-inventory/dola-type-reconciliation.json",
    "sha256": "sha256:4c2e5550a8dc132359b2a41c3abfec6cc0071937c0722f258a1156bd54bec645"
   },
-  "verifications": {
+  {
    "path": "fixtures/co-inventory/statewide/authority-verifications.json",
    "sha256": "sha256:f7e1de0ec0eb2be7e07964d024fb9ee8befa4c171c57abf0fa66b7a7043e96e7"
+  },
+  {
+   "path": "fixtures/co-inventory/statewide/authority-verifications-b2.json",
+   "sha256": "sha256:4c1ef2bc3b8b6c38aae632e3d38acbc755c3799015c5580afa2b5b1e9c167407"
   }
- },
+ ],
  "register": {
   "source": "DOLA 7rar-v5z8 via dola-type-reconciliation",
   "candidate_rows": 27,
   "unique_candidates": 26,
-  "with_official_link": 9,
-  "supported_bodies": 6,
-  "unresolved": 20,
+  "with_official_link": 26,
+  "supported_bodies": 25,
+  "unresolved": 1,
   "denominator": null,
   "denominator_note": "No exhaustive authority register; counts are a verified subset, not completeness."
  },
@@ -36,132 +40,189 @@
  ],
  "unsupported_candidates": [
   {
-   "lgid": "07053",
-   "name": "Longmont Downtown Development Authority",
-   "reason": "no official link in the DOLA website extract",
-   "official_url": null
-  },
-  {
-   "lgid": "10014",
-   "name": "Clear Creek Fire Authority",
-   "reason": "no official link in the DOLA website extract",
-   "official_url": null
-  },
-  {
-   "lgid": "18009",
-   "name": "Douglas County Law Enforcement Authority",
-   "reason": "no official link in the DOLA website extract",
-   "official_url": null
-  },
-  {
-   "lgid": "23028",
-   "name": "Rifle Downtown Development District",
-   "reason": "no official link in the DOLA website extract",
-   "official_url": null
-  },
-  {
-   "lgid": "23039",
-   "name": "Glenwood Springs Downtown Development Authority",
-   "reason": "no official link in the DOLA website extract",
-   "official_url": null
-  },
-  {
-   "lgid": "26019",
-   "name": "Mt. Crested Butte, Colorado Downtown Development Authority",
-   "reason": "no official link in the DOLA website extract",
-   "official_url": null
-  },
-  {
-   "lgid": "30045",
-   "name": "Jefferson County Law Enforcement Authority",
-   "reason": "no official link in the DOLA website extract",
-   "official_url": null
-  },
-  {
-   "lgid": "35010",
-   "name": "Fort Collins Downtown Development Authority",
-   "reason": "no official link in the DOLA website extract",
-   "official_url": null
-  },
-  {
-   "lgid": "39016",
-   "name": "Grand Junction Downtown Development Authority",
-   "reason": "no official link in the DOLA website extract",
-   "official_url": null
-  },
-  {
-   "lgid": "62083",
-   "name": "Beebe Draw Law Enforcement Authority",
-   "reason": "no official link in the DOLA website extract",
-   "official_url": null
-  },
-  {
    "lgid": "64204",
    "name": "Poudre Fire Authority",
-   "reason": "official link 403 or name mismatch",
-   "official_url": "https://www.poudre-fire.org"
-  },
-  {
-   "lgid": "65807",
-   "name": "Yampa Valley Housing Authority",
-   "reason": "no official link in the DOLA website extract",
-   "official_url": null
-  },
-  {
-   "lgid": "65853",
-   "name": "Southwestern Weld County Law Enforcement Authority",
-   "reason": "no official link in the DOLA website extract",
-   "official_url": null
-  },
-  {
-   "lgid": "65962",
-   "name": "Lake Durango Water Authority",
-   "reason": "no official link in the DOLA website extract",
-   "official_url": null
-  },
-  {
-   "lgid": "66189",
-   "name": "Regional Hazardous Materials Association of Eagle County",
-   "reason": "no official link in the DOLA website extract",
-   "official_url": null
-  },
-  {
-   "lgid": "66383",
-   "name": "Beebe Draw Farms Authority",
-   "reason": "official link 403 or name mismatch",
-   "official_url": "http://beebedrawfarmsauthority.colorado.gov/"
-  },
-  {
-   "lgid": "67212",
-   "name": "Brighton Crossings Operations Board",
-   "reason": "official link 410 or name mismatch",
-   "official_url": "https://brightoncrossings-connect.com/"
-  },
-  {
-   "lgid": "68025",
-   "name": "City of Central Downtown Development Authority",
-   "reason": "no official link in the DOLA website extract",
-   "official_url": null
-  },
-  {
-   "lgid": "68033",
-   "name": "Fraser Downtown Development Authority",
-   "reason": "no official link in the DOLA website extract",
-   "official_url": null
-  },
-  {
-   "lgid": "68042",
-   "name": "Ignacio Housing Authority",
-   "reason": "no official link in the DOLA website extract",
-   "official_url": null
+   "reason": "official link HTTP 403 (https://www.poudre-fire.org/about-us/)",
+   "official_url": "https://www.poudre-fire.org/about-us/",
+   "evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
   }
  ],
  "totals": {
-  "bodies_added": 6,
-  "unresolved_candidates": 20,
+  "bodies_added": 25,
+  "unresolved_candidates": 1,
   "codes_unresolved": 2
  },
  "bodies": [
+  {
+   "id": "us-co-authority-longmont-downtown-development-authority",
+   "name": "Longmont Downtown Development Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://www.downtownlongmont.com/who-we-are/governance/board-meetings",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 07053; Downtown Development Authorities; C.R.S. 31-25-801; last update December 2015",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:c70bfbec68509613548c0127eef73e03fed8b51246c32e70ae1b83da2bd1f76c",
+   "records_source": null,
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-clear-creek-fire-authority",
+   "name": "Clear Creek Fire Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://www.clearcreekcounty.us/AgendaCenter/ViewFile/Item/8996?fileID=19858",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 10014; Authorities (Intergovernmental Contract); C.R.S. 29-1-201 to 203; last update January 2021",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:50220b8d613537edc3d6313a3f38bc664fccc15aa334767eeeb95087356fbeba",
+   "records_source": null,
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-douglas-county-law-enforcement-authority",
+   "name": "Douglas County Law Enforcement Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://douglascounty.legistar.com/View.ashx?M=F&ID=13609020&GUID=65969FF7-D1DC-40AB-824B-9A01E5BBABE2",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 18009; Law Enforcement Authorities; C.R.S. 30-11-401; last update December 2015",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:c5169358773a61a72c6decf146586b746d9016084f03cca1699f93bea94bf6ab",
+   "records_source": null,
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-rifle-downtown-development-district",
+   "name": "Rifle Downtown Development District",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://www.rifleco.org/ArchiveCenter/ViewFile/Item/2930",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 23028; Downtown Development Authorities; C.R.S. 31-25-801; last update December 2015",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:f8d2f251901a914eca529d8ce41b45dd6c0dbe8e5014bc96ac458ef6606e4eaf",
+   "records_source": null,
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-glenwood-springs-downtown-development-authority",
+   "name": "Glenwood Springs Downtown Development Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://cogs.us/",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 23039; Downtown Development Authorities; C.R.S. 31-25-801; last update December 2015",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:5494551bb7f66ad0c701483c1284d4d16e743e99663d3501122fd0cc6902aa94",
+   "records_source": {
+    "url": "https://cogs.us/Calendar.aspx",
+    "http": "200",
+    "sha256": "sha256:81da85c69bf8e57aaeb91bff4793bca236d7fcd7d27500491b6d0dbb9d15cc25",
+    "content_type": "text/html; charset=utf-8"
+   },
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-mt-crested-butte-colorado-downtown-development-authority",
+   "name": "Mt. Crested Butte, Colorado Downtown Development Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://mtcb.colorado.gov/government/downtown-development-authority-dda",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 26019; Downtown Development Authorities; C.R.S. 31-25-801; last update December 2015",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:3e8c74c7627d9776b36adf2cdd8e6ae170b7cfa99432e2abb90e62d431735289",
+   "records_source": {
+    "url": "https://mtcb.colorado.gov/events/downtown-development-authority-meeting-13",
+    "http": "200",
+    "sha256": "sha256:8efd35e576757a7828da4af76c925aef8632bf9b8d59f5024a88cb34d1b55fdc",
+    "content_type": "text/html; charset=UTF-8"
+   },
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-jefferson-county-law-enforcement-authority",
+   "name": "Jefferson County Law Enforcement Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://www.jeffcosheriffco.gov/about/transparency?category=lea-reports",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 30045; Law Enforcement Authorities; C.R.S. 30-11-401; last update December 2015",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:75e65561771253e30206b5c57ceb9163a8c12dc73d33de7b19778cb4d50654d9",
+   "records_source": null,
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-fort-collins-downtown-development-authority",
+   "name": "Fort Collins Downtown Development Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://downtownfortcollins.org/about-the-dda/",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 35010; Downtown Development Authorities; C.R.S. 31-25-801; last update December 2015",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:3b1a2987b0914c584082714dd21a1fe8be0b1cb5bb982fbb6bff71eac5079dda",
+   "records_source": {
+    "url": "https://downtownfortcollins.org/",
+    "http": "200",
+    "sha256": "sha256:606e314b9644a297fba85671eb910b1e558138ebe156443f283ce34193136840",
+    "content_type": "text/html; charset=UTF-8"
+   },
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-grand-junction-downtown-development-authority",
+   "name": "Grand Junction Downtown Development Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://downtowngj.org/partnership/",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 39016; Downtown Development Authorities; C.R.S. 31-25-801; last update December 2015",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:c44f81dd953301357106cd3920f1d7da48962417d2713a42727cacccf43b1d81",
+   "records_source": {
+    "url": "https://downtowngj.org/",
+    "http": "200",
+    "sha256": "sha256:721892cf1cba79f559bce1cd94d27d7cb59efa63c8b221f18139700f68c897f1",
+    "content_type": "text/html; charset=UTF-8"
+   },
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-beebe-draw-law-enforcement-authority",
+   "name": "Beebe Draw Law Enforcement Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://weldcoco.suiteonemedia.com/event/GetAgendaFile/Agenda?aid=4749",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 62083; Law Enforcement Authorities; C.R.S. 30-11-401; last update December 2015",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:f959e4e37bfd30ec4f3a8a6c0ca198c158aad7e2bfe7fd7cbe59138612dacfbd",
+   "records_source": null,
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
   {
    "id": "us-co-authority-rtd",
    "name": "Regional Transportation District",
@@ -174,6 +235,7 @@
    "source_locator": "DOLA LGID 64116; Regional Transportation District; C.R.S. 32-9-101; last update June 2026",
    "official_page_title": "Regional Transportation District | RTD-Denver",
    "official_page_sha256": "sha256:10d9eabd09207f9779c7ed35ef360ec68f8ba9ab201f1f2ddcedf2d37de16d01",
+   "records_source": null,
    "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
   },
   {
@@ -188,6 +250,42 @@
    "source_locator": "DOLA LGID 64247; Water Authorities; C.R.S. 29-1-204.2; last update June 2021",
    "official_page_title": "Arapahoe County WWA, CO | Official Website",
    "official_page_sha256": "sha256:92271026cb2a678321e9368a2fff59d24e90379d1c758b165cfc19af7c8cdb72",
+   "records_source": null,
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-yampa-valley-housing-authority",
+   "name": "Yampa Valley Housing Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://yvha.org/",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 65807; Multijurisdictional Housing Authorities; C.R.S. 29-1-204.5; last update March 2023",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:42f7ec16aa4bbc06f68f8a5c66a7f0f57547e34a80a5710614d0ff5d7a247517",
+   "records_source": {
+    "url": "https://yvha.org/our-board/minutes-agendas/",
+    "http": "200",
+    "sha256": "sha256:d93485c340f8a357c2c7a397626a15fe7665b79fe06e29cce3be95a03a0f24c6",
+    "content_type": "text/html; charset=UTF-8"
+   },
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-southwestern-weld-county-law-enforcement-authority",
+   "name": "Southwestern Weld County Law Enforcement Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://weldcoco.suiteonemedia.com/event/GetAgendaFile/Agenda?aid=4755",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 65853; Law Enforcement Authorities; C.R.S. 30-11-401; last update December 2015",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:04d558ba7b97d062bc03740310aac81a511a68c6c7f2c2d90f5d2c01391ef16b",
+   "records_source": null,
    "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
   },
   {
@@ -202,6 +300,27 @@
    "source_locator": "DOLA LGID 65958; Downtown Development Authorities; C.R.S. 31-25-801; last update December 2015",
    "official_page_title": "About DDA - Downtown Partnership",
    "official_page_sha256": "sha256:6cee6d17d0f54522e45194270dc997ece9277ea0fda20fd28c2f67f2c447f941",
+   "records_source": null,
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-lake-durango-water-authority",
+   "name": "Lake Durango Water Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://lakedurango.org/",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 65962; Water Authorities; C.R.S. 29-1-204.2; last update June 2021",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:6a5b7a1e1c0aed202969312ff4eacdb7f788e2e7685abb73a30447f0e32ddf41",
+   "records_source": {
+    "url": "https://lakedurango.org/minutes-2023/",
+    "http": "200",
+    "sha256": "sha256:ebcfe99ef0d639b5c6045d9def81e4e932955c6a7dcce8d5ddd6bd9b185da61c",
+    "content_type": "text/html; charset=UTF-8"
+   },
    "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
   },
   {
@@ -216,6 +335,37 @@
    "source_locator": "DOLA LGID 66061; Downtown Development Authorities; C.R.S. 31-25-801; last update December 2015",
    "official_page_title": "Home | Downtown Castle Rock",
    "official_page_sha256": "sha256:c3e265afea04962b47af43c397d2ea45e061e00f33e5a849bd351b20774124c3",
+   "records_source": null,
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-regional-hazardous-materials-association-of-eagle-county",
+   "name": "Regional Hazardous Materials Association of Eagle County",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://eagleriverfire.org/wp-content/uploads/2025/08/ERFPD-2024-Annual-Comprehensive-Financial-Statements-FINAL.pdf",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 66189; Authorities (Intergovernmental Contract); C.R.S. 29-1-201 to 203; last update July 2023",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:45ff040e9589e99b402d0727daf461260fb0d042fbf0191aeeb3865e38704047",
+   "records_source": null,
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-beebe-draw-farms-authority",
+   "name": "Beebe Draw Farms Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://beebedrawfarmsauthority.colorado.gov/",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 66383; Authorities (Intergovernmental Contract); C.R.S. 29-1-201 to 203; last update June 2021",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:f4bcb584a0ecd259d164c64c6378e81049f74d3ff77a2d01c9ec50d56501a908",
+   "records_source": null,
    "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
   },
   {
@@ -230,6 +380,7 @@
    "source_locator": "DOLA LGID 66857; Authorities (Intergovernmental Contract); C.R.S. 29-1-201 to 203; last update January 2021",
    "official_page_title": "Homepage Roaring Fork Fire Rescue",
    "official_page_sha256": "sha256:8b0b9c8bcab83d7667727cc85eded306c1823f981db98f3992b214224c283ba1",
+   "records_source": null,
    "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
   },
   {
@@ -244,6 +395,77 @@
    "source_locator": "DOLA LGID 66863; Regional Transportation Authorities; C.R.S. 43-4-601; last update November 2025",
    "official_page_title": "Homepage Aerotropolis Regional Transportation Authority",
    "official_page_sha256": "sha256:af6ccf133c1b080fcf6216d650a1e625eca60e77cb738ebb74b934e388833ddc",
+   "records_source": null,
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-brighton-crossings-operations-board",
+   "name": "Brighton Crossings Operations Board",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://www.brightoncrossingsmd.live/about",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 67212; Authorities (Intergovernmental Contract); C.R.S. 29-1-201 to 203; last update August 2025",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:82f798a058cfe9e6f979cfd5fa8ac5d5808f7098cbc7fa8d725cf001287b7969",
+   "records_source": {
+    "url": "https://www.brightoncrossingsmd.live/",
+    "http": "200",
+    "sha256": "sha256:c0f09d621691c674887dbbe8da87172c43b195170ed18dc79abe95b6885ef3af",
+    "content_type": "text/html; charset=utf-8"
+   },
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-city-of-central-downtown-development-authority",
+   "name": "City of Central Downtown Development Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://centralcity.colorado.gov/business/downtown-development-authority",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 68025; Downtown Development Authorities; C.R.S. 31-25-801; last update August 2024",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:060f92cccc0b9e147ef0828dfa61a0c4aebc446f8a20f3fe0259e3f045a85723",
+   "records_source": null,
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-fraser-downtown-development-authority",
+   "name": "Fraser Downtown Development Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://www.frasercolorado.com/AgendaCenter/ViewFile/Item/6166?fileID=7383",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 68033; Downtown Development Authorities; C.R.S. 31-25-801; last update August 2024",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:f1ef23de988b11606b661ddc2595ff0378b5dcbe613df4cfd675e809a565aef6",
+   "records_source": null,
+   "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
+  },
+  {
+   "id": "us-co-authority-ignacio-housing-authority",
+   "name": "Ignacio Housing Authority",
+   "class": "authority_or_intergovernmental",
+   "scope": "regional_or_local",
+   "parent_id": null,
+   "homepage": "https://townofignacio.colorado.gov/town-departments/ignacio-housing-authority",
+   "status": "active",
+   "source_id": "dola_type_reconciliation",
+   "source_locator": "DOLA LGID 68042; Housing Authorities (Municipal); C.R.S. 29-4-204; last update September 2024",
+   "official_page_title": null,
+   "official_page_sha256": "sha256:b72640e1bc8a04f791ac50b1b3ac5d5f129d5e760f899e0f4bf30cda34b0334b",
+   "records_source": {
+    "url": "https://townofignacio.colorado.gov/sites/g/files/lrnvjt3216/files/documents/09-09-2024%20IHA%20Board%20Packet.pdf",
+    "http": "200",
+    "sha256": "sha256:ee048a2c122be377373cac46d9e1255d24b42c08cf640bd5ccc63c8b2a3654e6",
+    "content_type": "application/pdf"
+   },
    "note": "Identity supported by the official name match; DOLA type code supplies the statutory class. This is not a statewide denominator."
   }
  ]

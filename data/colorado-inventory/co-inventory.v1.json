@@ -1,6 +1,6 @@
 {
  "schema_version": "pnull-co-inventory-v1",
- "generated_at": "2026-12-02T03:15:00Z",
+ "generated_at": "2026-12-04T12:00:00Z",
  "baseline": {
   "main": "ddadf89c926b3390123976c6c74d040eae3aa00c",
   "inventory_branch": "co-inventory",
@@ -56,8 +56,8 @@
   },
   "lookback_shortlist": {
    "path": "data/colorado-inventory/lookback-shortlist.json",
-   "bytes": 48470,
-   "sha256": "sha256:ce84eba589f54b12e3df266c17697d5a6e99bc40a3c0a84690c54e568ab88bfa"
+   "bytes": 55937,
+   "sha256": "sha256:deb024ab68afb4f715380e102e014ee444c395f62e354f9e2d6ea8b8737493a2"
   },
   "statewide_additions": {
    "path": "data/colorado-inventory/statewide-additions.json",
@@ -66,8 +66,8 @@
   },
   "authorities": {
    "path": "data/colorado-inventory/authorities.json",
-   "bytes": 9397,
-   "sha256": "sha256:fb11ce5f14fe8330821761c51bdec0ac1140d422d48ee0cdf1fd8c07444abb54"
+   "bytes": 23540,
+   "sha256": "sha256:2775badf280ce2bcdaa99bc1d0c5e953625fef5e50188d61eb7ac23cc3313096"
   },
   "public_snapshot": {
    "path": "web/panopticon-terminal/public/public-snapshot.json",
@@ -87,9 +87,9 @@
  },
  "totals": {
   "roster_entries": 4111,
-  "institutional_bodies": 351,
+  "institutional_bodies": 370,
   "statewide_additions": 76,
-  "authorities_verified": 6,
+  "authorities_verified": 25,
   "boards_directory_rows": 258,
   "boards_directory_new": 235,
   "registered_classes_with_denominator": 8,
@@ -110,11 +110,11 @@
    "publisher": null,
    "version": null,
    "denominator": null,
-   "represented": 0,
+   "represented": 25,
    "excluded": 0,
-   "unresolved": null,
-   "artifact": "institutional-bodies.json",
-   "note": "no reliable denominator; examples listed but not counted"
+   "unresolved": 1,
+   "artifact": "authorities.json",
+   "note": "no reliable denominator; 26 unique DOLA candidate rows: 25 individually verified against official pages/records, 1 unresolved (Poudre Fire Authority, HTTP 403); type codes 81/85 remain unclassified"
   },
   {
    "class": "board_or_commission",
@@ -235,9 +235,9 @@
  },
  "lookback": {
   "target_months": 24,
-  "candidate_sources": 30,
+  "candidate_sources": 34,
   "permitted_sources": 0,
-  "owner_reviews_needed": 30,
+  "owner_reviews_needed": 34,
   "bodies_one_shared_tenant_review_could_unlock": 5,
   "measured_body_months": 0,
   "completed_body_lookbacks": 0,
@@ -279,7 +279,8 @@
   "3,595 DOLA district rows are provisional; 10 carry a non-active source status",
   "no body has a complete screened date window; no lookback is established",
   "36 deduplicated board records sources are content-verified but await owner source-policy attestation (policy-reviewed 0)",
-  "the live DOLA lgTypeId dictionary is unavailable; 2 current type codes (81, 85) remain unclassified and 27 authority candidates were not added",
+  "the live DOLA lgTypeId dictionary is unavailable; 2 current type codes remain unclassified (81 Confluence Early Childhood Development Special District, 85 Front Range Passenger Rail District)",
+  "of the 26 unique authority/intergovernmental DOLA candidate rows, 25 are individually verified (authorities.json) and 1 remains unresolved (Poudre Fire Authority, official site HTTP 403 from this egress, re-verified 2026-12-04)",
   "the first measured lookback is blocked: 0 of 28 candidate record sources is permitted (0 measured body-months)",
   "88 board pages and 25 candidate links are robots-blocked; 23 board bodies have no official link",
   "0 of 11 motion sidecars is a released atlas decision",

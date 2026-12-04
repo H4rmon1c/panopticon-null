@@ -144,37 +144,80 @@ def main():
             "tractability_score": 1 if is_calendar else 0,
         })
 
-    for fixture in SCHOOL_ENUMERATIONS:
-        data = load(fixture)
-        meetings = data.get("meetings") or data.get("meetings_in_target_window") or []
-        listed = data.get("listed_interval") or {}
-        start_date = listed.get("start") or min(m["date"] for m in meetings)
-        end_date = listed.get("end") or max(m["date"] for m in meetings)
-        body = data["district"]
+    # Enumerated school archives (not screened). Sources:
+    #  - school-enumeration-dolores.json  (single district, 45 meetings, corrected)
+    #  - school-enumeration-steamboat.json (single district, unbound tenant)
+    #  - school-enumerations-batch2.json  (Lake County, Cripple Creek-Victor, blocked rows)
+    #  - school-enumerations-batch3.json  (St Vrain Valley, Big Sandy)
+    enumerations = []
+    dolores = load(SCHOOL_ENUMERATIONS[0])
+    enumerations.append({
+        "body_id": dolores["district"]["jurisdiction_ref"], "name": dolores["district"]["name"],
+        "platform": dolores["district"].get("platform"),
+        "url": dolores["sources"][0]["url"],
+        "page_sha256": dolores["sources"][0]["page_sha256"],
+        "meetings": len(dolores.get("meetings") or []),
+        "interval": {"start": min(m["date"] for m in dolores["meetings"]),
+                     "end": max(m["date"] for m in dolores["meetings"])},
+        "missing_intervals": dolores.get("missing_intervals") or [{"start": m, "end": m, "reason": "no regular-meeting document"} for m in dolores.get("missing_regular_months", [])],
+        "score": 8,
+    })
+    steamboat = load(SCHOOL_ENUMERATIONS[1])
+    enumerations.append({
+        "body_id": steamboat["district"]["jurisdiction_ref"], "name": steamboat["district"]["name"],
+        "platform": steamboat["district"].get("platform"),
+        "url": steamboat["source"]["url"],
+        "page_sha256": steamboat["source"].get("page_sha256"),
+        "meetings": len(steamboat.get("meetings_in_target_window") or []),
+        "interval": steamboat.get("listed_interval") or {"start": min(m["date"] for m in steamboat["meetings_in_target_window"]),
+                                                         "end": max(m["date"] for m in steamboat["meetings_in_target_window"])},
+        "missing_intervals": [{"start": "2024-12-01", "end": "2025-11-02",
+                               "reason": "tenant exposes 2025-11-03 onward; official district binding not established"}],
+        "binding_note": "unbound BoardBook tenant 1737; official district site 403 — jurisdiction_ref pending collector reconciliation (shares 0806210 with the Ridgway R-2 calendar row)",
+        "score": 3,
+    })
+    for fixture in (ROOT / "fixtures/co-inventory/statewide/school-enumerations-batch2.json",
+                    ROOT / "fixtures/co-inventory/statewide/school-enumerations-batch3.json"):
+        for d in load(fixture).get("districts", []):
+            if not d.get("status", "").startswith("enumerated"):
+                continue  # blocked rows stay in the school audit, not the shortlist
+            enumerations.append({
+                "body_id": d["body_id"], "name": d["name"], "platform": d.get("platform"),
+                "url": d["official_page"], "page_sha256": d.get("page_sha256"),
+                "meetings": len(d.get("meetings") or []), "interval": d.get("interval") or {},
+                "missing_intervals": d.get("missing_intervals") or [],
+                "documents_in_window": d.get("documents_in_window"),
+                "score": 5,
+            })
+    for enum in enumerations:
+        url = enum["url"]
+        body = enum["body_id"]
         candidates.append({
-            "source_id": "school-enumerated-" + body["jurisdiction_ref"].replace("us-co-school-", ""),
-            "url": data["sources"][0]["url"] if "sources" in data else data["source"]["url"],
-            "host": (data["sources"][0]["url"].split("/")[2] if "sources" in data else data["source"]["url"].split("/")[2]),
-            "path": "/" + "/".join((data["sources"][0]["url"] if "sources" in data else data["source"]["url"]).split("/")[3:]),
+            "source_id": "school-enumerated-" + body.replace("us-co-school-", ""),
+            "url": url,
+            "host": url.split("/")[2] if "://" in url else "",
+            "path": "/" + "/".join(url.split("/")[3:]),
             "kind": "school_enumerated_meetings",
             "stage": "meetings_enumerated_not_screened",
             "official_host": True,
             "scheme_state": "https",
             "shape": "enumerated_meetings",
-            "body_bindings": [{"id": body["jurisdiction_ref"], "name": body["name"]}],
-            "shared_tenant": body.get("platform") == "BoardBook Premier",
-            "evidence": {"http": 200, "title": body.get("platform"), "page_sha256": data.get("source", {}).get("page_sha256") or [s["page_sha256"] for s in data.get("sources", [])],
-                         "meeting_link_count": None, "retrieved_at": data.get("retrieved_at")},
-            "observed_meetings": len(meetings),
-            "meetings_in_window": len(meetings),
-            "listed_interval": {"start": start_date, "end": end_date},
-            "missing_regular_months": data.get("missing_regular_months", []),
+            "body_bindings": [{"id": body, "name": enum["name"], "note": enum.get("binding_note")}],
+            "shared_tenant": enum.get("platform") == "BoardBook Premier",
+            "evidence": {"http": 200, "title": enum.get("platform"), "page_sha256": enum.get("page_sha256"),
+                         "meeting_link_count": None},
+            "binding_note": enum.get("binding_note"),
+            "observed_meetings": enum["meetings"],
+            "meetings_in_window": enum["meetings"],
+            "listed_interval": {"start": enum["interval"].get("start"), "end": enum["interval"].get("end")},
+            "missing_intervals": enum.get("missing_intervals", []),
+            "documents_in_window": enum.get("documents_in_window"),
             "screened_documents": 0,
             "measured_interval": None,
             "permission_state": "owner_attestation_required",
             "policy_reviewed": False,
             "blocker": "source review not recorded; capture and screening not permitted",
-            "tractability_score": 8 if "Dolores" in body["name"] else 3,
+            "tractability_score": enum["score"],
         })
 
     candidates.sort(key=lambda item: (-item["tractability_score"], item["host"], item["path"]))
@@ -191,6 +234,18 @@ def main():
         "generated_from": {
             "board_review_packet": {"path": str(PACKET.relative_to(ROOT)), "sha256": sha(PACKET)},
             "school_records_audit": {"path": str(SCHOOL.relative_to(ROOT)), "sha256": sha(SCHOOL)},
+            "school_enumerations": {
+                "path": [str(path.relative_to(ROOT)) for path in (
+                    ROOT / "fixtures/co-inventory/statewide/school-enumeration-dolores.json",
+                    ROOT / "fixtures/co-inventory/statewide/school-enumeration-steamboat.json",
+                    ROOT / "fixtures/co-inventory/statewide/school-enumerations-batch2.json",
+                    ROOT / "fixtures/co-inventory/statewide/school-enumerations-batch3.json")],
+                "sha256": [sha(path) for path in (
+                    ROOT / "fixtures/co-inventory/statewide/school-enumeration-dolores.json",
+                    ROOT / "fixtures/co-inventory/statewide/school-enumeration-steamboat.json",
+                    ROOT / "fixtures/co-inventory/statewide/school-enumerations-batch2.json",
+                    ROOT / "fixtures/co-inventory/statewide/school-enumerations-batch3.json")],
+            },
         },
         "target_window": {"start": WINDOW_START, "end": WINDOW_END, "months": 24,
                           "state": "not_measured",
@@ -203,7 +258,7 @@ def main():
             "school_district_calendars": sum(1 for candidate in candidates if candidate["kind"] == "school_district_calendar"),
             "school_blocked_pages": sum(1 for candidate in candidates if candidate["kind"] == "school_blocked_board_page"),
             "school_enumerated_meetings": sum(1 for candidate in candidates if candidate["kind"] == "school_enumerated_meetings"),
-            "bodies_with_enumerated_meetings": 2,
+            "bodies_with_enumerated_meetings": sum(1 for candidate in candidates if candidate["kind"] == "school_enumerated_meetings"),
             "documents_screened": 0,
             "screened_intervals": 0,
             "permitted_sources": len(permitted),

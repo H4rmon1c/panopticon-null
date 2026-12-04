@@ -8,6 +8,20 @@
   "school_records_audit": {
    "path": "fixtures/co-inventory/statewide/school-records-audit.json",
    "sha256": "sha256:3b0fbd3b17c3943874335d8374bed306b73a29df5a0a07c58ce4f3a75effdb85"
+  },
+  "school_enumerations": {
+   "path": [
+    "fixtures/co-inventory/statewide/school-enumeration-dolores.json",
+    "fixtures/co-inventory/statewide/school-enumeration-steamboat.json",
+    "fixtures/co-inventory/statewide/school-enumerations-batch2.json",
+    "fixtures/co-inventory/statewide/school-enumerations-batch3.json"
+   ],
+   "sha256": [
+    "sha256:e7a345febd1621bc1efb4064b25fc3c5306a87be8411275fecebb430ae79d169",
+    "sha256:82a6214ab85edd5ed04443c77f0ad39c347f3af1c91708b6006c319767480579",
+    "sha256:8f766772ccdcece617a707298af75841724301bb31f32eb9465a17e4aa60d320",
+    "sha256:8ebb2496297fd4b24e01630961330bf7095616d92b609dbc274e8c8a03a295ae"
+   ]
   }
  },
  "target_window": {
@@ -18,18 +32,18 @@
   "note": "No source has a recorded review, so no body-months have been measured."
  },
  "summary": {
-  "candidate_sources": 30,
+  "candidate_sources": 34,
   "board_candidates": 23,
-  "school_candidates": 7,
+  "school_candidates": 11,
   "school_meeting_indexes": 0,
   "school_district_calendars": 4,
   "school_blocked_pages": 1,
-  "school_enumerated_meetings": 2,
-  "bodies_with_enumerated_meetings": 2,
+  "school_enumerated_meetings": 6,
+  "bodies_with_enumerated_meetings": 6,
   "documents_screened": 0,
   "screened_intervals": 0,
   "permitted_sources": 0,
-  "owner_reviews_needed_for_all": 30,
+  "owner_reviews_needed_for_all": 34,
   "bodies_that_one_shared_tenant_review_could_unlock": 5,
   "already_reviewed_release_endpoints": 12,
   "already_reviewed_meeting_indexes": 0,
@@ -273,31 +287,37 @@
    "body_bindings": [
     {
      "id": "us-co-school-0803390",
-     "name": "Dolores RE-4a"
+     "name": "Dolores RE-4a",
+     "note": null
     }
    ],
    "shared_tenant": false,
    "evidence": {
     "http": 200,
     "title": "official WordPress site",
-    "page_sha256": [
-     "sha256:8ab5143a59392affca309943c7f4977c90bdad8d0d26cc1e29dd362808f201bd",
-     "sha256:41e35ae5014e4166810c6fa67a6305af3e8cbe64a5f93d64f9ab46a3f8d2cb94"
-    ],
-    "meeting_link_count": null,
-    "retrieved_at": null
+    "page_sha256": "sha256:8ab5143a59392affca309943c7f4977c90bdad8d0d26cc1e29dd362808f201bd",
+    "meeting_link_count": null
    },
+   "binding_note": null,
    "observed_meetings": 45,
    "meetings_in_window": 45,
    "listed_interval": {
     "start": "2024-12-04",
     "end": "2026-11-09"
    },
-   "missing_regular_months": [
-    "2025-09",
-    "2025-11",
-    "2026-08"
+   "missing_intervals": [
+    {
+     "start": "2024-12-01",
+     "end": "2024-12-03",
+     "reason": "first indexed meeting is 2024-12-04"
+    },
+    {
+     "start": "2026-11-10",
+     "end": "2026-12-01",
+     "reason": "last indexed meeting is 2026-11-09"
+    }
    ],
+   "documents_in_window": null,
    "screened_documents": 0,
    "measured_interval": null,
    "permission_state": "owner_attestation_required",
@@ -337,6 +357,205 @@
    "policy_reviewed": false,
    "blocker": "no human source review recorded; packet lists the exact scope",
    "tractability_score": 6
+  },
+  {
+   "source_id": "school-enumerated-0806600",
+   "url": "https://bigsandy100j.com/board-of-education/",
+   "host": "bigsandy100j.com",
+   "path": "/board-of-education/",
+   "kind": "school_enumerated_meetings",
+   "stage": "meetings_enumerated_not_screened",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "enumerated_meetings",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0806600",
+     "name": "Big Sandy 100J",
+     "note": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": 200,
+    "title": "official WordPress site + official media API",
+    "page_sha256": null,
+    "meeting_link_count": null
+   },
+   "binding_note": null,
+   "observed_meetings": 33,
+   "meetings_in_window": 33,
+   "listed_interval": {
+    "start": "2024-12-13",
+    "end": "2026-08-05"
+   },
+   "missing_intervals": [
+    {
+     "start": "2024-12-01",
+     "end": "2024-12-12",
+     "reason": "first indexed meeting 2024-12-13"
+    },
+    {
+     "start": "2026-08-06",
+     "end": "2026-12-01",
+     "reason": "last indexed meeting 2026-08-05"
+    }
+   ],
+   "documents_in_window": 33,
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "source review not recorded; capture and screening not permitted",
+   "tractability_score": 5
+  },
+  {
+   "source_id": "school-enumerated-0803180",
+   "url": "https://ccvschools.com/school-board-agendas/",
+   "host": "ccvschools.com",
+   "path": "/school-board-agendas/",
+   "kind": "school_enumerated_meetings",
+   "stage": "meetings_enumerated_not_screened",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "enumerated_meetings",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0803180",
+     "name": "Cripple Creek-Victor RE-1",
+     "note": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": 200,
+    "title": "official WordPress site + official media API",
+    "page_sha256": "sha256:04b361af1fbd1e26a13982f4d39dc66a499221647796cf13c2da35ae335de93b",
+    "meeting_link_count": null
+   },
+   "binding_note": null,
+   "observed_meetings": 32,
+   "meetings_in_window": 32,
+   "listed_interval": {
+    "start": "2024-12-02",
+    "end": "2026-11-02"
+   },
+   "missing_intervals": [
+    {
+     "start": "2024-12-01",
+     "end": "2024-12-01",
+     "reason": "first indexed meeting is 2024-12-02"
+    },
+    {
+     "start": "2026-11-03",
+     "end": "2026-12-01",
+     "reason": "last indexed meeting is 2026-11-02"
+    }
+   ],
+   "documents_in_window": 77,
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "source review not recorded; capture and screening not permitted",
+   "tractability_score": 5
+  },
+  {
+   "source_id": "school-enumerated-0805190",
+   "url": "https://www.lakecountyschools.net/meetings-and-minutes/",
+   "host": "www.lakecountyschools.net",
+   "path": "/meetings-and-minutes/",
+   "kind": "school_enumerated_meetings",
+   "stage": "meetings_enumerated_not_screened",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "enumerated_meetings",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0805190",
+     "name": "Lake County R-1",
+     "note": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": 200,
+    "title": "official WordPress site",
+    "page_sha256": "sha256:4f561c6c48c1835289d753f8a393ebef36350539dbb90162647e4c226d2b7c20",
+    "meeting_link_count": null
+   },
+   "binding_note": null,
+   "observed_meetings": 35,
+   "meetings_in_window": 35,
+   "listed_interval": {
+    "start": "2025-07-21",
+    "end": "2026-11-30"
+   },
+   "missing_intervals": [
+    {
+     "start": "2024-12-01",
+     "end": "2025-07-20",
+     "reason": "official page exposes only current year; WordPress media API exposes 2025-07-21 onward"
+    }
+   ],
+   "documents_in_window": 76,
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "source review not recorded; capture and screening not permitted",
+   "tractability_score": 5
+  },
+  {
+   "source_id": "school-enumerated-0805370",
+   "url": "https://www.svvsd.org/board-of-education/",
+   "host": "www.svvsd.org",
+   "path": "/board-of-education/",
+   "kind": "school_enumerated_meetings",
+   "stage": "meetings_enumerated_not_screened",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "enumerated_meetings",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0805370",
+     "name": "St Vrain Valley RE 1J",
+     "note": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": 200,
+    "title": "official WordPress site + official media API",
+    "page_sha256": null,
+    "meeting_link_count": null
+   },
+   "binding_note": null,
+   "observed_meetings": 58,
+   "meetings_in_window": 58,
+   "listed_interval": {
+    "start": "2024-12-11",
+    "end": "2026-11-18"
+   },
+   "missing_intervals": [
+    {
+     "start": "2024-12-01",
+     "end": "2024-12-10",
+     "reason": "first indexed meeting 2024-12-11"
+    },
+    {
+     "start": "2026-11-19",
+     "end": "2026-12-01",
+     "reason": "last indexed meeting 2026-11-18"
+    }
+   ],
+   "documents_in_window": 112,
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "source review not recorded; capture and screening not permitted",
+   "tractability_score": 5
   },
   {
    "source_id": "board-records-aurariacampus-edu-auraria-board-abod-meetings",
@@ -747,7 +966,8 @@
    "body_bindings": [
     {
      "id": "us-co-school-0806210",
-     "name": "Steamboat Springs School District RE-2"
+     "name": "Steamboat Springs School District RE-2",
+     "note": "unbound BoardBook tenant 1737; official district site 403 \u2014 jurisdiction_ref pending collector reconciliation (shares 0806210 with the Ridgway R-2 calendar row)"
     }
    ],
    "shared_tenant": true,
@@ -755,16 +975,23 @@
     "http": 200,
     "title": "BoardBook Premier",
     "page_sha256": "sha256:f5160d785e3d0776c7b5c2f4bea476373430588cf6e89c406fdd43512a1c431e",
-    "meeting_link_count": null,
-    "retrieved_at": null
+    "meeting_link_count": null
    },
+   "binding_note": "unbound BoardBook tenant 1737; official district site 403 \u2014 jurisdiction_ref pending collector reconciliation (shares 0806210 with the Ridgway R-2 calendar row)",
    "observed_meetings": 27,
    "meetings_in_window": 27,
    "listed_interval": {
     "start": "2025-11-03",
     "end": "2026-11-09"
    },
-   "missing_regular_months": [],
+   "missing_intervals": [
+    {
+     "start": "2024-12-01",
+     "end": "2025-11-02",
+     "reason": "tenant exposes 2025-11-03 onward; official district binding not established"
+    }
+   ],
+   "documents_in_window": null,
    "screened_documents": 0,
    "measured_interval": null,
    "permission_state": "owner_attestation_required",
@@ -1130,7 +1357,8 @@
     "body_bindings": [
      {
       "id": "us-co-school-0806210",
-      "name": "Steamboat Springs School District RE-2"
+      "name": "Steamboat Springs School District RE-2",
+      "note": "unbound BoardBook tenant 1737; official district site 403 \u2014 jurisdiction_ref pending collector reconciliation (shares 0806210 with the Ridgway R-2 calendar row)"
      }
     ],
     "shared_tenant": true,
@@ -1138,16 +1366,23 @@
      "http": 200,
      "title": "BoardBook Premier",
      "page_sha256": "sha256:f5160d785e3d0776c7b5c2f4bea476373430588cf6e89c406fdd43512a1c431e",
-     "meeting_link_count": null,
-     "retrieved_at": null
+     "meeting_link_count": null
     },
+    "binding_note": "unbound BoardBook tenant 1737; official district site 403 \u2014 jurisdiction_ref pending collector reconciliation (shares 0806210 with the Ridgway R-2 calendar row)",
     "observed_meetings": 27,
     "meetings_in_window": 27,
     "listed_interval": {
      "start": "2025-11-03",
      "end": "2026-11-09"
     },
-    "missing_regular_months": [],
+    "missing_intervals": [
+     {
+      "start": "2024-12-01",
+      "end": "2025-11-02",
+      "reason": "tenant exposes 2025-11-03 onward; official district binding not established"
+     }
+    ],
+    "documents_in_window": null,
     "screened_documents": 0,
     "measured_interval": null,
     "permission_state": "owner_attestation_required",
