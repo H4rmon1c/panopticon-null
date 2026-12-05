@@ -138,3 +138,21 @@ leg.state.co.us, NXDOMAIN from this egress) and Minority Business Advisory
 Council (official agendas CID-encoded or off-host; annual-report page 404).
 Evidence: `fixtures/co-inventory/statewide/robots-blocked-oedit-sources.json`
 + `board-sources-bodies/`.
+
+## 9. Addendum (2026-12-04) — cdphe family (robots-blocked register pages)
+
+**All 7** cdphe-hosted boards now have accessible official CDPHE pages (HTTP 200,
+full register-name match, preserved bytes + SHA-256):
+
+- Health, State Board of — /board-of-health/meetings (current agenda posted)
+- Water Quality Control Commission — /wqcc-meetings
+- Solid and Hazardous Waste Commission — /shwc-meeting-information
+- Water and Wastewater Facility Operators Certification Board — /wwfocb-meeting-information
+- Radiation Advisory Committee — /hm/radregs (redirect target)
+- Nursing Homes Innovation Grant Board — health-facilities grant-board page (redirect target)
+- Environmental Justice Advisory Board — /ej/advisory-board
+
+The register pages remain robots-blocked; these are the official same-host
+board/meeting pages. Evidence:
+`fixtures/co-inventory/statewide/robots-blocked-cdphe-sources.json` +
+`board-sources-bodies/`.

@@ -1,0 +1,201 @@
+{
+ "schema_version": "pnull-robots-blocked-independent-sources-v1",
+ "note": "Independent official sources for robots-blocked CDPHE board-register pages (family batch of 2026-12-04): all 7 boards have an accessible official CDPHE page (HTTP 200, full register-name match, preserved bytes + SHA-256). The register pages themselves remain robots-blocked; these are the official same-host meeting/board pages. Content-verified, not policy-reviewed.",
+ "retrieved_at": "2026-12-05T02:35:00Z",
+ "totals": {
+  "in_batch": 7,
+  "verified": 7,
+  "unresolved": 0
+ },
+ "rows": [
+  {
+   "board_id": "us-co-board-state-board-of-health",
+   "register_name": "Health, State Board of",
+   "state": "verified",
+   "source_note": "official CDPHE State Board of Health meetings page (agenda, December 16, 2026 meeting posted)",
+   "identity": {
+    "requested_url": "https://cdphe.colorado.gov/board-of-health/meetings",
+    "final_url": "https://cdphe.colorado.gov/board-of-health/meetings",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:bbc7889ecaa2ddd783b1d951d40f01c182700ee73b9c2e68affe505852205ee8",
+    "bytes": 95281,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://cdphe.colorado.gov/board-of-health/meetings",
+    "final_url": "https://cdphe.colorado.gov/board-of-health/meetings",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:bbc7889ecaa2ddd783b1d951d40f01c182700ee73b9c2e68affe505852205ee8",
+    "bytes": 95281,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "name_tokens": 3,
+   "matched": 3,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___cdphe.colorado.gov_board-of-health_meetings.bin"
+  },
+  {
+   "board_id": "us-co-board-water-quality-control-commission",
+   "register_name": "Water Quality Control Commission",
+   "state": "verified",
+   "source_note": "official CDPHE WQCC meetings page",
+   "identity": {
+    "requested_url": "https://cdphe.colorado.gov/wqcc-meetings",
+    "final_url": "https://cdphe.colorado.gov/wqcc-meetings",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:4fa3758e81837b7c902ff61d7ef6479e90f353ff0016ffc6a34d8f06c19016e7",
+    "bytes": 95353,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://cdphe.colorado.gov/wqcc-meetings",
+    "final_url": "https://cdphe.colorado.gov/wqcc-meetings",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:4fa3758e81837b7c902ff61d7ef6479e90f353ff0016ffc6a34d8f06c19016e7",
+    "bytes": 95353,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "name_tokens": 4,
+   "matched": 4,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___cdphe.colorado.gov_wqcc-meetings.bin"
+  },
+  {
+   "board_id": "us-co-board-solid-and-hazardous-waste-commission",
+   "register_name": "Solid and Hazardous Waste Commission",
+   "state": "verified",
+   "source_note": "official CDPHE SHWC meeting-information page",
+   "identity": {
+    "requested_url": "https://cdphe.colorado.gov/shwc-meeting-information",
+    "final_url": "https://cdphe.colorado.gov/shwc-meeting-information",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:91f3363c833985e0553c6849d7de246df2158f1d72f37f0ac59e013407742b19",
+    "bytes": 87721,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://cdphe.colorado.gov/shwc-meeting-information",
+    "final_url": "https://cdphe.colorado.gov/shwc-meeting-information",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:91f3363c833985e0553c6849d7de246df2158f1d72f37f0ac59e013407742b19",
+    "bytes": 87721,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "name_tokens": 4,
+   "matched": 4,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___cdphe.colorado.gov_shwc-meeting-information.bin"
+  },
+  {
+   "board_id": "us-co-board-water-and-wastewater-facility-operators-certification-board",
+   "register_name": "Water and Wastewater Facility Operators Certification Board",
+   "state": "verified",
+   "source_note": "official CDPHE WWFOCB meeting-information page",
+   "identity": {
+    "requested_url": "https://cdphe.colorado.gov/wwfocb-meeting-information",
+    "final_url": "https://cdphe.colorado.gov/wwfocb-meeting-information",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:a26a2ce021b7b2d753bc3ce7fe8fdbc16f6a234fa7eaec98981d88ee2f1c3895",
+    "bytes": 88954,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://cdphe.colorado.gov/wwfocb-meeting-information",
+    "final_url": "https://cdphe.colorado.gov/wwfocb-meeting-information",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:a26a2ce021b7b2d753bc3ce7fe8fdbc16f6a234fa7eaec98981d88ee2f1c3895",
+    "bytes": 88954,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "name_tokens": 6,
+   "matched": 6,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___cdphe.colorado.gov_wwfocb-meeting-information.bin"
+  },
+  {
+   "board_id": "us-co-board-radiation-advisory-committee",
+   "register_name": "Radiation Advisory Committee",
+   "state": "verified",
+   "source_note": "official CDPHE radiation programs page (redirect target of the register URL)",
+   "identity": {
+    "requested_url": "https://cdphe.colorado.gov/hm/radregs",
+    "final_url": "https://cdphe.colorado.gov/hm/radregs",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:7b8fd1a26e209ab9c51139c035330a4d3d3038d92bea030fb37da55680987408",
+    "bytes": 83322,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://cdphe.colorado.gov/hm/radregs",
+    "final_url": "https://cdphe.colorado.gov/hm/radregs",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:7b8fd1a26e209ab9c51139c035330a4d3d3038d92bea030fb37da55680987408",
+    "bytes": 83322,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "name_tokens": 3,
+   "matched": 3,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___cdphe.colorado.gov_hm_radregs.bin"
+  },
+  {
+   "board_id": "us-co-board-nursing-homes-innovation-grant-board",
+   "register_name": "Nursing Homes Innovation Grant Board",
+   "state": "verified",
+   "source_note": "official CDPHE health-facilities grant-board page (redirect target)",
+   "identity": {
+    "requested_url": "https://cdphe.colorado.gov/nursing-home-innovations-grant-board",
+    "final_url": "https://cdphe.colorado.gov/health-facilities/operating-an-existing-facility-or-agency/nursing-home-innovations-grant-board",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:697378174070ef4f9947e3cb3bb6788863303fed33ecd2a4b404d361ea10ba81",
+    "bytes": 96210,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://cdphe.colorado.gov/nursing-home-innovations-grant-board",
+    "final_url": "https://cdphe.colorado.gov/health-facilities/operating-an-existing-facility-or-agency/nursing-home-innovations-grant-board",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:697378174070ef4f9947e3cb3bb6788863303fed33ecd2a4b404d361ea10ba81",
+    "bytes": 96210,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "name_tokens": 5,
+   "matched": 5,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___cdphe.colorado.gov_health-facilities_operating-an-existing-facility-or-agency_nursing-home-innovations-grant-boa.bin"
+  },
+  {
+   "board_id": "us-co-board-environmental-justice-advisory-board",
+   "register_name": "Environmental Justice Advisory Board",
+   "state": "verified",
+   "source_note": "official CDPHE environmental-justice advisory-board page",
+   "identity": {
+    "requested_url": "https://cdphe.colorado.gov/ej/advisory-board",
+    "final_url": "https://cdphe.colorado.gov/ej/advisory-board",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:7d01aa1ab39f9350196ece23938756fea872f500021e690e4cbc413dcf78fa94",
+    "bytes": 143980,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://cdphe.colorado.gov/ej/advisory-board",
+    "final_url": "https://cdphe.colorado.gov/ej/advisory-board",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:7d01aa1ab39f9350196ece23938756fea872f500021e690e4cbc413dcf78fa94",
+    "bytes": 143980,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "name_tokens": 4,
+   "matched": 4,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___cdphe.colorado.gov_ej_advisory-board.bin"
+  }
+ ]
+}

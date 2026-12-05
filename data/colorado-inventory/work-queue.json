@@ -1,6 +1,6 @@
 {
  "schema_version": "pnull-work-queue-v1",
- "updated_at": "2026-12-04T23:55:00Z",
+ "updated_at": "2026-12-05T02:40:00Z",
  "batches": [
   {
    "id": "baseline-reproduction",
@@ -169,6 +169,18 @@
    "held": 0,
    "unresolved": 2,
    "notes": "oedit family: 4 of 6 robots-blocked boards have independent official sources (Economic Development Commission, Venture Capital Authority, Creative Industries Council, Employee Ownership Commission); Tourism Office Board of Directors and Minority Business Advisory Council unresolved (CID-encoded official minutes without OCR; legacy leg.state.co.us host NXDOMAIN). The register pages remain robots-blocked; these are independent sources. Evidence: fixtures/co-inventory/statewide/robots-blocked-oedit-sources.json."
+  },
+  {
+   "id": "robots-blocked-cdphe-sources",
+   "status": "complete",
+   "register": "board-records-review-packet.json (homepage_robots_skipped, cdphe.colorado.gov rows) + official CDPHE board pages",
+   "bodies_added": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "unresolved": 0,
+   "notes": "cdphe family closed: 7 of 7 robots-blocked boards have accessible official CDPHE pages (State Board of Health meetings page with current agenda, WQCC meetings, SHWC meeting-information, WWFOCB meeting-information, Radiation Advisory Committee /hm/radregs, Nursing Homes Innovation Grant Board health-facilities page, Environmental Justice Advisory Board /ej/advisory-board). All HTTP 200, full register-name match, preserved bytes + SHA-256. Evidence: fixtures/co-inventory/statewide/robots-blocked-cdphe-sources.json."
   }
  ],
  "next_batch": {
