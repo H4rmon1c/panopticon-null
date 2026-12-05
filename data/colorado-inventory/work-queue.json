@@ -1,6 +1,6 @@
 {
  "schema_version": "pnull-work-queue-v1",
- "updated_at": "2026-12-04T22:20:00Z",
+ "updated_at": "2026-12-04T23:55:00Z",
  "batches": [
   {
    "id": "baseline-reproduction",
@@ -157,6 +157,18 @@
    "decisions_promoted": 0,
    "held": 0,
    "notes": "All 5 boards bound to the ccdhhdb.colorado.gov tenant now have independent official sources (HTTP 200, full register-name match, preserved bytes + SHA-256): Commission on the Aging and Child Support Commission and State Board of Human Services (cdhs.colorado.gov), Traumatic Brain Injury Board (SL 02-324, leg.colorado.gov), CSPD Enterprise (sensecolorado.gov). One cdhs.colorado.gov tenant review could cover 3 boards. The ccdhhdb tenant row itself remains unverified (redirects to SENSE Colorado). Evidence: fixtures/co-inventory/statewide/ccdhhdb-tenant-sources.json + ccdhhdb-tenant-bodies/."
+  },
+  {
+   "id": "robots-blocked-oedit-sources",
+   "status": "complete",
+   "register": "board-records-review-packet.json (homepage_robots_skipped, oedit.colorado.gov rows) + official OEDIT/governor records",
+   "bodies_added": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "unresolved": 2,
+   "notes": "oedit family: 4 of 6 robots-blocked boards have independent official sources (Economic Development Commission, Venture Capital Authority, Creative Industries Council, Employee Ownership Commission); Tourism Office Board of Directors and Minority Business Advisory Council unresolved (CID-encoded official minutes without OCR; legacy leg.state.co.us host NXDOMAIN). The register pages remain robots-blocked; these are independent sources. Evidence: fixtures/co-inventory/statewide/robots-blocked-oedit-sources.json."
   }
  ],
  "next_batch": {

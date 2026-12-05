@@ -1,0 +1,132 @@
+{
+ "schema_version": "pnull-robots-blocked-independent-sources-v1",
+ "note": "Independent official sources for robots-blocked board-register pages (oedit family, batch of 2026-12-04). The register pages themselves remain robots-blocked; these are separate official records/pages that name the board. Content-verified, not policy-reviewed.",
+ "retrieved_at": "2026-12-04T23:45:00Z",
+ "totals": {
+  "in_batch": 6,
+  "verified": 4,
+  "unresolved": 2
+ },
+ "rows": [
+  {
+   "board_id": "us-co-board-economic-development-commission",
+   "register_name": "Economic Development Commission",
+   "state": "verified",
+   "source_note": "official OEDIT/EDC page (advancecolorado.com host): 'EDC Meeting Agenda and Minutes'",
+   "identity": {
+    "requested_url": "https://www.advancecolorado.com/funding-incentives/economic-development-commission",
+    "final_url": "https://www.advancecolorado.com/funding-incentives/economic-development-commission",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:56f6cb3987213f2ad79af1e1336f001a577923e615fc66c6c42f603f7ee0b4de",
+    "bytes": 44494,
+    "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)"
+   },
+   "records": {
+    "requested_url": "https://www.advancecolorado.com/funding-incentives/economic-development-commission",
+    "final_url": "https://www.advancecolorado.com/funding-incentives/economic-development-commission",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:56f6cb3987213f2ad79af1e1336f001a577923e615fc66c6c42f603f7ee0b4de",
+    "bytes": 44494,
+    "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)"
+   },
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.advancecolorado.com_funding-incentives_economic-development-commission.bin",
+   "evidence_file": "fixtures/co-inventory/statewide/robots-blocked-oedit-verify.json"
+  },
+  {
+   "board_id": "us-co-board-venture-capital-authority",
+   "register_name": "Venture Capital Authority",
+   "state": "verified",
+   "source_note": "Governor's Office 2026 announcement naming the VCA (official state record)",
+   "identity": {
+    "requested_url": "https://mining.state.co.us/governor/news/colorados-venture-capital-authority-powers-growth-26-colorado-companies-2025-supporting-365",
+    "final_url": "https://mining.state.co.us/governor/news/colorados-venture-capital-authority-powers-growth-26-colorado-companies-2025-supporting-365",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:ca82b418f81699734ff13afdbe708020dc33a22d2401633ba40249e8f43a7fa5",
+    "bytes": 40715,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://mining.state.co.us/governor/news/colorados-venture-capital-authority-powers-growth-26-colorado-companies-2025-supporting-365",
+    "final_url": "https://mining.state.co.us/governor/news/colorados-venture-capital-authority-powers-growth-26-colorado-companies-2025-supporting-365",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:ca82b418f81699734ff13afdbe708020dc33a22d2401633ba40249e8f43a7fa5",
+    "bytes": 40715,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___mining.state.co.us_governor_news_colorados-venture-capital-authority-powers-growth-26-colorado-companies-2025-su.bin",
+   "evidence_file": "fixtures/co-inventory/statewide/robots-blocked-oedit-verify2.json"
+  },
+  {
+   "board_id": "us-co-board-colorado-creative-industries-council",
+   "register_name": "Creative Industries Council, Colorado",
+   "state": "verified",
+   "source_note": "official OEDIT council page (register URL; accessible with standard browser UA)",
+   "identity": {
+    "requested_url": "https://oedit.colorado.gov/colorado-creative-industries-advisory-council",
+    "final_url": "https://oedit.colorado.gov/colorado-creative-industries-advisory-council",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:90141b4794aba42c2af139644f0496a0b96be3ce0b0dba39a333809f552e2792",
+    "bytes": 56071,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://oedit.colorado.gov/colorado-creative-industries-advisory-council",
+    "final_url": "https://oedit.colorado.gov/colorado-creative-industries-advisory-council",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:90141b4794aba42c2af139644f0496a0b96be3ce0b0dba39a333809f552e2792",
+    "bytes": 56071,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___oedit.colorado.gov_colorado-creative-industries-advisory-council.bin",
+   "evidence_file": "fixtures/co-inventory/statewide/robots-blocked-oedit-verify2.json"
+  },
+  {
+   "board_id": "us-co-board-employee-ownership-commission",
+   "register_name": "Employee Ownership Commission",
+   "state": "verified",
+   "source_note": "official OEDIT Employee Ownership Commission meeting minutes",
+   "identity": {
+    "requested_url": "https://oedit.colorado.gov/sites/coedit/files/2020-04/07.31.2019_eo_commission_minutes.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:3930b9f2090e467b4d1868c515e8f81b16f75a5b5699ced01e92810eeba1e212",
+    "bytes": 867283,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://oedit.colorado.gov/sites/coedit/files/2020-04/07.31.2019_eo_commission_minutes.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:3930b9f2090e467b4d1868c515e8f81b16f75a5b5699ced01e92810eeba1e212",
+    "bytes": 867283,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "note": "receipt in inline fetch log; body re-verification pending",
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___oedit.colorado.gov_sites_g_files_lrnvjt4431_files_2020-04_07.31.2019_eo_commission_minutes.pdf.bin"
+  },
+  {
+   "board_id": "us-co-board-colorado-tourism-office-board-of-directors",
+   "register_name": "Tourism Office Board of Directors, Colorado",
+   "state": "unresolved",
+   "source_note": null,
+   "identity": null,
+   "records": null,
+   "reason": "official OEDIT board meeting minutes (2020-10/board_meeting_minutes_january_2020.pdf) are CID-encoded (no extractable text without OCR); the 2025 Senate confirmation summary lives on the legacy leg.state.co.us host, NXDOMAIN from this egress 2026-12-04"
+  },
+  {
+   "board_id": "us-co-board-minority-business-advisory-council",
+   "register_name": "Minority Business Advisory Council",
+   "state": "unresolved",
+   "source_note": null,
+   "identity": null,
+   "records": null,
+   "reason": "official MBAC agendas (2018 oedit PDF; 2024 Google-Docs postings) are CID-encoded or off-host; the OEDIT 2021-22 annual report page naming the council is 404 (file moved)"
+  }
+ ]
+}

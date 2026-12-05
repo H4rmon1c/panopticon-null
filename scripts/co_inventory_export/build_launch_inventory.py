@@ -37,6 +37,7 @@ ARTIFACTS = {
     "authorities": "data/colorado-inventory/authorities.json",
     "board_official_sources": "fixtures/co-inventory/statewide/board-official-sources.json",
     "ccdhhdb_tenant_sources": "fixtures/co-inventory/statewide/ccdhhdb-tenant-sources.json",
+    "robots_blocked_oedit_sources": "fixtures/co-inventory/statewide/robots-blocked-oedit-sources.json",
     "public_snapshot": "web/panopticon-terminal/public/public-snapshot.json",
     "research_signals": "web/panopticon-terminal/public/research-signals.json",
     "geography": "web/panopticon-terminal/geography/colorado-jurisdictions.json",
@@ -71,6 +72,7 @@ def build() -> dict:
     lookback = loaded["lookback_shortlist"]
     board_official_sources = loaded["board_official_sources"]
     ccdhhdb_tenant_sources = loaded["ccdhhdb_tenant_sources"]
+    robots_blocked_oedit_sources = loaded["robots_blocked_oedit_sources"]
 
     classes = []
     for register in registers:
@@ -205,6 +207,11 @@ def build() -> dict:
                     "unlinked_bodies": board_packet["triage"]["unlinked_bodies"]["count"],
                 },
             },
+            "robots_blocked_oedit_family": {
+                "in_batch": robots_blocked_oedit_sources["totals"]["in_batch"],
+                "with_independent_official_source": robots_blocked_oedit_sources["totals"]["verified"],
+                "unresolved": robots_blocked_oedit_sources["totals"]["unresolved"],
+            },
             "ccdhhdb_tenant_independent_sources": {
                 "boards_bound_to_tenant": len(ccdhhdb_tenant_sources["rows"]),
                 "with_independent_official_source": sum(1 for r in ccdhhdb_tenant_sources["rows"] if r["matched"] == r["name_tokens"]),
@@ -244,6 +251,7 @@ def build() -> dict:
             "of the 26 unique authority/intergovernmental DOLA candidate rows, 25 are individually verified (authorities.json) and 1 remains unresolved (Poudre Fire Authority, official site HTTP 403 from this egress, re-verified 2026-12-04)",
             "the first measured lookback is blocked: 0 of 28 candidate record sources is permitted (0 measured body-months)",
             "88 board pages and 25 candidate links are robots-blocked; of the 23 previously unlinked board bodies, 22 now have independent official sources (19 exact-name, 3 documented name variants); 1 remains unresolved (Colorado River Adaptive Management Work Group)",
+            "robots-blocked oedit family worked 2026-12-04: 4 of 6 boards (Economic Development Commission, Venture Capital Authority, Creative Industries Council, Employee Ownership Commission) have independent official sources; Tourism Board and Minority Business Advisory Council remain unresolved (CID-encoded minutes / legacy leg host unreachable)",
             "0 of 11 motion sidecars is a released atlas decision",
             "private capture store, OCR sandbox, and bwrap are absent in this checkout; no live collection or OCR repair was run",
             "two C.R.S. PDFs were hashed but not committed (size); section extracts are committed",

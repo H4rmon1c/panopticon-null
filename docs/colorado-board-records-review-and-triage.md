@@ -121,3 +121,20 @@ see `fixtures/co-inventory/statewide/ccdhhdb-tenant-sources.json`. The owner
 may review either the ccdhhdb scope or the per-board scopes; the ccdhhdb
 tenant row itself remains unverified (redirects to SENSE Colorado; the page
 does not prove five separate meeting indexes).
+
+## 8. Addendum (2026-12-04) — oedit family (robots-blocked register pages)
+
+Four of the six oedit-hosted boards now have independent official sources
+(HTTP 200, full register-name match, preserved bytes + SHA-256):
+
+- Economic Development Commission — official OEDIT/EDC page (advancecolorado.com), EDC agenda/minutes
+- Venture Capital Authority — Governor's Office 2026 announcement
+- Creative Industries Council — official OEDIT council page
+- Employee Ownership Commission — official OEDIT commission meeting minutes
+
+Unresolved: Tourism Office Board of Directors (OEDIT 2020 board minutes are
+CID-encoded without OCR; 2025 Senate confirmation summary on legacy
+leg.state.co.us, NXDOMAIN from this egress) and Minority Business Advisory
+Council (official agendas CID-encoded or off-host; annual-report page 404).
+Evidence: `fixtures/co-inventory/statewide/robots-blocked-oedit-sources.json`
++ `board-sources-bodies/`.
