@@ -1,0 +1,1072 @@
+3c12
+<!DOCTYPE html>
+<html  lang="en" dir="ltr">
+  <head>
+        <script src="https://use.typekit.net/vvp7pty.js"></script>
+    <script>try{Typekit.load({ async: true });}catch(e){}</script>
+    <meta charset="utf-8" />
+<meta name="description" content="/* Stylesheet for Board Members Table */ #board-members-table-2026 { width: 100%; border-collapse: collapse; margin: 1rem 0; } .table-header { background-color: #f2f2f2; color: #000000; border: 1px solid #767676; padding: 12px 8px; text-align: center; font-weight: bold; } .table-row:nth-child(even) { background-color: #f9f9f9; } .table-cell { border: 1px solid #767676; padding: 10px 8px; text-align: center; color: #000000; } Advisory Board Members &amp; Advisory Board MeetingsThe CSSRC creating legislation" />
+<link rel="canonical" href="https://oss.colorado.gov/about-us/advisory-board" />
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/sites/g/files/lrnvjt4551/themes/site/ci_xy/favicon.ico" type="image/vnd.microsoft.icon" />
+
+    <title>Advisory Board | The Office of School Safety</title>
+
+        
+    <link rel="stylesheet" media="all" href="/modules/custom/ci_admin_tweaks/css/ci_at_style.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/modules/custom/ci_theme_options/css/ci_theme_style.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/align.module.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/container-inline.module.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/clearfix.module.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/hidden.module.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/js.module.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/modules/contrib/bootstrap_paragraphs/css/bootstrap-paragraphs.min.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/modules/contrib/bootstrap_paragraphs/css/bootstrap-paragraphs-columns.min.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/modules/contrib/bootstrap_paragraphs/css/bootstrap-paragraphs-colors.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/core/misc/components/progress.module.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/core/misc/components/ajax-progress.module.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/modules/contrib/ckeditor_accordion/css/accordion.frontend.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/modules/contrib/google_cse/css/google_cse.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/modules/contrib/google_cse/css/no_watermark.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/modules/contrib/paragraphs/css/paragraphs.unpublished.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/modules/contrib/social_media_links/css/social_media_links.theme.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/modules/contrib/tb_megamenu/dist/base.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/modules/contrib/tb_megamenu/dist/styles.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/modules/contrib/webform/modules/webform_bootstrap/css/webform_bootstrap.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4551/themes/site/ci_xy/css/style.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4551/files/asset_injector/css/oss_legacy_image_field_margins-6869969f2ae6067e86b46520c8620049.css?tp1g4h" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4551/files/asset_injector/css/taylor_custom_css-7046cde1d918e9c6c210a35b02834240.css?tp1g4h" />
+
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/10175","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"gtag":{"tagId":"G-MYRBWD6130","consentMode":false,"otherIds":[],"events":[],"additionalConfigInfo":[]},"ajaxPageState":{"libraries":"eJxlklGWwyAIRTdk4nLm00MMtbQqHiHtZPdD25km0_zExwVUngER1ED1glG5-ygyskjImCCugQokDCfCPIcCPVEVB8cOhTVzD3ER5RKMuIlZRTs0_1ahdbQ20l2yceMb9h1R5qzU3K4NOiQTZ9n2GjboIgWYC9Wgd4Sr-GcwvIJnsivFjMFuvTT_L3qk9YwFAzclruI_waPie90dLLFT0z-eMk-QB9E1U02_UDLF6_CYq9OMVnrFmcyqADFyn21b_1bjqXNVrLM72Qp3FC7od3qUW3KJOdmdo6B_SVNfoNjtTa77bOUDVkg-2eczHuEC325n7tyXBnncyLjUtkyZ5IyzE44EORQbBYINa0Yf0fj0zskqisVPIOh0soIEBetyBA_fzKA7TifuJWx_wYH8AHLCDW8","theme":"ci_xy","theme_token":null},"ajaxTrustedUrl":{"\/search\/search":true},"ckeditorAccordion":{"accordionStyle":{"collapseAll":1,"keepRowsOpen":1,"animateAccordionOpenAndClose":1,"openTabsWithHash":1,"allowHtmlInTitles":0}},"bootstrap":{"forms_has_error_value_toggle":1,"popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click","tooltip_enabled":1,"tooltip_animation":1,"tooltip_container":"body","tooltip_delay":"0","tooltip_html":0,"tooltip_placement":"auto left","tooltip_selector":"","tooltip_trigger":"hover"},"TBMegaMenu":{"TBElementsCounter":{"column":null},"theme":"ci_xy","b8f60525-7474-4ea8-9036-0673814ec35b":{"arrows":"1"}},"googlePSE":{"language":"en","displayWatermark":0},"user":{"uid":0,"permissionsHash":"747c3ee530dbdfc5213ca49a544dc5ada2cf59a0cca146b54fc4d7bc66164c7d"}}</script>
+<script src="/core/misc/drupalSettingsLoader.js?v=11.4.13"></script>
+<script src="https://kit.fontawesome.com/29dcdba56a.js" defer crossorigin="anonymous"></script>
+<script src="/modules/contrib/google_tag/js/gtag.js?tp1g4h"></script>
+
+  </head>
+  <body class="path-node page-node-type-page has-glyphicons">
+    <div class="site-wrapper">
+      <a href="#main-content" class="visually-hidden focusable skip-link">
+        Skip to main content
+      </a>
+      
+        <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+
+<header>
+    
+  <div class="region region-co-branding">
+    
+    <div class="container">
+        <section id="block-googletranslatev2" class="block block-block-content block-block-contentce2a82d9-2097-45f4-94d7-68d7607c4464 clearfix">
+  
+    
+
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><div class="gtranslate_control">
+  <span class="gtranslate_placeholder">Select Language</span>
+  <div class="gtranslate_wrapper" style="display: none;"></div>
+</div>
+<script>
+// Check whether GTranslate previously stored a language selection in its cookie.
+window.gtranslateLanguageSelected = document.cookie.split(';').some(function (cookie) {
+  var item = cookie.trim();
+
+  if (item.indexOf('googtrans=') !== 0) {
+    return false;
+  }
+
+  var languages = decodeURIComponent(item.substring('googtrans='.length)).split('/');
+  return !!languages[2];
+});
+
+// Configure the GTranslate widget to render inside the hidden wrapper.
+window.gtranslateSettings = {"default_language":"en","wrapper_selector":".gtranslate_wrapper"};
+</script>
+<script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
+<script>
+(function () {
+  // Reveal the real dropdown and remove the temporary loading label.
+  function showDropdown(wrapper, placeholder) {
+    wrapper.style.display = '';
+    placeholder.style.display = 'none';
+  }
+
+  // Add and select the initial "Select Language" option for new visitors.
+  function addPlaceholderOption(select) {
+    var option = select.querySelector('option[value=""]');
+
+    if (!option) {
+      option = document.createElement('option');
+      option.value = '';
+      option.textContent = 'Select Language';
+      option.disabled = true;
+      option.hidden = true;
+      select.insertBefore(option, select.firstChild);
+    }
+
+    select.value = '';
+  }
+
+  // Wait for GTranslate to create its select element before configuring it.
+  function prepareLanguageDropdown() {
+    var wrapper = document.querySelector('.gtranslate_wrapper');
+    var placeholder = document.querySelector('.gtranslate_placeholder');
+    var select = wrapper && wrapper.querySelector('select.gt_selector');
+
+    if (!select) {
+      window.setTimeout(prepareLanguageDropdown, 50);
+      return;
+    }
+
+    var checks = 0;
+
+    // Poll briefly because GTranslate can restore a saved language asynchronously.
+    function useFinalSelection() {
+      var value = select.value || '';
+      var languages = value.split('|');
+      var selectedLanguage = languages.length > 1 ? languages[1] : value;
+
+      // Show a restored non-English language as soon as GTranslate selects it.
+      if (selectedLanguage && selectedLanguage !== 'en') {
+        showDropdown(wrapper, placeholder);
+        return;
+      }
+
+      checks += 1;
+
+      if (checks < 30) {
+        window.setTimeout(useFinalSelection, 100);
+        return;
+      }
+
+      // Preserve an existing selection; otherwise show the initial placeholder.
+      if (window.gtranslateLanguageSelected) {
+        showDropdown(wrapper, placeholder);
+      }
+      else {
+        addPlaceholderOption(select);
+        showDropdown(wrapper, placeholder);
+      }
+    }
+
+    useFinalSelection();
+  }
+
+  prepareLanguageDropdown();
+})();
+</script></div>
+      
+  </section>
+
+
+    </div>
+  </div>
+
+      <div class="header">
+    <div class="row">
+      <div class="container">
+        <div class="col-sm-7">
+            <div class="region region-global-header">
+                  <a class="header__logo navbar-btn" href="/" aria-label="The Office of School Safety" title="The Office of School Safety" rel="home">
+        <img class="header__logo--image" src="/sites/g/files/lrnvjt4551/files/logo.png" alt="The Office of School Safety" />
+      </a>
+      
+  </div>
+
+        </div>
+        <div class="col-sm-5">
+          <div class="header__search googlesearch">
+            <div id="block-searchform" role="search" class="block block-search block-search-form-block">
+  
+    
+      <div class="search-block-form form-group"><form class="search-block-form google-cse" data-drupal-selector="search-block-form" action="/search/search" method="get" id="search-block-form" accept-charset="UTF-8">
+  <div class="form-item js-form-item form-type-search js-form-type-search form-item-keys js-form-item-keys form-no-label form-group">
+      <label for="edit-keys" class="control-label sr-only">Search</label>
+  
+  
+  <div class="input-group"><input title="Enter the terms you wish to search for." data-drupal-selector="edit-keys" class="form-search form-control" placeholder="Search" type="search" id="edit-keys" name="keys" value="" size="40" maxlength="128" data-toggle="tooltip" /><span class="input-group-btn"><button  type="submit" value="Search" class="button js-form-submit form-submit btn" >Search</button></span></div>
+
+  
+  
+  </div>
+<div class="form-actions form-group js-form-wrapper form-wrapper" data-drupal-selector="edit-actions" id="edit-actions"></div>
+
+</form>
+</div>
+
+  </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+                                                                          <div class="top-nav-wrapper">
+          <div class="top-nav color__brand-dark-blue">
+            <div class="container">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <div class="region region-navigation">
+    <section id="block-ci-xy-mainnavigation" class="block block-tb-megamenu block-tb-megamenu-menu-blockmain clearfix">
+  
+    
+
+      <nav  class="tbm tbm-main tbm-arrows" id="b8f60525-7474-4ea8-9036-0673814ec35b" data-breakpoint="1200" aria-label="Main">
+      <button class="tbm-button" type="button">
+      <div class="tbm-button-hamburger-menu-text">Menu</div>
+      <span class="tbm-button-container">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+    <div class="tbm-collapse ">
+    <ul  class="tbm-nav level-0 items-7" >
+                                
+  <li  class="tbm-item level-1 tbm-item--has-dropdown active active-trail" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us" class="tbm-link level-1 active-trail">
+                About Us
+          </a>
+                <button aria-controls="menu-item-27f4531fbede7d7264769143326790d9" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle About Us  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-27f4531fbede7d7264769143326790d9">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-4">
+                              
+  <li  class="tbm-item level-2 active active-trail" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us/advisory-board" class="tbm-link level-2 active-trail">
+                Advisory Board
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us/contact-us" class="tbm-link level-2">
+                Contact Us
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us/founding-legislation" class="tbm-link level-2">
+                Founding Legislation
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us/history" class="tbm-link level-2">
+                History
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/oss-newsletters" class="tbm-link level-1">
+                Communications
+          </a>
+                <button aria-controls="menu-item-db30d1c5cee52a7498ab012b33ed891b" aria-expanded="false" class="tbm-submenu-toggle  always-s
+3ff8
+how color__brand-dark-blue"> <span class="visually-hidden">Toggle Communications  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-db30d1c5cee52a7498ab012b33ed891b">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-7">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/oss-newsletters" class="tbm-link level-2">
+                OSS Newsletters
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/communications/oss-professional-networking-groups" class="tbm-link level-2">
+                Networking Groups
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/communications/connect-with-the-oss" class="tbm-link level-2">
+                Connect with the OSS
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/communications/legislative-reports" class="tbm-link level-2">
+                Legislative Reports
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/communications/colorado-school-safety-legislation" class="tbm-link level-2">
+                Colorado School Safety Legislation
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/communications/other-communications" class="tbm-link level-2">
+                Other Communications
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/communications/colorado-interagency-working-group-on-school-safety" class="tbm-link level-2">
+                Working Group on School Safety
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/grants-overview" class="tbm-link level-1">
+                Grants
+          </a>
+                <button aria-controls="menu-item-de2cc34c5889300dab26af0bde66a07a" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Grants  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-de2cc34c5889300dab26af0bde66a07a">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-6">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/grants/grants-overview" class="tbm-link level-2">
+                Grants Overview
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/grant-opportunities" class="tbm-link level-2">
+                Grant Opportunities
+          </a>
+            </div>
+    
+</li>
+
+                                
+    <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <span class="tbm-link level-2 no-link">
+
+                Grant Programs
+          </span>
+                <button aria-controls="menu-item-10ca943fa92fb17deab25de59efdc65b" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Grant Programs  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-10ca943fa92fb17deab25de59efdc65b">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-4">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/grants/grant-programs/enhance-school-safety-incident-response-essir-grant-program" class="tbm-link level-3">
+                Enhance School Safety Incident Response (ESSIR) Grant Program
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://oss.colorado.gov/school-access-for-emergency-response-grant-program" class="tbm-link level-3">
+                School Access for Emergency Response (SAFER) Grant Program 
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://oss.colorado.gov/school-security-disbursement-program" class="tbm-link level-3">
+                School Security Disbursement Grant Program (SSD)
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://oss.colorado.gov/youth-violence-prevention-grant-program" class="tbm-link level-3">
+                Youth Violence Prevention Grant Program (YVP)
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/grants/grant-guidance-and-forms" class="tbm-link level-2">
+                Grant Guidance and Forms
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/grants/grant-writing-resources" class="tbm-link level-2">
+                Grant Writing Resources
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/grants/external-grant-opportunities" class="tbm-link level-2">
+                External Grant Opportunities
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-1" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/crisis-response-unit" class="tbm-link level-1">
+                Crisis Response
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/school-safety-resource-center" class="tbm-link level-1">
+                Resource Center
+          </a>
+                <button aria-controls="menu-item-09ac7ad2a6a02e4baf3864d3ee6963e0" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Resource Center  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-09ac7ad2a6a02e4baf3864d3ee6963e0">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-4">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/resource-library" class="tbm-link level-2">
+                Resource Library
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/trainings-offered" class="tbm-link level-2">
+                Trainings Offered
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/resource-center/state-partner-resource-guide" class="tbm-link level-2">
+                State Partner Resource Guide
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/trainings-offered" class="tbm-link level-1">
+                Trainings
+          </a>
+                <button aria-controls="menu-item-c4fe6657d27921a237274b6785d30436" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Trainings  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-c4fe6657d27921a237274b6785d30436">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-4">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/trainings/upcoming-training-calendar" class="tbm-link level-2">
+                Upcoming Training Calendar
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/trainings/online-training" class="tbm-link level-2">
+                Online Training
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/trainings/oss-annual-events" class="tbm-link level-2">
+                OSS Annual Events
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/trainings/regional-training-consultants" class="tbm-link level-2">
+                Regional Training Consultants
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-1" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/5-preparedness-missions" class="tbm-link level-1">
+                5-Preparedness Missions
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+  </nav>
+
+<script>
+if (window.matchMedia("(max-width: 1200px)").matches) {
+  document.getElementById("b8f60525-7474-4ea8-9036-0673814ec35b").classList.add('tbm--mobile');
+}
+
+
+</script>
+
+  </section>
+
+
+  </div>
+
+            </div>
+          </div>
+        </div>
+      </header>
+
+
+<div style="display:none;">
+  1
+</div>
+
+  <div class="hideit">
+    
+  </div>
+
+  <div id="xyBackground">
+
+    <main tabindex="-1" class="main-container container js-quickedit-main-content">
+
+      
+
+
+
+      <div class="row">
+                              <nav aria-label="Breadcrumb">
+    <ol class="breadcrumb">
+              <li >
+                      <a href="/">Home</a>
+                  </li>
+              <li >
+                      <a href="/about-us">About Us</a>
+                  </li>
+              <li  class="active">
+                      <span aria-current="page">Advisory Board</span>
+                  </li>
+          </ol>
+  </nav>
+
+
+                <div id="main-content"></div>
+
+                                    <div class="col-sm-12">
+                      <div class="region region-header">
+      
+  <h1>
+Advisory Board
+</h1>
+
+
+  </div>
+
+                </div>
+                                      <div class="wrap">
+                                          <aside class="col-sm-3" role="complementary">
+                    <div class="region sidebar-nav region-sidebar-first">
+    <section id="block-menureferenceleft" class="block block-ctools-block block-entity-fieldnodefield-menu-reference-left clearfix">
+  
+    
+
+      
+            <div class="field field--name-field-menu-reference-left field--type-entity-reference field--label-hidden field--item">
+            <nav aria-label="About Us Left Nav">
+        <ul class="menu menu--menu-1 nav">
+                      <li class="first"
+        >
+                                        <a href="/about-us" data-drupal-link-system-path="node/10005">About Us</a>
+              </li>
+                      <li class="active active-trail"
+        >
+                                        <a href="/about-us/advisory-board" class="active-trail is-active" data-drupal-link-system-path="node/10175" aria-current="page">Advisory Board</a>
+              </li>
+                      <li
+        >
+                                        <a href="/about-us/contact-us" data-drupal-link-system-path="node/10006">Contact Us</a>
+              </li>
+                      <li
+        >
+                                        <a href="/about-us/founding-legislation" title="About Colorado Revised Statutes 24-33.5-1801 et seq." data-drupal-link-system-path="node/10011">Founding Legislation</a>
+              </li>
+                      <li class="last"
+        >
+                                        <a href="/about-us/history" title="Legislative Reports" data-drupal-link-system-path="node/10008">History</a>
+              </li>
+        </ul>
+          </nav>
+      
+</div>
+      
+  </section>
+
+
+  </div>
+
+                </aside>
+                                                              <section class="col-sm-9">
+                                                              <div class="highlighted">  <div class="region region-highlighted">
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+  </div>
+</div>
+                                                                                                                        
+                                                                          
+
+  <div class="region region-content" >
+      
+<div class="page full clearfix">
+
+  
+    
+
+  
+  <div>
+    
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><style>
+/* Stylesheet for Board Members Table */
+#board-members-table-2026 {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+.table-header {
+  background-color: #f2f2f2;
+  color: #000000;
+  border: 1px solid #767676;
+  padding: 12px 8px;
+  text-align: center;
+  font-weight: bold;
+}
+.table-row:nth-child(even) {
+  background-color: #f9f9f9;
+}
+.table-cell {
+  border: 1px solid #767676;
+  padding: 10px 8px;
+  text-align: center;
+  color: #000000;
+}
+</style><h2>Advisory Board Members &amp; Advisory Board Meetings</h2><p>The CSSRC creating legislation <a href="https://cdpsdocs.state.co.us/safeschools/Legislation/CSSRC%20Legislation%20SB08-001.pdf" target="_b
+3ff8
+lank" rel="noopener noreferrer">(C.R.S. 24-33.5-1801, et seq.)</a> outlined formation of an Advisory Board for the School Safety Resource Center to recommend policies for the Center. The legislation also identified the membership and terms of office. The Advisory Board began with thirteen members, as outlined in statute, who were appointed during 2008. Six additional members have been added at the recommendation of the Board and approved by the Executive Director of the Department of Public Safety, and an additional member was added through legislation by <a href="https://cdpsdocs.state.co.us/safeschools/Legislation/SB%2013-138%20School%20Resource%20Officer%20Programs.pdf" target="_blank" rel="noopener noreferrer">SB 13-138</a>.</p><p>The board now meets four times during each year. The board receives regular updates on the activities of the Center and board members have provided significant input and advice about the Center's activities, its mission and vision. The Advisory Board approved <a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/CSSRCAdvisoryBoardByLaws10.2023.pdf" target="_blank" aria-label="operating By-Laws" rel="noopener noreferrer">operating By-Laws</a> on June 1, 2010.</p><h3>Advisory Board Members</h3><div><table class="table" id="board-members-table-2026"><thead><tr class="table-row"><th class="table-header" scope="col">Name</th><th class="table-header" scope="col">Position</th><th class="table-header" scope="col">Organization</th><th class="table-header" scope="col">Appointed by</th><th class="table-header" scope="col">Term</th></tr></thead><tbody><tr class="table-row"><td class="table-cell">Kelly Abbott</td><td class="table-cell">Representative of CDPS</td><td class="table-cell">OAJJA, CDPS</td><td class="table-cell">Executive Director of Colorado Department of Public Safety</td><td class="table-cell">March 28, 2026 – March 27, 2028</td></tr><tr class="table-row"><td class="table-cell">Kevin Armstrong</td><td class="table-cell">Sheriff</td><td class="table-cell">Gilpin County Sheriff Department</td><td class="table-cell">Executive Director of Colorado Department of Public Safety</td><td class="table-cell">July 1, 2025 – June 30, 2027</td></tr><tr class="table-row"><td class="table-cell">Rebecca Hall, Secretary</td><td class="table-cell">Principal/Superintendent</td><td class="table-cell">Lake City Schools</td><td class="table-cell">Executive Director of Colorado Department of Public Safety</td><td class="table-cell">June 1, 2026 – May 30, 2028</td></tr><tr class="table-row"><td class="table-cell">Craig Hein</td><td class="table-cell">General Counsel</td><td class="table-cell">Colorado School Districts Self Insurance Pool</td><td class="table-cell">Executive Director of Colorado Department of Public Safety</td><td class="table-cell">September 1, 2025 – August 31, 2027</td></tr><tr class="table-row"><td class="table-cell">Kirstin Hoagland</td><td class="table-cell">Prosocial and Community Connectedness Specialist, Office of Suicide Prevention</td><td class="table-cell">Colorado Department of Public Health and Environment</td><td class="table-cell">Executive Director of Colorado Department of Public Health and Environment</td><td class="table-cell">April 1, 2026 – March 31, 2028</td></tr><tr class="table-row"><td class="table-cell">Kelly Jacobsen</td><td class="table-cell">School Resource Officer</td><td class="table-cell">Westminster Police Department</td><td class="table-cell">Executive Director of Colorado Department of Public Safety</td><td class="table-cell">March 1, 2025 – April 30, 2027</td></tr><tr class="table-row"><td class="table-cell">Janet Laning-Krug</td><td class="table-cell">Student Assistance Coordinator</td><td class="table-cell">Douglas County School District</td><td class="table-cell">Commissioner of Education</td><td class="table-cell">June 1, 2026 – May 30, 2028</td></tr><tr class="table-row"><td class="table-cell">Jackie Lesh</td><td class="table-cell">Child Find Team Lead</td><td class="table-cell">Colorado PTA</td><td class="table-cell">Governor</td><td class="table-cell">July 10, 2026 – August 15, 2028</td></tr><tr class="table-row"><td class="table-cell">Johann Liljengren</td><td class="table-cell">Unit Director, Drop Out Prevention</td><td class="table-cell">Colorado Department of Education</td><td class="table-cell">Commissioner of Education</td><td class="table-cell">June 1, 2026 – May 30, 2028</td></tr><tr class="table-row"><td class="table-cell">Jane Lineman</td><td class="table-cell">Student Safety Coordinator</td><td class="table-cell">Denver Public Schools</td><td class="table-cell">Commissioner of Education</td><td class="table-cell">June 1, 2026 – May 30, 2028</td></tr><tr class="table-row"><td class="table-cell">Heidi McCollum</td><td class="table-cell">District Attorney</td><td class="table-cell">5th Judicial District</td><td class="table-cell">Governor</td><td class="table-cell">July 10, 2026 – August 15, 2028</td></tr><tr class="table-row"><td class="table-cell">Lindley McCrary</td><td class="table-cell">Littleton Public Schools Board of Education</td><td class="table-cell">Colorado Association of School Boards</td><td class="table-cell">Executive Director Colorado Association of School Boards</td><td class="table-cell">August 1, 2026 – July 31, 2028</td></tr><tr class="table-row"><td class="table-cell">Susan (Suzy) Morris</td><td class="table-cell">Program Manager</td><td class="table-cell">Department of Human Services, Child &amp; Youth Substance Use Disorder and School Based Services</td><td class="table-cell">Executive Director of Human Services</td><td class="table-cell">July 1, 2025 – June 30, 2027</td></tr><tr class="table-row"><td class="table-cell">Nicole Reed</td><td class="table-cell">Director of Emergency Management</td><td class="table-cell">Colorado State University</td><td class="table-cell">Executive Director of Commission on Higher Education</td><td class="table-cell">August 1, 2026 – July 31, 2028</td></tr><tr class="table-row"><td class="table-cell">Marsia Ronyak</td><td class="table-cell">Teacher</td><td class="table-cell">Cherry Creek School District</td><td class="table-cell">Executive Director of the Department of Public Safety</td><td class="table-cell">April 1, 2025 – March 31, 2027</td></tr><tr class="table-row"><td class="table-cell">Rob Sanders</td><td class="table-cell">Superintendent</td><td class="table-cell">Morgan County School District RE3</td><td class="table-cell">Commissioner of Education</td><td class="table-cell">March 1, 2025 – February 27, 2027</td></tr><tr class="table-row"><td class="table-cell">Stacey Scardino, Chairman</td><td class="table-cell">Director</td><td class="table-cell">Safe2Tell, Colorado Department of Law</td><td class="table-cell">Attorney General</td><td class="table-cell">April 1, 2025 – March 30, 2027</td></tr><tr class="table-row"><td class="table-cell">Cory Stark</td><td class="table-cell">Director of Emergency Management</td><td class="table-cell">Colorado Community College System</td><td class="table-cell">Executive Director of Colorado Community College System</td><td class="table-cell">March 1, 2025 – April 30, 2027</td></tr><tr class="table-row"><td class="table-cell">Chris Wilderman</td><td class="table-cell">Director - Maintenance &amp; Operations</td><td class="table-cell">Weld RE4</td><td class="table-cell">Executive Director of Colorado Department of Public Safety</td><td class="table-cell">July 1, 2025 – June 30, 2027</td></tr></tbody></table></div><p class="MsoNormal">Meetings are scheduled on the first Tuesdays of the months of February, April, August and October at 1:30 PM. Unless otherwise noted, all meetings are virtual. If you would like to attend any board meeting, simply contact <a href="mailto:Melissa.rubeo@state.co.us">Melissa.rubeo@state.co.us</a> and a joining link will be sent to you. The link will also be posted on the website one week before each meeting.</p><dl class="ckeditor-accordion"><dt>Agendas and Approved Minutes from Previous Advisory Board Meetings &amp; Dates of Upcoming Meetings</dt><dd><table class="table MsoNormalTable" style="mso-cellspacing:.6pt;mso-padding-alt:.6pt .6pt .6pt .6pt;mso-yfti-tbllook:1184;width:327.75pt;" border="1" cellpadding="0" cellspacing="1" summary="Advisory Board Meeting Agenda &amp; Notes" width="437"><tbody><tr style="mso-yfti-firstrow:yes;mso-yfti-irow:0;"><td style="padding:.6pt;" colspan="3"><p class="text-align-center MsoNormal"><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-bidi-font-family:&quot;Times New Roman&quot;;mso-bidi-theme-font:minor-bidi;mso-hansi-theme-font:minor-latin;"><strong><u>Advisory Board Meeting Agenda &amp; Notes</u></strong></span></p></td></tr><tr><td colspan="3"><p class="text-align-center"><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-bidi-font-family:&quot;Times New Roman&quot;;mso-bidi-theme-font:minor-bidi;mso-hansi-theme-font:minor-latin;"><strong><u>2026 Meetings</u></strong></span></p></td></tr><tr><td>October 6</td><td><a href="https://drive.google.com/file/d/1BBoPfUPWFs_46dr_s-Rx0-I7O-gLU7AB/view?usp=sharing" target="_blank" rel="noopener noreferrer">Agenda</a></td><td><a href="https://drive.google.com/file/d/1tjWrq45qPzkXusjot0TuZvfocPuk8EDA/view?usp=sharing" target="_blank" aria-label="Notes">Notes</a></td></tr><tr><td>August 4</td><td><a href="https://drive.google.com/file/d/1FVRfvQGLNitfENXqcs0hMzRQIriPY5Ls/view?usp=sharing" target="_blank" rel="noopener noreferrer">Agenda</a></td><td><a href="https://drive.google.com/file/d/1vi76kzF9y6oNJmz0HRtkULVtfB6N4u7d/view?usp=sharing" target="_blank" rel="noopener noreferrer">Notes</a></td></tr><tr><td>April 7</td><td><a href="https://drive.google.com/file/d/1rjucjt4mrLvlcG0ttQupIm8vwg7raiPL/view?usp=sharing" target="_blank" rel="noopener noreferrer">Agenda</a></td><td><a href="https://drive.google.com/file/d/1pHN3eTkGXj9p8EvQUB1dYeofvily2Zqr/view?usp=sharing" target="_blank" rel="noopener noreferrer">Notes</a></td></tr><tr><td>February 3</td><td><a href="https://drive.google.com/file/d/1NGMab5x7_9TsZaiJDk_AXvY80PL_19im/view?usp=sharing" target="_blank" rel="noopener noreferrer">Agenda</a></td><td><a href="https://drive.google.com/file/d/1fSj1YNjn_yB_HHrfBwF21jZgiOK6yUfD/view?usp=sharing" target="_blank" rel="noopener noreferrer">Notes</a></td></tr><tr><td colspan="3"><p class="text-align-center"><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-bidi-font-family:&quot;Times New Roman&quot;;mso-bidi-theme-font:minor-bidi;mso-hansi-theme-font:minor-latin;"><strong><u>2025 Meetings</u></strong></span></p></td></tr><tr><td>October 7 2025</td><td><a href="https://cdpsdocs.state.co.us/safeschools/advisoryboard/2025/october2025/OSSAdvisoryBoardAgenda10.7.25.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></td><td><a href="https://drive.google.com/file/d/1gQEcjhbTlKnNpfIVtFQml-0MPVKid26K/view?usp=sharing" target="_blank" rel="noopener noreferrer">Notes</a></td></tr><tr><td>August 5, 2025</td><td><a href="https://cdpsdocs.state.co.us/safeschools/advisoryboard/2025/august2025/OSSAdvisoryBoardAgenda8-25.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></td><td><a href="https://drive.google.com/file/d/1p5evfCohjhHU7Zl20nQ3sYyhbwLQWcF_/view?usp=sharing" target="_blank" rel="noopener noreferrer">Notes</a></td></tr><tr><td>April 1</td><td><a href="https://drive.google.com/file/d/1-3HwsRmhlsqos04BKiN_Id4csE8GecKg/view?usp=sharing" target="_blank" rel="noopener noreferrer">Agenda</a></td><td><a href="https://drive.google.com/file/d/1r-4dSQxUwNDQvQBkGq4iPDBYmDHlnxRn/view?usp=sharing" target="_blank" rel="noopener noreferrer">Notes</a></td></tr><tr><td>February 4, 2025</td><td><a href="https://cdpsdocs.state.co.us/safeschools/advisoryboard/2025/CSSRCAdvisoryBoardAgenda2.4.25.pdf" target="_blank" aria-label="Agenda" rel="noopener noreferrer">Agenda</a></td><td><a href="https://drive.google.com/file/d/1b0A8dRLbI371LfIhWm_gbGsfKvp2g9yV/view?usp=sharing" target="_blank" rel="noopener noreferrer">Notes</a></td></tr><tr><td colspan="3"><p class="text-align-center"><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-bidi-font-family:&quot;Times New Roman&quot;;mso-bidi-theme-font:minor-bidi;mso-hansi-theme-font:minor-latin;"><strong><u>2024 Meetings</u></strong></span></p></td></tr><tr><td>October 1, 2024</td><td><a href="https://drive.google.com/file/d/16ZO-9SoBdpgZ0J4sl7a0LDMEnzp82JoE/view?usp=sharing" target="_blank" rel="noopener noreferrer">Agenda</a></td><td><a href="https://drive.google.com/file/d/1kB59jAMbDjI-dm7O-X23eiGYbBxpd-D1/view?usp=sharing" target="_blank" rel="noopener noreferrer">Notes</a></td></tr><tr><td>August 6, 2024</td><td><a href="https://cdpsdocs.state.co.us/safeschools/advisoryboard/2024/august2024/AdvisoryBoardAgenda8.2024.pdf" target="_blank" aria-label="Agenda" rel="noopener noreferrer">Agenda</a></td><td><a href="https://cdpsdocs.state.co.us/safeschools/advisoryboard/2024/august2024/AugustAdvisoryBoardMinutes080624.pdf" target="_blank" aria-label="Notes" rel="noopener noreferrer">Notes</a></td></tr><tr><td>April 2, 2024</td><td><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2024/April2024/CSSRCAdvisoryBoardAgenda4.2.24.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></td><td><a href="https://cdpsdocs.state.co.us/safeschools/advisoryboard/2024/AprilAdvisoryBoardMinutes04022024.pdf" target="_blank" aria-label="Notes" rel="noopener noreferrer">Notes</a></td></tr><tr><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Feb. 6, 2024</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2024/February2024/CSSRCAdvisoryBoardAgenda2_6_24.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://drive.google.com/file/d/1MF4YCO16IICbtgj3zyv9q4fPrM2sLeOQ/view?usp=sharing" target="_blank" aria-label="Notes">Notes</a></p></td></tr><tr style="mso-yfti-irow:1;"><td style="padding:.6pt;width:320.25pt;" colspan="3" width="427"><p class="text-align-center MsoNormal"><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-bidi-font-family:&quot;Times New Roman&quot;;mso-bidi-theme-font:minor-bidi;mso-hansi-theme-font:minor-latin;"><strong><u>2023 Meetings</u></strong></span></p></td></tr><tr style="mso-yfti-irow:2;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Feb. 7, 2023</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2023/Feb2023/CSSRCAdvisoryBoardAgenda2_7_2023.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2023/April2023/FebruaryDRAFTAdvBdNotes2.7.2023.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:3;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Apr. 4, 2023</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2023/April2023/CSSRCAdvisoryBoardAgenda4_4_2023.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2023/August2023/AprilDRAFTAdvBdNotes4.4.2023.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:4;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Aug. 1, 2023</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2023/August2023/CSSRCAdvisoryBoardAgenda8_1_2023.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safescho
+7688
+ols/AdvisoryBoard/2023/October2023/AugustDRAFTAdvBdNotes8.1.2023.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:5;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Oct. 3, 2023</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2023/October2023/CSSRCAdvisoryBoardAgenda10_3_2023.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://drive.google.com/file/d/1v-v8bzZ_PEFM9K3VReqg_ebhKYm75BFI/view?usp=sharing" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:6;"><td style="padding:.6pt;width:99.75pt;" colspan="3" width="133"><p class="text-align-center MsoNormal"><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-bidi-font-family:&quot;Times New Roman&quot;;mso-bidi-theme-font:minor-bidi;mso-hansi-theme-font:minor-latin;"><strong><u>2022 Meetings</u></strong></span></p></td></tr><tr style="mso-yfti-irow:7;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Feb. 1 2022</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2022/Feb2022/CSSRCAdvBdFeb2022Agenda.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2022/April2022/CSSRC.DRAFTAdvBdNotes2.1.2022.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:8;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Apr. 5, 2022</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2022/April2022/CSSRCAdvisoryBoardAgendaApril5.2022.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2022/August2022/ToBeReviewedDRAFTAdvBdNotes4.5.2022.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:9;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Aug. 2, 2022</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2022/August2022/AdvisoryBoardAgenda8.2.2022.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2022/October2022/AUGUSTDRAFTAdvBdNotes8.2.2022.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:10;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Oct. 4, 2022</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2022/October2022/CSSRCAdvisoryBoardAgenda10.4.2022.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2023/Feb2023/OctoberDRAFTAdvBdNotes10.4.2022.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:11;"><td style="padding:.6pt;width:99.75pt;" colspan="3" width="133"><p class="text-align-center MsoNormal"><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-bidi-font-family:&quot;Times New Roman&quot;;mso-bidi-theme-font:minor-bidi;mso-hansi-theme-font:minor-latin;"><strong><u>2021 Meetings</u></strong></span></p></td></tr><tr style="mso-yfti-irow:12;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Feb. 2, 2021</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2021/Feb2021/CSSRCAdvisoryBoardAgenda2.2.2021.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2021/Feb2021/AdvBdNotes2.2.2021FINAL.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:13;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">April 6, 2021</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2021/April2021/CSSRCAdvisoryBoardAgenda4_6_2021.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2021/April2021/AdvBdNotes4.6.2021FINAL.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:14;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Aug. 3, 2021</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2021/August2021/CSSRCAdvisoryBoardAgenda8_3_2021Final.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2021/October2021/AdvBdNotes8.3.2021.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:15;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Oct. 5, 2021</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2021/October2021/CSSRCAdvisoryBoardAgenda9_5_2021.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2022/Feb2022/BDMtgNotesfromOcttoReviewinFeb2022.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:16;"><td style="padding:.6pt;width:99.75pt;" colspan="3" width="133"><p class="text-align-center MsoNormal"><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-bidi-font-family:&quot;Times New Roman&quot;;mso-bidi-theme-font:minor-bidi;mso-hansi-theme-font:minor-latin;"><strong><u>2020 Meetings</u></strong></span></p></td></tr><tr style="mso-yfti-irow:17;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Feb. 4, 2020</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2020/CSSRC_Advisory_Board_Agenda2.4.2020.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2020/CSSRC_Advisory_Board_Notes_Feb_2020.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:18;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">April 7, 2020</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2020/CSSRC_Advisory_Board_Agenda_4.7.2020.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2020/CSSRC_Advisory_Board_Notes_April_2020.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:19;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Aug. 4, 2020</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2020/CSSRCABMAgenda8.2020.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2020/CSSRC_Advisory_Board_Notes_Aug_2020.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:20;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Oct. 6, 2020</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2020/CSSRC_Advisory_Board_Agenda_Oct_2020.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2020/CSSRC_Advisory_Board_Notes_Oct_2020.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:21;"><td style="padding:.6pt;width:320.25pt;" colspan="3" width="427"><p class="text-align-center MsoNormal"><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-bidi-font-family:&quot;Times New Roman&quot;;mso-bidi-theme-font:minor-bidi;mso-hansi-theme-font:minor-latin;"><strong><u>2019 Meetings</u></strong></span></p></td></tr><tr style="mso-yfti-irow:22;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Feb. 5, 2019</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2019/CSSRC_Advisory_Board_Agenda_2.5.19.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2019/CSSRCAdvisoryBoardNotes2.5.19.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:23;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">April 2, 2019</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2019/CSSRC_Advisory_Board_Agenda_4.2.19.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2019/CSSRC_Advisory_Board_Meeting_Notes_April_2019.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:24;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Aug. 13, 2019</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2019/CSSRC_Advisory_Board_Agenda_8.13.19.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2019/CSSRC_Advisory_Board_Meeting_Notes_August_2019.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:25;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Oct. 1, 2019</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2019/CSSRC_Advisory_Board_Agenda_10.1.19.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2019/CSSRC_Advisory_Board_Meeting_Notes_October_2019.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:26;"><td style="padding:.6pt;width:320.25pt;" colspan="3" width="427"><p class="text-align-center MsoNormal"><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-bidi-font-family:&quot;Times New Roman&quot;;mso-bidi-theme-font:minor-bidi;mso-hansi-theme-font:minor-latin;"><strong><u>2018 Meetings</u></strong></span></p></td></tr><tr style="mso-yfti-irow:27;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Feb. 6, 2018</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2018/Agenda/CSSRC_Advisory_Board_Agenda_2.6.18.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/advisoryboard/2018/AgendaNotes/February/NOTES.CSSRC.Advisory.Board.Agenda.2.6.18.pdf" target="_blank" aria-label="Notes" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:28;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">April 3, 2018</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2018/AgendaNotes/April/CSSRC.Advisory.Board.Agenda.4.3.18.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2018/AgendaNotes/April/CSSRCAdvisoryBoardNotes4.3.18.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:29;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Aug. 7, 2018</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2018/Agenda/CSSRC_Advisory_Board_Agenda_8.7.18.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2018/AgendaNotes/August/CSSRC_Advisroy_Board_Meeting_Notes_August7.2018.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:30;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Oct. 2, 2018</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2018/Agenda/CSSRC_Advisory_Board_Agenda_10.02.18.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2018/AgendaNotes/October/CSSRCAdvisoryBoardNotes10.2.18.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:31;"><td style="padding:.6pt;width:320.25pt;" colspan="3" width="427"><p class="text-align-center MsoNormal"><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-bidi-font-family:&quot;Times New Roman&quot;;mso-bidi-theme-font:minor-bidi;mso-hansi-theme-font:minor-latin;"><strong><u>2017 Meetings</u></strong></span></p></td></tr><tr style="mso-yfti-irow:32;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Feb. 7, 2017</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2017/2017_Feb_7/CSSRCAdvisoryBoardAgenda02.07.17.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2017/2017_Feb_7/CSSRC.Advisory.Board.Notes.2.7.17.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:33;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">April 4, 2017</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2017/2017_Apr_4/CSSRC.Advisory.Board.Agenda.04.04.17.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2017/2017_Apr_4/CSSRC.Advisory.Board.Notes.04.04.17.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:34;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Aug. 1, 2017</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2017/2017_Aug_1/CSSRC.Advisory.Board.Agenda.08.01.17.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2017/2017_Aug_1/CSSRC.Advisory.Board.Notes.8.01.17.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr><tr style="mso-yfti-irow:35;mso-yfti-lastrow:yes;"><td style="padding:.6pt;width:99.75pt;" width="133"><p class="MsoNormal">Oct. 3, 2017</p></td><td style="padding:.6pt;width:117.75pt;" width="157"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2017/October/CSSRCAdvisoryBoard.Agenda.10.03.17.pdf" target="_blank" rel="noopener noreferrer">Agenda</a></p></td><td style="padding:.6pt;width:97.5pt;" width="130"><p class="MsoNormal"><a href="https://cdpsdocs.state.co.us/safeschools/AdvisoryBoard/2017/October/CSSRCAdvisoryBoardNotes10.3.2017.pdf" target="_blank" rel="noopener noreferrer">Notes</a></p></td></tr></tbody></table></dd></dl><hr><p><strong>Accessibility</strong>: CDPS is committed to the full inclusion of all individuals. As part of this commitment, CDPS will ensure reasonable accommodations are provided to enable all people to engage fully in our trainings, meetings and events. To request accommodations, please contact Melissa Rubeo via <a class="ck-anchor" href="mailto:Melissa.rubeo@state.co.us">Melissa.rubeo@state.co.us</a> at least two weeks before the meeting date for which you need an accommodation. Please make sure also to let us know if you need any of the materials in an alternative format.</p></div>
+      
+  </div>
+
+</div>
+
+
+  </div>
+
+                          </section>
+                                  </div>
+      </div>
+    </main>
+  </div>
+<footer>
+                  <div class="footer__content-footer color__silver">
+              <div class="container">
+                    <div class="region region-footer">
+    <section id="block-ci-xy-2025footer" class="block block-block-content block-block-content0c3bf381-a6a9-4603-b451-9add90489fbd clearfix">
+  
+    
+
+      
+      <div>
+
+
+    
+    
+
+  
+  
+
+<div class="paragraph paragraph--type--bp-columns card_no-border paragraph--view-mode--default paragraph--width--full color__silver">
+  <div class="paragraph__column card_no-border">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__3col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><p><img src="/sites/cssrc/files/inline-images/Official_LogoSml.png" data-entity-uuid="89f96ff8-2c8b-45bd-ac48-89ba46520579" data-entity-type="file" alt="Colorado Office of School Safety" width="398" height="82"><br><span style="font-size:18px;">700 Kipling Street, Suite 1000</span><br><span style="font-size:18px;">Lakewood, Colorado 80215</span></p><div><a href="https://lp.constantcontactpages.com/sl/gIjRSns/ossnewsletter" target="_blank"><img src="/sites/cssrc/files/inline-images/NewsletterSignup_0.png" data-entity-uuid="733cf65a-da4c-4185-ba97-b5a828f5f9fc" data-entity-type="file" alt="Newsletter sign up" width="246" height="47"></a><br>&nbsp;</div><div><a href="https://oss.colorado.gov/linkedin" target="_blank"><img src="/sites/cssrc/files/inline-images/Linkedin_1.png" data-entity-uuid="85866054-12e2-46dd-b7ce-7824f81d7dbd" data-entity-type="file" alt="Linkedin" width="181" height="47"></a></div><p><span style="font-size:18px;">Phone: </span><a href="tel:303-550-2737" aria-label="Call 303-550-2737"><span style="font-size:18px;">303-550-2737</span></a><br><span style="font-size:18px;">Email: </span><a href="mailto:cdps_oss@state.co.us" target="_blank" aria-label="cdps_oss@state.co.us"><span style="font-size:18px;">cdps_oss@state.co.us</span></a></p></div>
+      
+                
+            </div>
+    </div>
+
+    </div><div class="paragraph--type--bp-columns__3col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><p><strong>Web Link Disclaimer:</strong> <span style="font-size:18px;">Office of School Safety (OSS) provides links from this site to external websites because of their potential interest or usefulness to the safe and positive school environment, an education community or the general public. However, the OSS does <strong>not</strong> endorse any other schools/agencies' trainings but offers this only as a resource to our schools. If the OSS is <strong>NOT</strong> the hosting agency, you will need to contact the host agency for additional information and to register.</span></p></div>
+      
+                
+            </div>
+    </div>
+
+    </div><div class="paragraph--type--bp-columns__3col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><p><span style="font-size:18px;">The State of Colorado is committed to providing equitable access to our services to all Coloradans. Our ongoing accessibility effort works towards being in line with the Web Content Accessibility Guidelines (WCAG) version 2.2, level AA criteria. We welcome comments on how to improve this website’s accessibility for users with disabilities and for requests for accommodations to any State of Colorado services</span></p><a href="/node/11581"><img src="/sites/cssrc/files/inline-images/Accessibility.png" data-entity-uuid="4f5b4ab3-e8ff-4f90-86db-700dfd29d430" data-entity-type="file" alt="Accessibility Resources" width="284" height="69"></a></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+  
+  </section>
+
+
+  </div>
+
+                  <div style="display:none">
+                    <p>placeholder</p>
+                    </div>
+
+              </div>
+          </div>
+          
+          <div class="global__footer-color color__silver">
+          <div class="footer__global-footer">
+              <div class="container">
+                  <div class="row">
+                      <div class="col-lg-9">
+                          <ul class="footer__global-footer--links">
+                              <li>&#169; 2026 State of Colorado</li>
+                              <li><a href="https://data.colorado.gov/stories/s/fjyf-bdat">Transparency Online</a></li>
+                              <li><a href="https://www.colorado.gov/general-notices">General Notices</a></li>
+                          </ul>
+                      </div>
+                      <div class="col-lg-3">
+                          <div class="footer__logo">
+                              <a class="logo--cogov" aria-label="Colorado Official State Web Portal" href="https://www.colorado.gov">Colorado Official State Web Portal</a>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </footer>
+
+
+
+  </div>
+
+    </div>
+        <div id="disable_messages-debug-div" style="display:none;">
+      <pre></pre>
+    </div>
+    <script src="/sites/g/files/lrnvjt4551/themes/site/ci_xy/js/jquery-3.7.1.min.js?v=3.7.1"></script>
+<script src="/core/assets/vendor/underscore/underscore-min.js?v=1.13.8"></script>
+<script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/core/misc/drupal.js?v=11.4.13"></script>
+<script src="/core/misc/drupal.init.js?v=11.4.13"></script>
+<script src="/core/misc/debounce.js?v=11.4.13"></script>
+<script src="/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0"></script>
+<script src="/themes/contrib/bootstrap/js/bootstrap-pre-init.js?tp1g4h"></script>
+<script src="/themes/contrib/bootstrap/js/drupal.bootstrap.js?tp1g4h"></script>
+<script src="/themes/contrib/bootstrap/js/attributes.js?tp1g4h"></script>
+<script src="/themes/contrib/bootstrap/js/theme.js?tp1g4h"></script>
+<script src="/themes/contrib/bootstrap/js/popover.js?tp1g4h"></script>
+<script src="/themes/contrib/bootstrap/js/tooltip.js?tp1g4h"></script>
+<script src="/modules/custom/ci_admin_tweaks/js/ci_at_actions.js?v=1.x"></script>
+<script src="/modules/custom/ci_article_setup/js/article_setup.js?v=1.x"></script>
+<script src="/modules/custom/ci_theme_options/js/ci_theme_options.js?v=1.x"></script>
+<script src="/sites/g/files/lrnvjt4551/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/affix.js?tp1g4h"></script>
+<script src="/sites/g/files/lrnvjt4551/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/alert.js?tp1g4h"></script>
+<script src="/sites/g/files/lrnvjt4551/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/button.js?tp1g4h"></script>
+<script src="/sites/g/files/lrnvjt4551/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/carousel.js?tp1g4h"></script>
+<script src="/sites/g/files/lrnvjt4551/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/collapse.js?tp1g4h"></script>
+<script src="/sites/g/files/lrnvjt4551/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/dropdown.js?tp1g4h"></script>
+<script src="/sites/g/files/lrnvjt4551/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/modal.js?tp1g4h"></script>
+<script src="/sites/g/files/lrnvjt4551/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/tooltip.js?tp1g4h"></script>
+<script src="/sites/g/files/lrnvjt4551/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/popover.js?tp1g4h"></script>
+<script src="/sites/g/files/lrnvjt4551/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/scrollspy.js?tp1g4h"></script>
+<script src="/sites/g/files/lrnvjt4551/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/tab.js?tp1g4h"></script>
+<script src="/sites/g/files/lrnvjt4551/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/transition.js?tp1g4h"></script>
+<script src="/sites/g/files/lrnvjt4551/themes/site/ci_xy/js/scripts.js?tp1g4h"></script>
+<script src="/sites/g/files/lrnvjt4551/themes/site/ci_xy/js/cke5_overrides.js?tp1g4h"></script>
+<script src="/sites/g/files/lrnvjt4551/themes/site/ci_xy/js/slick-script.js?tp1g4h"></script>
+<script src="/modules/contrib/ckeditor_accordion/js/accordion.frontend.min.js?tp1g4h"></script>
+<script src="/modules/contrib/google_cse/js/google_cse.js?tp1g4h"></script>
+<script src="/core/misc/progress.js?v=11.4.13"></script>
+<script src="/themes/contrib/bootstrap/js/misc/progress.js?tp1g4h"></script>
+<script src="/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0"></script>
+<script src="/core/misc/announce.js?v=11.4.13"></script>
+<script src="/core/misc/message.js?v=11.4.13"></script>
+<script src="/themes/contrib/bootstrap/js/misc/message.js?tp1g4h"></script>
+<script src="/core/misc/ajax.js?v=11.4.13"></script>
+<script src="/themes/contrib/bootstrap/js/misc/ajax.js?tp1g4h"></script>
+<script src="/modules/contrib/google_tag/js/gtag.ajax.js?tp1g4h"></script>
+<script src="/sites/g/files/lrnvjt4551/themes/site/ci_xy/js/tb-megamenu-frontend.js?v=1.x"></script>
+<script src="/modules/contrib/webform/js/webform.behaviors.js?tp1g4h"></script>
+<script src="/core/misc/states.js?v=11.4.13"></script>
+<script src="/themes/contrib/bootstrap/js/misc/states.js?tp1g4h"></script>
+<script src="/modules/contrib/webform/js/webform.states.js?tp1g4h"></script>
+<script src="/modules/contrib/webform/modules/webform_bootstrap/js/webform_bootstrap.states.js?tp1g4h"></script>
+
+    <script type="text/javascript">
+      /*<![CDATA[*/
+      (function() {
+      var sz = document.createElement('script'); sz.type = 'text/javascript'; sz.async = true;
+      sz.src = 'https://siteimproveanalytics.com/js/siteanalyze_6340083.js';
+      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz, s);
+      })();
+      /*]]>*/
+    </script>
+  </body>
+  </html>
+
+0
+

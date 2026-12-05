@@ -1,0 +1,2503 @@
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'html' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ html--eiaf-advisory-committee--meetings.html.twig
+   ▪️ html--eiaf-advisory-committee.html.twig
+   ✅ html.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/system/html.html.twig' -->
+<!DOCTYPE html>
+<html  lang="en" dir="ltr">
+  <head>
+        <script src="https://use.typekit.net/vvp7pty.js"></script>
+    <script>try{Typekit.load({ async: true });}catch(e){}</script>
+    <meta charset="utf-8" />
+<link rel="canonical" href="https://dlg.colorado.gov/" />
+<link rel="shortlink" href="https://dlg.colorado.gov/" />
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/sites/g/files/lrnvjt4501/themes/site/ci_xy/favicon.ico" type="image/vnd.microsoft.icon" />
+
+    <title>Page not found | Division of Local Government</title>
+
+        
+    <link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4501/files/css/css_AMulKpJWKONlBrIxLYwXIa6-7pvXuB-qXl9paqJcSOE.css?delta=0&amp;language=en&amp;theme=ci_xy&amp;include=eJx9kVFywzAIRC-kWMfpJ4MkbCuRhUfgadzTFydtkqmd_qG3DNoFFCGFXM8UlZuPIh02zbGQONxrYVHleihFLtwOlX6pKdcBUm43uMI_Y0bCrVkAawLWkRr0XBUkfx1byvHNpLnlI6wY3oT7pNBzm4AmzAVGM1Dsd6VpBpOhz1cI2My-rpsQ2QVmFW04w4wNBytG8Q94ekIXM2CacgX9JLyIvz1O98cmWtCJgGfNlsb_BVvHdfVD4YDlJPa_rcjFC6Vs5gFj5Jas0T-qrm-2NarJGSCf2jJj6fCMVzcwD4UsEvl7adUHKrUJ2-VVrfzEL_l-Zj1Jt9R5CSXLSMkJx4wFJrOGYDYt6x51t3ROVrHt-oBCToM1DDhRXfZgS2w3-z3QY8N-R74BIvQdrw" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4501/files/css/css_8J6hAsfp69hEqTVKqUpjJtKgfrFvnH5_IxLDCs1MQKs.css?delta=1&amp;language=en&amp;theme=ci_xy&amp;include=eJx9kVFywzAIRC-kWMfpJ4MkbCuRhUfgadzTFydtkqmd_qG3DNoFFCGFXM8UlZuPIh02zbGQONxrYVHleihFLtwOlX6pKdcBUm43uMI_Y0bCrVkAawLWkRr0XBUkfx1byvHNpLnlI6wY3oT7pNBzm4AmzAVGM1Dsd6VpBpOhz1cI2My-rpsQ2QVmFW04w4wNBytG8Q94ekIXM2CacgX9JLyIvz1O98cmWtCJgGfNlsb_BVvHdfVD4YDlJPa_rcjFC6Vs5gFj5Jas0T-qrm-2NarJGSCf2jJj6fCMVzcwD4UsEvl7adUHKrUJ2-VVrfzEL_l-Zj1Jt9R5CSXLSMkJx4wFJrOGYDYt6x51t3ROVrHt-oBCToM1DDhRXfZgS2w3-z3QY8N-R74BIvQdrw" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4501/files/css/css_WWe_BvBVJHxt7GhoTbI_v_RaOt9IZajM_ctkGWgjc7w.css?delta=2&amp;language=en&amp;theme=ci_xy&amp;include=eJx9kVFywzAIRC-kWMfpJ4MkbCuRhUfgadzTFydtkqmd_qG3DNoFFCGFXM8UlZuPIh02zbGQONxrYVHleihFLtwOlX6pKdcBUm43uMI_Y0bCrVkAawLWkRr0XBUkfx1byvHNpLnlI6wY3oT7pNBzm4AmzAVGM1Dsd6VpBpOhz1cI2My-rpsQ2QVmFW04w4wNBytG8Q94ekIXM2CacgX9JLyIvz1O98cmWtCJgGfNlsb_BVvHdfVD4YDlJPa_rcjFC6Vs5gFj5Jas0T-qrm-2NarJGSCf2jJj6fCMVzcwD4UsEvl7adUHKrUJ2-VVrfzEL_l-Zj1Jt9R5CSXLSMkJx4wFJrOGYDYt6x51t3ROVrHt-oBCToM1DDhRXfZgS2w3-z3QY8N-R74BIvQdrw" />
+<link rel="stylesheet" media="print" href="/sites/g/files/lrnvjt4501/files/css/css_CH_o4Zs4v-J4njs_UNwIvnqFQsTo4RHELURsTbXNs-E.css?delta=3&amp;language=en&amp;theme=ci_xy&amp;include=eJx9kVFywzAIRC-kWMfpJ4MkbCuRhUfgadzTFydtkqmd_qG3DNoFFCGFXM8UlZuPIh02zbGQONxrYVHleihFLtwOlX6pKdcBUm43uMI_Y0bCrVkAawLWkRr0XBUkfx1byvHNpLnlI6wY3oT7pNBzm4AmzAVGM1Dsd6VpBpOhz1cI2My-rpsQ2QVmFW04w4wNBytG8Q94ekIXM2CacgX9JLyIvz1O98cmWtCJgGfNlsb_BVvHdfVD4YDlJPa_rcjFC6Vs5gFj5Jas0T-qrm-2NarJGSCf2jJj6fCMVzcwD4UsEvl7adUHKrUJ2-VVrfzEL_l-Zj1Jt9R5CSXLSMkJx4wFJrOGYDYt6x51t3ROVrHt-oBCToM1DDhRXfZgS2w3-z3QY8N-R74BIvQdrw" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4501/files/css/css_zMjqmp9P39CITNRKnaOuv5MIft_1kKro7YjTpf0_ISg.css?delta=4&amp;language=en&amp;theme=ci_xy&amp;include=eJx9kVFywzAIRC-kWMfpJ4MkbCuRhUfgadzTFydtkqmd_qG3DNoFFCGFXM8UlZuPIh02zbGQONxrYVHleihFLtwOlX6pKdcBUm43uMI_Y0bCrVkAawLWkRr0XBUkfx1byvHNpLnlI6wY3oT7pNBzm4AmzAVGM1Dsd6VpBpOhz1cI2My-rpsQ2QVmFW04w4wNBytG8Q94ekIXM2CacgX9JLyIvz1O98cmWtCJgGfNlsb_BVvHdfVD4YDlJPa_rcjFC6Vs5gFj5Jas0T-qrm-2NarJGSCf2jJj6fCMVzcwD4UsEvl7adUHKrUJ2-VVrfzEL_l-Zj1Jt9R5CSXLSMkJx4wFJrOGYDYt6x51t3ROVrHt-oBCToM1DDhRXfZgS2w3-z3QY8N-R74BIvQdrw" />
+
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"gtag":{"tagId":"G-W2ZBSMW5PX","consentMode":false,"otherIds":[],"events":[],"additionalConfigInfo":[]},"ajaxPageState":{"libraries":"eJx9UlFy6yAMvBAxx-mnRmDZJsGIQXKT9PSVk2njF7vvh5F2hVitQBFSSOVMUbn5KNJh0xQzicM9FxZVLodU5MztkBmW0qcyQp_aA7zDf9pMhGuxAJYeWCdqMHBRkPR1LCnFPzrVlo5gxfDHcFcKA7cZaMaUYTIB2V5XmisYDUO6QcBm8vW-EpHfm5yl40rFACh0BXvpoMJk2ThPB1xgVtGG1f9GUBvZhaQbsnLlT2obRJmzpuo217DhaMEkr16nF-hiAuxnk6ZXwov4R3J6Jg_yuXYwvUv1_2QrbZuYCbhqMrv9O7BW3O6bhyW2VPUHHzMHzCcx42y3Ll6oT2YHYIzcemvgf6NuaLZuKr1b145XEp7Jb-JOPkc3Mo-mLgr5Z2jRByq1GdtlyxbewYqjH-14zzs8481tbOzbUjF3L6RbSl1CTjJR74RjwgyzjYJgY5mle6h7uOTkLvaNfEAhp8EKRpypLHtgdcg-589PfO17h3wDeLl6nQ","theme":"ci_xy","theme_token":null},"ajaxTrustedUrl":{"\/search\/search":true},"ckeditorAccordion":{"accordionStyle":{"collapseAll":1,"keepRowsOpen":1,"animateAccordionOpenAndClose":1,"openTabsWithHash":1,"allowHtmlInTitles":0}},"bootstrap":{"forms_has_error_value_toggle":1,"popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click","tooltip_enabled":1,"tooltip_animation":1,"tooltip_container":"body","tooltip_delay":"0","tooltip_html":0,"tooltip_placement":"auto left","tooltip_selector":"","tooltip_trigger":"hover"},"TBMegaMenu":{"TBElementsCounter":{"column":null},"theme":"ci_xy","1395b70b-d0ce-4e44-acc9-4a6983994f38":{"arrows":"1"}},"googlePSE":{"language":"en","displayWatermark":0},"user":{"uid":0,"permissionsHash":"d324ef9dd95aa51027f170dca7628b91b956d3d4860b8ea07ad7da35b75d50b4"}}</script>
+<script src="/sites/g/files/lrnvjt4501/files/js/js_zUu50Hy3TJWNelR4_lPIGSLvlj_3JMw8eHMBfJnXtww.js?scope=header&amp;delta=0&amp;language=en&amp;theme=ci_xy&amp;include=eJxlUNuSwiAM_SFaPmcfM4GmLG0hTBKt_v2ijtrVF3IuCZyAqmSQ60LRWPyiIzeqXYBKOxgGh18dTXI1CCczri4wm5pg8y8ETagPZDuYjRufSQ6KMW-Wm4sZcCr9QdsJV_V3MjzI3RTLcSPoKU7N_2M3236pEHCzzFX9p3DruFzf0QaNkps99bRxwG1Qu265JhdXmnJfEjBGlqlf4F9onIWrUZ3c3CvupFzIH_Co5-QSc-rpopJ_wI5-0EgKyvp0DZNP_fjkIy54cRagUMJC9eQDKrmdwsxS4P11X8ofxP60Ow"></script>
+<script src="https://kit.fontawesome.com/29dcdba56a.js" defer crossorigin="anonymous"></script>
+<script src="/modules/contrib/google_tag/js/gtag.js?tphlxk"></script>
+
+  </head>
+  <body class="path-eiaf-advisory-committee has-glyphicons">
+    <div class="site-wrapper">
+      <a href="#main-content" class="visually-hidden focusable skip-link">
+        Skip to main content
+      </a>
+      
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'off_canvas_page_wrapper' -->
+<!-- BEGIN OUTPUT from 'core/modules/system/templates/off-canvas-page-wrapper.html.twig' -->
+  <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'page' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ page--404.html.twig
+   ▪️ page--4xx.html.twig
+   ▪️ page--eiaf-advisory-committee--meetings.html.twig
+   ▪️ page--eiaf-advisory-committee.html.twig
+   ▪️ page.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/page--404.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'region' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ region--co-branding.html.twig
+   ▪️ region.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/system/region--co-branding.html.twig' -->
+
+  <div class="region region-co-branding">
+    
+    <div class="container">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ block--utilitymenu.html.twig
+   ▪️ block--menu-block--utility-menu.html.twig
+   ▪️ block--menu-block.html.twig
+   ▪️ block--system-menu-block.html.twig
+   ▪️ block.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/block/block--utilitymenu.html.twig' -->
+<nav class="utility__menu" aria-label="Utility Menu">
+    
+  
+
+        
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'menu' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ menu--utility-menu.html.twig
+   ▪️ menu.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/menu--utility-menu.html.twig' -->
+
+			<div class="row utility__menu--wrapper">
+			<div class="container">
+				<ul class="menu menu--utility-menu nav">
+																							<li class="first">
+																																			<a href="/account-login" data-drupal-link-system-path="node/10511">Account Login</a>
+													</li>
+																							<li>
+																																			<a href="/funding-directory" data-drupal-link-system-path="funding-directory">Funding Directory</a>
+													</li>
+																							<li>
+																																			<a href="https://dola.colorado.gov/dlg_lgis_ui_pu/">Search Local Government Filings (LGIS)</a>
+													</li>
+																							<li class="last">
+																																			<a href="https://dola.colorado.gov/grants_portal/">Grants Portal</a>
+													</li>
+									</ul>
+			</div>
+		</div>
+	
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/menu--utility-menu.html.twig' -->
+
+
+  </nav>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/block/block--utilitymenu.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ block--sitebranding.html.twig
+   ✅ block--system-branding-block.html.twig
+   ▪️ block--system.html.twig
+   ▪️ block.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/block/block--system-branding-block.html.twig' -->
+  
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/block/block--system-branding-block.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ block--googletranslatev2.html.twig
+   ▪️ block--block-content--ce2a82d9-2097-45f4-94d7-68d7607c4464.html.twig
+   ▪️ block--block-content--id-view--googletranslatev2--full.html.twig
+   ▪️ block--block-content--id--googletranslatev2.html.twig
+   ▪️ block--block-content--view-type--open-embed-block--full.html.twig
+   ▪️ block--block-content--type--open-embed-block.html.twig
+   ▪️ block--block-content--view--full.html.twig
+   ▪️ block--block-content.html.twig
+   ✅ block.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig' -->
+<section id="block-googletranslatev2" class="block block-block-content block-block-contentce2a82d9-2097-45f4-94d7-68d7607c4464 clearfix">
+  
+    
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--block-content--body--open-embed-block.html.twig
+   ▪️ field--block-content--body.html.twig
+   ▪️ field--block-content--open-embed-block.html.twig
+   ▪️ field--body.html.twig
+   ▪️ field--text-with-summary.html.twig
+   ✅ field.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig' -->
+
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><div class="gtranslate_control">
+  <span class="gtranslate_placeholder">Select Language</span>
+  <div class="gtranslate_wrapper" style="display: none;"></div>
+</div>
+<script>
+// Check whether GTranslate previously stored a language selection in its cookie.
+window.gtranslateLanguageSelected = document.cookie.split(';').some(function (cookie) {
+  var item = cookie.trim();
+
+  if (item.indexOf('googtrans=') !== 0) {
+    return false;
+  }
+
+  var languages = decodeURIComponent(item.substring('googtrans='.length)).split('/');
+  return !!languages[2];
+});
+
+// Configure the GTranslate widget to render inside the hidden wrapper.
+window.gtranslateSettings = {"default_language":"en","wrapper_selector":".gtranslate_wrapper"};
+</script>
+<script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
+<script>
+(function () {
+  // Reveal the real dropdown and remove the temporary loading label.
+  function showDropdown(wrapper, placeholder) {
+    wrapper.style.display = '';
+    placeholder.style.display = 'none';
+  }
+
+  // Add and select the initial "Select Language" option for new visitors.
+  function addPlaceholderOption(select) {
+    var option = select.querySelector('option[value=""]');
+
+    if (!option) {
+      option = document.createElement('option');
+      option.value = '';
+      option.textContent = 'Select Language';
+      option.disabled = true;
+      option.hidden = true;
+      select.insertBefore(option, select.firstChild);
+    }
+
+    select.value = '';
+  }
+
+  // Wait for GTranslate to create its select element before configuring it.
+  function prepareLanguageDropdown() {
+    var wrapper = document.querySelector('.gtranslate_wrapper');
+    var placeholder = document.querySelector('.gtranslate_placeholder');
+    var select = wrapper && wrapper.querySelector('select.gt_selector');
+
+    if (!select) {
+      window.setTimeout(prepareLanguageDropdown, 50);
+      return;
+    }
+
+    var checks = 0;
+
+    // Poll briefly because GTranslate can restore a saved language asynchronously.
+    function useFinalSelection() {
+      var value = select.value || '';
+      var languages = value.split('|');
+      var selectedLanguage = languages.length > 1 ? languages[1] : value;
+
+      // Show a restored non-English language as soon as GTranslate selects it.
+      if (selectedLanguage && selectedLanguage !== 'en') {
+        showDropdown(wrapper, placeholder);
+        return;
+      }
+
+      checks += 1;
+
+      if (checks < 30) {
+        window.setTimeout(useFinalSelection, 100);
+        return;
+      }
+
+      // Preserve an existing selection; otherwise show the initial placeholder.
+      if (window.gtranslateLanguageSelected) {
+        showDropdown(wrapper, placeholder);
+      }
+      else {
+        addPlaceholderOption(select);
+        showDropdown(wrapper, placeholder);
+      }
+    }
+
+    useFinalSelection();
+  }
+
+  prepareLanguageDropdown();
+})();
+</script></div>
+      
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig' -->
+
+
+  </section>
+
+
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig' -->
+
+
+    </div>
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/system/region--co-branding.html.twig' -->
+
+
+  <div class="header">
+    <div class="row">
+      <div class="container">
+        <div class="col-sm-7">
+          
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'region' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ region--global-header.html.twig
+   ✅ region.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/system/region.html.twig' -->
+  <div class="region region-global-header">
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ block--ci-xy-branding.html.twig
+   ▪️ block--system-branding-block.html.twig
+   ▪️ block--system.html.twig
+   ▪️ block.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/block/block--ci-xy-branding.html.twig' -->
+              <a class="header__logo navbar-btn" href="/" aria-label="Division of Local Government" title="Division of Local Government" rel="home">
+        <img class="header__logo--image" src="/sites/g/files/lrnvjt4501/files/logo.svg" alt="Division of Local Government" />
+      </a>
+      
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/block/block--ci-xy-branding.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/system/region.html.twig' -->
+
+
+        </div>
+        <div class="col-sm-5">
+          <div class="header__search googlesearch">
+            
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ block--searchform.html.twig
+   ▪️ block--search-form-block.html.twig
+   ▪️ block--search.html.twig
+   ▪️ block.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/block/block--searchform.html.twig' -->
+<div id="block-searchform" role="search" class="block block-search block-search-form-block">
+  
+    
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'container' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/system/container.html.twig' -->
+<div class="search-block-form form-group">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form--search-block-form.html.twig
+   ✅ form.html.twig
+-->
+<!-- BEGIN OUTPUT from 'core/modules/system/templates/form.html.twig' -->
+<form class="search-block-form google-cse" data-drupal-selector="search-block-form" action="/search/search" method="get" id="search-block-form" accept-charset="UTF-8">
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/input/form-element.html.twig' -->
+<div class="form-item js-form-item form-type-search js-form-type-search form-item-keys js-form-item-keys form-no-label form-group">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/input/form-element-label.html.twig' -->
+<label for="edit-keys" class="control-label sr-only">Search</label>
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/input/form-element-label.html.twig' -->
+
+
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__search' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ input--search.html.twig
+   ▪️ input--form-control--search.html.twig
+   ✅ input--form-control.html.twig
+   ▪️ input.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/input/input--form-control.html.twig' -->
+<div class="input-group"><input title="Enter the terms you wish to search for." data-drupal-selector="edit-keys" class="form-search form-control" placeholder="Search" type="search" id="edit-keys" name="keys" value="" size="40" maxlength="128" data-toggle="tooltip" /><span class="input-group-btn"><!-- THEME DEBUG --><!-- THEME HOOK: 'input__submit' --><!-- FILE NAME SUGGESTIONS:
+   ▪️ input--submit.html.twig
+   ▪️ input--button--submit.html.twig
+   ✅ input--button.html.twig
+   ▪️ input.html.twig
+--><!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/input/input--button.html.twig' --><button  type="submit" value="Search" class="button js-form-submit form-submit btn" >Search</button><!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/input/input--button.html.twig' --></span></div>
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/input/input--form-control.html.twig' -->
+
+
+
+  
+  
+  </div>
+
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/input/form-element.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'container' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/system/container.html.twig' -->
+<div class="form-actions form-group js-form-wrapper form-wrapper" data-drupal-selector="edit-actions" id="edit-actions--2"></div>
+
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/system/container.html.twig' -->
+
+
+</form>
+
+<!-- END OUTPUT from 'core/modules/system/templates/form.html.twig' -->
+
+</div>
+
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/system/container.html.twig' -->
+
+
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/block/block--searchform.html.twig' -->
+
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <div style="display:none;">
+   
+ </div>
+
+  
+    
+
+
+         <div id="xyBackground">
+        
+              <div class="top-nav color__brand-dark-blue ">
+          <div class="container">
+            
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ block--ci-xy-mainnavigation.html.twig
+   ▪️ block--tb-megamenu-menu-block--main.html.twig
+   ▪️ block--tb-megamenu-menu-block.html.twig
+   ▪️ block--tb-megamenu.html.twig
+   ✅ block.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig' -->
+<section id="block-ci-xy-mainnavigation" class="block block-tb-megamenu block-tb-megamenu-menu-blockmain clearfix">
+  
+    
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu--top-nav.html.twig
+   ▪️ tb-megamenu.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu--top-nav.html.twig' -->
+<nav  class="tbm tbm-main tbm-arrows" id="1395b70b-d0ce-4e44-acc9-4a6983994f38" data-breakpoint="1200" aria-label="Main">
+      <button class="tbm-button" type="button">
+      <div class="tbm-button-hamburger-menu-text">Menu</div>
+      <span class="tbm-button-container">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+    <div class="tbm-collapse ">
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_nav' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-nav.html.twig' -->
+<ul  class="tbm-nav level-0 items-7" >
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                  
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/energy-mineral-impact-assistance" class="tbm-link level-1">
+                Energy/Mineral Impact Assistance Fund
+          </a>
+                <button aria-controls="menu-item-7f801f99d423b67842bafa6f095a73e5" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Energy/Mineral Impact Assistance Fund  submenu</span></button>
+          </div>
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_submenu' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-submenu.html.twig' -->
+<div  class="tbm-submenu tbm-item-child" id="menu-item-7f801f99d423b67842bafa6f095a73e5">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_row' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-row--top-nav.html.twig
+   ▪️ tb-megamenu-row.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-row--top-nav.html.twig' -->
+<div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_column' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-column.html.twig' -->
+<div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_subnav' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-subnav.html.twig' -->
+<ul  class="tbm-subnav level-1 items-7">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                        
+  <li  class="tbm-item level-2 tbm-group" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/account-login" class="tbm-link level-2 tbm-group-title">
+                Grants Portal
+          </a>
+            </div>
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_submenu' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-submenu.html.twig' -->
+<div  class="tbm-group-container tbm-item-child" id="menu-item-5a292a45cf1d43085c315d8e951519c6">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_row' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-row--top-nav.html.twig
+   ▪️ tb-megamenu-row.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-row--top-nav.html.twig' -->
+<div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_column' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-column.html.twig' -->
+<div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_subnav' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-subnav.html.twig' -->
+<ul  class="tbm-subnav level-2 items-2">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/grant-management-reporting-guidance-for-lpc-grantees" class="tbm-link level-3">
+                Grant Management &amp; Reporting Guidance for Local Planning Capacity Grantees
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/grant-closeout-instructions-for-the-lpc-grant-program" class="tbm-link level-3">
+                Notify DOLA staff prior to Project Completion
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+  </ul>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-subnav.html.twig' -->
+
+
+      </div>
+</div>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-column.html.twig' -->
+
+
+      </div>
+</div>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-row--top-nav.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-submenu.html.twig' -->
+
+
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/funding-directory" class="tbm-link level-2">
+                Local Government Funding Programs
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/local-community-funding-guide" class="tbm-link level-2">
+                Local Community Funding Guide
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/financial-assistance-for-individual-residents" class="tbm-link level-2">
+                Financial Assistance for Individual Residents
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/grant-awards-data" class="tbm-link level-2">
+                Grant Awards Data
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/stimulus-funds" class="tbm-link level-2">
+                Stimulus Funds
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/funding/local-community-funding-guide" class="tbm-link level-2">
+                Local Community Funding Guide
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+  </ul>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-subnav.html.twig' -->
+
+
+      </div>
+</div>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-column.html.twig' -->
+
+
+      </div>
+</div>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-row--top-nav.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-submenu.html.twig' -->
+
+
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                  
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/" class="tbm-link level-1">
+                About Local Government
+          </a>
+                <button aria-controls="menu-item-6d99fe1e3102142a1c11941b949d3d6a" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle About Local Government  submenu</span></button>
+          </div>
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_submenu' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-submenu.html.twig' -->
+<div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-6d99fe1e3102142a1c11941b949d3d6a">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_row' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-row--top-nav.html.twig
+   ▪️ tb-megamenu-row.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-row--top-nav.html.twig' -->
+<div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_column' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-column.html.twig' -->
+<div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_subnav' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-subnav.html.twig' -->
+<ul  class="tbm-subnav level-1 items-4">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/taxonomy/term/100014" class="tbm-link level-2">
+                Latest News
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-the-division" class="tbm-link level-2">
+                About the Division
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/programs-and-services-index" class="tbm-link level-2">
+                Programs and Services Index
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/staff-and-contact-information" class="tbm-link level-2">
+                Staff and Contact Information
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+  </ul>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-subnav.html.twig' -->
+
+
+      </div>
+</div>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-column.html.twig' -->
+
+
+      </div>
+</div>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-row--top-nav.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-submenu.html.twig' -->
+
+
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-1" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/funding-opportunities" class="tbm-link level-1">
+                Funding
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                  
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/training-technical-assistance-and-research" class="tbm-link level-1">
+                Training &amp; Technical Assistance
+          </a>
+                <button aria-controls="menu-item-1815ea112540fdd8cd9ca3b58790b567" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Training &amp; Technical Assistance  submenu</span></button>
+          </div>
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_submenu' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-submenu.html.twig' -->
+<div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-1815ea112540fdd8cd9ca3b58790b567">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_row' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-row--top-nav.html.twig
+   ▪️ tb-megamenu-row.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-row--top-nav.html.twig' -->
+<div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_column' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-column.html.twig' -->
+<div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_subnav' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-subnav.html.twig' -->
+<ul  class="tbm-subnav level-1 items-11">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/state-land-use-and-housing-legislation" class="tbm-link level-2">
+                State Land Use and Housing Legislation
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/budgeting-and-finance" class="tbm-link level-2">
+                Budgeting and Finance
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/local-community-funding-guide" class="tbm-link level-2">
+                Funding Guide
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/main-street" class="tbm-link level-2">
+                Main Street Program
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/regional-managers" class="tbm-link level-2">
+                Regional Managers
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/special-districts" class="tbm-link level-2">
+                Special Districts
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/water-and-wastewater-management" class="tbm-link level-2">
+                Water and Wastewater Management
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/community-driven-engagement-guide-for-community-planning" class="tbm-link level-2">
+                Community-Driven Engagement Guide for Community Planning
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/land-use" class="tbm-link level-2">
+                Land Use
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/drought-task-force" class="tbm-link level-2">
+                Drought Task Force
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/small-communities-workshops" class="tbm-link level-2">
+                Small Communities Workshops
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+  </ul>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-subnav.html.twig' -->
+
+
+      </div>
+</div>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-column.html.twig' -->
+
+
+      </div>
+</div>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-row--top-nav.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-submenu.html.twig' -->
+
+
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                  
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/disaster-recovery-rebuilding-and-resiliency" class="tbm-link level-1">
+                Recovery, Rebuilding, &amp; Resiliency
+          </a>
+                <button aria-controls="menu-item-efebc242c7b4d1337a9c2436eaf9b288" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Recovery, Rebuilding, &amp; Resiliency  submenu</span></button>
+          </div>
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_submenu' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-submenu.html.twig' -->
+<div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-efebc242c7b4d1337a9c2436eaf9b288">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_row' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-row--top-nav.html.twig
+   ▪️ tb-megamenu-row.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-row--top-nav.html.twig' -->
+<div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_column' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-column.html.twig' -->
+<div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_subnav' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-subnav.html.twig' -->
+<ul  class="tbm-subnav level-1 items-6">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://coresiliency.colorado.gov/" class="tbm-link level-2">
+                Colorado Resiliency Office
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://coforward.colorado.gov/" class="tbm-link level-2">
+                Colorado Forward
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                        
+  <li  class="tbm-item level-2 tbm-group" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/disaster-recovery" class="tbm-link level-2 tbm-group-title">
+                Disaster Recovery Programs
+          </a>
+            </div>
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_submenu' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-submenu.html.twig' -->
+<div  class="tbm-group-container tbm-item-child" id="menu-item-8af3151360fb7b683b5102df9e848efa">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_row' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-row--top-nav.html.twig
+   ▪️ tb-megamenu-row.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-row--top-nav.html.twig' -->
+<div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_column' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-column.html.twig' -->
+<div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_subnav' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-subnav.html.twig' -->
+<ul  class="tbm-subnav level-2 items-1">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/marshall-fire-disaster-recovery-resources" class="tbm-link level-3">
+                Marshall Fire Disaster Recovery Resources
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+  </ul>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-subnav.html.twig' -->
+
+
+      </div>
+</div>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-column.html.twig' -->
+
+
+      </div>
+</div>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-row--top-nav.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-submenu.html.twig' -->
+
+
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/local-community-funding-guide" class="tbm-link level-2">
+                Local Community Funding Guide
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/regional-managers" class="tbm-link level-2">
+                Regional Managers
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/housing-recovery-program" class="tbm-link level-2">
+                Apply for Housing Recovery
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+  </ul>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-subnav.html.twig' -->
+
+
+      </div>
+</div>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-column.html.twig' -->
+
+
+      </div>
+</div>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-row--top-nav.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-submenu.html.twig' -->
+
+
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                  
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/filing-and-reporting" class="tbm-link level-1">
+                Filing &amp; Reporting
+          </a>
+                <button aria-controls="menu-item-6f37acff4ea92da9b3e8fe7f81ff56b1" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Filing &amp; Reporting  submenu</span></button>
+          </div>
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_submenu' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-submenu.html.twig' -->
+<div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-6f37acff4ea92da9b3e8fe7f81ff56b1">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_row' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-row--top-nav.html.twig
+   ▪️ tb-megamenu-row.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-row--top-nav.html.twig' -->
+<div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_column' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-column.html.twig' -->
+<div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_subnav' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-subnav.html.twig' -->
+<ul  class="tbm-subnav level-1 items-7">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/account-login" class="tbm-link level-2">
+                Account Login
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/audits-and-exemptions" class="tbm-link level-2">
+                Audits and Exemptions
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/budget-resources-and-filing#submissions" class="tbm-link level-2">
+                Budget Reporting
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/civil-asset-forfeiture-reporting" class="tbm-link level-2">
+                Civil Asset Forfeiture Reporting
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/direct-distribution-severance-tax-federal-mineral-lease" class="tbm-link level-2">
+                Direct Distribution Resources
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://dola.colorado.gov/dlg_lgis_ui_pu/" class="tbm-link level-2">
+                Local Government Information Systems
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/special-districts" class="tbm-link level-2">
+                Special Districts
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+  </ul>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-subnav.html.twig' -->
+
+
+      </div>
+</div>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-column.html.twig' -->
+
+
+      </div>
+</div>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-row--top-nav.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-submenu.html.twig' -->
+
+
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                  
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://cdola.colorado.gov/" class="tbm-link level-1">
+                DOLA
+          </a>
+                <button aria-controls="menu-item-7127e424eea5a8b0215582c7d83a2b57" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle DOLA  submenu</span></button>
+          </div>
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_submenu' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-submenu.html.twig' -->
+<div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-7127e424eea5a8b0215582c7d83a2b57">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_row' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-row--top-nav.html.twig
+   ▪️ tb-megamenu-row.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-row--top-nav.html.twig' -->
+<div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_column' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-column.html.twig' -->
+<div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_subnav' -->
+<!-- BEGIN OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-subnav.html.twig' -->
+<ul  class="tbm-subnav level-1 items-4">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="http://baa.colorado.gov/" class="tbm-link level-2">
+                Board of Assessment Appeals
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://doh.colorado.gov/" class="tbm-link level-2">
+                Division of Housing
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://dpt.colorado.gov/" class="tbm-link level-2">
+                Division of Property Taxation
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'tb_megamenu_item' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ tb-megamenu-item--top-nav-list-items.html.twig
+   ▪️ tb-megamenu-item.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+                
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://demography.dola.colorado.gov/" class="tbm-link level-2">
+                State Demography Office
+          </a>
+            </div>
+    
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+  </ul>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-subnav.html.twig' -->
+
+
+      </div>
+</div>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-column.html.twig' -->
+
+
+      </div>
+</div>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-row--top-nav.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-submenu.html.twig' -->
+
+
+</li>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu-item--top-nav-list-items.html.twig' -->
+
+
+  </ul>
+
+<!-- END OUTPUT from 'modules/contrib/tb_megamenu/templates/tb-megamenu-nav.html.twig' -->
+
+
+      </div>
+  </nav>
+
+<script>
+if (window.matchMedia("(max-width: 1200px)").matches) {
+  document.getElementById("1395b70b-d0ce-4e44-acc9-4a6983994f38").classList.add('tbm--mobile');
+}
+
+
+</script>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/menu/tb-megamenu--top-nav.html.twig' -->
+
+
+  </section>
+
+
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig' -->
+
+
+          </div>
+        </div>
+      
+  <main id="main-content" tabindex="-1" class="main-container container js-quickedit-main-content">
+    <div class="row">
+                    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ block--ci-xy-breadcrumbs.html.twig
+   ▪️ block--system-breadcrumb-block.html.twig
+   ✅ block--system.html.twig
+   ▪️ block.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block--system.html.twig' -->
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'breadcrumb' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/system/breadcrumb.html.twig' -->
+  <nav aria-label="Breadcrumb">
+    <ol class="breadcrumb">
+              <li >
+                      <a href="/">Home</a>
+                  </li>
+              <li >
+                      <a href="/eiaf-advisory-committee">Energy/Mineral Impact Assistance Fund (EIAF) Advisory Committee</a>
+                  </li>
+              <li  class="active">
+                      <span aria-current="page">Page not found</span>
+                  </li>
+          </ol>
+  </nav>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/system/breadcrumb.html.twig' -->
+
+
+
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/block/block--system.html.twig' -->
+
+
+                                                <div class="col-sm-12">
+                  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'region' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ region--header.html.twig
+   ✅ region.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/system/region.html.twig' -->
+  <div class="region region-header">
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ block--ci-xy-page-title.html.twig
+   ✅ block--page-title-block.html.twig
+   ▪️ block--core.html.twig
+   ▪️ block.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block--page-title-block.html.twig' -->
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'page_title' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/system/page-title.html.twig' -->
+
+  <h1>Page not found</h1>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/system/page-title.html.twig' -->
+
+
+
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/block/block--page-title-block.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/system/region.html.twig' -->
+
+
+              </div>
+                              <div class="wrap">
+                                        <section class="col-sm-12">
+                                                      <div class="highlighted">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'region' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ region--highlighted.html.twig
+   ✅ region.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/system/region.html.twig' -->
+  <div class="region region-highlighted">
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ block--ci-xy-messages.html.twig
+   ✅ block--system-messages-block.html.twig
+   ▪️ block--system.html.twig
+   ▪️ block.html.twig
+-->
+<!-- BEGIN OUTPUT from 'core/modules/system/templates/block--system-messages-block.html.twig' -->
+<div data-drupal-messages-fallback class="hidden"></div>
+
+<!-- END OUTPUT from 'core/modules/system/templates/block--system-messages-block.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/system/region.html.twig' -->
+
+</div>
+                                                                                                        
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'region' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ region--help.html.twig
+   ✅ region.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/system/region.html.twig' -->
+
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/system/region.html.twig' -->
+
+
+                                                  
+              
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'region' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ region--content.html.twig
+   ▪️ region.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/system/region--content.html.twig' -->
+
+
+  <div class="region region-content" >
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ block--ci-xy-content.html.twig
+   ▪️ block--system-main-block.html.twig
+   ✅ block--system.html.twig
+   ▪️ block.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block--system.html.twig' -->
+  The requested page could not be found.
+
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/block/block--system.html.twig' -->
+
+
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/system/region--content.html.twig' -->
+
+
+
+                      </section>
+                            </div>
+    </div>
+  </main>
+    </div>
+
+              <footer class="footer__content-footer color__charcoal">
+        <div class="container">
+          
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ block--blockmainfooter.html.twig
+   ▪️ block--block-content--8e0f4fc5-1848-4e37-892d-08efb5472307.html.twig
+   ▪️ block--block-content--id-view--blockmainfooter--full.html.twig
+   ▪️ block--block-content--id--blockmainfooter.html.twig
+   ▪️ block--block-content--view-type--row-block--full.html.twig
+   ▪️ block--block-content--type--row-block.html.twig
+   ▪️ block--block-content--view--full.html.twig
+   ▪️ block--block-content.html.twig
+   ✅ block.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig' -->
+<section id="block-blockmainfooter" class="block block-block-content block-block-content8e0f4fc5-1848-4e37-892d-08efb5472307 clearfix">
+  
+    
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--block-content--field-row--row-block.html.twig
+   ▪️ field--block-content--field-row.html.twig
+   ▪️ field--block-content--row-block.html.twig
+   ▪️ field--field-row.html.twig
+   ✅ field--entity-reference-revisions.html.twig
+   ▪️ field.html.twig
+-->
+<!-- BEGIN OUTPUT from 'modules/contrib/bootstrap_paragraphs/templates/field--entity-reference-revisions.html.twig' -->
+
+      <div>
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'paragraph' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ paragraph--bp-columns--default.html.twig
+   ✅ paragraph--bp-columns.html.twig
+   ▪️ paragraph--default.html.twig
+   ▪️ paragraph.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/paragraph--bp-columns.html.twig' -->
+
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--paragraph--bp-column-content--bp-columns.html.twig
+   ✅ field--paragraph--bp-column-content.html.twig
+   ▪️ field--paragraph--bp-columns.html.twig
+   ▪️ field--bp-column-content.html.twig
+   ▪️ field--entity-reference-revisions.html.twig
+   ▪️ field.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/field/field--paragraph--bp-column-content.html.twig' -->
+<div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__3col">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'paragraph' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ paragraph--card-basic--default.html.twig
+   ✅ paragraph--card-basic.html.twig
+   ▪️ paragraph--default.html.twig
+   ▪️ paragraph.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/paragraph--card-basic.html.twig' -->
+
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--paragraph--field-card-body--card-basic.html.twig
+   ▪️ field--paragraph--field-card-body.html.twig
+   ▪️ field--paragraph--card-basic.html.twig
+   ▪️ field--field-card-body.html.twig
+   ▪️ field--text-long.html.twig
+   ✅ field.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig' -->
+
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2 class="subheading">The Colorado Division of Local Government</h2><p>1570 Grant Street, Suite 2020<br>Denver, CO 80203</p><p>Email: <a href="mailto:dola_dlg_helpdesk@state.co.us">dola_dlg_helpdesk@state.co.us</a></p><p>Phone: <a href="tel: 303-864-7720">303-864-7720</a></p><p><a href="/staff-and-contact-information">Staff and Contact Information</a></p><p><a href="https://www.facebook.com/localaffairs" target="_blank" aria-label="Department of Local Affairs Facebook"><i class="fa-brands fa-facebook" alt="Department of Local Affairs Facebook">&nbsp;</i></a>&nbsp; &nbsp;<a href="https://www.linkedin.com/company/colorado-department-of-local-affairs" target="_blank" aria-label="Department of Local Affairs LinkedIn"><i class="fa-brands fa-linkedin" alt="Department of Local Affairs LinkedIn">&nbsp;</i></a></p><style type="text/css">.paragraph .paragraph__column--container-wrapper .paragraph.paragraph__card > .paragraph__column .field--name-field-card-title {padding: 0.5rem 0.5rem;}.svg-inline--fa {height: 2em;}
+    </style></div>
+      
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig' -->
+
+
+                
+            </div>
+    </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/paragraph--card-basic.html.twig' -->
+
+
+    </div><div class="paragraph--type--bp-columns__3col">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'paragraph' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ paragraph--card-basic--default.html.twig
+   ✅ paragraph--card-basic.html.twig
+   ▪️ paragraph--default.html.twig
+   ▪️ paragraph.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/paragraph--card-basic.html.twig' -->
+
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--paragraph--field-card-body--card-basic.html.twig
+   ▪️ field--paragraph--field-card-body.html.twig
+   ▪️ field--paragraph--card-basic.html.twig
+   ▪️ field--field-card-body.html.twig
+   ▪️ field--text-long.html.twig
+   ✅ field.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig' -->
+
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2 class="subheading">Division's Monthly Newsletter and Updates</h2><p>Sign up for the Division of Local Government's monthly newsletter and updates.&nbsp;</p><p><a class="btn btn-default no-radius" href="https://public.govdelivery.com/accounts/CODOLA/subscriber/new?topic_id=CODOLA_5" target="_blank">Sign up</a></p></div>
+      
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig' -->
+
+
+                
+            </div>
+    </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/paragraph--card-basic.html.twig' -->
+
+
+    </div><div class="paragraph--type--bp-columns__3col">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'paragraph' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ paragraph--card-basic--default.html.twig
+   ✅ paragraph--card-basic.html.twig
+   ▪️ paragraph--default.html.twig
+   ▪️ paragraph.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/paragraph--card-basic.html.twig' -->
+
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--paragraph--field-card-body--card-basic.html.twig
+   ▪️ field--paragraph--field-card-body.html.twig
+   ▪️ field--paragraph--card-basic.html.twig
+   ▪️ field--field-card-body.html.twig
+   ▪️ field--text-long.html.twig
+   ✅ field.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig' -->
+
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2 class="subheading">Quick Access</h2><p><a href="https://cdola.colorado.gov/accessibility-and-ada-accommodations" target="_blank">Digital Accessibility Accommodations or Modifications</a></p><p><a href="https://coprrr.colorado.gov/rulemaking-and-cost-benefit-analysis" target="_blank">Rulemaking and Cost-Benefit Analysis Process</a></p><p><a href="https://cdola.colorado.gov/idea-at-dola" target="_blank">IDEA at DOLA</a></p><p><a href="https://cdola.colorado.gov/careers-at-dola" target="_blank">Careers at the Department of Local Affairs</a></p><p><a href="https://cdola.colorado.gov/newsroom" target="_blank">Public Information Center and Newsroom</a></p><p><a href="https://cdola.colorado.gov/open-records-request" target="_blank">Open Records Request</a></p><p><a href="/programs-and-services-index">Page Index</a></p><p><a href="https://cdola.colorado.gov/strategic-legislative-planning" target="_blank">Strategic and Legislative Planning</a></p><p><a href="https://cdola.colorado.gov/fraud-prevention" target="_blank">Fraud Prevention</a></p></div>
+      
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig' -->
+
+
+                
+            </div>
+    </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/paragraph--card-basic.html.twig' -->
+
+
+    </div></div>
+</div>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/field/field--paragraph--bp-column-content.html.twig' -->
+
+
+  </div>
+</div>
+
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/paragraph--bp-columns.html.twig' -->
+
+</div>
+  
+<!-- END OUTPUT from 'modules/contrib/bootstrap_paragraphs/templates/field--entity-reference-revisions.html.twig' -->
+
+
+  </section>
+
+
+<!-- END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig' -->
+
+
+          
+        </div>
+                          <div class="footer__global-footer">
+            <div class="container">
+              <div class="row">
+                <div class="col-md-9">
+                  <ul class="footer__global-footer--links">
+                    <li>&#169; 2026 State of Colorado</li>
+                    <li><a href="https://data.colorado.gov/stories/s/fjyf-bdat" target="_blank">Transparency Online</a></li>
+                    <li><a href="https://www.colorado.gov/general-notices">General Notices</a></li>
+                  </ul>
+                </div>
+                <div class="col-md-3">
+                  <div class="footer__logo">
+                    <a class="logo--cogov" aria-label="Colorado Official State Web Portal" href="https://www.colorado.gov"></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+              </footer>
+    
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/page--404.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'core/modules/system/templates/off-canvas-page-wrapper.html.twig' -->
+
+
+    </div>
+        <div id="disable_messages-debug-div" style="display:none;">
+      <pre></pre>
+    </div>
+    <script src="/sites/g/files/lrnvjt4501/themes/site/ci_xy/js/jquery-3.7.1.min.js?v=3.7.1"></script>
+<script src="/sites/g/files/lrnvjt4501/files/js/js_8BqebzHd5CsYIyULXQH3S6P74rjyDB64tmTPD_ZJncQ.js?scope=footer&amp;delta=1&amp;language=en&amp;theme=ci_xy&amp;include=eJxlUNuSwiAM_SFaPmcfM4GmLG0hTBKt_v2ijtrVF3IuCZyAqmSQ60LRWPyiIzeqXYBKOxgGh18dTXI1CCczri4wm5pg8y8ETagPZDuYjRufSQ6KMW-Wm4sZcCr9QdsJV_V3MjzI3RTLcSPoKU7N_2M3236pEHCzzFX9p3DruFzf0QaNkps99bRxwG1Qu265JhdXmnJfEjBGlqlf4F9onIWrUZ3c3CvupFzIH_Co5-QSc-rpopJ_wI5-0EgKyvp0DZNP_fjkIy54cRagUMJC9eQDKrmdwsxS4P11X8ofxP60Ow"></script>
+<script src="/modules/contrib/ckeditor_accordion/js/accordion.frontend.min.js?tphlxk"></script>
+<script src="/sites/g/files/lrnvjt4501/files/js/js_N-pOXRNlzVbccPKSUAZeuRPJxWaDLaqRyNmYCdrlGf0.js?scope=footer&amp;delta=3&amp;language=en&amp;theme=ci_xy&amp;include=eJxlUNuSwiAM_SFaPmcfM4GmLG0hTBKt_v2ijtrVF3IuCZyAqmSQ60LRWPyiIzeqXYBKOxgGh18dTXI1CCczri4wm5pg8y8ETagPZDuYjRufSQ6KMW-Wm4sZcCr9QdsJV_V3MjzI3RTLcSPoKU7N_2M3236pEHCzzFX9p3DruFzf0QaNkps99bRxwG1Qu265JhdXmnJfEjBGlqlf4F9onIWrUZ3c3CvupFzIH_Co5-QSc-rpopJ_wI5-0EgKyvp0DZNP_fjkIy54cRagUMJC9eQDKrmdwsxS4P11X8ofxP60Ow"></script>
+
+    <script type="text/javascript">
+      /*<![CDATA[*/
+      (function() {
+      var sz = document.createElement('script'); sz.type = 'text/javascript'; sz.async = true;
+      sz.src = 'https://siteimproveanalytics.com/js/siteanalyze_6340083.js';
+      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz, s);
+      })();
+      /*]]>*/
+    </script>
+  </body>
+  </html>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'sites/g/files/lrnvjt4501/themes/site/ci_xy/templates/system/html.html.twig' -->
+

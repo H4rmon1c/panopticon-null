@@ -1,0 +1,954 @@
+{
+ "schema_version": "pnull-robots-blocked-independent-sources-v1",
+ "note": "Sweep of the remaining robots-blocked register pages (2026-12-05): each register page was fetched for its internal links; the first second-official page naming the board was verified (HTTP 200, full register-name match, preserved bytes + SHA-256). Several register URLs 301-redirect to the board's current official page on a new host (cde -> ed.cde.state.co.us; cdola Housing -> doh.colorado.gov), recorded as the independent source. Content-verified, not policy-reviewed.",
+ "retrieved_at": "2026-12-05T07:40:00Z",
+ "totals": {
+  "in_batch": 49,
+  "verified": 35,
+  "unresolved": 14
+ },
+ "rows": [
+  {
+   "board_id": "us-co-board-cherry-creek-basin-water-quality-authority",
+   "register_name": "Cherry Creek Basin Water Quality Authority",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://www.cherrycreekbasin.org/board-of-directors",
+    "final_url": "https://www.cherrycreekbasin.org/board-of-directors",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:3ad0605c1b4deb70eb3f7ab59783c9e07c96d399eb871a4a695be40c4b6f5be0",
+    "bytes": 96071,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://www.cherrycreekbasin.org/board-of-directors",
+    "final_url": "https://www.cherrycreekbasin.org/board-of-directors",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:3ad0605c1b4deb70eb3f7ab59783c9e07c96d399eb871a4a695be40c4b6f5be0",
+    "bytes": 96071,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-concurrent-enrollment-advisory-board",
+   "register_name": "Concurrent Enrollment Advisory Board",
+   "state": "verified",
+   "identity": {
+    "final_url": "https://ed.cde.state.co.us/postsecondary/concurrentenrollment/ce-advisoryboard",
+    "http": 200,
+    "sha256": "sha256:5c3f7e1e3822e3b24af4c5717cb6003e900b71abdfeaddd28d02224ec324b90c",
+    "bytes": 61795,
+    "requested_url": "https://ed.cde.state.co.us/postsecondary/concurrentenrollment/ce-advisoryboard",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___ed.cde.state.co.us_postsecondary_concurrentenrollment_ce-advisoryboard.bin"
+   },
+   "records": {
+    "final_url": "https://ed.cde.state.co.us/postsecondary/concurrentenrollment/ce-advisoryboard",
+    "http": 200,
+    "sha256": "sha256:5c3f7e1e3822e3b24af4c5717cb6003e900b71abdfeaddd28d02224ec324b90c",
+    "bytes": 61795,
+    "requested_url": "https://ed.cde.state.co.us/postsecondary/concurrentenrollment/ce-advisoryboard",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___ed.cde.state.co.us_postsecondary_concurrentenrollment_ce-advisoryboard.bin"
+   },
+   "source_note": "board's current official page (301 redirect target or official about/meetings page)"
+  },
+  {
+   "board_id": "us-co-board-council-of-advisors-on-consumer-credit",
+   "register_name": "Consumer Credit, Council of Advisors on",
+   "state": "unresolved",
+   "identity": null,
+   "records": null,
+   "reason": "no second official page with the full register name located in the 2026-12-05 sweep (register page http=200; 2 candidate links inspected)"
+  },
+  {
+   "board_id": "us-co-board-correctional-industries-advisory-committee",
+   "register_name": "Correctional Industries Advisory Committee",
+   "state": "unresolved",
+   "identity": null,
+   "records": null,
+   "reason": "no second official page with the full register name located in the 2026-12-05 sweep (register page http=200; 1 candidate links inspected)"
+  },
+  {
+   "board_id": "us-co-board-cumbres-toltec-scenic-railroad-commission",
+   "register_name": "Cumbres & Toltec Scenic Railroad Commission",
+   "state": "unresolved",
+   "identity": null,
+   "records": null,
+   "reason": "no second official page with the full register name located in the 2026-12-05 sweep (register page http=200; 1 candidate links inspected)"
+  },
+  {
+   "board_id": "us-co-board-educator-safety-task-force",
+   "register_name": "Educator Safety Task Force",
+   "state": "unresolved",
+   "identity": null,
+   "records": null,
+   "reason": "no second official page with the full register name located in the 2026-12-05 sweep (register page http=200; 6 candidate links inspected)"
+  },
+  {
+   "board_id": "us-co-board-energy-impact-assistance-state-advisory-committee",
+   "register_name": "Energy Impact Assistance State Advisory Committee",
+   "state": "unresolved",
+   "identity": null,
+   "records": null,
+   "reason": "no second official page with the full register name located in the 2026-12-05 sweep (register page http=200; 1 candidate links inspected)"
+  },
+  {
+   "board_id": "us-co-board-facility-provider-fee-enterprise-support-board",
+   "register_name": "Facility Provider Fee Enterprise Support Board",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://hcpf.colorado.gov/facility-provider-fee-enterprise-support-board",
+    "final_url": "https://hcpf.colorado.gov/facility-provider-fee-enterprise-support-board",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:c9860ed7e0d189db80e934ca79fcbe3b4a7a851b36ef2ac080788b9d0c60d7fc",
+    "bytes": 31431,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://hcpf.colorado.gov/facility-provider-fee-enterprise-support-board",
+    "final_url": "https://hcpf.colorado.gov/facility-provider-fee-enterprise-support-board",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:c9860ed7e0d189db80e934ca79fcbe3b4a7a851b36ef2ac080788b9d0c60d7fc",
+    "bytes": 31431,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-financial-services-board",
+   "register_name": "Financial Services Board",
+   "state": "verified",
+   "identity": {
+    "final_url": "https://financialservices.colorado.gov/about-financial-services",
+    "http": 200,
+    "sha256": "sha256:1d9010ab82baf52e7bd055e38e84952debba4a58fcd040b4f4227fb2a51e6e1b",
+    "bytes": 45741,
+    "requested_url": "https://financialservices.colorado.gov/about-financial-services",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___financialservices.colorado.gov_about-financial-services.bin"
+   },
+   "records": {
+    "final_url": "https://financialservices.colorado.gov/about-financial-services",
+    "http": 200,
+    "sha256": "sha256:1d9010ab82baf52e7bd055e38e84952debba4a58fcd040b4f4227fb2a51e6e1b",
+    "bytes": 45741,
+    "requested_url": "https://financialservices.colorado.gov/about-financial-services",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___financialservices.colorado.gov_about-financial-services.bin"
+   },
+   "source_note": "board's current official page (301 redirect target or official about/meetings page)"
+  },
+  {
+   "board_id": "us-co-board-fire-and-police-pension-association-board-of-directors",
+   "register_name": "Fire and Police Pension Association Board of Directors",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://www.fppaco.org/pension-review-commission-prc-report",
+    "final_url": "https://www.fppaco.org/pension-review-commission-prc-report",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:17899cd836a06d3f41b0bfdc601d4ee2e16ae33a6edf787ad3602b73a824df01",
+    "bytes": 129408,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://www.fppaco.org/pension-review-commission-prc-report",
+    "final_url": "https://www.fppaco.org/pension-review-commission-prc-report",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:17899cd836a06d3f41b0bfdc601d4ee2e16ae33a6edf787ad3602b73a824df01",
+    "bytes": 129408,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-fire-service-training-and-certification-advisory-board",
+   "register_name": "Fire Service Training and Certification Advisory Board",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://dfpc.colorado.gov/sections/colorado-fire-commission/commission-members",
+    "final_url": "https://dfpc.colorado.gov/sections/colorado-fire-commission/commission-members",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:25cee263377233e9c7b2d47a5f671482a4d08bde1b6b3bf6b603079fde5ac1f8",
+    "bytes": 99118,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://dfpc.colorado.gov/sections/colorado-fire-commission/commission-members",
+    "final_url": "https://dfpc.colorado.gov/sections/colorado-fire-commission/commission-members",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:25cee263377233e9c7b2d47a5f671482a4d08bde1b6b3bf6b603079fde5ac1f8",
+    "bytes": 99118,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-denver-metropolitan-football-stadium-district-board-of-directors",
+   "register_name": "Football Stadium District Board of Directors , Denver Metropolitan",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://mfsd.com/board-members",
+    "final_url": "https://www.mfsd.com/board-members",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:d04e64589548f196bcdfa2118bba2a5b047bd60014078cf69ce54c8c5fc9d3d5",
+    "bytes": 95690,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://mfsd.com/board-members",
+    "final_url": "https://www.mfsd.com/board-members",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:d04e64589548f196bcdfa2118bba2a5b047bd60014078cf69ce54c8c5fc9d3d5",
+    "bytes": 95690,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-forest-health-advisory-council",
+   "register_name": "Forest Health Advisory Council",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://dnr.colorado.gov/about-us/notices",
+    "final_url": "https://dnr.colorado.gov/about-us/notices",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e6c3fd4387e8c9d8f291849b8393c99a0ed0028d79453cda8fcb7d93bd385a10",
+    "bytes": 39099,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://dnr.colorado.gov/about-us/notices",
+    "final_url": "https://dnr.colorado.gov/about-us/notices",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e6c3fd4387e8c9d8f291849b8393c99a0ed0028d79453cda8fcb7d93bd385a10",
+    "bytes": 39099,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-health-insurance-affordability-enterprise-board",
+   "register_name": "Health Insurance Affordability Enterprise Board",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://doi.colorado.gov/for-consumers/consumer-resources/consumer-insurance-council",
+    "final_url": "https://doi.colorado.gov/for-consumers/consumer-resources/consumer-insurance-council",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:2a707169b5d6f5824fde57a671c5e5f68f3a457da0e7fbc3afd5722c0bbd4ee9",
+    "bytes": 124680,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://doi.colorado.gov/for-consumers/consumer-resources/consumer-insurance-council",
+    "final_url": "https://doi.colorado.gov/for-consumers/consumer-resources/consumer-insurance-council",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:2a707169b5d6f5824fde57a671c5e5f68f3a457da0e7fbc3afd5722c0bbd4ee9",
+    "bytes": 124680,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-and-civil-government-in-education-commission-history-culture-social-contributions",
+   "register_name": "History, Culture, Social Contributions, and Civil Government in Education Commission",
+   "state": "verified",
+   "identity": {
+    "final_url": "https://ed.cde.state.co.us/standardsandinstruction/1192commission",
+    "http": 200,
+    "sha256": "sha256:1e13453f2beb75b59f7095d7d66218b406785d0a34d49975e7604efacbc8c175",
+    "bytes": 72394,
+    "requested_url": "https://ed.cde.state.co.us/standardsandinstruction/1192commission",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___ed.cde.state.co.us_standardsandinstruction_1192commission.bin"
+   },
+   "records": {
+    "final_url": "https://ed.cde.state.co.us/standardsandinstruction/1192commission",
+    "http": 200,
+    "sha256": "sha256:1e13453f2beb75b59f7095d7d66218b406785d0a34d49975e7604efacbc8c175",
+    "bytes": 72394,
+    "requested_url": "https://ed.cde.state.co.us/standardsandinstruction/1192commission",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___ed.cde.state.co.us_standardsandinstruction_1192commission.bin"
+   },
+   "source_note": "board's current official page (301 redirect target or official about/meetings page)"
+  },
+  {
+   "board_id": "us-co-board-state-housing-board",
+   "register_name": "Housing Board, State",
+   "state": "verified",
+   "identity": {
+    "final_url": "https://doh.colorado.gov/state-housing-board",
+    "http": 200,
+    "sha256": "sha256:bf8b7eb6bedf57670941a86418852d963df1599b957b44efefc59bf4561f5759",
+    "bytes": 119269,
+    "requested_url": "https://doh.colorado.gov/state-housing-board",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___doh.colorado.gov_state-housing-board.bin"
+   },
+   "records": {
+    "final_url": "https://doh.colorado.gov/state-housing-board",
+    "http": 200,
+    "sha256": "sha256:bf8b7eb6bedf57670941a86418852d963df1599b957b44efefc59bf4561f5759",
+    "bytes": 119269,
+    "requested_url": "https://doh.colorado.gov/state-housing-board",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___doh.colorado.gov_state-housing-board.bin"
+   },
+   "source_note": "board's current official page (301 redirect target or official about/meetings page)"
+  },
+  {
+   "board_id": "us-co-board-colorado-human-trafficking-council",
+   "register_name": "Human Trafficking Council, Colorado",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://dcj.colorado.gov/dcj-boards-commissions",
+    "final_url": "https://dcj.colorado.gov/dcj-boards-commissions",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:4875a3acc94859101ea7534f726fa1c6bcf7849e0f226349fd6fb33cecbd0936",
+    "bytes": 49703,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://dcj.colorado.gov/dcj-boards-commissions",
+    "final_url": "https://dcj.colorado.gov/dcj-boards-commissions",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:4875a3acc94859101ea7534f726fa1c6bcf7849e0f226349fd6fb33cecbd0936",
+    "bytes": 49703,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-interbasin-compact-committee",
+   "register_name": "Interbasin Compact Committee",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://cwcb.colorado.gov/colorado-river-commissioners-corner",
+    "final_url": "https://cwcb.colorado.gov/colorado-river-commissioners-corner",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:97fbe3b307cb14d1bfa6d39a939e8a11891ad10b78c48270cdb5b87efdc4b1d3",
+    "bytes": 181955,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://cwcb.colorado.gov/colorado-river-commissioners-corner",
+    "final_url": "https://cwcb.colorado.gov/colorado-river-commissioners-corner",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:97fbe3b307cb14d1bfa6d39a939e8a11891ad10b78c48270cdb5b87efdc4b1d3",
+    "bytes": 181955,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-judicial-performance-commissions",
+   "register_name": "Judicial Performance Commissions",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://judicialperformance.colorado.gov/current-commissioner-opportunities",
+    "final_url": "https://judicialperformance.colorado.gov/current-commissioner-opportunities",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:ff4b0a78b9efe23a452d6aac27c02adadf97691a566a2e569aa87bbbe54edaf5",
+    "bytes": 48204,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://judicialperformance.colorado.gov/current-commissioner-opportunities",
+    "final_url": "https://judicialperformance.colorado.gov/current-commissioner-opportunities",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:ff4b0a78b9efe23a452d6aac27c02adadf97691a566a2e569aa87bbbe54edaf5",
+    "bytes": 48204,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-law-enforcement-community-service-committee",
+   "register_name": "Law Enforcement Community Service Committee",
+   "state": "unresolved",
+   "identity": null,
+   "records": null,
+   "reason": "no second official page with the full register name located in the 2026-12-05 sweep (register page http=200; 1 candidate links inspected)"
+  },
+  {
+   "board_id": "us-co-board-limited-geographic-naming-advisory-board",
+   "register_name": "Limited Geographic Naming Advisory Board",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://dnr.colorado.gov/divisions/state-land-board",
+    "final_url": "https://dnr.colorado.gov/divisions/state-land-board",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:cdf5b5e27b1b6aadab9d285557d13c6ad96dc2afb565bf9d929448577bfee1c5",
+    "bytes": 44253,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://dnr.colorado.gov/divisions/state-land-board",
+    "final_url": "https://dnr.colorado.gov/divisions/state-land-board",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:cdf5b5e27b1b6aadab9d285557d13c6ad96dc2afb565bf9d929448577bfee1c5",
+    "bytes": 44253,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-colorado-commission-on-low-income-energy-assistance",
+   "register_name": "Low Income Energy Assistance, Colorado Commission on",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://energyoffice.colorado.gov/about-us/boards-commissions/community-access-enterprise",
+    "final_url": "https://energyoffice.colorado.gov/about-us/boards-commissions/community-access-enterprise",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:3b64394ca373ce89a458d93150c4cd53f87da732dc460a5f371ffb5b69a4442d",
+    "bytes": 72900,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://energyoffice.colorado.gov/about-us/boards-commissions/community-access-enterprise",
+    "final_url": "https://energyoffice.colorado.gov/about-us/boards-commissions/community-access-enterprise",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:3b64394ca373ce89a458d93150c4cd53f87da732dc460a5f371ffb5b69a4442d",
+    "bytes": 72900,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-medicaid-buy-in-enterprise-support-board",
+   "register_name": "Medicaid Buy-In Enterprise Support Board",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://hcpf.colorado.gov/sites/g/files/lrnvjt4251/files/Medicaid%20Buy-in%20Enterprise%20Support%20Board%20Agenda%20-%20November%209%2C%202026.pdf",
+    "final_url": "https://hcpf.colorado.gov/sites/g/files/lrnvjt4251/files/Medicaid%20Buy-in%20Enterprise%20Support%20Board%20Agenda%20-%20November%209%2C%202026.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:c7d9537781703c10c6c18c6e1191b53bf23e29426a3d269cd7656a158a2d6112",
+    "bytes": 317603,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://hcpf.colorado.gov/sites/g/files/lrnvjt4251/files/Medicaid%20Buy-in%20Enterprise%20Support%20Board%20Agenda%20-%20November%209%2C%202026.pdf",
+    "final_url": "https://hcpf.colorado.gov/sites/g/files/lrnvjt4251/files/Medicaid%20Buy-in%20Enterprise%20Support%20Board%20Agenda%20-%20November%209%2C%202026.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:c7d9537781703c10c6c18c6e1191b53bf23e29426a3d269cd7656a158a2d6112",
+    "bytes": 317603,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-medicaid-provider-rate-review-committee",
+   "register_name": "Medicaid Provider Rate Review Committee",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://hcpf.colorado.gov/medicaid-provider-rate-review-public-meetings",
+    "final_url": "https://hcpf.colorado.gov/rate-review-public-meetings",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:6ac665178acf9f6f25bc8dac76514e669894cbdf04a5fdbb8d1a13134dd78674",
+    "bytes": 50512,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://hcpf.colorado.gov/medicaid-provider-rate-review-public-meetings",
+    "final_url": "https://hcpf.colorado.gov/rate-review-public-meetings",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:6ac665178acf9f6f25bc8dac76514e669894cbdf04a5fdbb8d1a13134dd78674",
+    "bytes": 50512,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-mental-health-advisory-board-for-service-standards-and-regulations",
+   "register_name": "Mental Health Advisory Board for Service Standards and Regulations",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://bha.colorado.gov/about/who-we-are/boards-and-commissions",
+    "final_url": "https://bha.colorado.gov/about/who-we-are/boards-and-commissions",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:b241457989b80842a3a9810292c1e995c76aa8c6bb2cde5615ec5b0cac78ccec",
+    "bytes": 85503,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://bha.colorado.gov/about/who-we-are/boards-and-commissions",
+    "final_url": "https://bha.colorado.gov/about/who-we-are/boards-and-commissions",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:b241457989b80842a3a9810292c1e995c76aa8c6bb2cde5615ec5b0cac78ccec",
+    "bytes": 85503,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-minority-business-advisory-council",
+   "register_name": "Minority Business Advisory Council",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://oedit.colorado.gov/councils-boards?f%5B0%5D=councils_boards%3AMinority%20Business%20Office%20Advisory%20Council",
+    "final_url": "https://oedit.colorado.gov/councils-boards?f%5B0%5D=councils_boards%3AMinority%20Business%20Office%20Advisory%20Council",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:712a076b818260fcd55f02b7485239f0aab7f11d608f506977f1b2285946e68c",
+    "bytes": 46382,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://oedit.colorado.gov/councils-boards?f%5B0%5D=councils_boards%3AMinority%20Business%20Office%20Advisory%20Council",
+    "final_url": "https://oedit.colorado.gov/councils-boards?f%5B0%5D=councils_boards%3AMinority%20Business%20Office%20Advisory%20Council",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:712a076b818260fcd55f02b7485239f0aab7f11d608f506977f1b2285946e68c",
+    "bytes": 46382,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-board-of-mortgage-loan-originators",
+   "register_name": "Mortgage Loan Originators, Board of",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://dre.colorado.gov/division-of-real-estate/division-calendar-meetings-and-events",
+    "final_url": "https://dre.colorado.gov/division-of-real-estate/division-calendar-meetings-and-events",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:9ffbb2e0f7db42ba96ba56bf1f79fe63c62020a4dbea775e233681fd0d99d195",
+    "bytes": 87275,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://dre.colorado.gov/division-of-real-estate/division-calendar-meetings-and-events",
+    "final_url": "https://dre.colorado.gov/division-of-real-estate/division-calendar-meetings-and-events",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:9ffbb2e0f7db42ba96ba56bf1f79fe63c62020a4dbea775e233681fd0d99d195",
+    "bytes": 87275,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-motor-vehicle-dealer-board",
+   "register_name": "Motor Vehicle Dealer Board",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://sbg.colorado.gov/motor-vehicle-dealer-board-disciplinary-actions-0",
+    "final_url": "https://sbg.colorado.gov/motor-vehicle-dealer-board-disciplinary-actions",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:03f08ccea9c857bdb375beedb5b107332446c6747a688566d6f0677b3c6d1093",
+    "bytes": 61554,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://sbg.colorado.gov/motor-vehicle-dealer-board-disciplinary-actions-0",
+    "final_url": "https://sbg.colorado.gov/motor-vehicle-dealer-board-disciplinary-actions",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:03f08ccea9c857bdb375beedb5b107332446c6747a688566d6f0677b3c6d1093",
+    "bytes": 61554,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-colorado-new-energy-improvement-district-board-of-directors",
+   "register_name": "New Energy Improvement District Board of Directors, Colorado",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://neid.colorado.gov/news-article/notice-of-september-2026-special-meeting",
+    "final_url": "https://neid.colorado.gov/news-article/notice-of-september-2026-special-meeting",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e071061ba4e995caad5a41056fe413983f6f2b98cbabcc5a737d7f6817b4da44",
+    "bytes": 33395,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://neid.colorado.gov/news-article/notice-of-september-2026-special-meeting",
+    "final_url": "https://neid.colorado.gov/news-article/notice-of-september-2026-special-meeting",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e071061ba4e995caad5a41056fe413983f6f2b98cbabcc5a737d7f6817b4da44",
+    "bytes": 33395,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-statewide-supplemental-online-and-blended-learning-program-review-committee",
+   "register_name": "Online and Blended Learning Program Review Committee, Statewide Supplemental",
+   "state": "unresolved",
+   "identity": null,
+   "records": null,
+   "reason": "no second official page with the full register name located in the 2026-12-05 sweep (register page http=301; 0 candidate links inspected)"
+  },
+  {
+   "board_id": "us-co-board-colorado-opportunity-scholarship-initiative-advisory-board",
+   "register_name": "Opportunity Scholarship Initiative Advisory Board, Colorado",
+   "state": "unresolved",
+   "identity": null,
+   "records": null,
+   "reason": "no second official page with the full register name located in the 2026-12-05 sweep (register page http=200; 5 candidate links inspected)"
+  },
+  {
+   "board_id": "us-co-board-orphaned-wells-mitigation-enterprise",
+   "register_name": "Orphaned Wells Mitigation Enterprise",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://ecmc.colorado.gov/hearings",
+    "final_url": "https://ecmc.colorado.gov/hearings",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:6aee09ab527dca29f4c4c6e568c41dd23004565d84d1d289e46fc19eb2dafc44",
+    "bytes": 85171,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://ecmc.colorado.gov/hearings",
+    "final_url": "https://ecmc.colorado.gov/hearings",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:6aee09ab527dca29f4c4c6e568c41dd23004565d84d1d289e46fc19eb2dafc44",
+    "bytes": 85171,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-petroleum-storage-tank-advisory-committee",
+   "register_name": "Petroleum Storage Tank Advisory Committee",
+   "state": "unresolved",
+   "identity": null,
+   "records": null,
+   "reason": "no second official page with the full register name located in the 2026-12-05 sweep (register page http=200; 6 candidate links inspected)"
+  },
+  {
+   "board_id": "us-co-board-prescription-drug-affordability-review-board",
+   "register_name": "Prescription Drug Affordability Review Board",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://doi.colorado.gov/statutes-regulations-bulletins/notice-of-rulemaking-hearings-proposed-regulations",
+    "final_url": "https://doi.colorado.gov/statutes-regulations-bulletins/notice-of-rulemaking-hearings-proposed-regulations",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:ff338c7e413c9db9bb15fdaeac36bc4dc6d1b13f71a3142c8dc2032cb173073c",
+    "bytes": 155955,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://doi.colorado.gov/statutes-regulations-bulletins/notice-of-rulemaking-hearings-proposed-regulations",
+    "final_url": "https://doi.colorado.gov/statutes-regulations-bulletins/notice-of-rulemaking-hearings-proposed-regulations",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:ff338c7e413c9db9bb15fdaeac36bc4dc6d1b13f71a3142c8dc2032cb173073c",
+    "bytes": 155955,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-private-occupational-school-board",
+   "register_name": "Private Occupational School Board",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://cdhe.colorado.gov/strategic-plan-dashboard",
+    "final_url": "https://cdhe.colorado.gov/strategic-plan-dashboard",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:9dc5b2cc079d4d6cf3f821a4a4625ba4aaf97461c32ca913c93c3b5ca46ba6fd",
+    "bytes": 87651,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://cdhe.colorado.gov/strategic-plan-dashboard",
+    "final_url": "https://cdhe.colorado.gov/strategic-plan-dashboard",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:9dc5b2cc079d4d6cf3f821a4a4625ba4aaf97461c32ca913c93c3b5ca46ba6fd",
+    "bytes": 87651,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-advisory-committee-to-the-property-tax-administrator",
+   "register_name": "Property Tax Administrator, Advisory Committee to the",
+   "state": "unresolved",
+   "identity": null,
+   "records": null,
+   "reason": "no second official page with the full register name located in the 2026-12-05 sweep (register page http=301; 0 candidate links inspected)"
+  },
+  {
+   "board_id": "us-co-board-rail-industry-safety-advisory-committee",
+   "register_name": "Rail Industry Safety Advisory Committee",
+   "state": "verified",
+   "identity": {
+    "final_url": "https://puc.colorado.gov/rail-transit-safety",
+    "http": 200,
+    "sha256": "sha256:d7ac08da575d72bf0727ee69dfc4b4c3f4b7f7b255a0a5406ac39d2883bbea4d",
+    "bytes": 88463,
+    "requested_url": "https://puc.colorado.gov/puc-home/rail-transit",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___puc.colorado.gov_rail-transit-safety.bin"
+   },
+   "records": {
+    "final_url": "https://puc.colorado.gov/rail-transit-safety",
+    "http": 200,
+    "sha256": "sha256:d7ac08da575d72bf0727ee69dfc4b4c3f4b7f7b255a0a5406ac39d2883bbea4d",
+    "bytes": 88463,
+    "requested_url": "https://puc.colorado.gov/puc-home/rail-transit",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___puc.colorado.gov_rail-transit-safety.bin"
+   },
+   "source_note": "board's current official page (301 redirect target or official about/meetings page)"
+  },
+  {
+   "board_id": "us-co-board-board-of-real-estate-appraisers",
+   "register_name": "Real Estate Appraisers, Board of",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://dre.colorado.gov/division-of-real-estate/about-the-division/division-boards-commission-and-programs",
+    "final_url": "https://dre.colorado.gov/division-of-real-estate/about-the-division/division-boards-commission-and-programs",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e147ad5e9a1524c719013bc6e0671ef0c84d700e0a51c055b2dd6508e11576e8",
+    "bytes": 109445,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://dre.colorado.gov/division-of-real-estate/about-the-division/division-boards-commission-and-programs",
+    "final_url": "https://dre.colorado.gov/division-of-real-estate/about-the-division/division-boards-commission-and-programs",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e147ad5e9a1524c719013bc6e0671ef0c84d700e0a51c055b2dd6508e11576e8",
+    "bytes": 109445,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-regional-transportation-district-rtd-accountability-committee",
+   "register_name": "Regional Transportation District (RTD) Accountability Committee",
+   "state": "unresolved",
+   "identity": null,
+   "records": null,
+   "reason": "no second official page with the full register name located in the 2026-12-05 sweep (register page http=200; 4 candidate links inspected)"
+  },
+  {
+   "board_id": "us-co-board-securities-board",
+   "register_name": "Securities Board",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://securities.colorado.gov/sites/g/files/lrnvjt3071/files/documents/June-29%2C-2026-Meeting-Minutes.pdf",
+    "final_url": "https://securities.colorado.gov/sites/g/files/lrnvjt3071/files/documents/June-29%2C-2026-Meeting-Minutes.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:00a25cbbf4c73fe973931e3b375d4aa2026f3aeaf730f12785bd268313039e05",
+    "bytes": 163005,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://securities.colorado.gov/sites/g/files/lrnvjt3071/files/documents/June-29%2C-2026-Meeting-Minutes.pdf",
+    "final_url": "https://securities.colorado.gov/sites/g/files/lrnvjt3071/files/documents/June-29%2C-2026-Meeting-Minutes.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:00a25cbbf4c73fe973931e3b375d4aa2026f3aeaf730f12785bd268313039e05",
+    "bytes": 163005,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-state-apprenticeship-council",
+   "register_name": "State Apprenticeship Council",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://apprenticeship.colorado.gov/cte-rap-board",
+    "final_url": "https://apprenticeship.colorado.gov/cte-rap-board",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e50c3ae767a683fe8df33214eb1f0ff28233774998120feb97fa7c1dc76d34df",
+    "bytes": 68047,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://apprenticeship.colorado.gov/cte-rap-board",
+    "final_url": "https://apprenticeship.colorado.gov/cte-rap-board",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e50c3ae767a683fe8df33214eb1f0ff28233774998120feb97fa7c1dc76d34df",
+    "bytes": 68047,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-state-trust-lands-conservation-and-recreation-work-group",
+   "register_name": "State Trust Lands Conservation and Recreation Work Group",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://dnr.colorado.gov/about-us/notices",
+    "final_url": "https://dnr.colorado.gov/about-us/notices",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:0b76a8920b191257b58b6ea7d60a47b69a7459e656b6ecb17e179629c4791c05",
+    "bytes": 39086,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://dnr.colorado.gov/about-us/notices",
+    "final_url": "https://dnr.colorado.gov/about-us/notices",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:0b76a8920b191257b58b6ea7d60a47b69a7459e656b6ecb17e179629c4791c05",
+    "bytes": 39086,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-supplemental-opioid-crisis-recovery-funds-advisory-committee",
+   "register_name": "Supplemental Opioid Crisis Recovery Funds Advisory Committee",
+   "state": "unresolved",
+   "identity": null,
+   "records": null,
+   "reason": "no second official page with the full register name located in the 2026-12-05 sweep (register page http=200; 5 candidate links inspected)"
+  },
+  {
+   "board_id": "us-co-board-tony-grampsas-youth-services-board",
+   "register_name": "Tony Grampsas Youth Services Board",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://cdhs.colorado.gov/our-partners/boards-and-commissions/governor-appointed-boards-and-commissions",
+    "final_url": "https://cdhs.colorado.gov/our-partners/boards-and-commissions/governor-appointed-boards-and-commissions",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e6b7e7de963f6da9e98f7b3e570ddaeda27baf3828e6c14f987230b777fb6d61",
+    "bytes": 112973,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://cdhs.colorado.gov/our-partners/boards-and-commissions/governor-appointed-boards-and-commissions",
+    "final_url": "https://cdhs.colorado.gov/our-partners/boards-and-commissions/governor-appointed-boards-and-commissions",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e6b7e7de963f6da9e98f7b3e570ddaeda27baf3828e6c14f987230b777fb6d61",
+    "bytes": 112973,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-colorado-tourism-office-board-of-directors",
+   "register_name": "Tourism Office Board of Directors, Colorado",
+   "state": "unresolved",
+   "identity": null,
+   "records": null,
+   "reason": "no second official page with the full register name located in the 2026-12-05 sweep (register page http=200; 3 candidate links inspected); the board's official OEDIT 2020 minutes are CID-encoded (no extractable text without OCR); 2025 Senate confirmation summary is on the legacy leg.state.co.us host (NXDOMAIN from this egress)"
+  },
+  {
+   "board_id": "us-co-board-towing-task-force",
+   "register_name": "Towing Task Force",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://puc.colorado.gov/sites/g/files/lrnvjt4556/files/documents/2026-11-18%20%28Towing%20Task%20Force%20-%20Agenda%29.pdf",
+    "final_url": "https://puc.colorado.gov/sites/g/files/lrnvjt4556/files/documents/2026-11-18%20%28Towing%20Task%20Force%20-%20Agenda%29.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:38b30779be2197240f861b9906f37b262e654e28b03c54fc132d3eb1094f1c1f",
+    "bytes": 243177,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://puc.colorado.gov/sites/g/files/lrnvjt4556/files/documents/2026-11-18%20%28Towing%20Task%20Force%20-%20Agenda%29.pdf",
+    "final_url": "https://puc.colorado.gov/sites/g/files/lrnvjt4556/files/documents/2026-11-18%20%28Towing%20Task%20Force%20-%20Agenda%29.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:38b30779be2197240f861b9906f37b262e654e28b03c54fc132d3eb1094f1c1f",
+    "bytes": 243177,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-underground-damage-and-prevention-safety-commission",
+   "register_name": "Underground Damage and Prevention Safety Commission",
+   "state": "unresolved",
+   "identity": null,
+   "records": null,
+   "reason": "no second official page with the full register name located in the 2026-12-05 sweep (register page http=200; 6 candidate links inspected)"
+  },
+  {
+   "board_id": "us-co-board-veterans-community-living-centers",
+   "register_name": "Veterans Community Living Centers",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://cdhs.colorado.gov/boards-commissions",
+    "final_url": "https://cdhs.colorado.gov/boards-commissions",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:8174aed32bb1ed82981fee8a286736f5968beb2b0ec5ccb873c67fb02a21d036",
+    "bytes": 120257,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://cdhs.colorado.gov/boards-commissions",
+    "final_url": "https://cdhs.colorado.gov/boards-commissions",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:8174aed32bb1ed82981fee8a286736f5968beb2b0ec5ccb873c67fb02a21d036",
+    "bytes": 120257,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  },
+  {
+   "board_id": "us-co-board-colorado-water-conservation-board",
+   "register_name": "Water Conservation Board, Colorado",
+   "state": "verified",
+   "identity": {
+    "requested_url": "https://cwcb.colorado.gov/colorado-river-commissioners-corner",
+    "final_url": "https://cwcb.colorado.gov/colorado-river-commissioners-corner",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e2ae7ddc1818c67e1c5fb24d42999470b7d6fe404a6de8b104d8989b836e6e5d",
+    "bytes": 181896,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "records": {
+    "requested_url": "https://cwcb.colorado.gov/colorado-river-commissioners-corner",
+    "final_url": "https://cwcb.colorado.gov/colorado-river-commissioners-corner",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e2ae7ddc1818c67e1c5fb24d42999470b7d6fe404a6de8b104d8989b836e6e5d",
+    "bytes": 181896,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "second official page naming the board, found via the register page's own links"
+  }
+ ]
+}

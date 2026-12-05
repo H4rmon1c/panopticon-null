@@ -1,0 +1,2440 @@
+7c0a
+<!DOCTYPE html>
+<html  lang="en" dir="ltr">
+  <head>
+        <script src="https://use.typekit.net/vvp7pty.js"></script>
+    <script>try{Typekit.load({ async: true });}catch(e){}</script>
+    <meta charset="utf-8" />
+<meta name="description" content="The Colorado Opportunity Scholarship Initiative (COSI) Board serves as an advisory body under section 23-3.3-1004 C.R.S., guiding the development, administration, and sustainability of the Initiative." />
+<link rel="canonical" href="https://cdhe.colorado.gov/cosi-board" />
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/sites/g/files/lrnvjt4296/themes/site/ci_xy/favicon.ico" type="image/vnd.microsoft.icon" />
+
+    <title>COSI Board | Colorado Department of Higher Education Home</title>
+
+        
+    <link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4296/files/css/css_jxkQnNcIChd2V4EtFXVabqnI1rMy0p4wFVUh-C0TyOY.css?delta=0&amp;language=en&amp;theme=ci_xy&amp;include=eJx1kVFywyAMRC-EzXH6qRGgYBJADMJNfPvKSet06ukPI73dAS1CERqQ6pX84G69yOzDQpApot8gFYwE0tCnGg2ezXdyF-4FqGDKsGANmToMKg1Uhkt6gMPeNxjbLng2jnnI6NigYceoxSL2gNMb_uNsE3rPPSSuxifAUFKFcSe8iX0206vZxbFQIeA21Cz2L9gdj83GzA7zJDrhHtLfKCSNB8cz9qjmS-c6qAajgGzoa8M84xUfJjLHTBqa7KvU6gMH9YL99lut_Ma_cn3f9SbzWtvqcpKFghH2CTMUHQ1Bx9SsZzQ_0xnZRP_fOhQyw6khYqG6nsGemMR8JrqLfZ5z4bBmMj9bPTZgT-QLmJzhYg" />
+<link rel="stylesheet" media="all" href="/modules/contrib/bootstrap_paragraphs/css/bootstrap-paragraphs-accordion.min.css?tp1fk9" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4296/files/css/css_iilkd3_yv0-RdpPA7EqIxzW6B9A4-ZhpTGUPcyb4F0s.css?delta=2&amp;language=en&amp;theme=ci_xy&amp;include=eJx1kVFywyAMRC-EzXH6qRGgYBJADMJNfPvKSet06ukPI73dAS1CERqQ6pX84G69yOzDQpApot8gFYwE0tCnGg2ezXdyF-4FqGDKsGANmToMKg1Uhkt6gMPeNxjbLng2jnnI6NigYceoxSL2gNMb_uNsE3rPPSSuxifAUFKFcSe8iX0206vZxbFQIeA21Cz2L9gdj83GzA7zJDrhHtLfKCSNB8cz9qjmS-c6qAajgGzoa8M84xUfJjLHTBqa7KvU6gMH9YL99lut_Ma_cn3f9SbzWtvqcpKFghH2CTMUHQ1Bx9SsZzQ_0xnZRP_fOhQyw6khYqG6nsGemMR8JrqLfZ5z4bBmMj9bPTZgT-QLmJzhYg" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4296/files/css/css_Sq-yQ1RNMlfKpk1Tevt54O874QiTDrVek734qqNJuOQ.css?delta=3&amp;language=en&amp;theme=ci_xy&amp;include=eJx1kVFywyAMRC-EzXH6qRGgYBJADMJNfPvKSet06ukPI73dAS1CERqQ6pX84G69yOzDQpApot8gFYwE0tCnGg2ezXdyF-4FqGDKsGANmToMKg1Uhkt6gMPeNxjbLng2jnnI6NigYceoxSL2gNMb_uNsE3rPPSSuxifAUFKFcSe8iX0206vZxbFQIeA21Cz2L9gdj83GzA7zJDrhHtLfKCSNB8cz9qjmS-c6qAajgGzoa8M84xUfJjLHTBqa7KvU6gMH9YL99lut_Ma_cn3f9SbzWtvqcpKFghH2CTMUHQ1Bx9SsZzQ_0xnZRP_fOhQyw6khYqG6nsGemMR8JrqLfZ5z4bBmMj9bPTZgT-QLmJzhYg" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4296/files/css/css_O1JwCZV3gRnFncYR3DQPOkW0gHOSzQeFH6CiAeqcf0g.css?delta=4&amp;language=en&amp;theme=ci_xy&amp;include=eJx1kVFywyAMRC-EzXH6qRGgYBJADMJNfPvKSet06ukPI73dAS1CERqQ6pX84G69yOzDQpApot8gFYwE0tCnGg2ezXdyF-4FqGDKsGANmToMKg1Uhkt6gMPeNxjbLng2jnnI6NigYceoxSL2gNMb_uNsE3rPPSSuxifAUFKFcSe8iX0206vZxbFQIeA21Cz2L9gdj83GzA7zJDrhHtLfKCSNB8cz9qjmS-c6qAajgGzoa8M84xUfJjLHTBqa7KvU6gMH9YL99lut_Ma_cn3f9SbzWtvqcpKFghH2CTMUHQ1Bx9SsZzQ_0xnZRP_fOhQyw6khYqG6nsGemMR8JrqLfZ5z4bBmMj9bPTZgT-QLmJzhYg" />
+
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/11251","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"gtag":{"tagId":"","consentMode":false,"otherIds":[],"events":[],"additionalConfigInfo":[]},"ajaxPageState":{"libraries":"eJx1UtGSwiAM_CFaPucemRQijQJhSKr274_qqPU690I3u9tMshMQQXVUzuiVm_Uiow8zuoQR_OooQ0QnFTyVaOBovuF04pYdZqDkZighYXOKubouuxPd3QStrU7XTfBsJmYVbVDtG7nasLcl3YmVK1-x7RhlTkrV7H6DBrGDWT69hg_5j7MO4D23QFyMJwchU3F6Q7iIfRTDs3iITcmnngDqUu1Xtck6Y0bHVXsvsX-JzXFfd6OJb1T1xcfEE6RBejJbuE9SEvnLsG3eKGC3XjBQD9u9Z7ZvNJ4aF8USzKl_4YbCGe0Oj3KNJjLHPrMXtE_Y0Q8otgztslcLH2iFaGN__tYjnOH-TWazyzi0pUIaP8y4lLpMiWTGYIQ9QXK5bwau795zP1LjI0ojq_RjshMIGp26IULGshyJLcae15XwJvbxjpnDktC8TvRzSQfmF5LwMtI","theme":"ci_xy","theme_token":null},"ajaxTrustedUrl":{"\/search\/search":true},"gtm":{"tagId":null,"settings":{"data_layer":"dataLayer","include_environment":false},"tagIds":["GTM-PSDK5GJ"]},"ckeditorAccordion":{"accordionStyle":{"collapseAll":1,"keepRowsOpen":1,"animateAccordionOpenAndClose":1,"openTabsWithHash":1,"allowHtmlInTitles":0}},"bootstrap":{"forms_has_error_value_toggle":1,"popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click","tooltip_enabled":1,"tooltip_animation":1,"tooltip_container":"body","tooltip_delay":"0","tooltip_html":0,"tooltip_placement":"auto left","tooltip_selector":"","tooltip_trigger":"hover"},"TBMegaMenu":{"TBElementsCounter":{"column":null},"theme":"ci_xy","2acd4455-d1f4-4dbd-8f57-ae61558eb45f":{"arrows":"1"}},"googlePSE":{"language":"en","displayWatermark":0},"user":{"uid":0,"permissionsHash":"6073140bd3c2e7f1cf56262d435b7f191dfa82559b41cf4262b32f30232f90d4"}}</script>
+<script src="/sites/g/files/lrnvjt4296/files/js/js_SXmC25Jagd_jYcZ0bwJKOiEspchBOAjvPQ_0fFe96b8.js?scope=header&amp;delta=0&amp;language=en&amp;theme=ci_xy&amp;include=eJxlkeGSwiAMhF-IyuPcTybQFGOBMCFaffujeq3V-wO73wZmGTyzNhWo1m_KVUFHhdTsyFaufEM5EGVOStUcjoFA7OLcrK8DhMAyEhcTyMGYqThdEOZmn2Z4mWcoSiGha6jXaj_cGusZMzqu2u9q9husE_fHu_zQglDVjcfEHtLQ9JGoxD_YEoV5WN8jNGIfnXEkZXF7Z7ur0yRcFMtopr7Dgo0z2oM-tVs0kTn2zqGhfcmufkBRMsi8pQrRxr58-xNc4P4Js1HvMkbIWK7WQ0OzoJ9Ysnv_wD_yC87YtiA"></script>
+<script src="https://kit.fontawesome.com/29dcdba56a.js" defer crossorigin="anonymous"></script>
+<script src="/modules/contrib/google_tag/js/gtag.js?tp1fk9"></script>
+<script src="/modules/contrib/google_tag/js/gtm.js?tp1fk9"></script>
+
+  </head>
+  <body class="path-node page-node-type-page has-glyphicons">
+    <div class="site-wrapper">
+      <a href="#main-content" class="visually-hidden focusable skip-link">
+        Skip to main content
+      </a>
+      <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PSDK5GJ"
+                  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+        <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+
+<header>
+    
+  <div class="region region-co-branding">
+      
+
+
+  
+   
+<section id="block-views-block-alert-bar-block-1" class="block block-views block-views-blockalert-bar-block-1 clearfix color__ice" aria-label="Announcement" role="region">
+    
+        
+
+          <div class="views-element-container form-group"><div class="view view-alert-bar view-id-alert_bar view-display-id-block_1 js-view-dom-id-d633b763cfc174fbebe56f9ade6ddacfb8e8d5a506f417c230443865b453e1fc">
+  
+    
+  
+    
+    
+
+      <div class="view-content">
+          <div class="views-row"><div class="views-field views-field-field-alert-summary"><div class="field-content"><p><strong>The 2027-28 </strong><a href="https://studentaid.gov/h/apply-for-aid/fafsa"><strong>FAFSA</strong></a><strong>&nbsp;and the 2027-2028 </strong><a href="https://casfa.grantpropathway.com/login"><strong>CASFA</strong></a><strong> are now open!</strong></p></div></div></div>
+
+    </div>
+  
+          </div>
+</div>
+
+    </section>
+
+    <div class="container">
+        <section id="block-googletranslatev2" class="block block-block-content block-block-contentce2a82d9-2097-45f4-94d7-68d7607c4464 clearfix">
+  
+    
+
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><div class="gtranslate_control">
+  <span class="gtranslate_placeholder">Select Language</span>
+  <div class="gtranslate_wrapper" style="display: none;"></div>
+</div>
+<script>
+// Check whether GTranslate previously stored a language selection in its cookie.
+window.gtranslateLanguageSelected = document.cookie.split(';').some(function (cookie) {
+  var item = cookie.trim();
+
+  if (item.indexOf('googtrans=') !== 0) {
+    return false;
+  }
+
+  var languages = decodeURIComponent(item.substring('googtrans='.length)).split('/');
+  return !!languages[2];
+});
+
+// Configure the GTranslate widget to render inside the hidden wrapper.
+window.gtranslateSettings = {"default_language":"en","wrapper_selector":".gtranslate_wrapper"};
+</script>
+<script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
+<script>
+(function () {
+  // Reveal the real dropdown and remove the temporary loading label.
+  function showDropdown(wrapper, placeholder) {
+    wrapper.style.display = '';
+    placeholder.style.display = 'none';
+  }
+
+  // Add and select the initial "Select Language" option for new visitors.
+  function addPlaceholderOption(select) {
+    var option = select.querySelector('option[value=""]');
+
+    if (!option) {
+      option = document.createElement('option');
+      option.value = '';
+      option.textContent = 'Select Language';
+      option.disabled = true;
+      option.hidden = true;
+      select.insertBefore(option, select.firstChild);
+    }
+
+    select.value = '';
+  }
+
+  // Wait for GTranslate to create its select element before configuring it.
+  function prepareLanguageDropdown() {
+    var wrapper = document.querySelector('.gtranslate_wrapper');
+    var placeholder = document.querySelector('.gtranslate_placeholder');
+    var select = wrapper && wrapper.querySelector('select.gt_selector');
+
+    if (!select) {
+      window.setTimeout(prepareLanguageDropdown, 50);
+      return;
+    }
+
+    var checks = 0;
+
+    // Poll briefly because GTranslate can restore a saved language asynchronously.
+    function useFinalSelection() {
+      var value = select.value || '';
+      var languages = value.split('|');
+      var selectedLanguage = languages.length > 1 ? languages[1] : value;
+
+      // Show a restored non-English language as soon as GTranslate selects it.
+      if (selectedLanguage && selectedLanguage !== 'en') {
+        showDropdown(wrapper, placeholder);
+        return;
+      }
+
+      checks += 1;
+
+      if (checks < 30) {
+        window.setTimeout(useFinalSelection, 100);
+        return;
+      }
+
+      // Preserve an existing selection; otherwise show the initial placeholder.
+      if (window.gtranslateLanguageSelected) {
+        showDropdown(wrapper, placeholder);
+      }
+      else {
+        addPlaceholderOption(select);
+        showDropdown(wrapper, placeholder);
+      }
+    }
+
+    useFinalSelection();
+  }
+
+  prepareLanguageDropdown();
+})();
+</script></div>
+      
+  </section>
+
+
+    </div>
+  </div>
+
+      <div class="header">
+    <div class="row">
+      <div class="container">
+        <div class="col-sm-7">
+            <div class="region region-global-header">
+                  <a class="header__logo navbar-btn" href="/" aria-label="Colorado Department of Higher Education Home" title="Colorado Department of Higher Education Home" rel="home">
+        <img class="header__logo--image" src="/sites/g/files/lrnvjt4296/files/logo.svg" alt="Colorado Department of Higher Education Home" />
+      </a>
+      
+  </div>
+
+        </div>
+        <div class="col-sm-5">
+          <div class="header__search googlesearch">
+            <div id="block-searchform" role="search" class="block block-search block-search-form-block">
+  
+    
+      <div class="search-block-form form-group"><form class="search-block-form google-cse" data-drupal-selector="search-block-form" action="/search/search" method="get" id="search-block-form" accept-charset="UTF-8">
+  <div class="form-item js-form-item form-type-search js-form-type-search form-item-keys js-form-item-keys form-no-label form-group">
+      <label for="edit-keys" class="control-label sr-only">Search</label>
+  
+  
+  <div class="input-group"><input title="Enter the terms you wish to search for." data-drupal-selector="edit-keys" class="form-search form-control" placeholder="Search" type="search" id="edit-keys" name="keys" value="" size="40" maxlength="128" data-toggle="tooltip" /><span class="input-group-btn"><button  type="submit" value="Search" class="button js-form-submit form-submit btn" >Search</button></span></div>
+
+  
+  
+  </div>
+<div class="form-actions form-group js-form-wrapper form-wrapper" data-drupal-selector="edit-actions" id="edit-actions"></div>
+
+</form>
+</div>
+
+  </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+                                                                          <div class="top-nav-wrapper">
+          <div class="top-nav color__ink">
+            <div class="container">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <div class="region region-navigation">
+    <section id="block-ci-xy-mainnavigation" class="block block-tb-megamenu block-tb-megamenu-menu-blockmain clearfix">
+  
+    
+
+      <nav  class="tbm tbm-main tbm-arrows" id="2acd4455-d1f4-4dbd-8f57-ae61558eb45f" data-breakpoint="1024" aria-label="Main">
+      <button class="tbm-button" type="button">
+      <div class="tbm-button-hamburger-menu-text">Menu</div>
+      <span class="tbm-button-container">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+    <div class="tbm-collapse ">
+    <ul  class="tbm-nav level-0 items-7" >
+                      
+  <li  class="tbm-item level-1" aria-level="1">
+      <div class="tbm-link-container color__ink">
+            <a href="/resource-search" class="tbm-link level-1">
+                Programs and Services
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-1" aria-level="1">
+      <div class="tbm-link-container color__ink">
+            <a href="/students/attending-college/colorado-transfer" class="tbm-link level-1">
+                Colorado Transfer
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__ink">
+            <a href="/students" class="tbm-link level-1">
+                Students
+          </a>
+                <button aria-controls="menu-item-0d1609d57eae0a9979d9904b2b5473e1" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Students  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-0d1609d57eae0a9979d9904b2b5473e1">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-4">
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/preparing-for-college" class="tbm-link level-2">
+                Preparing for College
+          </a>
+                <button aria-controls="menu-item-5c24acc9c663f163a97d498911b8dacd" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Preparing for College  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-5c24acc9c663f163a97d498911b8dacd">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-6">
+                        
+  <li  class="tbm-item level-3 tbm-item--has-flyout" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/colorado-promise" class="tbm-link level-3">
+                Colorado Promise
+          </a>
+                <button aria-controls="menu-item-113447697656bdc5e8d16c98b7fd3cac" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Colorado Promise  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-113447697656bdc5e8d16c98b7fd3cac">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-3 items-8">
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/students/preparing-for-college/colorado-promise/colorado-promise-guidance-and-data-definitions" class="tbm-link level-4">
+                Colorado Promise Guidance and Data Definitions Guidance and Data Definitions
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/colorado-promise" class="tbm-link level-4">
+                Colorado Promise
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/promesa-de-colorado-dos-anos-de-universidad-gratis" class="tbm-link level-4">
+                Colorado Promise Spanish
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/students/preparing-for-college/colorado-promise/student-eligibility" class="tbm-link level-4">
+                Student Eligibility
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/students/preparing-for-college/colorado-promise/student-faq" class="tbm-link level-4">
+                Student FAQ
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/additional-institutional-affordability-programs" class="tbm-link level-4">
+                Institutional Promise Programs
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/colorado-promise/educational-partner-resource-page" class="tbm-link level-4">
+                IHE and Educational Partner Resources
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/students/preparing-for-college/colorado-promise/colorado-promise-ihe-faqs" class="tbm-link level-4">
+                Institutional FAQ
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-3 tbm-item--has-flyout" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/financial-aid-for-students" class="tbm-link level-3">
+                Financial Aid for Students
+          </a>
+                <button aria-controls="menu-item-bfaa470ffe37d9c2ac10cca45ed8ba8c" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Financial Aid for Students  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-bfaa470ffe37d9c2ac10cca45ed8ba8c">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-3 items-5">
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/empowered" class="tbm-link level-4">
+                EmpowerEd
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/state-aid-available" class="tbm-link level-4">
+                State Aid Available
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/fostered" class="tbm-link level-4">
+                FosterEd
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/fafsa-resources-for-parents-students" class="tbm-link level-4">
+                FAFSA for Students &amp; Parents English
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/fafsa-para-estudiantes-y-padres" class="tbm-link level-4">
+                FAFSA for Students &amp; Parents Spanish
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-3 tbm-item--has-flyout" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/postsecondary-education-programs-and-services" class="tbm-link level-3">
+                Postsecondary Education Programs and Services
+          </a>
+                <button aria-controls="menu-item-da05f3f9637da2f4cc655abc410cd4ef" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Postsecondary Education Programs and Services  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-da05f3f9637da2f4cc655abc410cd4ef">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-3 items-7">
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="https://studentaid.gov/h/apply-for-aid/fafsa" class="tbm-link level-4">
+                Complete your CASFA
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/educator-financial-aid-training" class="tbm-link level-4">
+                FAFSA/CASFA Trainings
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/casfa-resources-for-parents-students" class="tbm-link level-4">
+                CASFA for Students &amp; Parents English
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/casfa-para-estudiantes-y-padres" class="tbm-link level-4">
+                CASFA for Students &amp; Parents Spanish
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/student-and-family-resources" class="tbm-link level-4">
+                Student and Family Resources
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/casfa-eligibility" class="tbm-link level-4">
+                CASFA Eligibility Expansion and Data Security
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/communications-resources" class="tbm-link level-4">
+                Communications Resources
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/residency-requirements" class="tbm-link level-3">
+                Residency Requirements
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-3 tbm-item--has-flyout" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/selecting-an-institution" class="tbm-link level-3">
+                Selecting an Institution
+          </a>
+                <button aria-controls="menu-item-28eba025a85ddfe5d4ed5ab158edb3cf" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Selecting an Institution  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-28eba025a85ddfe5d4ed5ab158edb3cf">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-3 items-1">
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="https://highered.colorado.gov/Data/Degrees.aspx" class="tbm-link level-4">
+                Degrees Offered
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/admissions-eligibility" class="tbm-link level-3">
+                Admissions Eligibility
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                                
+    <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <span class="tbm-link level-2 no-link">
+
+                Attending College
+          </span>
+                <button aria-controls="menu-item-85983264a0194640f5f01d463fb608fa" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Attending College  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-85983264a0194640f5f01d463fb608fa">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-2">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/students/attending-college/colorado-transfer" class="tbm-link level-3">
+                Colorado Transfer
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/military-deployment" class="tbm-link level-3">
+                Military Deployment
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                                
+    <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <span class="tbm-link level-2 no-link">
+
+                Post College
+          </span>
+                <button aria-controls="menu-item-6d4339f189a01f7ceebdf1fe05308cd6" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Post College  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-6d4339f189a01f7ceebdf1fe05308cd6">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-1">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/transcript-requests" class="tbm-link level-3">
+                Request a Transcript from a Closed Institution
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                                
+    <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <span class="tbm-link level-2 no-link">
+
+                How Do I...?
+          </span>
+                <button aria-controls="menu-item-284fc39e096b2f7614549feb57882c09" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle How Do I...?  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-284fc39e096b2f7614549feb57882c09">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-4">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/file-a-student-complaint" class="tbm-link level-3">
+                ...file a student complaint?
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/what-is-the-student-bill-of-rights" class="tbm-link level-3">
+                ...find the Student Bill of Rights?
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/educator-preparation" class="tbm-link level-3">
+                ...become a teacher?
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/title-ix" class="tbm-link level-3">
+                Policies and Resources
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__ink">
+            <a href="/educators" class="tbm-link level-1">
+                Educators
+          </a>
+                <button aria-controls="menu-item-78fc1f20aa2b095e28fa69f370b854c1" aria-expanded="false" class="tbm-submenu-toggle  al
+3ff8
+ways-show color__ink"> <span class="visually-hidden">Toggle Educators  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-78fc1f20aa2b095e28fa69f370b854c1">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-4">
+                                
+    <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <span class="tbm-link level-2 no-link">
+
+                FAFSA/ CASFA Resources
+          </span>
+                <button aria-controls="menu-item-b89cd7775e8b9ff2d9c69970ebcdcf0b" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle FAFSA/ CASFA Resources  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-b89cd7775e8b9ff2d9c69970ebcdcf0b">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-5">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/casfa-resources-for-professionals" class="tbm-link level-3">
+                CASFA for Professionals English
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/casfa-para-profesionales" class="tbm-link level-3">
+                CASFA for Professionals Spanish
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/fafsa-for-professionals" class="tbm-link level-3">
+                FAFSA for Professionals English
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/fafsa-para-profesionales" class="tbm-link level-3">
+                FAFSA for Professionals Spanish
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/administrator-resources" class="tbm-link level-3">
+                Administrator Resources
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/administration" class="tbm-link level-2">
+                Administration
+          </a>
+                <button aria-controls="menu-item-7b438002d3fdd54e927d5efaab9cebc9" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Administration  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-7b438002d3fdd54e927d5efaab9cebc9">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-14">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/budget-and-finance" class="tbm-link level-3">
+                Budget &amp; Finance
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/transfer-agreements" class="tbm-link level-3">
+                General Education (GE) Council/GT Pathways/Transfer Agreements
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/institutional-groups" class="tbm-link level-3">
+                Institutional Groups
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/performance-contracts" class="tbm-link level-3">
+                Performance Contracts
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/degree-authorization-act" class="tbm-link level-3">
+                Degree Authorization Act
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-3 tbm-item--has-flyout" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/legislative-affairs" class="tbm-link level-3">
+                Legislative Affairs
+          </a>
+                <button aria-controls="menu-item-44906789f3742d3abbefce5bbcf7d726" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Legislative Affairs  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-44906789f3742d3abbefce5bbcf7d726">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-3 items-4">
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/educators/policy-and-funding-draft/legislative-affairs/improving-statewide-transfer" class="tbm-link level-4">
+                Improving Statewide Transfer (HB25-1038)
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/educators/policy-and-funding/legislative-affairs/colorado-resident-and-non-resident-student" class="tbm-link level-4">
+                Resident &amp; Non-Resident Report
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/higher-education-student-success-legislation-hb21" class="tbm-link level-4">
+                Higher Education Student Success legislation (HB21-1330)
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/colorado-minimum-value-threshold" class="tbm-link level-4">
+                Postsecondary Student Success Data System (HB22-1349)
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/prior-learning-assessment-process" class="tbm-link level-3">
+                Prior Learning Assessment Process
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/state-authorization-reciprocity-agreement" class="tbm-link level-3">
+                State Authorization Reciprocity Agreement
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-3 tbm-item--has-flyout" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/title-ix" class="tbm-link level-3">
+                Title IX - Student Protections Against Gender Discrimination
+          </a>
+                <button aria-controls="menu-item-3b80105398307eb1ce3278e1a209a4a6" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Title IX - Student Protections Against Gender Discrimination  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-3b80105398307eb1ce3278e1a209a4a6">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-3 items-1">
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/title-ix" class="tbm-link level-4">
+                Policies and Resources
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/teacher-education-glossary" class="tbm-link level-3">
+                Teacher Education Glossary
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/colorado-minimum-value-threshold" class="tbm-link level-3">
+                Colorado Minimum Value Threshold
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/educators/policy-and-funding/understanding-the-federal-implications-of-house-resolution-1" class="tbm-link level-3">
+                Understanding the Federal Implications of House Resolution 1
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/educator-funding-opportunities" class="tbm-link level-2">
+                Educator Funding Opportunities
+          </a>
+            </div>
+    
+</li>
+
+                                
+    <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <span class="tbm-link level-2 no-link">
+
+                How Do I...?
+          </span>
+                <button aria-controls="menu-item-fbfa5c643f362ef18376f4eba043f6f9" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle How Do I...?  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-fbfa5c643f362ef18376f4eba043f6f9">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-2">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/creation-modification-and-discontinuance" class="tbm-link level-3">
+                ... propose a new degree?
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/degree-authorization-act" class="tbm-link level-3">
+                ... open a new school?
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__ink">
+            <a href="/data-and-research" class="tbm-link level-1">
+                Data and Research
+          </a>
+                <button aria-controls="menu-item-ef139988a26b3c51716dc373eb6ffe7a" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Data and Research  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-ef139988a26b3c51716dc373eb6ffe7a">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-6">
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/data" class="tbm-link level-2">
+                About the Data
+          </a>
+                <button aria-controls="menu-item-3d2d2756d2b8621f623c71fad69673ba" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle About the Data  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-3d2d2756d2b8621f623c71fad69673ba">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-4">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/calendar" class="tbm-link level-3">
+                Data Collection Calendar
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/documentation" class="tbm-link level-3">
+                Data Documentation
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/data-sharing" class="tbm-link level-3">
+                Data Sharing
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/privacy" class="tbm-link level-3">
+                Data Privacy
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/data-and-research/data-advisory-group-dag" class="tbm-link level-2">
+                Data Advisory Group (DAG)
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/data-dashboards" class="tbm-link level-2">
+                Data Dashboards
+          </a>
+                <button aria-controls="menu-item-b35a9e97c603e0a7ff5c84a510c1785c" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Data Dashboards  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-b35a9e97c603e0a7ff5c84a510c1785c">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-8">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/enrollment" class="tbm-link level-3">
+                Enrollment
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/colorado-higher-education-financial-aid-landscape" class="tbm-link level-3">
+                Financial Aid
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a hr
+4000
+ef="/time-and-credits" class="tbm-link level-3">
+                Time and Credits to Degree
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/completion" class="tbm-link level-3">
+                Completion
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/first-gen" class="tbm-link level-3">
+                First Generation-Serving Institution Designation
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/pathways-to-prosperity" class="tbm-link level-3">
+                Access and Success
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/postsecondary-degree-earnings-outcomes-tools" class="tbm-link level-3">
+                Earnings Outcomes
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/strategic-plan-dashboard" class="tbm-link level-3">
+                Strategic Plan Measures
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/data-tools" class="tbm-link level-2">
+                Data Tools
+          </a>
+                <button aria-controls="menu-item-6bc431a4eda36f47a6520c7313a61c21" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Data Tools  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-6bc431a4eda36f47a6520c7313a61c21">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-3">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="https://highered.colorado.gov/Data/InstSelect.aspx" class="tbm-link level-3">
+                Search College &amp; Universities
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="https://highered.colorado.gov/Data/Degrees.aspx" class="tbm-link level-3">
+                Search Degrees &amp; Certificates
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="https://highered.colorado.gov/Data/Search.aspx" class="tbm-link level-3">
+                Search and Download Data 
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/research" class="tbm-link level-2">
+                Research
+          </a>
+                <button aria-controls="menu-item-2903e5d7ec26f1c7dfd520db8cf36284" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Research  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-2903e5d7ec26f1c7dfd520db8cf36284">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-2">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/postsecondary-access" class="tbm-link level-3">
+                Postsecondary Access
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/Education-and-Workforce" class="tbm-link level-3">
+                Education &amp; Workforce
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="https://highered.colorado.gov/data/reports.aspx" class="tbm-link level-2">
+                Reports &amp; Publications
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-1" aria-level="1">
+      <div class="tbm-link-container color__ink">
+            <a href="/employment-announcements" class="tbm-link level-1">
+                Careers
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__ink">
+            <a href="/about-us" class="tbm-link level-1">
+                About Us
+          </a>
+                <button aria-controls="menu-item-76a47893458ba4adb0be1475f53c13ec" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle About Us  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-76a47893458ba4adb0be1475f53c13ec">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-6">
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/commissioners" class="tbm-link level-2">
+                CCHE
+          </a>
+                <button aria-controls="menu-item-bf9e0cb8846463490b5dc5ccdb9f5dd4" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle CCHE  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-bf9e0cb8846463490b5dc5ccdb9f5dd4">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-5">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/commissioners" class="tbm-link level-3">
+                Commissioners
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/agendas-and-minutes" class="tbm-link level-3">
+                Agenda and Minutes
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/strategic-plan" class="tbm-link level-3">
+                Strategic Plan
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/cche-policy-review" class="tbm-link level-3">
+                CCHE Comprehensive Policy Review 
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/colorado-minimum-value-threshold" class="tbm-link level-3">
+                Colorado Minimum Value Threshold
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2 tbm-left" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/dhe-leadership-and-senior-staff" class="tbm-link level-2">
+                DHE Leadership
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/legislative-affairs" class="tbm-link level-2">
+                Legislative Affairs
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/about-us/contact-us" class="tbm-link level-2">
+                Contact Us
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/cdhe-divisions" class="tbm-link level-2">
+                Divisions
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/press-room" class="tbm-link level-2">
+                Press Room
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+  </ul>
+
+      </div>
+  </nav>
+
+<script>
+if (window.matchMedia("(max-width: 1024px)").matches) {
+  document.getElementById("2acd4455-d1f4-4dbd-8f57-ae61558eb45f").classList.add('tbm--mobile');
+}
+
+
+</script>
+
+  </section>
+
+
+  </div>
+
+            </div>
+          </div>
+        </div>
+      </header>
+
+
+<div style="display:none;">
+  0
+</div>
+
+  
+
+  <div id="xyBackground">
+
+    <main tabindex="-1" class="main-container container js-quickedit-main-content">
+
+      
+
+
+
+      <div class="row">
+                              <nav aria-label="Breadcrumb">
+    <ol class="breadcrumb">
+              <li >
+                      <a href="/">Home</a>
+                  </li>
+              <li  class="active">
+                      <span aria-current="page">COSI Board</span>
+                  </li>
+          </ol>
+  </nav>
+
+
+                <div id="main-content"></div>
+
+                                    <div class="col-sm-12">
+                      <div class="region region-header">
+      
+  <h1>
+COSI Board
+</h1>
+
+
+  </div>
+
+                </div>
+                                      <div class="wrap">
+                                          <aside class="col-sm-3" role="complementary">
+                    <div class="region sidebar-nav region-sidebar-first">
+    <section id="block-menureferenceleft" class="block block-ctools-block block-entity-fieldnodefield-menu-reference-left clearfix">
+  
+    
+
+      
+            <div class="field field--name-field-menu-reference-left field--type-entity-reference field--label-hidden field--item">
+            <nav aria-label="COSI">
+        <ul class="menu menu--cosi nav">
+                      <li class="first"
+        >
+                                        <a href="/cosi" data-drupal-link-system-path="node/13076">CO Opportunity Scholarship Initiative</a>
+              </li>
+                      <li class="expanded dropdown active active-trail"
+                  aria-expanded=
+                      "true"
+                  >
+                                                                    <a href="/about-cosi" class="dropdown-toggle active-trail" data-toggle="dropdown" data-drupal-link-system-path="node/11221">About</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first"
+        >
+                                        <a href="/cosi-team" data-drupal-link-system-path="node/11226">Our Team</a>
+              </li>
+                      <li class="active active-trail"
+        >
+                                        <a href="/cosi-board" class="active-trail is-active" data-drupal-link-system-path="node/11251" aria-current="page">COSI Board &amp; Meetings</a>
+              </li>
+                      <li
+        >
+                                        <a href="/cosi-press-releases" data-drupal-link-system-path="node/11256">Media</a>
+              </li>
+                      <li
+        >
+                                        <a href="/cosi-symposium" title="COSI Symposium" data-drupal-link-system-path="node/12401">COSI Symposium</a>
+              </li>
+                      <li class="last"
+        >
+                                        <a href="/legislative-initiative" data-drupal-link-system-path="node/11261">Legislative</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li class="expanded dropdown"
+                  aria-expanded=
+                      "true"
+                  >
+                                                                    <a href="/apply-for-cosi-grants" class="dropdown-toggle" data-toggle="dropdown" data-drupal-link-system-path="node/13356">Apply for Grants</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first"
+        >
+                                        <a href="/career-launch-grant" data-drupal-link-system-path="node/13421">Career Launch Grant</a>
+              </li>
+                      <li class="last"
+        >
+                                        <a href="/matching-student-scholarship-grant-application" data-drupal-link-system-path="node/11416">2025-2026 MSS Grant Application</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li class="expanded dropdown"
+                  aria-expanded=
+                      "true"
+                  >
+                                                                    <a href="/for-cosi-providers" class="dropdown-toggle" data-toggle="dropdown" data-drupal-link-system-path="node/12971">Grantee Resources</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="expanded dropdown first"
+                  aria-expanded=
+                      "true"
+                  >
+                                        <a href="/matching-student-scholarship-grants" data-drupal-link-system-path="node/11206">Matching Student Scholarship Grants</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first"
+        >
+                                        <a href="/current-providers" data-drupal-link-system-path="node/11326">Current Grantees</a>
+              </li>
+                      <li class="last"
+        >
+                                        <a href="/mss-past-awards" data-drupal-link-system-path="node/11431">MSS Awards</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li class="expanded dropdown"
+                  aria-expanded=
+                      "true"
+                  >
+                                        <a href="/community-partner-program-grants" data-drupal-link-system-path="node/11211">Community Partner Program Grants</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first"
+        >
+                                        <a href="/postsecondary-program" title="CPP Postsecondary Grantee" data-drupal-link-system-path="node/12151">Postsecondary Program</a>
+              </li>
+                      <li class="last"
+        >
+                                        <a href="/pre-collegiate-program" title="Pre-Collegiate Program" data-drupal-link-system-path="node/11386">Pre-Collegiate Program</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li class="expanded dropdown"
+                  aria-expanded=
+                      "true"
+
+4000
+                  >
+                                        <a href="/career-launch-grant-provider" data-drupal-link-system-path="node/13676">Career Launch Grantees</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first last"
+        >
+                                        <a href="/career-launch-awards" data-drupal-link-system-path="node/13646">Career Launch Awards</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li
+        >
+                                        <a href="/finish-what-you-started-provider" data-drupal-link-system-path="node/11586">Finish What You Started - Grantees</a>
+              </li>
+                      <li
+        >
+                                        <a href="/fund-my-future" data-drupal-link-system-path="node/12106">Fund My Future</a>
+              </li>
+                      <li
+        >
+                                        <a href="/cosi-youth-mentorship-scholarship-program" data-drupal-link-system-path="node/13336">Youth Mentorship Scholarship Program</a>
+              </li>
+                      <li class="last"
+        >
+                                        <a href="/cosi-resources" data-drupal-link-system-path="node/11681">COSI Resources</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li
+        >
+                                        <a href="/achieve" data-drupal-link-system-path="node/13501">COSI Achieve</a>
+              </li>
+                      <li
+        >
+                                        <a href="https://cdhe.colorado.gov/cosi-asap">COSI ASAP</a>
+              </li>
+                      <li class="last"
+        >
+                                        <a href="/colorado-second-chance-scholarship-program" data-drupal-link-system-path="node/10956">Second Chance Scholarship Program</a>
+              </li>
+        </ul>
+          </nav>
+      
+</div>
+      
+  </section>
+
+
+  </div>
+
+                </aside>
+                                                              <section class="col-sm-9">
+                                                              <div class="highlighted">  <div class="region region-highlighted">
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+  </div>
+</div>
+                                                                                                                        
+                                                                          
+
+  <div class="region region-content" >
+      
+<div class="page full clearfix">
+
+  
+    
+
+  
+  <div>
+    
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><img src="/sites/highered/files/inline-images/%2BCOSI%20Day%20group%20shot%201.png" data-entity-uuid="21fcb77f-4a94-40aa-adc7-908f1cba370b" data-entity-type="file" alt="Group of 100 COSI stakeholders fill the stairs at the Colorado State Capitol" width="824" height="549" class="align-center"><p>The Colorado Opportunity Scholarship Initiative (COSI) Board serves as an advisory body under section 23-3.3-1004 C.R.S., guiding the development, administration, and sustainability of the Initiative. The Board is responsible for establishing rules, evaluating program effectiveness, and identifying funding sources. Its purpose is to advise on program growth to support Colorado students in accessing, persisting through, and succeeding in postsecondary education and the workforce. The Board also works to align public and private resources to build a sustainable scholarship fund, while advancing strategies that improve credential completion, foster community partnerships, and demonstrate impact through data-driven results.&nbsp;</p></div>
+      
+      <div>
+
+
+
+
+
+
+
+
+<div class= "paragraph--bp-accordion-container accordion-wrapper container">
+  
+    <button type="button" class="btn bp-accordion-button expand-all" title="Click to expand all accordions in this section.">
+      Expand All
+    </button>
+  
+    <div class="paragraph paragraph--type--bp-accordion paragraph--view-mode--default" id="accordion-17281">
+    <div class="paragraph__column">
+      
+      <div class="card panel panel-default">
+                                                                                                                                                                                                                                                                                                                                                                                    <h2 class="card-header panel-heading color__brand-dark-blue" id="heading-accordion-17281-1">
+              <div class="panel-title">
+
+                <button class=" accordion-button button collapsed " data-toggle="collapse" data-parent="accordion-17281" href="#collapse-accordion-17281-1" aria-controls="collapse-accordion-17281-1">
+                                    <span class="accordion-toggle"></span>
+                  COSI Advisory Board Role
+                </button>
+              </div>
+            </h2>
+            <div id="collapse-accordion-17281-1" class="card-block panel-collapse collapse" role="region" aria-labelledby="heading-accordion-17281-1">
+                                                                                                                                                            
+
+
+    
+    
+
+    
+    
+    <div class="paragraph paragraph--type--section-body paragraph--view-mode--default">
+                <div class="paragraph__column">          
+            
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><p>The Board shall serve as an advisory board in accordance with section 23-3.3-1004 C.R.S.. The Board's responsibility is to carry out the following duties:</p><ul><li>Promulgate rules for administration of the Initiative. Including student and grantee eligibility, policies guiding the use of funds appropriated to the Initiative, and criteria for evaluating the effectiveness of the program</li><li>Identify and consider the feasibility of potential funding sources for sustainability of the Initiative.</li></ul><p>The purpose of the Board will be to advise direction of program development and growth in order to (1) foster the development of scholarships that promote the academic achievement and successful placement of Colorado students in the workforce; (2) develop connections and community partnerships to ensure that every Colorado student has the support needed to enter a postsecondary opportunity, persist and succeed in the workforce; and (3) to match non-profit and private financial resources with public resources from the Colorado Opportunity Scholarship Fund in order to create a sustainable corpus to fund scholarship awards in future years.</p><p>In addition, the Board agrees that the following goals are consistent with the Legislature's intent in enacting the Colorado Opportunity Scholarship Initiative:</p><ul><li>Increase and improve the network of promising strategies aimed at postsecondary certificate and degree completion</li><li>leverage state funds through community partnerships and build a sustainable corpus of future scholarship awards.</li><li>deliver results through program progress data and demonstrate the compelling valued proposition for investors</li><li>support communities with tools, resources, and assistance to help encourage coordinated efforts&nbsp;</li></ul></div>
+      
+        </div>
+            </div>  
+
+                          </div>
+                                                                                                        <h2 class="card-header panel-heading color__brand-dark-blue" id="heading-accordion-17281-2">
+              <div class="panel-title">
+
+                <button class=" accordion-button button collapsed " data-toggle="collapse" data-parent="accordion-17281" href="#collapse-accordion-17281-2" aria-controls="collapse-accordion-17281-2">
+                                    <span class="accordion-toggle"></span>
+                  Board Structure
+                </button>
+              </div>
+            </h2>
+            <div id="collapse-accordion-17281-2" class="card-block panel-collapse collapse" role="region" aria-labelledby="heading-accordion-17281-2">
+                                                                                                                                                            
+
+
+    
+    
+
+    
+    
+    <div class="paragraph paragraph--type--section-body paragraph--view-mode--default">
+                <div class="paragraph__column">          
+            
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><p>The Board consists of fifteen members appointed as follows:</p><p>Seven persons to be appointed jointly by the executive director of the department of labor and employment or his or her designee and the executive director of the department of higher education or his or her designee, including:</p><ul><li>One person representing the four-year research institutions of higher education in the state;</li><li>One person representing a four-year postsecondary institutions in the state;</li><li>One person representing the community colleges and area technical colleges of the state;</li><li>One person representing workforce centers;</li><li>One person representing economic development corporations;</li><li>One person who is a current or former participant of the initiative for a two­ year public institution of higher education; and</li><li>One person who is a current or former participant of the initiative for a four­ year public institution of higher education; and</li></ul><p>Four persons from the state work force development council created in section 24- 46.3-101, C.R.S., to be appointed by the executive director of the department of labor and employment or his or her designee; and</p><p>Four persons, either commissioners of the Colorado commission on higher education created in section 23-1-102, C.R.S., members of the advisory committee to the Colorado commission on higher education created in section 23-1-103, C.R.S., or any combination thereof, to be appointed by the executive director of the department of higher education or his or her designee.&nbsp;</p></div>
+      
+        </div>
+            </div>  
+
+                          </div>
+                                                                                                        <h2 class="card-header panel-heading color__brand-dark-blue" id="heading-accordion-17281-3">
+              <div class="panel-title">
+
+                <button class=" accordion-button button collapsed " data-toggle="collapse" data-parent="accordion-17281" href="#collapse-accordion-17281-3" aria-controls="collapse-accordion-17281-3">
+                                    <span class="accordion-toggle"></span>
+                  Meet the COSI Advisory Board
+                </button>
+              </div>
+            </h2>
+            <div id="collapse-accordion-17281-3" class="card-block panel-collapse collapse" role="region" aria-labelledby="heading-accordion-17281-3">
+                                                                                                                                                            
+
+
+    
+    
+
+    
+    
+    <div class="paragraph paragraph--type--section-body paragraph--view-mode--default">
+                <div class="paragraph__column">          
+            
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><table class="table" style="width:100%;"><tbody><tr><td><img src="/sites/highered/files/inline-images/Ana-Temu-Otting.jpg" data-entity-uuid="e48839ea-9fa4-4591-bdbf-4573f6a6b7a6" data-entity-type="file" alt="Women with long dark hair smiling " width="197" height="205"></td><td><strong>Ana Temu-Otting</strong><br>Chair, Representing: Colorado Commission of Higher Education &nbsp;</td><td><img src="/sites/highered/files/inline-images/kim_woodworth_1.jpg" data-entity-uuid="a2b52d3e-dc35-4a56-901f-f72309711308" data-entity-type="file" alt="Woman with long blonde hair crossing arms and smiling" width="208" height="208" class="align-left"></td><td><strong>Kim Woodworth</strong><br>Vice Chair, Representing: Economic Development Corporations&nbsp;</td></tr><tr><td><img src="/sites/highered/files/inline-images/daniel_bala_0.jpg" data-entity-uuid="9a230db6-b43c-4293-b939-f5e0fafb0e1f" data-entity-type="file" alt="image of Daniel Bala" width="205" height="205"></td><td><strong>Daniel Bala</strong><br>Representing: Current or former participant of a two-year institution&nbsp;</td><td><img src="/sites/highered/files/inline-images/Ryan%20Barone%20Use.png" data-entity-uuid="114f9340-3b20-40b3-b9ed-f07619dc1f40" data-entity-type="file" alt="Man with beard smiling in a suit" width="227" height="182"></td><td><strong>Dr. Ryan Barone</strong><br>Representing a four-year institution</td></tr><tr><td><img src="/sites/highered/files/inline-images/Chancellor%20DeSanctis.png" data-entity-uuid="4a0b944b-a14a-4498-bbbd-3a01a4e98ac9" data-entity-type="file" alt="Woman with long blonde hair and red lipstick smiling in a blue suit" width="175" height="193" class="align-center"></td><td><strong>Chancellor Marielena DeSanctis</strong><br>Representing: Colorado Community College System</td><td><img src="/sites/highered/files/inline-images/Lisandra%20Gonzales%20crop2.jpeg" data-entity-uuid="34ccd05f-6932-4407-8749-388565481d68" data-entity-type="file" alt="Women with long wavy brown hair smiling in a red suit" width="201" height="182" class="align-center"></td><td><strong>Lisandra Gonzales</strong><br>Representing: Colorado Commission on Higher Education</td></tr><tr><td><img src="/sites/highered/files/inline-images/Nahum%20Kisner%20_0.png" data-entity-uuid="381c3761-e0de-441b-a548-601fe54fe003" data-entity-type="file" alt="Black man smiling in a dress shirt and tie" width="197" height="200" class="align-center"></td><td><strong>Nahum Kisner</strong><br>Representing: a 4-year Institution</td><td><img src="/sites/highered/files/inline-images/Suzie%20Miller.png" data-entity-uuid="08789802-a452-49ba-9969-e3357d8d87c2" data-entity-type="file" alt="Woman with long curly brown hair smiling" width="195" height="209" class="align-center"></td><td><p><strong>Suzie Miller&nbsp;</strong></p><p>Representing: Workforce centers&nbsp;</p></td></tr><tr><td><img src="/sites/highered/files/inline-images/Aaron%20Miltenburger.png" data-entity-uuid="56ab7466-023b-426f-89e2-0db9a7f86b7e" data-entity-type="file" alt="black and white image of a man with glasses smiling in a suit" width="200" height="200" class="align-center"></td><td><p><strong>Aaron Miltenberger</strong></p><p>Representing: Colorado Workforce Development Council&nbsp;</p></td><td><img src="/sites/highered/files/inline-images/Angeles%20Ortega.png" data-entity-uuid="445cdfec-fbc8-485c-a22f-f7bfb815abea" data-entity-type="file" alt="Woman with short grey hair smiling in a suit" width="204" height="197" class="align-center"></td><td><p><strong>Angeles Ortega</strong></p><p>Representing: Colorado Workforce Development Council&nbsp;</p></td></tr><tr><td><img src="/sites/highered/files/inline-images/Dr.%20Dedrick%20Sims%20website.JPG" data-entity-uuid="de5dfd02-841a-4d4f-8aa1-7690d57da952" data-entity-type="file" alt="Black man with short grey hair smiling in a grey suit and striped red tie" width="194" height="219" class="align-center"></td><td><strong>Dr. Dedrick Sims</strong><br>Representing: Colorado Workforce Development Council</td><td><img src="/sites/highered/files/inline-images/eric_tucker.jpeg" data-entity-uuid="f37a5521-144f-4a1d-bc4e-7706d4ab1d21" data-entity-type="file" alt="Bald black man smiling in a suit and tie" width="220" height="220" class="align-center"></td><td><strong>Dr. Eric Tucker</strong><br>Representing: Colorado Commission on Higher Education</td></tr></tbody></table></div>
+      
+        </div>
+            </div>  
+
+                          </div>
+                                                                                                        <h2 class="card-head
+3ff8
+er panel-heading color__brand-dark-blue" id="heading-accordion-17281-4">
+              <div class="panel-title">
+
+                <button class=" accordion-button button collapsed " data-toggle="collapse" data-parent="accordion-17281" href="#collapse-accordion-17281-4" aria-controls="collapse-accordion-17281-4">
+                                    <span class="accordion-toggle"></span>
+                  Meetings and Agendas
+                </button>
+              </div>
+            </h2>
+            <div id="collapse-accordion-17281-4" class="card-block panel-collapse collapse" role="region" aria-labelledby="heading-accordion-17281-4">
+                                                                                                                                                            
+
+
+    
+    
+
+    
+    
+    <div class="paragraph paragraph--type--section-body paragraph--view-mode--default">
+                <div class="paragraph__column">          
+            
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><p>The COSI Board is scheduled to meet on the following date. <span data-teams="true">September meetings are full day from 9am-4 pm and all others are 8-10am.</span></p><p>&nbsp;</p><p><strong>2026:</strong></p><ul><li>March 13, 2026</li><li>June 26, 2026</li><li>September 11, 2026</li><li>December 11, 2026&nbsp;</li></ul><p><strong>2027:</strong></p><ul><li>March 12, 2027</li><li>June 25, 2027</li><li>September 10, 2027</li><li>December 10, 2027&nbsp;</li></ul><p><strong>2028:</strong></p><ul><li>March 10, 2028</li><li>June 23, 2028</li><li>September 8, 2028</li><li>December 8, 2028</li></ul><p>The agenda for each board meeting, including meeting links and access to board preparation materials, will be posted in the link below approximately two weeks prior to the meeting. &nbsp;</p><p><a class="btn btn-primary btn-lg" href="https://drive.google.com/drive/u/1/folders/10LmR3DPthNn32y_nZ31_REZAJRKAQD9s " target="_blank"><span class="text">Board Agendas</span></a></p></div>
+      
+        </div>
+            </div>  
+
+                          </div>
+                                                            </div>
+    </div>
+  </div>
+</div>
+</div>
+  
+  </div>
+
+</div>
+
+
+  </div>
+
+                          </section>
+                                  </div>
+      </div>
+    </main>
+  </div>
+<footer>
+                  <div class="footer__content-footer color__brand-dark-blue">
+              <div class="container">
+                    <div class="region region-footer">
+    <section id="block-blockmainfooter" class="block block-block-content block-block-content8e0f4fc5-1848-4e37-892d-08efb5472307 clearfix">
+  
+    
+
+      
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><div class="row" style="align-items:center;display:flex;margin-top:20px;"><div class="col-md-3 col-sm-12"><p><img src="https://cdhe.colorado.gov/sites/highered/files/styles/flexslider_full/public/co-cdhe.png" alt="Colorado Department of Higher Education Logo" width="100%" height="100%"></p></div><div class="col-md-1 col-sm-12">&nbsp;</div><div class="col-md-4 col-sm-12"><p>&nbsp;</p><h2 style="font-size:calc(.9rem + 1vmin);margin-bottom:0;">Our Mission</h2><p>We support students, advocate and develop policies to maximize higher education opportunities for all.<br>&nbsp;</p><h2 style="font-size:calc(.9rem + 1vmin);margin-bottom:0;margin-top:0;">Our Vision</h2><p>All Coloradans will have an education beyond high school to pursue their dreams and improve our communities.</p></div><div class="col-md-1 col-sm-12">&nbsp;</div><div class="col-md-3 col-sm-12"><h2 style="font-size:calc(1.1rem + 1vmin);"><a href="/about-us/contact-us" data-entity-type="node" data-entity-uuid="390fb6ac-3549-44cb-afac-9619b8ed9c1d" data-entity-substitution="canonical" title="Contact Us">Contact Us</a></h2><p>Colorado Department of Higher Education<br>1600 Broadway, Suite 2200<br>Denver, CO 80202</p><p>Main: <a class="white" href="tel:+3038623001">(303) 862-3001</a><br>email: <a href="mailto:questions@dhe.state.co.us">questions@dhe.state.co.us</a>&nbsp;</p></div></div><div class="row"><style type="text/css">.region-custom-footer .block-social-media-links .row ul {
+                                            margin-bottom: 0;
+                                            display: none;
+                                        }
+                                        </style><div class="col-md-12 col-sm-12"><hr><p style="font-size:.9em;">The State of Colorado is committed to providing equitable access to our services to all Coloradans. Our ongoing accessibility effort works towards being in line with the Web Content Accessibility Guidelines (WCAG) version 2.1, level AA criteria. We welcome comments on how to improve this website’s accessibility for users with disabilities and for requests for accommodations to any State of Colorado services. Please submit <a style="color:#fff;" href="/website-feedback">questions or comments via this form</a>.</p><p style="font-size:.9em;">Submit questions, make an accommodation request, or file an Accessibility Discrimination Complaint via this <a style="color:#fff;" href="https://cdhe.colorado.gov/website-feedback">accessibility form</a> or via email to <a href="mailto:accessibility@dhe.state.co.us">accessibility@dhe.state.co.us</a>.</p><p style="font-size:.9em;"><a href="https://cdhe.colorado.gov/privacy">&nbsp;Privacy Policy&nbsp;</a></p></div></div></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+
+    
+    
+    <div class="paragraph paragraph--type--card-open-embed paragraph--view-mode--default">
+                <div class="paragraph__column">          
+            
+  <div class="field field--name-field-open-embed field--type-text-long field--label-visually_hidden">
+              <div class="field--item"><style>
+.btn-slate.border-color {color:#515861 !important;border:0.0625rem solid #515861 !important;}
+.btn-dark-blue.bg-color {background-color:#022952;}
+table tbody tr:nth-child(even) {
+    background-color: #EDF2F7 !important;}
+.cdhe {font-size:calc(1.0rem + 1vmin);}
+.top-nav.color__brand-dark-blue, .top-nav ul.sf-menu li.color__brand-dark-blue, .paragraph--type--bp-columns.color__brand-dark-blue {background:#022952;}
+.view-article-blocks .views-row .views-field-title .field-content {font-size:.9em !important;} }
+
+.btn-slate.border-color {border: 0.0625rem solid #515961 !important;color:#515961 !important;}
+.region-custom-footer .block-social-media-links .row ul {
+    display: none;
+    margin-bottom: 0;
+}
+.slick-dots li button:focus {outline-color:#062F4F;}
+
+.btn-default {color:#515961 !important;border-color:#515961 !important;}
+.btn-default:hover, .btn-default:focus {background-color:#515961 !important;}
+.btn-slate a:hover {color:#fff !important;}
+.paragraph__card.color__slate {background:#515961;}
+.screen-reader-only {
+  position: absolute;
+  width: 1px;
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+  white-space: nowrap;
+}
+.footer__content-footer.color__brand-dark-blue {background:#022952;}
+.paragraph__title.color__brand-dark-blue, .paragraph__card.color__brand-dark-blue, .top-nav.color__brand-dark-blue, .top-nav ul.sf-menu li.color__brand-dark-blue, .paragraph--type--card-icon.color__brand-dark-blue, .field--name-field-card-title.color__brand-dark-blue, .field--name-field-card-body.color__brand-dark-blue, .field--name-field-row-title.color__brand-dark-blue, .field--name-field-icon svg.color__brand-dark-blue, .global__footer-color.color__brand-dark-blue, .footer__content-footer.color__brand-dark-blue, .footer__global-footer--links li.color__brand-dark-blue, .footer__global-footer--links li a.color__brand-dark-blue, .jumbo_slide__title.color__brand-dark-blue, .jumbo_slide__body.color__brand-dark-blue, .panel-default .panel-heading.color__brand-dark-blue {background:#022952;}
+.region-jumbotron {background:#fff;}
+.paragraph__title.color__brand-tree-green, .paragraph__card.color__brand-tree-green {background:#6cbf49;color:#000;}
+.paragraph__title.color__charcoal, .paragraph__card.color__charcoal {background:#515961;}
+.paragraph__title.color__sky-blue, .paragraph__card.color__sky-blue {background:#47a1cf;color:#000;}
+.paragraph__title.color__brand-dark-blue, .paragraph__card.color__brand-dark-blue {background:#022952;}
+.footer__global-footer {background-color:#4e4e4e;}
+#block-socialmedialinks {display:none;}
+.u-floatLeft {display:none;}
+body {font-size: 1.1em;
+    line-height: 1.5;}
+.testimonial {color:#022954;font-size:1.2em;}
+.name {color:#444;margin-bottom:0;}
+.testimonial-title {color:#444;margin-top:0;margin-left:17px;font-size:0.9em;}
+
+.card {
+  position: relative;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  /*min-width: 90px;
+  max-width: 550px;*/
+  width: 100%;
+  word-wrap: break-word;
+  background-color: #fff;
+  background-clip: border-box;
+  border: 1px solid rgba(0, 0, 0, 0.125);
+  border-radius: 0.25rem;
+}
+.division {font-size:1.7em;padding-left:5px;font-family:"museo-sans",sans-serif;font-weight:300 !important;border-bottom:3px solid #ccc;padding: 0 0 5px 0;margin-top: 11px;line-height: 1.5;}
+.right {text-align:right;}
+.card-body {
+  -ms-flex: 1 1 auto;
+  flex: 1 1 auto;
+  padding: 0 15px;
+  color: #ffffff;
+  vertical-align: middle;
+}
+
+.card-body h3{
+  color: #ffffff;
+position: initial;
+  font-size: 1.3em;
+  text-transform: inherit;
+  margin-top: 0 !important;
+}
+.screen-reader-only {
+  position: absolute;
+  width: 1px;
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+  white-space: nowrap;
+}
+.card-body h3 a, .card-body h3 a:hover {
+  color: #ffffff;
+position:initial;
+  font-family: 'Trebuchet MS Regular';
+text-decoration:none;
+}
+
+.card-body.focus-height{
+  padding: 15px;}
+
+.card-body.blue{
+  background-color: #022952;
+}
+.card-body.dkblue{
+  background-color: #01203f;
+}
+.card-body.green{
+  background-color: #6cbf49;
+  }
+.card-body.dkgreen{
+  background-color: #58AE32;
+  }
+.card-body.dkcharcoal{
+  background-color: #444d54;
+  }
+.card-body.charcoal{
+  background-color: #515961;
+  }
+.card-title {
+  margin-bottom: 0.75rem;
+margin-top:0px;
+  font-weight:500;
+  letter-spacing: 1px;
+  font-size:1.4em;
+}
+
+.card-subtitle {
+  margin-top: -0.375rem;
+  margin-bottom: 0;
+}
+
+.card-text:last-child {
+  margin-bottom: 0;
+}
+
+.card-link:hover {
+  text-decoration: none;
+}
+.card-header:first-child {
+  border-radius: calc(0.25rem - 1px) calc(0.25rem - 1px) 0 0;
+}
+
+.card-img,
+.card-img-top,
+.card-img-bottom {
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  width: 100%;
+}
+
+.card-img,
+.card-img-top {
+  border-top-left-radius: calc(0.25rem - 1px);
+  border-top-right-radius: calc(0.25rem - 1px);
+}
+
+.card-img,
+.card-img-bottom {
+  border-bottom-right-radius: calc(0.25rem - 1px);
+  border-bottom-left-radius: calc(0.25rem - 1px);
+}.row.display-flex {
+  display: flex;
+  flex-wrap: wrap;
+}
+.row.display-flex > [class*='col-'] {
+  flex-grow: 1;
+}
+.webform-flexbox .webform-flexbox {margin: 0;}
+.box {
+    height: 100%;
+}
+.view-jumbo-sliders .slider-link, .page-node-type-jumbo-slides .slider-link a:focus {color:#fff;}
+.region-custom-footer .block-social-media-links .row ul {
+    margin-bottom: 0;
+    display: none;
+}
+.field--name-field-card-title {font-weight:300 !important;}
+.tighten {font-size:1.3em !important;}
+.region-content :not(.region-footer) .paragraph .paragraph__column .paragraph__column--container-wrapper .paragraph--type--card-basic .paragraph__column .paragraph__title .field--name-field-card-title {font-size:.9em;padding-left:5px;}
+.view-article-blocks .views-row .views-field-created {color:#444;}
+h2, .h2 {font-size: calc(1.5rem + 1vmin);}
+h3, .h3 {font-size: calc(1.3rem + 1vmin);}
+h4, .h4 {font-size: calc(1.1rem + 1vmin);}
+h5, .h5 {font-size: calc(.9rem + 1vmin);}
+h6, .h6 {font-size: calc(.7rem + 1vmin);}
+
+ }
+</style></div>
+          </div>
+
+        </div>
+            </div>  
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+  
+  </section>
+
+<section id="block-ci-xy-socialmedialinks" class="block-social-media-links block block-social-media-links-block clearfix">
+  
+    
+
+      
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-sm-4"> 
+          <ul class="social-media-links--platforms platforms inline horizontal">
+                          <li>
+                <a href="https://www.facebook.com/cohighered"  >
+                  <span class='fab fa-facebook fa-2x'></span>
+                </a>
+
+                              </li>
+                          <li>
+                <a href="https://www.instagram.com/cohighered"  >
+                  <span class='fab fa-instagram fa-2x'></span>
+                </a>
+
+                              </li>
+                          <li>
+                <a href="https://www.linkedin.com/company/cohighered"  >
+                  <span class='fab fa-linkedin fa-2x'></span>
+                </a>
+
+                              </li>
+                          <li>
+                <a href="https://x.com/CoHigherEd"  >
+                  <span class='fab fa-x-twitter fa-2x'></span>
+                </a>
+
+                              </li>
+                          <li>
+                <a href="https://www.youtube.com/channel/UCgC2ZAEDYb1JRpId9d8os_g "  >
+                  <span class='fab fa-youtube fa-2x'></span>
+                </a>
+
+                              </li>
+                      </ul>
+        </div>
+    </div>
+</div>
+  </section>
+
+
+  </div>
+
+                  <div style="display:none">
+                    <p>placeholder</p>
+                    </div>
+
+              </div>
+          </div>
+          
+          <div class="global__footer-color color__brand-dark-blue">
+          <div class="footer__global-footer">
+              <div class="container">
+                  <div class="row">
+                      <div class="col-lg-9">
+                          <ul class="footer__global-footer--links">
+                              <li>&#169; 2026 State of Colorado</li>
+                              <li><a href="https://data.colorado.gov/stories/s/fjyf-bdat">Transparency Online</a></li>
+                              <li><a href="https://www.colorado.gov/general-notices">General Notices</a></li>
+                          </ul>
+                      </div>
+                      <div class="col-lg-3">
+                          <div class="footer__logo">
+                              <a class="logo--cogov" aria-label="Colorado Official State Web Portal" href="https://www.colorado.gov">Colorado Official State Web Portal</a>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </footer>
+
+
+
+  </div>
+
+    </div>
+        <div id="disable_messages-debug-div" style="display:none;">
+      <pre></pre>
+    </div>
+    <script src="/sites/g/files/lrnvjt4296/themes/site/ci_xy/js/jquery-3.7.1.min.js?v=3.7.1"></script>
+<script src="/sites/g/files/lrnvjt4296/files/js/js_taQ-lWAy4Bc9ZXfujuVQzgqNrPWlb-pk7Pbl1Ejt6qw.js?scope=footer&amp;delta=1&amp;language=en&amp;theme=ci_xy&amp;include=eJxlkeGSwiAMhF-IyuPcTybQFGOBMCFaffujeq3V-wO73wZmGTyzNhWo1m_KVUFHhdTsyFaufEM5EGVOStUcjoFA7OLcrK8DhMAyEhcTyMGYqThdEOZmn2Z4mWcoSiGha6jXaj_cGusZMzqu2u9q9husE_f
+6b3
+Hu_zQglDVjcfEHtLQ9JGoxD_YEoV5WN8jNGIfnXEkZXF7Z7ur0yRcFMtopr7Dgo0z2oM-tVs0kTn2zqGhfcmufkBRMsi8pQrRxr58-xNc4P4Js1HvMkbIWK7WQ0OzoJ9Ysnv_wD_yC87YtiA"></script>
+<script src="/modules/contrib/bootstrap_paragraphs/js/bootstrap-paragraphs-accordion.js?tp1fk9"></script>
+<script src="/sites/g/files/lrnvjt4296/files/js/js_lKeit_NvYwKpYmrsefs_8hPkHJxU7PkP09sPWRrYjis.js?scope=footer&amp;delta=3&amp;language=en&amp;theme=ci_xy&amp;include=eJxlkeGSwiAMhF-IyuPcTybQFGOBMCFaffujeq3V-wO73wZmGTyzNhWo1m_KVUFHhdTsyFaufEM5EGVOStUcjoFA7OLcrK8DhMAyEhcTyMGYqThdEOZmn2Z4mWcoSiGha6jXaj_cGusZMzqu2u9q9husE_fHu_zQglDVjcfEHtLQ9JGoxD_YEoV5WN8jNGIfnXEkZXF7Z7ur0yRcFMtopr7Dgo0z2oM-tVs0kTn2zqGhfcmufkBRMsi8pQrRxr58-xNc4P4Js1HvMkbIWK7WQ0OzoJ9Ysnv_wD_yC87YtiA"></script>
+<script src="/modules/contrib/ckeditor_accordion/js/accordion.frontend.min.js?tp1fk9"></script>
+<script src="/sites/g/files/lrnvjt4296/files/js/js_xyhGm1cJnY63ib_P2ddIiF4NB_Q_v3xrhG2M-QZ7ies.js?scope=footer&amp;delta=5&amp;language=en&amp;theme=ci_xy&amp;include=eJxlkeGSwiAMhF-IyuPcTybQFGOBMCFaffujeq3V-wO73wZmGTyzNhWo1m_KVUFHhdTsyFaufEM5EGVOStUcjoFA7OLcrK8DhMAyEhcTyMGYqThdEOZmn2Z4mWcoSiGha6jXaj_cGusZMzqu2u9q9husE_fHu_zQglDVjcfEHtLQ9JGoxD_YEoV5WN8jNGIfnXEkZXF7Z7ur0yRcFMtopr7Dgo0z2oM-tVs0kTn2zqGhfcmufkBRMsi8pQrRxr58-xNc4P4Js1HvMkbIWK7WQ0OzoJ9Ysnv_wD_yC87YtiA"></script>
+
+    <script type="text/javascript">
+      /*<![CDATA[*/
+      (function() {
+      var sz = document.createElement('script'); sz.type = 'text/javascript'; sz.async = true;
+      sz.src = 'https://siteimproveanalytics.com/js/siteanalyze_6340083.js';
+      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz, s);
+      })();
+      /*]]>*/
+    </script>
+  </body>
+  </html>
+
+0
+

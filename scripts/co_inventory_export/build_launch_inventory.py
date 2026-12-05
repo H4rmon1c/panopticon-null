@@ -41,6 +41,7 @@ ARTIFACTS = {
     "robots_blocked_cdphe_sources": "fixtures/co-inventory/statewide/robots-blocked-cdphe-sources.json",
     "robots_blocked_dpo_sources": "fixtures/co-inventory/statewide/robots-blocked-dpo-sources.json",
     "robots_blocked_mixed_sources": "fixtures/co-inventory/statewide/robots-blocked-mixed-sources.json",
+    "robots_blocked_sweep_sources": "fixtures/co-inventory/statewide/robots-blocked-sweep-sources.json",
     "public_snapshot": "web/panopticon-terminal/public/public-snapshot.json",
     "research_signals": "web/panopticon-terminal/public/research-signals.json",
     "geography": "web/panopticon-terminal/geography/colorado-jurisdictions.json",
@@ -79,6 +80,7 @@ def build() -> dict:
     robots_blocked_cdphe_sources = loaded["robots_blocked_cdphe_sources"]
     robots_blocked_dpo_sources = loaded["robots_blocked_dpo_sources"]
     robots_blocked_mixed_sources = loaded["robots_blocked_mixed_sources"]
+    robots_blocked_sweep_sources = loaded["robots_blocked_sweep_sources"]
 
     classes = []
     for register in registers:
@@ -213,6 +215,22 @@ def build() -> dict:
                     "unlinked_bodies": board_packet["triage"]["unlinked_bodies"]["count"],
                 },
             },
+            "robots_blocked_sweep_batch": {
+                "in_batch": robots_blocked_sweep_sources["totals"]["in_batch"],
+                "with_independent_official_source": robots_blocked_sweep_sources["totals"]["verified"],
+                "unresolved": robots_blocked_sweep_sources["totals"]["unresolved"],
+            },
+            "robots_blocked_total": {
+                "in_register": board_packet["triage"]["homepage_robots_skipped"]["count"],
+                "with_independent_official_source": sum(
+                    1 for bid in board_packet["triage"]["homepage_robots_skipped"]["ids"]
+                    if any(
+                        (row.get("board_id") == bid and (row.get("state") or "").startswith("verified"))
+                        for fx in (ccdhhdb_tenant_sources, robots_blocked_oedit_sources,
+                                   robots_blocked_cdphe_sources, robots_blocked_dpo_sources,
+                                   robots_blocked_mixed_sources, robots_blocked_sweep_sources)
+                        for row in (fx.get("rows") or []))),
+            },
             "robots_blocked_mixed_batch": {
                 "in_batch": robots_blocked_mixed_sources["totals"]["in_batch"],
                 "with_independent_official_source": robots_blocked_mixed_sources["totals"]["verified"],
@@ -272,7 +290,7 @@ def build() -> dict:
             "the live DOLA lgTypeId dictionary is unavailable; 2 current type codes remain unclassified (81 Confluence Early Childhood Development Special District, 85 Front Range Passenger Rail District)",
             "of the 26 unique authority/intergovernmental DOLA candidate rows, 25 are individually verified (authorities.json) and 1 remains unresolved (Poudre Fire Authority, official site HTTP 403 from this egress, re-verified 2026-12-04)",
             "the first measured lookback is blocked: 0 of 28 candidate record sources is permitted (0 measured body-months)",
-            "88 board pages and 25 candidate links are robots-blocked; of the 23 previously unlinked board bodies, 22 now have independent official sources (19 exact-name, 3 documented name variants); 1 remains unresolved (Colorado River Adaptive Management Work Group)",
+            "88 board pages and 25 candidate links are robots-blocked; 74 of the 88 robots-blocked boards now have independent official sources (batches of 2026-12-04/05), 14 remain unresolved with demonstrated blockers; of the 23 previously unlinked board bodies, 22 now have independent official sources (19 exact-name, 3 documented name variants); 1 remains unresolved (Colorado River Adaptive Management Work Group)",
             "robots-blocked oedit family worked 2026-12-04: 4 of 6 boards (Economic Development Commission, Venture Capital Authority, Creative Industries Council, Employee Ownership Commission) have independent official sources; Tourism Board and Minority Business Advisory Council remain unresolved (CID-encoded minutes / legacy leg host unreachable)",
             "robots-blocked cdphe family closed 2026-12-04: 7 of 7 boards (State Board of Health, WQCC, SHWC, WWFOCB, Radiation Advisory Committee, Nursing Homes Innovation Grant Board, Environmental Justice Advisory Board) have accessible official CDPHE pages",
             "robots-blocked dpo family closed 2026-12-04: 19 of 19 DORA licensing boards named in the official SOS CCR numerical agency list (17 exact-name, NPATCH via the official DORA boards listing) or documented name variant (Board of Registered / State Board of Unlicensed Psychotherapists)",

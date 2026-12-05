@@ -188,3 +188,20 @@ Nine more robots-blocked register pages have independent official records
 
 Evidence: `fixtures/co-inventory/statewide/robots-blocked-mixed-sources.json` +
 `board-sources-bodies/`.
+
+## 12. Addendum (2026-12-05) — sweep of the remaining blocked pages
+
+The remaining 49 robots-blocked register pages were swept (register page
+fetched for its own internal links; first second-official page naming the
+board verified). **35 more verified, 14 unresolved with demonstrated
+blockers.** Notable: several register URLs 301-redirect to the board's
+current official page on a new host (CDE → ed.cde.state.co.us; State
+Housing Board → doh.colorado.gov), recorded as the independent source.
+
+**Global position: 74 of 88 robots-blocked boards now have independent
+official sources.** The 14 unresolved each carry a demonstrated blocker
+(no second official page with the full register name located in the sweep;
+Tourism Board additionally blocked by CID-encoded official minutes and the
+legacy leg.state.co.us host being NXDOMAIN from this egress). Evidence:
+`fixtures/co-inventory/statewide/robots-blocked-sweep-sources.json` +
+`board-sources-bodies/`.

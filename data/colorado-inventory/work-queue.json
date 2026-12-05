@@ -1,6 +1,6 @@
 {
  "schema_version": "pnull-work-queue-v1",
- "updated_at": "2026-12-05T05:35:00Z",
+ "updated_at": "2026-12-05T08:15:00Z",
  "batches": [
   {
    "id": "baseline-reproduction",
@@ -205,6 +205,18 @@
    "held": 0,
    "unresolved": 0,
    "notes": "mixed batch closed: 9 of 9 boards have independent official records (Charitable Gaming SOS agenda, CCHSE December 2026 agenda, Real Estate DRE minutes, Medical Services HCPF rule-review page, Family Medicine governor serial, Utility Consumers UCB minutes, Veterans Affairs board-meetings page, Juvenile Parole CDHS DCP page, State Board of Equalization DOLA press release). Evidence: fixtures/co-inventory/statewide/robots-blocked-mixed-sources.json."
+  },
+  {
+   "id": "robots-blocked-sweep",
+   "status": "complete",
+   "register": "board-records-review-packet.json (remaining 49 homepage_robots_skipped rows) + official second pages",
+   "bodies_added": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "unresolved": 14,
+   "notes": "sweep closed: 35 of 49 verified (including Concurrent Enrollment Advisory Board, 1192 Commission, State Housing Board (doh.colorado.gov), Financial Services Board, Rail Industry Safety Advisory Committee, Minority Business Advisory Council \u2014 closing the oedit family), 14 unresolved with demonstrated blockers. Global: 74 of 88 robots-blocked boards now have independent official sources. Evidence: fixtures/co-inventory/statewide/robots-blocked-sweep-sources.json."
   }
  ],
  "next_batch": {

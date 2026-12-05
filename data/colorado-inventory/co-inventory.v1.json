@@ -99,6 +99,11 @@
    "bytes": 11142,
    "sha256": "sha256:3215c13100501418535c14404e2e5fc970b348e7d4a7ba1775eb97aaeaa906f6"
   },
+  "robots_blocked_sweep_sources": {
+   "path": "fixtures/co-inventory/statewide/robots-blocked-sweep-sources.json",
+   "bytes": 48804,
+   "sha256": "sha256:c3f0b25bed63c217bf72b90d5c4d3f8992e523466e39318af5ff068ce544105f"
+  },
   "public_snapshot": {
    "path": "web/panopticon-terminal/public/public-snapshot.json",
    "bytes": 315500,
@@ -285,6 +290,15 @@
     "unlinked_bodies": 23
    }
   },
+  "robots_blocked_sweep_batch": {
+   "in_batch": 49,
+   "with_independent_official_source": 35,
+   "unresolved": 14
+  },
+  "robots_blocked_total": {
+   "in_register": 88,
+   "with_independent_official_source": 74
+  },
   "robots_blocked_mixed_batch": {
    "in_batch": 9,
    "with_independent_official_source": 9,
@@ -344,7 +358,7 @@
   "the live DOLA lgTypeId dictionary is unavailable; 2 current type codes remain unclassified (81 Confluence Early Childhood Development Special District, 85 Front Range Passenger Rail District)",
   "of the 26 unique authority/intergovernmental DOLA candidate rows, 25 are individually verified (authorities.json) and 1 remains unresolved (Poudre Fire Authority, official site HTTP 403 from this egress, re-verified 2026-12-04)",
   "the first measured lookback is blocked: 0 of 28 candidate record sources is permitted (0 measured body-months)",
-  "88 board pages and 25 candidate links are robots-blocked; of the 23 previously unlinked board bodies, 22 now have independent official sources (19 exact-name, 3 documented name variants); 1 remains unresolved (Colorado River Adaptive Management Work Group)",
+  "88 board pages and 25 candidate links are robots-blocked; 74 of the 88 robots-blocked boards now have independent official sources (batches of 2026-12-04/05), 14 remain unresolved with demonstrated blockers; of the 23 previously unlinked board bodies, 22 now have independent official sources (19 exact-name, 3 documented name variants); 1 remains unresolved (Colorado River Adaptive Management Work Group)",
   "robots-blocked oedit family worked 2026-12-04: 4 of 6 boards (Economic Development Commission, Venture Capital Authority, Creative Industries Council, Employee Ownership Commission) have independent official sources; Tourism Board and Minority Business Advisory Council remain unresolved (CID-encoded minutes / legacy leg host unreachable)",
   "robots-blocked cdphe family closed 2026-12-04: 7 of 7 boards (State Board of Health, WQCC, SHWC, WWFOCB, Radiation Advisory Committee, Nursing Homes Innovation Grant Board, Environmental Justice Advisory Board) have accessible official CDPHE pages",
   "robots-blocked dpo family closed 2026-12-04: 19 of 19 DORA licensing boards named in the official SOS CCR numerical agency list (17 exact-name, NPATCH via the official DORA boards listing) or documented name variant (Board of Registered / State Board of Unlicensed Psychotherapists)",
