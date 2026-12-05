@@ -1,0 +1,605 @@
+{
+ "schema_version": "pnull-district-exceptions-v1",
+ "source": {
+  "url": "https://data.colorado.gov/resource/7rar-v5z8.json (richer field selection)",
+  "retrieved_at": "2026-12-01T19:38:00Z",
+  "full_response_sha256": "sha256:92aae5cef1c9fa8190f29df97fdca396e63bbbdd9ffae6ead9c3569778aa1adf",
+  "full_response_bytes": 1277017,
+  "note": "This is the subset needed to review the 10 non-active matched rows and the 15 repeated names; the full response is hashed but not committed."
+ },
+ "non_active": {
+  "rows": [
+   {
+    "lgid": "65213",
+    "name": "Adonea Metropolitan District No. 1",
+    "lgtype_id": "6.0",
+    "lgstatus_i": "3.0",
+    "date_forme": "2004-02-03",
+    "date_disso": "2010-12-14",
+    "prev_name": null,
+    "resolution": "dissolved",
+    "basis": "official dateDisso 2010-12-14"
+   },
+   {
+    "lgid": "66659",
+    "name": "Reata Ridge Village Metropolitan District No. 2",
+    "lgtype_id": "6.0",
+    "lgstatus_i": "3.0",
+    "date_forme": "2016-05-20",
+    "date_disso": "2017-11-28",
+    "prev_name": null,
+    "resolution": "dissolved",
+    "basis": "official dateDisso 2017-11-28"
+   },
+   {
+    "lgid": "66840",
+    "name": "Donald Wescott Fire Protection District Northern Subdistrict",
+    "lgtype_id": "79.0",
+    "lgstatus_i": "3.0",
+    "date_forme": "2016-02-25",
+    "date_disso": "2023-11-30",
+    "prev_name": null,
+    "resolution": "dissolved",
+    "basis": "official dateDisso 2023-11-30"
+   },
+   {
+    "lgid": "66906",
+    "name": "East Creek Metropolitan District No. 1",
+    "lgtype_id": "6.0",
+    "lgstatus_i": "2.0",
+    "date_forme": "2018-05-29",
+    "date_disso": "2024-03-07",
+    "prev_name": null,
+    "resolution": "dissolved",
+    "basis": "official dateDisso 2024-03-07"
+   },
+   {
+    "lgid": "66907",
+    "name": "East Creek Metropolitan District No. 2",
+    "lgtype_id": "6.0",
+    "lgstatus_i": "2.0",
+    "date_forme": "2018-05-29",
+    "date_disso": "2024-03-07",
+    "prev_name": null,
+    "resolution": "dissolved",
+    "basis": "official dateDisso 2024-03-07"
+   },
+   {
+    "lgid": "67105",
+    "name": "Waterfield Metropolitan District No. 1",
+    "lgtype_id": "6.0",
+    "lgstatus_i": "3.0",
+    "date_forme": "2019-02-11",
+    "date_disso": "2021-11-08",
+    "prev_name": null,
+    "resolution": "dissolved",
+    "basis": "official dateDisso 2021-11-08"
+   },
+   {
+    "lgid": "67106",
+    "name": "Waterfield Metropolitan District No. 2",
+    "lgtype_id": "6.0",
+    "lgstatus_i": "3.0",
+    "date_forme": "2019-02-11",
+    "date_disso": "2021-11-08",
+    "prev_name": null,
+    "resolution": "dissolved",
+    "basis": "official dateDisso 2021-11-08"
+   },
+   {
+    "lgid": "67107",
+    "name": "Waterfield Metropolitan District No. 3",
+    "lgtype_id": "6.0",
+    "lgstatus_i": "3.0",
+    "date_forme": "2019-02-11",
+    "date_disso": "2021-11-08",
+    "prev_name": null,
+    "resolution": "dissolved",
+    "basis": "official dateDisso 2021-11-08"
+   },
+   {
+    "lgid": "67109",
+    "name": "Sabell Metropolitan District No. 1",
+    "lgtype_id": "6.0",
+    "lgstatus_i": "3.0",
+    "date_forme": "2019-01-24",
+    "date_disso": "2020-10-15",
+    "prev_name": null,
+    "resolution": "dissolved",
+    "basis": "official dateDisso 2020-10-15"
+   },
+   {
+    "lgid": "68053",
+    "name": "Twin Mesa Metropolitan District",
+    "lgtype_id": "6.0",
+    "lgstatus_i": "6.0",
+    "date_forme": "2024-11-06",
+    "date_disso": null,
+    "prev_name": null,
+    "resolution": "unresolved_status",
+    "basis": "source status code 6.0 with no dateDisso; code meaning is not defined in the pinned metadata"
+   }
+  ],
+  "total": 10,
+  "dissolved_resolved": 9,
+  "unresolved": 1
+ },
+ "duplicate_names": {
+  "groups": [
+   {
+    "name": "Four Mile Fire Protection District",
+    "row_count": 2,
+    "resolution": "distinct_provisional",
+    "reason": "distinct LGIDs with different formation dates or official URLs; not merged, status remains provisional",
+    "rows": [
+     {
+      "lgid": "07011",
+      "lgstatus_i": "1.0",
+      "date_forme": "1963-01-01",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Boulder",
+      "url": "fourmilefire.org"
+     },
+     {
+      "lgid": "60018",
+      "lgstatus_i": "1.0",
+      "date_forme": "1994-01-01",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Florissant",
+      "url": "www.4milefire.com"
+     }
+    ],
+    "evidence": [
+     "LGID 07011 status 1.0 formed 1963-01-01 dissolved \u2014 city Boulder",
+     "LGID 60018 status 1.0 formed 1994-01-01 dissolved \u2014 city Florissant"
+    ]
+   },
+   {
+    "name": "Mountain Vista Metropolitan District",
+    "row_count": 2,
+    "resolution": "possible_duplicate_identity",
+    "reason": "two LGIDs share the same official URL; legal identity is not established, so they stay distinct and provisional",
+    "rows": [
+     {
+      "lgid": "19072",
+      "lgstatus_i": "1.0",
+      "date_forme": "2000-01-01",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Edwards",
+      "url": "https://mountainvistamd.colorado.gov/"
+     },
+     {
+      "lgid": "65724",
+      "lgstatus_i": "1.0",
+      "date_forme": "2006-11-14",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Colorado Springs",
+      "url": "http://mountainvistamd.colorado.gov"
+     }
+    ],
+    "evidence": [
+     "LGID 19072 status 1.0 formed 2000-01-01 dissolved \u2014 city Edwards",
+     "LGID 65724 status 1.0 formed 2006-11-14 dissolved \u2014 city Colorado Springs"
+    ]
+   },
+   {
+    "name": "Forest Lakes Metropolitan District",
+    "row_count": 2,
+    "resolution": "distinct_provisional",
+    "reason": "distinct LGIDs with different formation dates or official URLs; not merged, status remains provisional",
+    "rows": [
+     {
+      "lgid": "21064",
+      "lgstatus_i": "1.0",
+      "date_forme": "1985-01-01",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Colorado Springs",
+      "url": "www.forestlakesmetrodistrict.com"
+     },
+     {
+      "lgid": "34011",
+      "lgstatus_i": "1.0",
+      "date_forme": "1973-01-01",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Bayfield",
+      "url": "www.flmd.com"
+     }
+    ],
+    "evidence": [
+     "LGID 21064 status 1.0 formed 1985-01-01 dissolved \u2014 city Colorado Springs",
+     "LGID 34011 status 1.0 formed 1973-01-01 dissolved \u2014 city Bayfield"
+    ]
+   },
+   {
+    "name": "Reserve Metropolitan District No. 1",
+    "row_count": 2,
+    "resolution": "distinct_provisional",
+    "reason": "distinct LGIDs with different formation dates or official URLs; not merged, status remains provisional",
+    "rows": [
+     {
+      "lgid": "26020",
+      "lgstatus_i": "1.0",
+      "date_forme": "2001-08-21",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Centennial",
+      "url": "reservemetrodistrict1.org/"
+     },
+     {
+      "lgid": "66510",
+      "lgstatus_i": "1.0",
+      "date_forme": "2014-11-24",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Loveland",
+      "url": "thereservemd.live"
+     }
+    ],
+    "evidence": [
+     "LGID 26020 status 1.0 formed 2001-08-21 dissolved \u2014 city Centennial",
+     "LGID 66510 status 1.0 formed 2014-11-24 dissolved \u2014 city Loveland"
+    ]
+   },
+   {
+    "name": "Reserve Metropolitan District No. 2",
+    "row_count": 2,
+    "resolution": "distinct_provisional",
+    "reason": "distinct LGIDs with different formation dates or official URLs; not merged, status remains provisional",
+    "rows": [
+     {
+      "lgid": "26021",
+      "lgstatus_i": "1.0",
+      "date_forme": "2001-08-21",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Crested Butte",
+      "url": "reservemetro.org"
+     },
+     {
+      "lgid": "66511",
+      "lgstatus_i": "1.0",
+      "date_forme": "2014-11-21",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Loveland",
+      "url": "thereservemd.live"
+     }
+    ],
+    "evidence": [
+     "LGID 26021 status 1.0 formed 2001-08-21 dissolved \u2014 city Crested Butte",
+     "LGID 66511 status 1.0 formed 2014-11-21 dissolved \u2014 city Loveland"
+    ]
+   },
+   {
+    "name": "Deer Creek Metropolitan District",
+    "row_count": 2,
+    "resolution": "distinct_provisional",
+    "reason": "distinct LGIDs with different formation dates or official URLs; not merged, status remains provisional",
+    "rows": [
+     {
+      "lgid": "30140",
+      "lgstatus_i": "1.0",
+      "date_forme": "1998-01-01",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Greenwood Village",
+      "url": "deercreekmetro.com"
+     },
+     {
+      "lgid": "47020",
+      "lgstatus_i": "1.0",
+      "date_forme": "1997-01-01",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Bailey",
+      "url": null
+     }
+    ],
+    "evidence": [
+     "LGID 30140 status 1.0 formed 1998-01-01 dissolved \u2014 city Greenwood Village",
+     "LGID 47020 status 1.0 formed 1997-01-01 dissolved \u2014 city Bailey"
+    ]
+   },
+   {
+    "name": "Fairview Cemetery District",
+    "row_count": 2,
+    "resolution": "distinct_provisional",
+    "reason": "distinct LGIDs with different formation dates or official URLs; not merged, status remains provisional",
+    "rows": [
+     {
+      "lgid": "32005",
+      "lgstatus_i": "1.0",
+      "date_forme": null,
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Burlington",
+      "url": null
+     },
+     {
+      "lgid": "42009",
+      "lgstatus_i": "1.0",
+      "date_forme": null,
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Yellow Jacket",
+      "url": null
+     }
+    ],
+    "evidence": [
+     "LGID 32005 status 1.0 formed unknown dissolved \u2014 city Burlington",
+     "LGID 42009 status 1.0 formed unknown dissolved \u2014 city Yellow Jacket"
+    ]
+   },
+   {
+    "name": "Horse Creek Metropolitan District",
+    "row_count": 2,
+    "resolution": "distinct_provisional",
+    "reason": "distinct LGIDs with different formation dates or official URLs; not merged, status remains provisional",
+    "rows": [
+     {
+      "lgid": "65178",
+      "lgstatus_i": "1.0",
+      "date_forme": "2003-11-21",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Denver",
+      "url": "http://horsecreekmd.org"
+     },
+     {
+      "lgid": "65289",
+      "lgstatus_i": "1.0",
+      "date_forme": "2004-05-19",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Lakewood",
+      "url": "http://horsecreekmd.colorado.gov"
+     }
+    ],
+    "evidence": [
+     "LGID 65178 status 1.0 formed 2003-11-21 dissolved \u2014 city Denver",
+     "LGID 65289 status 1.0 formed 2004-05-19 dissolved \u2014 city Lakewood"
+    ]
+   },
+   {
+    "name": "Mountain Shadows Metropolitan District",
+    "row_count": 2,
+    "resolution": "renamed",
+    "reason": "a pinned prevName field records the rename; identity is resolved but both LGIDs stay distinct",
+    "rows": [
+     {
+      "lgid": "65268",
+      "lgstatus_i": "1.0",
+      "date_forme": "2004-06-11",
+      "date_disso": null,
+      "prev_name": "Jefferson Center Metropolitan District No. 6",
+      "city": "Centennial",
+      "url": "mountainshadowsmetro.nabrnetwork.com"
+     },
+     {
+      "lgid": "66480",
+      "lgstatus_i": "1.0",
+      "date_forme": "2014-05-07",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Centennial",
+      "url": "WWW.mountainshadowsmd.specialdistrict.org/"
+     }
+    ],
+    "evidence": [
+     "LGID 65268 previously named Jefferson Center Metropolitan District No. 6",
+     "LGID 65268 status 1.0 formed 2004-06-11 dissolved \u2014 city Centennial",
+     "LGID 66480 status 1.0 formed 2014-05-07 dissolved \u2014 city Centennial"
+    ]
+   },
+   {
+    "name": "Highlands Metropolitan District No. 1",
+    "row_count": 2,
+    "resolution": "distinct_provisional",
+    "reason": "distinct LGIDs with different formation dates or official URLs; not merged, status remains provisional",
+    "rows": [
+     {
+      "lgid": "66033",
+      "lgstatus_i": "1.0",
+      "date_forme": "2008-06-03",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Centennial",
+      "url": "highlandsmetrodistrict1.com"
+     },
+     {
+      "lgid": "66286",
+      "lgstatus_i": "1.0",
+      "date_forme": "2010-11-09",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Loveland",
+      "url": "cospecialdistricts.com/the-highlands-metropolitan-districts-nos-1-5"
+     }
+    ],
+    "evidence": [
+     "LGID 66033 status 1.0 formed 2008-06-03 dissolved \u2014 city Centennial",
+     "LGID 66286 status 1.0 formed 2010-11-09 dissolved \u2014 city Loveland"
+    ]
+   },
+   {
+    "name": "Highlands Metropolitan District No. 2",
+    "row_count": 2,
+    "resolution": "distinct_provisional",
+    "reason": "distinct LGIDs with different formation dates or official URLs; not merged, status remains provisional",
+    "rows": [
+     {
+      "lgid": "66034",
+      "lgstatus_i": "1.0",
+      "date_forme": "2008-06-03",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Centennial",
+      "url": "www.colorado.gov/highlandsmd2"
+     },
+     {
+      "lgid": "66287",
+      "lgstatus_i": "1.0",
+      "date_forme": "2010-11-10",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Loveland",
+      "url": "cospecialdistricts.com/the-highlands-metropolitan-districts-nos-1-5"
+     }
+    ],
+    "evidence": [
+     "LGID 66034 status 1.0 formed 2008-06-03 dissolved \u2014 city Centennial",
+     "LGID 66287 status 1.0 formed 2010-11-10 dissolved \u2014 city Loveland"
+    ]
+   },
+   {
+    "name": "Highlands Metropolitan District No. 3",
+    "row_count": 2,
+    "resolution": "distinct_provisional",
+    "reason": "distinct LGIDs with different formation dates or official URLs; not merged, status remains provisional",
+    "rows": [
+     {
+      "lgid": "66288",
+      "lgstatus_i": "1.0",
+      "date_forme": "2010-11-10",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Loveland",
+      "url": "www.cospecialdistricts.com/the-highlands-metropolitan-district"
+     },
+     {
+      "lgid": "66786",
+      "lgstatus_i": "1.0",
+      "date_forme": "2017-01-09",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Lakewood",
+      "url": "highlandsmd3.com/"
+     }
+    ],
+    "evidence": [
+     "LGID 66288 status 1.0 formed 2010-11-10 dissolved \u2014 city Loveland",
+     "LGID 66786 status 1.0 formed 2017-01-09 dissolved \u2014 city Lakewood"
+    ]
+   },
+   {
+    "name": "Reserve Metropolitan District No. 3",
+    "row_count": 2,
+    "resolution": "distinct_provisional",
+    "reason": "distinct LGIDs with different formation dates or official URLs; not merged, status remains provisional",
+    "rows": [
+     {
+      "lgid": "66512",
+      "lgstatus_i": "1.0",
+      "date_forme": "2014-11-24",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Loveland",
+      "url": "thereservemd.live"
+     },
+     {
+      "lgid": "68222",
+      "lgstatus_i": "1.0",
+      "date_forme": "2025-11-10",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Denver",
+      "url": null
+     }
+    ],
+    "evidence": [
+     "LGID 66512 status 1.0 formed 2014-11-24 dissolved \u2014 city Loveland",
+     "LGID 68222 status 1.0 formed 2025-11-10 dissolved \u2014 city Denver"
+    ]
+   },
+   {
+    "name": "Reata Ridge Village Metropolitan District No. 2",
+    "row_count": 2,
+    "resolution": "dissolved_and_successor",
+    "reason": "one LGID has a dateDisso and another was formed the same day; succession is recorded, not a duplicate",
+    "rows": [
+     {
+      "lgid": "66659",
+      "lgstatus_i": "3.0",
+      "date_forme": "2016-05-20",
+      "date_disso": "2017-11-28",
+      "prev_name": null,
+      "city": "Centennial",
+      "url": null
+     },
+     {
+      "lgid": "66827",
+      "lgstatus_i": "1.0",
+      "date_forme": "2017-11-28",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Centennial",
+      "url": "reataridgevillagemetro.org"
+     }
+    ],
+    "evidence": [
+     "LGID 66659 status 3.0 formed 2016-05-20 dissolved 2017-11-28 city Centennial",
+     "LGID 66827 status 1.0 formed 2017-11-28 dissolved \u2014 city Centennial"
+    ]
+   },
+   {
+    "name": "Centerra South Metropolitan District No. 3",
+    "row_count": 2,
+    "resolution": "distinct_provisional",
+    "reason": "distinct LGIDs with different formation dates or official URLs; not merged, status remains provisional",
+    "rows": [
+     {
+      "lgid": "67965",
+      "lgstatus_i": "1.0",
+      "date_forme": "2023-11-20",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Denver",
+      "url": "centerrasouthmd.live/"
+     },
+     {
+      "lgid": "68131",
+      "lgstatus_i": "1.0",
+      "date_forme": "2025-05-18",
+      "date_disso": null,
+      "prev_name": null,
+      "city": "Denver",
+      "url": "www.centerrasouthmd.live/"
+     }
+    ],
+    "evidence": [
+     "LGID 67965 status 1.0 formed 2023-11-20 dissolved \u2014 city Denver",
+     "LGID 68131 status 1.0 formed 2025-05-18 dissolved \u2014 city Denver"
+    ]
+   }
+  ],
+  "total_groups": 15,
+  "total_rows": 30,
+  "by_resolution": {
+   "dissolved_and_successor": 1,
+   "distinct_provisional": 12,
+   "possible_duplicate_identity": 1,
+   "renamed": 1
+  },
+  "merged_or_changed": 0
+ },
+ "totals": {
+  "statuses_resolved": 9,
+  "statuses_unresolved": 1,
+  "identities_resolved_rename": 1,
+  "identities_resolved_succession": 1,
+  "identity_groups_possible_duplicate": 1,
+  "identity_groups_left_provisional": 12,
+  "source_rows_changed": 0
+ },
+ "notes": [
+  "Matching every row in the register establishes reconciliation with that register, not legal identity or current operating status.",
+  "Two bodies on one shared host remain distinct; a shared URL does not prove duplication.",
+  "No LGID was merged, renamed in our data, or deleted. The resolution is an annotation."
+ ]
+}

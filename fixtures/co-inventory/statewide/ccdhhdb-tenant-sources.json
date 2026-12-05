@@ -1,0 +1,97 @@
+{
+ "schema_version": "pnull-ccdhdb-tenant-sources-v1",
+ "note": "The board review packet binds five board IDs to the shared ccdhhdb.colorado.gov tenant (likely_index, redirecting to SENSE Colorado). This file records an independent official source for each of the five boards (HTTP 200, every significant register-name token, preserved body bytes + SHA-256). Three of the five sources sit on the single cdhs.colorado.gov host, so one tenant review could cover three boards; the owner may choose the ccdhhdb scope or these per-board scopes. Content-verified, not policy-reviewed.",
+ "retrieved_at": "2026-12-04T22:05:00Z",
+ "rows": [
+  {
+   "board_id": "us-co-board-colorado-commission-on-the-aging",
+   "register_name": "Aging, Colorado Commission on the",
+   "tenant_url": "https://ccdhhdb.colorado.gov/",
+   "independent_source": {
+    "requested_url": "https://cdhs.colorado.gov/colorado-commission-on-aging-subcommittees",
+    "final_url": "https://cdhs.colorado.gov/colorado-commission-on-aging-subcommittees",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e594832c4ab00d307bf16cae97cff8962e6a3e74dd6fd793d5997b5d330f7144",
+    "bytes": 114564,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "official CDHS commission page (subcommittees + role)",
+   "name_tokens": 4,
+   "matched": 4,
+   "body_file": "fixtures/co-inventory/statewide/ccdhhdb-tenant-bodies/https___cdhs.colorado.gov_colorado-commission-on-aging-subcommittees.bin"
+  },
+  {
+   "board_id": "us-co-board-colorado-traumatic-brain-injury-board",
+   "register_name": "Brain Injury Board, Colorado Traumatic",
+   "tenant_url": "https://ccdhhdb.colorado.gov/",
+   "independent_source": {
+    "requested_url": "https://leg.colorado.gov/sites/default/files/images/olls/2002a_sl_324.pdf",
+    "final_url": "https://content.leg.colorado.gov/sites/default/files/images/olls/2002a_sl_324.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:9f25990855cc9d3c4b31dd2ede85ae3b8ba90fae09f98f06b3df75b0a6113900",
+    "bytes": 44028,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "official SL 02-324 (board creation; C.R.S. 26-1-203)",
+   "name_tokens": 5,
+   "matched": 5,
+   "body_file": "fixtures/co-inventory/statewide/ccdhhdb-tenant-bodies/https___content.leg.colorado.gov_sites_default_files_images_olls_2002a_sl_324.pdf.bin"
+  },
+  {
+   "board_id": "us-co-board-child-support-commission",
+   "register_name": "Child Support Commission",
+   "tenant_url": "https://ccdhhdb.colorado.gov/",
+   "independent_source": {
+    "requested_url": "https://cdhs.colorado.gov/child-support-commission",
+    "final_url": "https://cdhs.colorado.gov/child-support-commission",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:f11450e198d3256d431f86171e97081ac2b2c7ce2fd08be077745b072d73c78c",
+    "bytes": 113196,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "official CDHS commission page (members, monthly meetings)",
+   "name_tokens": 3,
+   "matched": 3,
+   "body_file": "fixtures/co-inventory/statewide/ccdhhdb-tenant-bodies/https___cdhs.colorado.gov_child-support-commission.bin"
+  },
+  {
+   "board_id": "us-co-board-communication-services-for-people-with-disabilities-enterprise",
+   "register_name": "Communication Services for People with Disabilities Enterprise",
+   "tenant_url": "https://ccdhhdb.colorado.gov/",
+   "independent_source": {
+    "requested_url": "https://sensecolorado.gov/about-us/",
+    "final_url": "https://sensecolorado.gov/about-us/",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:bfa986cf8ccd9929b7a21d1cbf2cb0592915d9344bc9b6a5831591f9b73fc73d",
+    "bytes": 332370,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "official SENSE Colorado about-us page: 'The Communication Services for People with Disabilities Enterprise, operating publicly as the SENSE Colorado Enterprise'; board membership at /enterprise-board",
+   "name_tokens": 5,
+   "matched": 5,
+   "body_file": "fixtures/co-inventory/statewide/ccdhhdb-tenant-bodies/https___sensecolorado.gov_about-us_.bin"
+  },
+  {
+   "board_id": "us-co-board-state-board-of-human-services",
+   "register_name": "Human Services, State Board of",
+   "tenant_url": "https://ccdhhdb.colorado.gov/",
+   "independent_source": {
+    "requested_url": "https://cdhs.colorado.gov/",
+    "final_url": "https://cdhs.colorado.gov/",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:ba592ad6c3fea0e3b2d5a448d74f810731c9c4f02881425a45a0eacee0aacb92",
+    "bytes": 122162,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+   },
+   "source_note": "official CDHS department page (State Board of Human Services)",
+   "name_tokens": 4,
+   "matched": 4,
+   "body_file": "fixtures/co-inventory/statewide/ccdhhdb-tenant-bodies/https___cdhs.colorado.gov_.bin"
+  }
+ ]
+}

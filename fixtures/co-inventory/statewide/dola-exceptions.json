@@ -1,0 +1,566 @@
+{
+ "source": "https://data.colorado.gov/resource/7rar-v5z8.json (richer field selection)",
+ "retrieved_at": "2026-12-01T19:38:00Z",
+ "full_response_sha256": "sha256:92aae5cef1c9fa8190f29df97fdca396e63bbbdd9ffae6ead9c3569778aa1adf",
+ "full_response_bytes": 1277017,
+ "note": "This is the subset needed to review the 10 non-active matched rows and the 15 repeated names; the full response is hashed but not committed.",
+ "non_active_matched": [
+  {
+   "lgid": "65213",
+   "name": "Adonea Metropolitan District No. 1",
+   "lgtype_id": "6.0",
+   "lgstatus_i": "3.0",
+   "prev_name": "",
+   "date_forme": "2004-02-03T00:00:00.000",
+   "date_disso": "2010-12-14T00:00:00.000",
+   "phys_city": "",
+   "mail_city": "Centennial",
+   "url": ""
+  },
+  {
+   "lgid": "66659",
+   "name": "Reata Ridge Village Metropolitan District No. 2",
+   "lgtype_id": "6.0",
+   "lgstatus_i": "3.0",
+   "prev_name": "",
+   "date_forme": "2016-05-20T00:00:00.000",
+   "date_disso": "2017-11-28T00:00:00.000",
+   "phys_city": "",
+   "mail_city": "Centennial",
+   "url": ""
+  },
+  {
+   "lgid": "66840",
+   "name": "Donald Wescott Fire Protection District Northern Subdistrict",
+   "lgtype_id": "79.0",
+   "lgstatus_i": "3.0",
+   "prev_name": "",
+   "date_forme": "2016-02-25T00:00:00.000",
+   "date_disso": "2023-11-30T00:00:00.000",
+   "phys_city": "",
+   "mail_city": "Colorado Springs",
+   "url": ""
+  },
+  {
+   "lgid": "66906",
+   "name": "East Creek Metropolitan District No. 1",
+   "lgtype_id": "6.0",
+   "lgstatus_i": "2.0",
+   "prev_name": "",
+   "date_forme": "2018-05-29T00:00:00.000",
+   "date_disso": "2024-03-07T00:00:00.000",
+   "phys_city": "",
+   "mail_city": "Lakewood",
+   "url": "www.colorado.gov/eastcreekmd"
+  },
+  {
+   "lgid": "66907",
+   "name": "East Creek Metropolitan District No. 2",
+   "lgtype_id": "6.0",
+   "lgstatus_i": "2.0",
+   "prev_name": "",
+   "date_forme": "2018-05-29T00:00:00.000",
+   "date_disso": "2024-03-07T00:00:00.000",
+   "phys_city": "",
+   "mail_city": "Lakewood",
+   "url": "http://eastcreekmd2.colorado.gov"
+  },
+  {
+   "lgid": "67105",
+   "name": "Waterfield Metropolitan District No. 1",
+   "lgtype_id": "6.0",
+   "lgstatus_i": "3.0",
+   "prev_name": "",
+   "date_forme": "2019-02-11T00:00:00.000",
+   "date_disso": "2021-11-08T00:00:00.000",
+   "phys_city": "",
+   "mail_city": "Centennial",
+   "url": ""
+  },
+  {
+   "lgid": "67106",
+   "name": "Waterfield Metropolitan District No. 2",
+   "lgtype_id": "6.0",
+   "lgstatus_i": "3.0",
+   "prev_name": "",
+   "date_forme": "2019-02-11T00:00:00.000",
+   "date_disso": "2021-11-08T00:00:00.000",
+   "phys_city": "",
+   "mail_city": "Centennial",
+   "url": ""
+  },
+  {
+   "lgid": "67107",
+   "name": "Waterfield Metropolitan District No. 3",
+   "lgtype_id": "6.0",
+   "lgstatus_i": "3.0",
+   "prev_name": "",
+   "date_forme": "2019-02-11T00:00:00.000",
+   "date_disso": "2021-11-08T00:00:00.000",
+   "phys_city": "",
+   "mail_city": "Centennial",
+   "url": ""
+  },
+  {
+   "lgid": "67109",
+   "name": "Sabell Metropolitan District No. 1",
+   "lgtype_id": "6.0",
+   "lgstatus_i": "3.0",
+   "prev_name": "",
+   "date_forme": "2019-01-24T00:00:00.000",
+   "date_disso": "2020-10-15T00:00:00.000",
+   "phys_city": "",
+   "mail_city": "Centennial",
+   "url": ""
+  },
+  {
+   "lgid": "68053",
+   "name": "Twin Mesa Metropolitan District",
+   "lgtype_id": "6.0",
+   "lgstatus_i": "6.0",
+   "prev_name": "",
+   "date_forme": "2024-11-06T00:00:00.000",
+   "date_disso": null,
+   "phys_city": "",
+   "mail_city": "",
+   "url": ""
+  }
+ ],
+ "duplicate_name_groups": [
+  {
+   "name": "Four Mile Fire Protection District",
+   "rows": [
+    {
+     "lgid": "07011",
+     "name": "Four Mile Fire Protection District",
+     "lgtype_id": "8.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "1963-01-01T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Boulder",
+     "url": "fourmilefire.org"
+    },
+    {
+     "lgid": "60018",
+     "name": "Four Mile Fire Protection District",
+     "lgtype_id": "8.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "1994-01-01T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Florissant",
+     "url": "www.4milefire.com"
+    }
+   ]
+  },
+  {
+   "name": "Mountain Vista Metropolitan District",
+   "rows": [
+    {
+     "lgid": "19072",
+     "name": "Mountain Vista Metropolitan District",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2000-01-01T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Edwards",
+     "url": "https://mountainvistamd.colorado.gov/"
+    },
+    {
+     "lgid": "65724",
+     "name": "Mountain Vista Metropolitan District",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2006-11-14T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Colorado Springs",
+     "url": "http://mountainvistamd.colorado.gov"
+    }
+   ]
+  },
+  {
+   "name": "Forest Lakes Metropolitan District",
+   "rows": [
+    {
+     "lgid": "21064",
+     "name": "Forest Lakes Metropolitan District",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "1985-01-01T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Colorado Springs",
+     "url": "www.forestlakesmetrodistrict.com"
+    },
+    {
+     "lgid": "34011",
+     "name": "Forest Lakes Metropolitan District",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "1973-01-01T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Bayfield",
+     "url": "www.flmd.com"
+    }
+   ]
+  },
+  {
+   "name": "Reserve Metropolitan District No. 1",
+   "rows": [
+    {
+     "lgid": "26020",
+     "name": "Reserve Metropolitan District No. 1",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2001-08-21T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Centennial",
+     "url": "reservemetrodistrict1.org/"
+    },
+    {
+     "lgid": "66510",
+     "name": "Reserve Metropolitan District No. 1",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2014-11-24T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Loveland",
+     "url": "thereservemd.live"
+    }
+   ]
+  },
+  {
+   "name": "Reserve Metropolitan District No. 2",
+   "rows": [
+    {
+     "lgid": "26021",
+     "name": "Reserve Metropolitan District No. 2",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2001-08-21T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Crested Butte",
+     "url": "reservemetro.org"
+    },
+    {
+     "lgid": "66511",
+     "name": "Reserve Metropolitan District No. 2",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2014-11-21T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Loveland",
+     "url": "thereservemd.live"
+    }
+   ]
+  },
+  {
+   "name": "Deer Creek Metropolitan District",
+   "rows": [
+    {
+     "lgid": "30140",
+     "name": "Deer Creek Metropolitan District",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "1998-01-01T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Greenwood Village",
+     "url": "deercreekmetro.com"
+    },
+    {
+     "lgid": "47020",
+     "name": "Deer Creek Metropolitan District",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "1997-01-01T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Bailey",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "name": "Fairview Cemetery District",
+   "rows": [
+    {
+     "lgid": "32005",
+     "name": "Fairview Cemetery District",
+     "lgtype_id": "15.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": null,
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Burlington",
+     "url": ""
+    },
+    {
+     "lgid": "42009",
+     "name": "Fairview Cemetery District",
+     "lgtype_id": "15.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": null,
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Yellow Jacket",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "name": "Horse Creek Metropolitan District",
+   "rows": [
+    {
+     "lgid": "65178",
+     "name": "Horse Creek Metropolitan District",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2003-11-21T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Denver",
+     "url": "http://horsecreekmd.org"
+    },
+    {
+     "lgid": "65289",
+     "name": "Horse Creek Metropolitan District",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2004-05-19T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Lakewood",
+     "url": "http://horsecreekmd.colorado.gov"
+    }
+   ]
+  },
+  {
+   "name": "Mountain Shadows Metropolitan District",
+   "rows": [
+    {
+     "lgid": "65268",
+     "name": "Mountain Shadows Metropolitan District",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "Jefferson Center Metropolitan District No. 6",
+     "date_forme": "2004-06-11T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Centennial",
+     "url": "mountainshadowsmetro.nabrnetwork.com"
+    },
+    {
+     "lgid": "66480",
+     "name": "Mountain Shadows Metropolitan District",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2014-05-07T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Centennial",
+     "url": "WWW.mountainshadowsmd.specialdistrict.org/"
+    }
+   ]
+  },
+  {
+   "name": "Highlands Metropolitan District No. 1",
+   "rows": [
+    {
+     "lgid": "66033",
+     "name": "Highlands Metropolitan District No. 1",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2008-06-03T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Centennial",
+     "url": "highlandsmetrodistrict1.com"
+    },
+    {
+     "lgid": "66286",
+     "name": "Highlands Metropolitan District No. 1",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2010-11-09T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Loveland",
+     "url": "cospecialdistricts.com/the-highlands-metropolitan-districts-nos-1-5"
+    }
+   ]
+  },
+  {
+   "name": "Highlands Metropolitan District No. 2",
+   "rows": [
+    {
+     "lgid": "66034",
+     "name": "Highlands Metropolitan District No. 2",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2008-06-03T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Centennial",
+     "url": "www.colorado.gov/highlandsmd2"
+    },
+    {
+     "lgid": "66287",
+     "name": "Highlands Metropolitan District No. 2",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2010-11-10T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Loveland",
+     "url": "cospecialdistricts.com/the-highlands-metropolitan-districts-nos-1-5"
+    }
+   ]
+  },
+  {
+   "name": "Highlands Metropolitan District No. 3",
+   "rows": [
+    {
+     "lgid": "66288",
+     "name": "Highlands Metropolitan District No. 3",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2010-11-10T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Loveland",
+     "url": "www.cospecialdistricts.com/the-highlands-metropolitan-district"
+    },
+    {
+     "lgid": "66786",
+     "name": "Highlands Metropolitan District No. 3",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2017-01-09T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Lakewood",
+     "url": "highlandsmd3.com/"
+    }
+   ]
+  },
+  {
+   "name": "Reserve Metropolitan District No. 3",
+   "rows": [
+    {
+     "lgid": "66512",
+     "name": "Reserve Metropolitan District No. 3",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2014-11-24T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Loveland",
+     "url": "thereservemd.live"
+    },
+    {
+     "lgid": "68222",
+     "name": "Reserve Metropolitan District No. 3",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2025-11-10T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Denver",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "name": "Reata Ridge Village Metropolitan District No. 2",
+   "rows": [
+    {
+     "lgid": "66659",
+     "name": "Reata Ridge Village Metropolitan District No. 2",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "3.0",
+     "prev_name": "",
+     "date_forme": "2016-05-20T00:00:00.000",
+     "date_disso": "2017-11-28T00:00:00.000",
+     "phys_city": "",
+     "mail_city": "Centennial",
+     "url": ""
+    },
+    {
+     "lgid": "66827",
+     "name": "Reata Ridge Village Metropolitan District No. 2",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2017-11-28T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Centennial",
+     "url": "reataridgevillagemetro.org"
+    }
+   ]
+  },
+  {
+   "name": "Centerra South Metropolitan District No. 3",
+   "rows": [
+    {
+     "lgid": "67965",
+     "name": "Centerra South Metropolitan District No. 3",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2023-11-20T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Denver",
+     "url": "centerrasouthmd.live/"
+    },
+    {
+     "lgid": "68131",
+     "name": "Centerra South Metropolitan District No. 3",
+     "lgtype_id": "6.0",
+     "lgstatus_i": "1.0",
+     "prev_name": "",
+     "date_forme": "2025-05-18T00:00:00.000",
+     "date_disso": null,
+     "phys_city": "",
+     "mail_city": "Denver",
+     "url": "www.centerrasouthmd.live/"
+    }
+   ]
+  }
+ ]
+}

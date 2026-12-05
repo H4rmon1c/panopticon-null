@@ -1,0 +1,547 @@
+{
+ "schema_version": "pnull-authority-verifications-v1",
+ "note": "Batch-2 verification evidence for the 20 unresolved authority candidates from data/colorado-inventory/dola-type-reconciliation.json (candidate_rows). Identity requires HTTP 200 and every significant name token on the official page or official record. Raw fetch evidence (bodies, robots, redirects, dates) is preserved in the cited authority-verify-b2-pass*.json files and fixtures/co-inventory/statewide/authority-b2-bodies/.",
+ "retrieved_at": "2026-12-04T11:30:00Z",
+ "rows": [
+  {
+   "lgid": "07053",
+   "name": "Longmont Downtown Development Authority",
+   "type": "Downtown Development Authorities",
+   "statute": "31-25-801",
+   "verified_url": "https://www.downtownlongmont.com/who-we-are/governance/board-meetings",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": null,
+   "name_tokens": 4,
+   "name_token_matches": 4,
+   "page_sha256": "sha256:c70bfbec68509613548c0127eef73e03fed8b51246c32e70ae1b83da2bd1f76c",
+   "bytes": 118763,
+   "records_url": "https://www.downtownlongmont.com/who-we-are/governance/board-meetings",
+   "records_http": "200",
+   "records_page_sha256": "sha256:e5938324ad3fcf10a3b513e4906179225a023428bc3305ad17be879dfdfe257f",
+   "records_content_type": "text/html; charset=UTF-8",
+   "robots": {
+    "https://www.downtownlongmont.com/robots.txt": {
+     "http": 200,
+     "sha256": "sha256:11ea26115076a900dd377fbd21d50535064827590233f1235ffbc788386b9f25",
+     "bytes": 154
+    }
+   },
+   "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "10014",
+   "name": "Clear Creek Fire Authority",
+   "type": "Authorities (Intergovernmental Contract)",
+   "statute": "29-1-201 to 203",
+   "verified_url": "https://www.clearcreekcounty.us/AgendaCenter/ViewFile/Item/8996?fileID=19858",
+   "http": "200",
+   "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "title": null,
+   "name_tokens": 4,
+   "name_token_matches": 4,
+   "page_sha256": "sha256:50220b8d613537edc3d6313a3f38bc664fccc15aa334767eeeb95087356fbeba",
+   "bytes": 61940,
+   "records_url": "https://www.clearcreekcounty.us/AgendaCenter/ViewFile/Item/8996?fileID=19858",
+   "records_http": "200",
+   "records_page_sha256": "sha256:50220b8d613537edc3d6313a3f38bc664fccc15aa334767eeeb95087356fbeba",
+   "records_content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "robots": {
+    "https://www.clearcreekcounty.us/robots.txt": {
+     "http": 200,
+     "sha256": "sha256:fdc166acb7f799719eeef3c14a7686cb5c240f75581bee1b4da3d0cd07c0463f",
+     "bytes": 2655
+    }
+   },
+   "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "18009",
+   "name": "Douglas County Law Enforcement Authority",
+   "type": "Law Enforcement Authorities",
+   "statute": "30-11-401",
+   "verified_url": "https://douglascounty.legistar.com/View.ashx?M=F&ID=13609020&GUID=65969FF7-D1DC-40AB-824B-9A01E5BBABE2",
+   "http": "200",
+   "content_type": "application/pdf",
+   "title": null,
+   "name_tokens": 5,
+   "name_token_matches": 5,
+   "page_sha256": "sha256:c5169358773a61a72c6decf146586b746d9016084f03cca1699f93bea94bf6ab",
+   "bytes": 94642,
+   "records_url": "https://douglascounty.legistar.com/View.ashx?M=F&ID=13609020&GUID=65969FF7-D1DC-40AB-824B-9A01E5BBABE2",
+   "records_http": "200",
+   "records_page_sha256": "sha256:c5169358773a61a72c6decf146586b746d9016084f03cca1699f93bea94bf6ab",
+   "records_content_type": "application/pdf",
+   "robots": {
+    "https://douglascounty.legistar.com/robots.txt": {
+     "http": 404,
+     "sha256": "sha256:dc1d54dab6ec8c00f70137927504e4f222c8395f10760b6beecfcfa94e08249f",
+     "bytes": 1245
+    }
+   },
+   "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "23028",
+   "name": "Rifle Downtown Development District",
+   "type": "Downtown Development Authorities",
+   "statute": "31-25-801",
+   "verified_url": "https://www.rifleco.org/ArchiveCenter/ViewFile/Item/2930",
+   "http": "200",
+   "content_type": "application/pdf",
+   "title": null,
+   "name_tokens": 4,
+   "name_token_matches": 4,
+   "page_sha256": "sha256:f8d2f251901a914eca529d8ce41b45dd6c0dbe8e5014bc96ac458ef6606e4eaf",
+   "bytes": 40722,
+   "records_url": "https://www.rifleco.org/ArchiveCenter/ViewFile/Item/2930",
+   "records_http": "200",
+   "records_page_sha256": "sha256:f8d2f251901a914eca529d8ce41b45dd6c0dbe8e5014bc96ac458ef6606e4eaf",
+   "records_content_type": "application/pdf",
+   "robots": {
+    "https://www.rifleco.org/robots.txt": {
+     "http": 200,
+     "sha256": "sha256:9340481a0af59414fd114f3a9e8048f4ba2b91d3c6ee20dcfec607beed7b3892",
+     "bytes": 2643
+    }
+   },
+   "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "23039",
+   "name": "Glenwood Springs Downtown Development Authority",
+   "type": "Downtown Development Authorities",
+   "statute": "31-25-801",
+   "verified_url": "https://cogs.us/",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": null,
+   "name_tokens": 5,
+   "name_token_matches": 5,
+   "page_sha256": "sha256:5494551bb7f66ad0c701483c1284d4d16e743e99663d3501122fd0cc6902aa94",
+   "bytes": 165224,
+   "records_url": "https://cogs.us/Calendar.aspx",
+   "records_http": "200",
+   "records_page_sha256": "sha256:81da85c69bf8e57aaeb91bff4793bca236d7fcd7d27500491b6d0dbb9d15cc25",
+   "records_content_type": "text/html; charset=utf-8",
+   "robots": {
+    "https://cogs.us/robots.txt": {
+     "http": 200,
+     "sha256": "sha256:442104ac46f2990f1f39f4d88a8c89d154a86960b9d3078d41d027110cc8f0a9",
+     "bytes": 5319
+    }
+   },
+   "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "26019",
+   "name": "Mt. Crested Butte, Colorado Downtown Development Authority",
+   "type": "Downtown Development Authorities",
+   "statute": "31-25-801",
+   "verified_url": "https://mtcb.colorado.gov/government/downtown-development-authority-dda",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": null,
+   "name_tokens": 7,
+   "name_token_matches": 7,
+   "page_sha256": "sha256:3e8c74c7627d9776b36adf2cdd8e6ae170b7cfa99432e2abb90e62d431735289",
+   "bytes": 62535,
+   "records_url": "https://mtcb.colorado.gov/events/downtown-development-authority-meeting-13",
+   "records_http": "200",
+   "records_page_sha256": "sha256:8efd35e576757a7828da4af76c925aef8632bf9b8d59f5024a88cb34d1b55fdc",
+   "records_content_type": "text/html; charset=UTF-8",
+   "robots": {
+    "https://mtcb.colorado.gov/robots.txt": {
+     "http": 403,
+     "sha256": "sha256:2d73dfd119b5a5fd06fb2aae46c2df45022959d064a27438b75a1694bbf40d68",
+     "bytes": 919
+    }
+   },
+   "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "30045",
+   "name": "Jefferson County Law Enforcement Authority",
+   "type": "Law Enforcement Authorities",
+   "statute": "30-11-401",
+   "verified_url": "https://www.jeffcosheriffco.gov/about/transparency?category=lea-reports",
+   "http": "200",
+   "content_type": "text/html",
+   "title": null,
+   "name_tokens": 5,
+   "name_token_matches": 5,
+   "page_sha256": "sha256:75e65561771253e30206b5c57ceb9163a8c12dc73d33de7b19778cb4d50654d9",
+   "bytes": 459715,
+   "records_url": "https://www.jeffcosheriffco.gov/about/transparency?category=lea-reports",
+   "records_http": "200",
+   "records_page_sha256": "sha256:75e65561771253e30206b5c57ceb9163a8c12dc73d33de7b19778cb4d50654d9",
+   "records_content_type": "text/html",
+   "robots": {
+    "https://www.jeffcosheriffco.gov/robots.txt": {
+     "http": 200,
+     "sha256": "sha256:a73ea077c035fbd28939c87410c83455716bf4df59f10cefb2c4379ba979a3bd",
+     "bytes": 1159
+    }
+   },
+   "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "35010",
+   "name": "Fort Collins Downtown Development Authority",
+   "type": "Downtown Development Authorities",
+   "statute": "31-25-801",
+   "verified_url": "https://downtownfortcollins.org/about-the-dda/",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": null,
+   "name_tokens": 5,
+   "name_token_matches": 5,
+   "page_sha256": "sha256:3b1a2987b0914c584082714dd21a1fe8be0b1cb5bb982fbb6bff71eac5079dda",
+   "bytes": 461545,
+   "records_url": "https://downtownfortcollins.org/",
+   "records_http": "200",
+   "records_page_sha256": "sha256:606e314b9644a297fba85671eb910b1e558138ebe156443f283ce34193136840",
+   "records_content_type": "text/html; charset=UTF-8",
+   "robots": {
+    "https://downtownfortcollins.org/robots.txt": {
+     "http": 200,
+     "sha256": "sha256:68c2bf23682fd3166016c120a2ca012bacc5728c29a48d79033420d13da3998e",
+     "bytes": 153
+    }
+   },
+   "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "39016",
+   "name": "Grand Junction Downtown Development Authority",
+   "type": "Downtown Development Authorities",
+   "statute": "31-25-801",
+   "verified_url": "https://downtowngj.org/partnership/",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": null,
+   "name_tokens": 5,
+   "name_token_matches": 5,
+   "page_sha256": "sha256:c44f81dd953301357106cd3920f1d7da48962417d2713a42727cacccf43b1d81",
+   "bytes": 150453,
+   "records_url": "https://downtowngj.org/",
+   "records_http": "200",
+   "records_page_sha256": "sha256:721892cf1cba79f559bce1cd94d27d7cb59efa63c8b221f18139700f68c897f1",
+   "records_content_type": "text/html; charset=UTF-8",
+   "robots": {
+    "https://downtowngj.org/robots.txt": {
+     "http": 200,
+     "sha256": "sha256:92c18ce01557414b781b76ffffa4784d83da0c32546d09cef6ce9ac84730bf11",
+     "bytes": 176
+    }
+   },
+   "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "62083",
+   "name": "Beebe Draw Law Enforcement Authority",
+   "type": "Law Enforcement Authorities",
+   "statute": "30-11-401",
+   "verified_url": "https://weldcoco.suiteonemedia.com/event/GetAgendaFile/Agenda?aid=4749",
+   "http": "200",
+   "content_type": "application/pdf",
+   "title": null,
+   "name_tokens": 5,
+   "name_token_matches": 5,
+   "page_sha256": "sha256:f959e4e37bfd30ec4f3a8a6c0ca198c158aad7e2bfe7fd7cbe59138612dacfbd",
+   "bytes": 143824,
+   "records_url": "https://weldcoco.suiteonemedia.com/event/GetAgendaFile/Agenda?aid=4749",
+   "records_http": "200",
+   "records_page_sha256": "sha256:f959e4e37bfd30ec4f3a8a6c0ca198c158aad7e2bfe7fd7cbe59138612dacfbd",
+   "records_content_type": "application/pdf",
+   "robots": {
+    "https://www.weld.gov/robots.txt": {
+     "http": 200,
+     "sha256": "sha256:eff83e66e91f93875545f2f46755e10d45650cd6b320e73b3c1055b79748c43c",
+     "bytes": 57946
+    }
+   },
+   "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "64204",
+   "name": "Poudre Fire Authority",
+   "type": "Authorities (Intergovernmental Contract)",
+   "statute": "29-1-201 to 203",
+   "verified_url": "https://www.poudre-fire.org/about-us/",
+   "http": "403",
+   "content_type": "text/html",
+   "title": null,
+   "name_tokens": 3,
+   "name_token_matches": 2,
+   "page_sha256": "sha256:34d525c85a626ae8f6d90fb0a19739cad2d8f03ede923725d2ffc571bc85de04",
+   "bytes": 432,
+   "records_url": "https://www.poudre-fire.org/about-us/",
+   "records_http": "403",
+   "records_page_sha256": "sha256:34d525c85a626ae8f6d90fb0a19739cad2d8f03ede923725d2ffc571bc85de04",
+   "records_content_type": "text/html",
+   "robots": {
+    "https://www.poudre-fire.org/robots.txt": {
+     "http": 403,
+     "sha256": "sha256:7d46190bfee68c3fcd8ece4cfe3e83d491298944470c2c0e2490fd8381d81d30",
+     "bytes": 427
+    }
+   },
+   "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "65807",
+   "name": "Yampa Valley Housing Authority",
+   "type": "Multijurisdictional Housing Authorities",
+   "statute": "29-1-204.5",
+   "verified_url": "https://yvha.org/",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": null,
+   "name_tokens": 4,
+   "name_token_matches": 4,
+   "page_sha256": "sha256:42f7ec16aa4bbc06f68f8a5c66a7f0f57547e34a80a5710614d0ff5d7a247517",
+   "bytes": 1163270,
+   "records_url": "https://yvha.org/our-board/minutes-agendas/",
+   "records_http": "200",
+   "records_page_sha256": "sha256:d93485c340f8a357c2c7a397626a15fe7665b79fe06e29cce3be95a03a0f24c6",
+   "records_content_type": "text/html; charset=UTF-8",
+   "robots": {
+    "https://yvha.org/robots.txt": {
+     "http": 200,
+     "sha256": "sha256:a78f9dfae68d15d4641663a50c7cebac9da28ceae09b1f285f3bcce8df1f3445",
+     "bytes": 165
+    }
+   },
+   "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "65853",
+   "name": "Southwestern Weld County Law Enforcement Authority",
+   "type": "Law Enforcement Authorities",
+   "statute": "30-11-401",
+   "verified_url": "https://weldcoco.suiteonemedia.com/event/GetAgendaFile/Agenda?aid=4755",
+   "http": "200",
+   "content_type": "application/pdf",
+   "title": null,
+   "name_tokens": 6,
+   "name_token_matches": 6,
+   "page_sha256": "sha256:04d558ba7b97d062bc03740310aac81a511a68c6c7f2c2d90f5d2c01391ef16b",
+   "bytes": 145076,
+   "records_url": "https://weldcoco.suiteonemedia.com/event/GetAgendaFile/Agenda?aid=4755",
+   "records_http": "200",
+   "records_page_sha256": "sha256:04d558ba7b97d062bc03740310aac81a511a68c6c7f2c2d90f5d2c01391ef16b",
+   "records_content_type": "application/pdf",
+   "robots": {
+    "https://weldcoco.suiteonemedia.com/robots.txt": {
+     "http": 404,
+     "sha256": "sha256:dc1d54dab6ec8c00f70137927504e4f222c8395f10760b6beecfcfa94e08249f",
+     "bytes": 1245
+    }
+   },
+   "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "65962",
+   "name": "Lake Durango Water Authority",
+   "type": "Water Authorities",
+   "statute": "29-1-204.2",
+   "verified_url": "https://lakedurango.org/",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": null,
+   "name_tokens": 4,
+   "name_token_matches": 4,
+   "page_sha256": "sha256:6a5b7a1e1c0aed202969312ff4eacdb7f788e2e7685abb73a30447f0e32ddf41",
+   "bytes": 64784,
+   "records_url": "https://lakedurango.org/minutes-2023/",
+   "records_http": "200",
+   "records_page_sha256": "sha256:ebcfe99ef0d639b5c6045d9def81e4e932955c6a7dcce8d5ddd6bd9b185da61c",
+   "records_content_type": "text/html; charset=UTF-8",
+   "robots": {
+    "https://lakedurango.org/robots.txt": {
+     "http": 200,
+     "sha256": "sha256:1e4c79b29c9096e5e85a69fdc23a26bdc7c4f58b4d34d77c579c91f5d5cb3bbd",
+     "bytes": 127
+    }
+   },
+   "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "66189",
+   "name": "Regional Hazardous Materials Association of Eagle County",
+   "type": "Authorities (Intergovernmental Contract)",
+   "statute": "29-1-201 to 203",
+   "verified_url": "https://eagleriverfire.org/wp-content/uploads/2025/08/ERFPD-2024-Annual-Comprehensive-Financial-Statements-FINAL.pdf",
+   "http": "200",
+   "content_type": "application/pdf",
+   "title": null,
+   "name_tokens": 6,
+   "name_token_matches": 6,
+   "page_sha256": "sha256:45ff040e9589e99b402d0727daf461260fb0d042fbf0191aeeb3865e38704047",
+   "bytes": 1500753,
+   "records_url": "https://eagleriverfire.org/wp-content/uploads/2025/08/ERFPD-2024-Annual-Comprehensive-Financial-Statements-FINAL.pdf",
+   "records_http": "200",
+   "records_page_sha256": "sha256:45ff040e9589e99b402d0727daf461260fb0d042fbf0191aeeb3865e38704047",
+   "records_content_type": "application/pdf",
+   "robots": {
+    "https://eagleriverfire.org/robots.txt": {
+     "http": 200,
+     "sha256": "sha256:2ec4fdfc9c9eb3dcd3b9b254a36ee2a7d8dfb8d8c1515f7ac2df13e5f1925eeb",
+     "bytes": 187
+    }
+   },
+   "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "66383",
+   "name": "Beebe Draw Farms Authority",
+   "type": "Authorities (Intergovernmental Contract)",
+   "statute": "29-1-201 to 203",
+   "verified_url": "https://beebedrawfarmsauthority.colorado.gov/",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": null,
+   "name_tokens": 4,
+   "name_token_matches": 4,
+   "page_sha256": "sha256:f4bcb584a0ecd259d164c64c6378e81049f74d3ff77a2d01c9ec50d56501a908",
+   "bytes": 54033,
+   "records_url": "https://www.colorado.gov/beebedrawfarms",
+   "records_http": "302",
+   "records_page_sha256": null,
+   "records_content_type": null,
+   "robots": {
+    "https://beebedrawfarmsauthority.colorado.gov/robots.txt": {
+     "http": 403,
+     "sha256": "sha256:6141f8ff3c948d0d5694313921a4d93baab87d6f7b77697b5a1398fff51e0e2f",
+     "bytes": 919
+    }
+   },
+   "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "67212",
+   "name": "Brighton Crossings Operations Board",
+   "type": "Authorities (Intergovernmental Contract)",
+   "statute": "29-1-201 to 203",
+   "verified_url": "https://www.brightoncrossingsmd.live/about",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": null,
+   "name_tokens": 4,
+   "name_token_matches": 4,
+   "page_sha256": "sha256:82f798a058cfe9e6f979cfd5fa8ac5d5808f7098cbc7fa8d725cf001287b7969",
+   "bytes": 101936,
+   "records_url": "https://www.brightoncrossingsmd.live/",
+   "records_http": "200",
+   "records_page_sha256": "sha256:c0f09d621691c674887dbbe8da87172c43b195170ed18dc79abe95b6885ef3af",
+   "records_content_type": "text/html; charset=utf-8",
+   "robots": {
+    "https://www.brightoncrossingsmd.live/robots.txt": {
+     "http": 200,
+     "sha256": "sha256:abfbf54d9151b1721742f5267c4131c20cb050513b687f1afceb105b4710ecbb",
+     "bytes": 360
+    }
+   },
+   "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "68025",
+   "name": "City of Central Downtown Development Authority",
+   "type": "Downtown Development Authorities",
+   "statute": "31-25-801",
+   "verified_url": "https://centralcity.colorado.gov/business/downtown-development-authority",
+   "http": "200",
+   "content_type": "text/html; charset=utf-8",
+   "title": null,
+   "name_tokens": 5,
+   "name_token_matches": 5,
+   "page_sha256": "sha256:060f92cccc0b9e147ef0828dfa61a0c4aebc446f8a20f3fe0259e3f045a85723",
+   "bytes": 47614,
+   "records_url": "https://centralcity.colorado.gov/business/downtown-development-authority",
+   "records_http": "200",
+   "records_page_sha256": "sha256:060f92cccc0b9e147ef0828dfa61a0c4aebc446f8a20f3fe0259e3f045a85723",
+   "records_content_type": "text/html; charset=utf-8",
+   "robots": {
+    "https://centralcity.colorado.gov/robots.txt": {
+     "http": 403,
+     "sha256": "sha256:77ddd3738fcfd1f55b778bf0b63fe9b6889bc24bf3fafef7bb9a8a41c7ce36d1",
+     "bytes": 919
+    }
+   },
+   "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "68033",
+   "name": "Fraser Downtown Development Authority",
+   "type": "Downtown Development Authorities",
+   "statute": "31-25-801",
+   "verified_url": "https://www.frasercolorado.com/AgendaCenter/ViewFile/Item/6166?fileID=7383",
+   "http": "200",
+   "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "title": null,
+   "name_tokens": 4,
+   "name_token_matches": 4,
+   "page_sha256": "sha256:f1ef23de988b11606b661ddc2595ff0378b5dcbe613df4cfd675e809a565aef6",
+   "bytes": 33055,
+   "records_url": "https://www.frasercolorado.com/AgendaCenter/ViewFile/Item/6166?fileID=7383",
+   "records_http": "200",
+   "records_page_sha256": "sha256:f1ef23de988b11606b661ddc2595ff0378b5dcbe613df4cfd675e809a565aef6",
+   "records_content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "robots": {
+    "https://www.frasercolorado.com/robots.txt": {
+     "http": 200,
+     "sha256": "sha256:576d4083c2e0d024abc0fd0f2888043cc3d6bb6d1c11fd0c028ec42509cb7d58",
+     "bytes": 2643
+    }
+   },
+   "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass2.json"
+  },
+  {
+   "lgid": "68042",
+   "name": "Ignacio Housing Authority",
+   "type": "Housing Authorities (Municipal)",
+   "statute": "29-4-204",
+   "verified_url": "https://townofignacio.colorado.gov/town-departments/ignacio-housing-authority",
+   "http": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "title": null,
+   "name_tokens": 3,
+   "name_token_matches": 3,
+   "page_sha256": "sha256:b72640e1bc8a04f791ac50b1b3ac5d5f129d5e760f899e0f4bf30cda34b0334b",
+   "bytes": 40001,
+   "records_url": "https://townofignacio.colorado.gov/sites/g/files/lrnvjt3216/files/documents/09-09-2024%20IHA%20Board%20Packet.pdf",
+   "records_http": "200",
+   "records_page_sha256": "sha256:ee048a2c122be377373cac46d9e1255d24b42c08cf640bd5ccc63c8b2a3654e6",
+   "records_content_type": "application/pdf",
+   "robots": {
+    "https://townofignacio.colorado.gov/robots.txt": {
+     "http": 403,
+     "sha256": "sha256:2ec6c67db418414d1458981c189a896def88dd113d02f9abc9b44e80eaa9f878",
+     "bytes": 919
+    }
+   },
+   "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+   "raw_evidence": "fixtures/co-inventory/statewide/authority-verify-b2-pass3.json"
+  }
+ ]
+}

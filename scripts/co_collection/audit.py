@@ -176,8 +176,11 @@ def build() -> dict:
             "largest_verifiable_group": {
                 "group": "documents_failed (incomplete page/part or parser failure)",
                 "count": totals["documents_failed"],
-                "share_of_attempts_with_any_screen": round(
+                "share_of_document_screen_outcomes": round(
                     totals["documents_failed"] / (totals["documents_failed"] + totals["documents_redirected"]), 4
+                ),
+                "share_of_attempts_with_any_screen": round(
+                    len([attempt for attempt in attempts if (attempt.get("documents_failed") or 0) > 0]) / totals["attempts"], 4
                 ),
                 "repairability": "blocked: the private capture store, OCR/Tesseract sandbox, and bwrap are absent in this checkout",
             },

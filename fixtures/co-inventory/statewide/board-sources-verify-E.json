@@ -1,0 +1,69 @@
+{
+ "pass": "E",
+ "entries": [
+  {
+   "lgid": "us-co-board-regional-planning-roundtable-commission",
+   "name": "Regional Planning Roundtable Commission",
+   "roles": {
+    "identity": {
+     "requested_url": "https://dlg.colorado.gov/regional-roundtables",
+     "final_url": "https://dlg.colorado.gov/regional-roundtables",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 168189,
+     "sha256": "sha256:2cd0fd51b5e2652cbc9b7ef92a563d41b01822c86b8b531b74492aeb2fde84dd",
+     "server": "nginx",
+     "date": "Fri, 04 Dec 2026 20:26:03 GMT",
+     "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___dlg.colorado.gov_regional-roundtables.bin"
+    },
+    "records": {
+     "requested_url": "https://dlg.colorado.gov/regional-roundtables",
+     "final_url": "https://dlg.colorado.gov/regional-roundtables",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 168189,
+     "sha256": "sha256:2cd0fd51b5e2652cbc9b7ef92a563d41b01822c86b8b531b74492aeb2fde84dd",
+     "server": "nginx",
+     "date": "Fri, 04 Dec 2026 20:26:03 GMT",
+     "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___dlg.colorado.gov_regional-roundtables.bin"
+    }
+   }
+  },
+  {
+   "lgid": "us-co-board-school-safety-research-center-advisory-board",
+   "name": "School Safety Research Center Advisory Board",
+   "roles": {
+    "identity": {
+     "requested_url": "https://oss.colorado.gov/about-us/advisory-board",
+     "final_url": "https://oss.colorado.gov/about-us/advisory-board",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 78474,
+     "sha256": "sha256:adfdc73272d46d09ccf6811b5453ed3d8af7403ed015d709440889dac778a318",
+     "server": "nginx",
+     "date": "Fri, 04 Dec 2026 20:26:03 GMT",
+     "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___oss.colorado.gov_about-us_advisory-board.bin"
+    },
+    "records": {
+     "requested_url": "https://oss.colorado.gov/about-us/advisory-board",
+     "final_url": "https://oss.colorado.gov/about-us/advisory-board",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 78474,
+     "sha256": "sha256:adfdc73272d46d09ccf6811b5453ed3d8af7403ed015d709440889dac778a318",
+     "server": "nginx",
+     "date": "Fri, 04 Dec 2026 20:26:03 GMT",
+     "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___oss.colorado.gov_about-us_advisory-board.bin"
+    }
+   }
+  }
+ ]
+}

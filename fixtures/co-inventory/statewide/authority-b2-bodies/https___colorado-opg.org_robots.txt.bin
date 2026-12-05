@@ -1,0 +1,13 @@
+d4
+Disallow: /wp-content/uploads/_pda/*
+
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow:
+
+Sitemap: https://colorado-opg.org/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK
+0
+

@@ -1,0 +1,1585 @@
+{
+ "schema_version": "pnull-lookback-shortlist-v1",
+ "generated_from": {
+  "board_review_packet": {
+   "path": "data/colorado-inventory/board-records-review-packet.json",
+   "sha256": "sha256:0c2cc4476b6811e2b845d533add31304f215221aae304f774ad79e20dfa3c21f"
+  },
+  "school_records_audit": {
+   "path": "fixtures/co-inventory/statewide/school-records-audit.json",
+   "sha256": "sha256:3b0fbd3b17c3943874335d8374bed306b73a29df5a0a07c58ce4f3a75effdb85"
+  },
+  "school_enumerations": {
+   "path": [
+    "fixtures/co-inventory/statewide/school-enumeration-dolores.json",
+    "fixtures/co-inventory/statewide/school-enumeration-steamboat.json",
+    "fixtures/co-inventory/statewide/school-enumerations-batch2.json",
+    "fixtures/co-inventory/statewide/school-enumerations-batch3.json"
+   ],
+   "sha256": [
+    "sha256:e7a345febd1621bc1efb4064b25fc3c5306a87be8411275fecebb430ae79d169",
+    "sha256:82a6214ab85edd5ed04443c77f0ad39c347f3af1c91708b6006c319767480579",
+    "sha256:8f766772ccdcece617a707298af75841724301bb31f32eb9465a17e4aa60d320",
+    "sha256:8ebb2496297fd4b24e01630961330bf7095616d92b609dbc274e8c8a03a295ae"
+   ]
+  }
+ },
+ "target_window": {
+  "start": "2024-12-01",
+  "end": "2026-12-01",
+  "months": 24,
+  "state": "not_measured",
+  "note": "No source has a recorded review, so no body-months have been measured."
+ },
+ "summary": {
+  "candidate_sources": 34,
+  "board_candidates": 23,
+  "school_candidates": 11,
+  "school_meeting_indexes": 0,
+  "school_district_calendars": 4,
+  "school_blocked_pages": 1,
+  "school_enumerated_meetings": 6,
+  "bodies_with_enumerated_meetings": 6,
+  "documents_screened": 0,
+  "screened_intervals": 0,
+  "permitted_sources": 0,
+  "owner_reviews_needed_for_all": 34,
+  "bodies_that_one_shared_tenant_review_could_unlock": 5,
+  "already_reviewed_release_endpoints": 12,
+  "already_reviewed_meeting_indexes": 0,
+  "measured_body_months": 0,
+  "completed_body_lookbacks": 0
+ },
+ "first_unlock_actions": [
+  "Record one owner source review for the shared ccdhhdb.colorado.gov tenant (five body bindings) or the CODOT group (three sources) \u2014 this is the smallest owner action that unlocks the first measurement.",
+  "Provide the private capture store, OCR/Tesseract sandbox and reviewed policies for document screening after the index enumeration.",
+  "Renew the 12 release-endpoint reviews before 2026-12-09T22:30:23Z (separate scope; private store absent here)."
+ ],
+ "candidates": [
+  {
+   "source_id": "board-records-ccdhhdb-colorado-gov",
+   "url": "https://ccdhhdb.colorado.gov/",
+   "host": "ccdhhdb.colorado.gov",
+   "path": "/",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-colorado-commission-on-the-aging",
+     "name": "Aging, Colorado Commission on the",
+     "parent_id": "us-co-state-human-services"
+    },
+    {
+     "id": "us-co-board-colorado-traumatic-brain-injury-board",
+     "name": "Brain Injury Board, Colorado Traumatic",
+     "parent_id": "us-co-state-human-services"
+    },
+    {
+     "id": "us-co-board-child-support-commission",
+     "name": "Child Support Commission",
+     "parent_id": null
+    },
+    {
+     "id": "us-co-board-communication-services-for-people-with-disabilities-enterprise",
+     "name": "Communication Services for People with Disabilities Enterprise",
+     "parent_id": "us-co-state-human-services"
+    },
+    {
+     "id": "us-co-board-state-board-of-human-services",
+     "name": "Human Services, State Board of",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": true,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "HOME - SENSE Colorado",
+    "page_sha256": "sha256:1847d8f33451d58c6f28f8cf8624bfa8bb37f0b48821ca72603022f723790b04",
+    "meeting_link_count": 2,
+    "text_bytes": 230529,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 11
+  },
+  {
+   "source_id": "board-records-sensecolorado-gov-coehdi",
+   "url": "https://sensecolorado.gov/coehdi/",
+   "host": "sensecolorado.gov",
+   "path": "/coehdi/",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-colorado-commission-for-the-deaf-and-hard-of-hearing",
+     "name": "Deaf and Hard of Hearing, Colorado Commission for the",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Colorado Early Hearing Detection & Intervention (COEHDI) - SENSE Colorado",
+    "page_sha256": "sha256:1d7070908be090dd19acbbff61a578115445c8e5f629f4058580537782c22688",
+    "meeting_link_count": 4,
+    "text_bytes": 205766,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 9
+  },
+  {
+   "source_id": "board-records-www-codot-gov-about-transportation-commission-meeting-agenda",
+   "url": "https://www.codot.gov/about/transportation-commission/meeting-agenda",
+   "host": "www.codot.gov",
+   "path": "/about/transportation-commission/meeting-agenda",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-transportation-commission",
+     "name": "Transportation Commission",
+     "parent_id": "us-co-state-transportation"
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html;charset=utf-8",
+    "title": "Commission Meeting Materials \u2014 Colorado Department of Transportation",
+    "page_sha256": "sha256:da46ff187ebcdea7d2ff2a02fabfa8f347bba6d9ec75c0a49148009d2787fc52",
+    "meeting_link_count": 3,
+    "text_bytes": 6032,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 9
+  },
+  {
+   "source_id": "board-records-www-codot-gov-programs-aeronautics-colorado-aeronautical-board-cab-meeting",
+   "url": "https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board/cab-meeting-minutes-1",
+   "host": "www.codot.gov",
+   "path": "/programs/aeronautics/colorado-aeronautical-board/cab-meeting-minutes-1",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-colorado-aeronautical-board",
+     "name": "Aeronautical Board, Colorado",
+     "parent_id": "us-co-state-transportation"
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html;charset=utf-8",
+    "title": "CAB Meeting Minutes \u2014 Colorado Department of Transportation",
+    "page_sha256": "sha256:d36e2075ba2e355aac50900a1429bd92da3f72b666b1ba43295a5265561a800f",
+    "meeting_link_count": 4,
+    "text_bytes": 6433,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 9
+  },
+  {
+   "source_id": "board-records-www-codot-gov-programs-ctio-board-meetings-agenda",
+   "url": "https://www.codot.gov/programs/ctio/board-meetings/agenda",
+   "host": "www.codot.gov",
+   "path": "/programs/ctio/board-meetings/agenda",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-board-of-directors-colorado-transportation-investment-office",
+     "name": "Colorado Transportation Investment Office, Board of Directors",
+     "parent_id": "us-co-state-transportation"
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html;charset=utf-8",
+    "title": "CTIO Board Materials \u2014 Colorado Department of Transportation",
+    "page_sha256": "sha256:ba2f0532b364724019d668edd3cb2aba83a2e3afe5a9b8fc71ce39f952fb5e35",
+    "meeting_link_count": 5,
+    "text_bytes": 6435,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 9
+  },
+  {
+   "source_id": "board-records-www-colorado-gov-pacific-dora-combative-sports",
+   "url": "https://www.colorado.gov/pacific/dora/Combative_Sports",
+   "host": "www.colorado.gov",
+   "path": "/pacific/dora/Combative_Sports",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-combative-sports-commission",
+     "name": "Combative Sports Commission",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=utf-8",
+    "title": "Colorado Combative Sports Homepage | Divisions of Professions and Occupations",
+    "page_sha256": "sha256:8a0b5af1c2cfe9c41e742807f5ca8cf1e9612d131b5c2bceb63d22df353d0753",
+    "meeting_link_count": 10,
+    "text_bytes": 10725,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 9
+  },
+  {
+   "source_id": "school-enumerated-0803390",
+   "url": "https://doloresschools.org/school-board/",
+   "host": "doloresschools.org",
+   "path": "/school-board/",
+   "kind": "school_enumerated_meetings",
+   "stage": "meetings_enumerated_not_screened",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "enumerated_meetings",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0803390",
+     "name": "Dolores RE-4a",
+     "note": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": 200,
+    "title": "official WordPress site",
+    "page_sha256": "sha256:8ab5143a59392affca309943c7f4977c90bdad8d0d26cc1e29dd362808f201bd",
+    "meeting_link_count": null
+   },
+   "binding_note": null,
+   "observed_meetings": 45,
+   "meetings_in_window": 45,
+   "listed_interval": {
+    "start": "2024-12-04",
+    "end": "2026-11-09"
+   },
+   "missing_intervals": [
+    {
+     "start": "2024-12-01",
+     "end": "2024-12-03",
+     "reason": "first indexed meeting is 2024-12-04"
+    },
+    {
+     "start": "2026-11-10",
+     "end": "2026-12-01",
+     "reason": "last indexed meeting is 2026-11-09"
+    }
+   ],
+   "documents_in_window": null,
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "source review not recorded; capture and screening not permitted",
+   "tractability_score": 8
+  },
+  {
+   "source_id": "board-records-trustlands-state-co-us-public",
+   "url": "http://trustlands.state.co.us/public",
+   "host": "trustlands.state.co.us",
+   "path": "/public",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": true,
+   "scheme_state": "http_candidate_requires_https_check",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-state-board-of-land-commissioners",
+     "name": "Land Commissioners, State Board of",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=utf-8",
+    "title": "Home | State Land Board",
+    "page_sha256": "sha256:004fb0b09b001741020bb897381ad465a97f1fa187fd9515ad3fd136db0a3642",
+    "meeting_link_count": 9,
+    "text_bytes": 7239,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 6
+  },
+  {
+   "source_id": "school-enumerated-0806600",
+   "url": "https://bigsandy100j.com/board-of-education/",
+   "host": "bigsandy100j.com",
+   "path": "/board-of-education/",
+   "kind": "school_enumerated_meetings",
+   "stage": "meetings_enumerated_not_screened",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "enumerated_meetings",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0806600",
+     "name": "Big Sandy 100J",
+     "note": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": 200,
+    "title": "official WordPress site + official media API",
+    "page_sha256": null,
+    "meeting_link_count": null
+   },
+   "binding_note": null,
+   "observed_meetings": 33,
+   "meetings_in_window": 33,
+   "listed_interval": {
+    "start": "2024-12-13",
+    "end": "2026-08-05"
+   },
+   "missing_intervals": [
+    {
+     "start": "2024-12-01",
+     "end": "2024-12-12",
+     "reason": "first indexed meeting 2024-12-13"
+    },
+    {
+     "start": "2026-08-06",
+     "end": "2026-12-01",
+     "reason": "last indexed meeting 2026-08-05"
+    }
+   ],
+   "documents_in_window": 33,
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "source review not recorded; capture and screening not permitted",
+   "tractability_score": 5
+  },
+  {
+   "source_id": "school-enumerated-0803180",
+   "url": "https://ccvschools.com/school-board-agendas/",
+   "host": "ccvschools.com",
+   "path": "/school-board-agendas/",
+   "kind": "school_enumerated_meetings",
+   "stage": "meetings_enumerated_not_screened",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "enumerated_meetings",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0803180",
+     "name": "Cripple Creek-Victor RE-1",
+     "note": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": 200,
+    "title": "official WordPress site + official media API",
+    "page_sha256": "sha256:04b361af1fbd1e26a13982f4d39dc66a499221647796cf13c2da35ae335de93b",
+    "meeting_link_count": null
+   },
+   "binding_note": null,
+   "observed_meetings": 32,
+   "meetings_in_window": 32,
+   "listed_interval": {
+    "start": "2024-12-02",
+    "end": "2026-11-02"
+   },
+   "missing_intervals": [
+    {
+     "start": "2024-12-01",
+     "end": "2024-12-01",
+     "reason": "first indexed meeting is 2024-12-02"
+    },
+    {
+     "start": "2026-11-03",
+     "end": "2026-12-01",
+     "reason": "last indexed meeting is 2026-11-02"
+    }
+   ],
+   "documents_in_window": 77,
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "source review not recorded; capture and screening not permitted",
+   "tractability_score": 5
+  },
+  {
+   "source_id": "school-enumerated-0805190",
+   "url": "https://www.lakecountyschools.net/meetings-and-minutes/",
+   "host": "www.lakecountyschools.net",
+   "path": "/meetings-and-minutes/",
+   "kind": "school_enumerated_meetings",
+   "stage": "meetings_enumerated_not_screened",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "enumerated_meetings",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0805190",
+     "name": "Lake County R-1",
+     "note": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": 200,
+    "title": "official WordPress site",
+    "page_sha256": "sha256:4f561c6c48c1835289d753f8a393ebef36350539dbb90162647e4c226d2b7c20",
+    "meeting_link_count": null
+   },
+   "binding_note": null,
+   "observed_meetings": 35,
+   "meetings_in_window": 35,
+   "listed_interval": {
+    "start": "2025-07-21",
+    "end": "2026-11-30"
+   },
+   "missing_intervals": [
+    {
+     "start": "2024-12-01",
+     "end": "2025-07-20",
+     "reason": "official page exposes only current year; WordPress media API exposes 2025-07-21 onward"
+    }
+   ],
+   "documents_in_window": 76,
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "source review not recorded; capture and screening not permitted",
+   "tractability_score": 5
+  },
+  {
+   "source_id": "school-enumerated-0805370",
+   "url": "https://www.svvsd.org/board-of-education/",
+   "host": "www.svvsd.org",
+   "path": "/board-of-education/",
+   "kind": "school_enumerated_meetings",
+   "stage": "meetings_enumerated_not_screened",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "enumerated_meetings",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0805370",
+     "name": "St Vrain Valley RE 1J",
+     "note": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": 200,
+    "title": "official WordPress site + official media API",
+    "page_sha256": null,
+    "meeting_link_count": null
+   },
+   "binding_note": null,
+   "observed_meetings": 58,
+   "meetings_in_window": 58,
+   "listed_interval": {
+    "start": "2024-12-11",
+    "end": "2026-11-18"
+   },
+   "missing_intervals": [
+    {
+     "start": "2024-12-01",
+     "end": "2024-12-10",
+     "reason": "first indexed meeting 2024-12-11"
+    },
+    {
+     "start": "2026-11-19",
+     "end": "2026-12-01",
+     "reason": "last indexed meeting 2026-11-18"
+    }
+   ],
+   "documents_in_window": 112,
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "source review not recorded; capture and screening not permitted",
+   "tractability_score": 5
+  },
+  {
+   "source_id": "board-records-aurariacampus-edu-auraria-board-abod-meetings",
+   "url": "https://aurariacampus.edu/auraria/board/abod-meetings/",
+   "host": "aurariacampus.edu",
+   "path": "/auraria/board/abod-meetings/",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": false,
+   "scheme_state": "https",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-board-of-directors-of-the-auraria-higher-education-center",
+     "name": "Auraria Higher Education Center, Board of Directors of the",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Board Meetings - Auraria Campus",
+    "page_sha256": "sha256:7ca47231b4fb12e57b3173dd0183dd24538bc822fca6c0f0234c64f2a9793398",
+    "meeting_link_count": 23,
+    "text_bytes": 44326,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 4
+  },
+  {
+   "source_id": "board-records-co-ks-arkansasrivercompactadmin-org-arca-meeting-minutes",
+   "url": "https://co-ks-arkansasrivercompactadmin.org/arca-meeting-minutes/",
+   "host": "co-ks-arkansasrivercompactadmin.org",
+   "path": "/arca-meeting-minutes/",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": false,
+   "scheme_state": "https",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-arkansas-river-compact-administration",
+     "name": "Arkansas River Compact Administration",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "ARCA Meeting Minutes \u2013 Arkansas River Compact Administration",
+    "page_sha256": "sha256:cabc181dec09a218aa8b175aa5e24fd6200e5faf6252997985db27ef93b5c2da",
+    "meeting_link_count": 4,
+    "text_bytes": 54557,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 4
+  },
+  {
+   "source_id": "board-records-coloradoaccesstojustice-org-meetings",
+   "url": "https://coloradoaccesstojustice.org/meetings/",
+   "host": "coloradoaccesstojustice.org",
+   "path": "/meetings/",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": false,
+   "scheme_state": "https",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-colorado-access-to-justice-commission",
+     "name": "Access to Justice Commission, Colorado",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "ATJC Calendar of Events & Clinics | Colorado ATJC",
+    "page_sha256": "sha256:bb18c7e76c86e494fd1023f8be129bf5aabfc67db2ce0cd4802efccdac724e96",
+    "meeting_link_count": 2,
+    "text_bytes": 31484,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 4
+  },
+  {
+   "source_id": "board-records-connectforhealthco-com-all-upcoming-meetings",
+   "url": "https://connectforhealthco.com/all-upcoming-meetings/",
+   "host": "connectforhealthco.com",
+   "path": "/all-upcoming-meetings/",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": false,
+   "scheme_state": "https",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-health-benefits-exchange-board",
+     "name": "Health Benefits Exchange Board",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "All Upcoming Meetings \u2022 Connect for Health Colorado",
+    "page_sha256": "sha256:b483e7fb8c5ac095aafdd34f977e8857bf61d5fdece7d0c84ec5b6460e649358",
+    "meeting_link_count": 4,
+    "text_bytes": 86342,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 4
+  },
+  {
+   "source_id": "board-records-raqc-org-meetings",
+   "url": "https://raqc.org/meetings/",
+   "host": "raqc.org",
+   "path": "/meetings/",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": false,
+   "scheme_state": "https",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-regional-air-quality-council",
+     "name": "Regional Air Quality Council",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Meetings - RAQC",
+    "page_sha256": "sha256:333d1155a3c8694742163a19c8cc3ec5de65093fe680f407638947d163980481",
+    "meeting_link_count": 7,
+    "text_bytes": 112310,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 4
+  },
+  {
+   "source_id": "board-records-westernstateswater-org-upcoming-events",
+   "url": "https://westernstateswater.org/upcoming-events/",
+   "host": "westernstateswater.org",
+   "path": "/upcoming-events/",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": false,
+   "scheme_state": "https",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-western-states-water-council",
+     "name": "Western States Water Council",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Upcoming Meetings | Western States Water Council",
+    "page_sha256": "sha256:58aefed175e7254bd619be2702590f755b5e092595ef60b5f0e9d714209b5db4",
+    "meeting_link_count": 4,
+    "text_bytes": 111090,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 4
+  },
+  {
+   "source_id": "board-records-www-cecfa-org-calendar",
+   "url": "https://www.cecfa.org/calendar/",
+   "host": "www.cecfa.org",
+   "path": "/calendar/",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": false,
+   "scheme_state": "https",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-colorado-educational-and-cultural-facilities-authority-board-of-directors",
+     "name": "Educational and Cultural Facilities Authority Board of Directors, Colorado",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Calendar | Colorado Education and Cultural Facilities Authority",
+    "page_sha256": "sha256:342f8a8916432156b0dc20f50b1e6d4c5a400fb54d0c92e7c35268fa982078cc",
+    "meeting_link_count": 29,
+    "text_bytes": 33223,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 4
+  },
+  {
+   "source_id": "board-records-www-cotransmissionauthority-com-meetings",
+   "url": "https://www.cotransmissionauthority.com/meetings",
+   "host": "www.cotransmissionauthority.com",
+   "path": "/meetings",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": false,
+   "scheme_state": "https",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-electric-transmission-authority",
+     "name": "Electric Transmission Authority",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html;charset=utf-8",
+    "title": "Board Meetings \u2014 CETA",
+    "page_sha256": "sha256:1dc2dfc6ecbcb32b8a0ec4d8602e492862999fbe19d9f67a9be7ddbf8f422e5f",
+    "meeting_link_count": 3,
+    "text_bytes": 61822,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 4
+  },
+  {
+   "source_id": "board-records-www-instituteofcannabisresearchcolorado-org-meetings",
+   "url": "https://www.instituteofcannabisresearchcolorado.org/meetings/",
+   "host": "www.instituteofcannabisresearchcolorado.org",
+   "path": "/meetings/",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": false,
+   "scheme_state": "https",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-institute-of-cannabis-research-governing-board",
+     "name": "Institute of Cannabis Research Governing Board",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Meetings - Institute of Cannabis Research",
+    "page_sha256": "sha256:17bd3b23fdb6fd99b2159b6a71dd93bdda35603cd8fce79e665d5ed32e0a2aba",
+    "meeting_link_count": 76,
+    "text_bytes": 28378,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 4
+  },
+  {
+   "source_id": "board-records-www-tailholtdistrict-com-board-meetings",
+   "url": "https://www.tailholtdistrict.com/board-meetings",
+   "host": "www.tailholtdistrict.com",
+   "path": "/board-meetings",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": false,
+   "scheme_state": "https",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-metropolitan-district-homeowner-s-rights-taskforce",
+     "name": "Metropolitan District Homeowner's Rights Taskforce",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=utf-8",
+    "title": "Board Meetings - Tailholt Metropolitan District No. 1",
+    "page_sha256": "sha256:b048920b33f94905a682fefa205f4d535602ba849d64160da6b9e744bbc976ae",
+    "meeting_link_count": 14,
+    "text_bytes": 75527,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 4
+  },
+  {
+   "source_id": "board-records-www-westernenergyboard-org-meeting-calendar",
+   "url": "https://www.westernenergyboard.org/meeting-calendar/",
+   "host": "www.westernenergyboard.org",
+   "path": "/meeting-calendar/",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": false,
+   "scheme_state": "https",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-western-interstate-energy-board",
+     "name": "Western Interstate Energy Board",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Calendar - Western Interstate Energy Board",
+    "page_sha256": "sha256:3ba0f2e310e158d378875cfb81103c556cf7055449194a7bc9f2e1573b05a07a",
+    "meeting_link_count": 23,
+    "text_bytes": 45126,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 4
+  },
+  {
+   "source_id": "board-records-www-wiche-edu-collaboration-leadership-academic-partnerships-annual-meetin",
+   "url": "https://www.wiche.edu/collaboration-leadership/academic-partnerships-annual-meeting/western-alliance-of-community-college-academic-leaders/",
+   "host": "www.wiche.edu",
+   "path": "/collaboration-leadership/academic-partnerships-annual-meeting/western-alliance-of-community-college-academic-leaders/",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": false,
+   "scheme_state": "https",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-western-interstate-commission-on-higher-education",
+     "name": "Western Interstate Commission on Higher Education",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Western Alliance of Community College Academic Leaders",
+    "page_sha256": "sha256:c65aa923d86f7dc460727a5b515a5337400a45e0d4837262488d4ce7f9e87874",
+    "meeting_link_count": 11,
+    "text_bytes": 26846,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 4
+  },
+  {
+   "source_id": "school-enumerated-0806210",
+   "url": "https://meetings.boardbook.org/Public/Organization/1737",
+   "host": "meetings.boardbook.org",
+   "path": "/Public/Organization/1737",
+   "kind": "school_enumerated_meetings",
+   "stage": "meetings_enumerated_not_screened",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "enumerated_meetings",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0806210",
+     "name": "Steamboat Springs School District RE-2",
+     "note": "unbound BoardBook tenant 1737; official district site 403 \u2014 jurisdiction_ref pending collector reconciliation (shares 0806210 with the Ridgway R-2 calendar row)"
+    }
+   ],
+   "shared_tenant": true,
+   "evidence": {
+    "http": 200,
+    "title": "BoardBook Premier",
+    "page_sha256": "sha256:f5160d785e3d0776c7b5c2f4bea476373430588cf6e89c406fdd43512a1c431e",
+    "meeting_link_count": null
+   },
+   "binding_note": "unbound BoardBook tenant 1737; official district site 403 \u2014 jurisdiction_ref pending collector reconciliation (shares 0806210 with the Ridgway R-2 calendar row)",
+   "observed_meetings": 27,
+   "meetings_in_window": 27,
+   "listed_interval": {
+    "start": "2025-11-03",
+    "end": "2026-11-09"
+   },
+   "missing_intervals": [
+    {
+     "start": "2024-12-01",
+     "end": "2025-11-02",
+     "reason": "tenant exposes 2025-11-03 onward; official district binding not established"
+    }
+   ],
+   "documents_in_window": null,
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "source review not recorded; capture and screening not permitted",
+   "tractability_score": 3
+  },
+  {
+   "source_id": "board-records-dmmlbsd-com-board-meetings",
+   "url": "http://dmmlbsd.com/board-meetings",
+   "host": "dmmlbsd.com",
+   "path": "/board-meetings",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": false,
+   "scheme_state": "http_candidate_requires_https_check",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-major-league-stadium-district-board-of-directors",
+     "name": "Major League Stadium District Board of Directors",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=utf-8",
+    "title": "Board Meetings - Denver Metropolitan Major League Baseball Stadium District",
+    "page_sha256": "sha256:f91b8e3b7e11c21c040245f033008dde59fdbdf974f47b8c3f98ecfb76622250",
+    "meeting_link_count": 19,
+    "text_bytes": 75548,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 1
+  },
+  {
+   "source_id": "board-records-www-cwrpda-com-upcoming-board-meetings",
+   "url": "http://www.cwrpda.com/upcoming-board-meetings",
+   "host": "www.cwrpda.com",
+   "path": "/upcoming-board-meetings",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": false,
+   "scheme_state": "http_candidate_requires_https_check",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-colorado-water-resources-and-power-development-authority",
+     "name": "Water Resources and Power Development Authority, Colorado",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=utf-8",
+    "title": "Upcoming Board Meetings - Colorado Water Resources and Power Development Authority",
+    "page_sha256": "sha256:13885e7ed03c6a8d57adc43b313d6e02c842f2e7b92f3b9b76a9fd76f998fc1b",
+    "meeting_link_count": 35,
+    "text_bytes": 90208,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 1
+  },
+  {
+   "source_id": "board-records-www-earlychildhoodcolorado-org-meetings-calendar",
+   "url": "http://www.earlychildhoodcolorado.org/meetings-calendar",
+   "host": "www.earlychildhoodcolorado.org",
+   "path": "/meetings-calendar",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": false,
+   "scheme_state": "http_candidate_requires_https_check",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-early-childhood-leadership-commission",
+     "name": "Early Childhood Leadership Commission",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html;charset=utf-8",
+    "title": "ECLC Meetings Calendar \u2014 Early Childhood Leadership Commission",
+    "page_sha256": "sha256:a2ac5499aa9d32aa28ad2596d9b5e8d470a9a696273ced5a32acca17e18b6ea6",
+    "meeting_link_count": 8,
+    "text_bytes": 39288,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 1
+  },
+  {
+   "source_id": "school-records-0804230",
+   "url": "https://www.gilpin.k12.co.us/351560_2",
+   "host": "www.gilpin.k12.co.us",
+   "path": "/351560_2",
+   "kind": "school_district_calendar",
+   "stage": "district_calendar_not_board_index",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "calendar_not_meeting_index",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0804230",
+     "name": "Gilpin County RE-1"
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": "200",
+    "title": "Gilpin County School District - District School Year Calendars",
+    "page_sha256": "sha256:2d2ba27a258edf124dd88f81a0bcf0a28688c7879db4aed2707d2461b4239531",
+    "meeting_link_count": null,
+    "retrieved_at": "2026-12-01T22:08:58+00:00"
+   },
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "district-year calendar, not a board-meeting index",
+   "tractability_score": 1
+  },
+  {
+   "source_id": "school-records-0806060",
+   "url": "https://www.peyton.k12.co.us/page/district-calendar",
+   "host": "www.peyton.k12.co.us",
+   "path": "/page/district-calendar",
+   "kind": "school_district_calendar",
+   "stage": "district_calendar_not_board_index",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "calendar_not_meeting_index",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0806060",
+     "name": "Peyton 23 JT"
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": "200",
+    "title": "District Calendar  | Peyton School District",
+    "page_sha256": "sha256:8159c6f1ad0ba00547892a9a471d60eb49fa0da5dfe3d0e0ea1a395797dc36ae",
+    "meeting_link_count": null,
+    "retrieved_at": "2026-12-01T22:11:34+00:00"
+   },
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "district-year calendar, not a board-meeting index",
+   "tractability_score": 1
+  },
+  {
+   "source_id": "school-records-0806210",
+   "url": "https://www.ridgway.k12.co.us/page/district-calendar",
+   "host": "www.ridgway.k12.co.us",
+   "path": "/page/district-calendar",
+   "kind": "school_district_calendar",
+   "stage": "district_calendar_not_board_index",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "calendar_not_meeting_index",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0806210",
+     "name": "Ridgway R-2"
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": "200",
+    "title": "District Calendar | Ridgway School District R-2",
+    "page_sha256": "sha256:54d6cf34c6eecffa45a9d97227a05138e74aee005783a06e21b925a987ba324c",
+    "meeting_link_count": null,
+    "retrieved_at": "2026-12-01T22:11:50+00:00"
+   },
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "district-year calendar, not a board-meeting index",
+   "tractability_score": 1
+  },
+  {
+   "source_id": "school-records-0805910",
+   "url": "https://www.southroutt.k12.co.us/calendar",
+   "host": "www.southroutt.k12.co.us",
+   "path": "/calendar",
+   "kind": "school_district_calendar",
+   "stage": "district_calendar_not_board_index",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "calendar_not_meeting_index",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0805910",
+     "name": "South Routt RE 3"
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": "200",
+    "title": "Home - South Routt School District RE-3",
+    "page_sha256": "sha256:1f79c643fc39cda23ad74895ea30689225c2138edc57db46a86446fe5453f29f",
+    "meeting_link_count": null,
+    "retrieved_at": "2026-12-01T22:11:13+00:00"
+   },
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "district-year calendar, not a board-meeting index",
+   "tractability_score": 1
+  },
+  {
+   "source_id": "board-records-www-ucrcommission-com",
+   "url": "http://www.ucrcommission.com/",
+   "host": "www.ucrcommission.com",
+   "path": "/",
+   "kind": "board_records_index",
+   "stage": "content_verified_index_not_reviewed",
+   "official_host": false,
+   "scheme_state": "http_candidate_requires_https_check",
+   "shape": "likely_index",
+   "body_bindings": [
+    {
+     "id": "us-co-board-upper-colorado-river-commission",
+     "name": "Upper Colorado River Commission",
+     "parent_id": null
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Upper Colorado River Commission",
+    "page_sha256": "sha256:d104cc5e869a82ae452fe45aa7a7ded0b5a28da436ce822cd86ba222504ce4d3",
+    "meeting_link_count": 3,
+    "text_bytes": 22914,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "no human source review recorded; packet lists the exact scope",
+   "tractability_score": 1
+  },
+  {
+   "source_id": "school-records-0805610",
+   "url": "https://www.meeker.k12.co.us/o/msdr/page/board-agenda",
+   "host": "www.meeker.k12.co.us",
+   "path": "/o/msdr/page/board-agenda",
+   "kind": "school_blocked_board_page",
+   "stage": "blocked_board_page",
+   "official_host": true,
+   "scheme_state": "https",
+   "shape": "blocked_page",
+   "body_bindings": [
+    {
+     "id": "us-co-school-0805610",
+     "name": "Meeker RE1"
+    }
+   ],
+   "shared_tenant": false,
+   "evidence": {
+    "http": "200",
+    "title": "School Board | Meeker School District Re1",
+    "page_sha256": "sha256:210aec7b395871f7e20ac2bd340d83a9bf8a9962cae374065247a05adc80623b",
+    "meeting_link_count": null,
+    "retrieved_at": "2026-12-01T22:10:55+00:00"
+   },
+   "screened_documents": 0,
+   "measured_interval": null,
+   "permission_state": "owner_attestation_required",
+   "policy_reviewed": false,
+   "blocker": "client challenge; no accessible board index",
+   "tractability_score": 0
+  }
+ ],
+ "shared_tenant_groups": {
+  "board-records-ccdhhdb-colorado-gov": [
+   {
+    "source_id": "board-records-ccdhhdb-colorado-gov",
+    "url": "https://ccdhhdb.colorado.gov/",
+    "host": "ccdhhdb.colorado.gov",
+    "path": "/",
+    "kind": "board_records_index",
+    "stage": "content_verified_index_not_reviewed",
+    "official_host": true,
+    "scheme_state": "https",
+    "shape": "likely_index",
+    "body_bindings": [
+     {
+      "id": "us-co-board-colorado-commission-on-the-aging",
+      "name": "Aging, Colorado Commission on the",
+      "parent_id": "us-co-state-human-services"
+     },
+     {
+      "id": "us-co-board-colorado-traumatic-brain-injury-board",
+      "name": "Brain Injury Board, Colorado Traumatic",
+      "parent_id": "us-co-state-human-services"
+     },
+     {
+      "id": "us-co-board-child-support-commission",
+      "name": "Child Support Commission",
+      "parent_id": null
+     },
+     {
+      "id": "us-co-board-communication-services-for-people-with-disabilities-enterprise",
+      "name": "Communication Services for People with Disabilities Enterprise",
+      "parent_id": "us-co-state-human-services"
+     },
+     {
+      "id": "us-co-board-state-board-of-human-services",
+      "name": "Human Services, State Board of",
+      "parent_id": null
+     }
+    ],
+    "shared_tenant": true,
+    "evidence": {
+     "verification_state": "content_verified_index",
+     "http": "200",
+     "content_type": "text/html; charset=UTF-8",
+     "title": "HOME - SENSE Colorado",
+     "page_sha256": "sha256:1847d8f33451d58c6f28f8cf8624bfa8bb37f0b48821ca72603022f723790b04",
+     "meeting_link_count": 2,
+     "text_bytes": 230529,
+     "retrieved_at": "2026-12-01T23:00:00Z"
+    },
+    "permission_state": "owner_attestation_required",
+    "policy_reviewed": false,
+    "blocker": "no human source review recorded; packet lists the exact scope",
+    "tractability_score": 11
+   }
+  ],
+  "school-enumerated-0806210": [
+   {
+    "source_id": "school-enumerated-0806210",
+    "url": "https://meetings.boardbook.org/Public/Organization/1737",
+    "host": "meetings.boardbook.org",
+    "path": "/Public/Organization/1737",
+    "kind": "school_enumerated_meetings",
+    "stage": "meetings_enumerated_not_screened",
+    "official_host": true,
+    "scheme_state": "https",
+    "shape": "enumerated_meetings",
+    "body_bindings": [
+     {
+      "id": "us-co-school-0806210",
+      "name": "Steamboat Springs School District RE-2",
+      "note": "unbound BoardBook tenant 1737; official district site 403 \u2014 jurisdiction_ref pending collector reconciliation (shares 0806210 with the Ridgway R-2 calendar row)"
+     }
+    ],
+    "shared_tenant": true,
+    "evidence": {
+     "http": 200,
+     "title": "BoardBook Premier",
+     "page_sha256": "sha256:f5160d785e3d0776c7b5c2f4bea476373430588cf6e89c406fdd43512a1c431e",
+     "meeting_link_count": null
+    },
+    "binding_note": "unbound BoardBook tenant 1737; official district site 403 \u2014 jurisdiction_ref pending collector reconciliation (shares 0806210 with the Ridgway R-2 calendar row)",
+    "observed_meetings": 27,
+    "meetings_in_window": 27,
+    "listed_interval": {
+     "start": "2025-11-03",
+     "end": "2026-11-09"
+    },
+    "missing_intervals": [
+     {
+      "start": "2024-12-01",
+      "end": "2025-11-02",
+      "reason": "tenant exposes 2025-11-03 onward; official district binding not established"
+     }
+    ],
+    "documents_in_window": null,
+    "screened_documents": 0,
+    "measured_interval": null,
+    "permission_state": "owner_attestation_required",
+    "policy_reviewed": false,
+    "blocker": "source review not recorded; capture and screening not permitted",
+    "tractability_score": 3
+   }
+  ]
+ },
+ "parent_agency_routes_unverified": [
+  {
+   "parent_id": "us-co-state-regulatory-agencies",
+   "parent_name": "Department of Regulatory Agencies",
+   "parent_homepage": "https://dora.colorado.gov/",
+   "affected_bodies": 25,
+   "route_state": "candidate_parent_agency_page_requires_verification"
+  },
+  {
+   "parent_id": "us-co-state-public-health-and-environment",
+   "parent_name": "Department of Public Health and Environment",
+   "parent_homepage": "https://cdphe.colorado.gov/",
+   "affected_bodies": 8,
+   "route_state": "candidate_parent_agency_page_requires_verification"
+  },
+  {
+   "parent_id": "us-co-state-natural-resources",
+   "parent_name": "Department of Natural Resources",
+   "parent_homepage": "https://dnr.colorado.gov/",
+   "affected_bodies": 7,
+   "route_state": "candidate_parent_agency_page_requires_verification"
+  },
+  {
+   "parent_id": "us-co-state-education",
+   "parent_name": "Department of Education",
+   "parent_homepage": "https://www.cde.state.co.us/",
+   "affected_bodies": 4,
+   "route_state": "candidate_parent_agency_page_requires_verification"
+  },
+  {
+   "parent_id": "us-co-state-local-affairs",
+   "parent_name": "Department of Local Affairs",
+   "parent_homepage": "https://dola.colorado.gov/",
+   "affected_bodies": 3,
+   "route_state": "candidate_parent_agency_page_requires_verification"
+  },
+  {
+   "parent_id": "us-co-state-higher-education",
+   "parent_name": "Department of Higher Education",
+   "parent_homepage": "https://cdhe.colorado.gov/",
+   "affected_bodies": 3,
+   "route_state": "candidate_parent_agency_page_requires_verification"
+  },
+  {
+   "parent_id": "us-co-state-human-services",
+   "parent_name": "Department of Human Services",
+   "parent_homepage": "https://cdhs.colorado.gov/",
+   "affected_bodies": 3,
+   "route_state": "candidate_parent_agency_page_requires_verification"
+  },
+  {
+   "parent_id": "us-co-state-law",
+   "parent_name": "Department of Law",
+   "parent_homepage": "https://coag.gov/",
+   "affected_bodies": 1,
+   "route_state": "candidate_parent_agency_page_requires_verification"
+  },
+  {
+   "parent_id": "us-co-state-public-safety",
+   "parent_name": "Department of Public Safety",
+   "parent_homepage": "https://cdps.colorado.gov/",
+   "affected_bodies": 1,
+   "route_state": "candidate_parent_agency_page_requires_verification"
+  },
+  {
+   "parent_id": "us-co-state-transportation",
+   "parent_name": "Department of Transportation",
+   "parent_homepage": "https://www.codot.gov/",
+   "affected_bodies": 1,
+   "route_state": "candidate_parent_agency_page_requires_verification"
+  }
+ ],
+ "already_reviewed_release_endpoints": [
+  {
+   "source_id": "castle-rock-res2025-071-detail",
+   "config": "configs/states/co-castle-rock-archive.toml",
+   "url": "https://castlerock-co.legistar.com/LegislationDetail.aspx?From=RSS&GUID=A667BD32-8DA2-4183-B796-C466D44BB3B3&ID=7420429",
+   "scope_state": "reviewed_release_endpoint_scope",
+   "meeting_index_state": "not_a_meeting_index"
+  },
+  {
+   "source_id": "castle-rock-res2025-071-event-json",
+   "config": "configs/states/co-castle-rock-archive.toml",
+   "url": "https://webapi.legistar.com/v1/castlerock-co/Events/4406?EventItems=1&AgendaNote=1&MinutesNote=1&EventItemAttachments=1",
+   "scope_state": "reviewed_release_endpoint_scope",
+   "meeting_index_state": "not_a_meeting_index"
+  },
+  {
+   "source_id": "castle-rock-res2025-071-matter-json",
+   "config": "configs/states/co-castle-rock-archive.toml",
+   "url": "https://webapi.legistar.com/v1/castlerock-co/Matters/10968?MatterAttachments=1&MatterSponsors=1&MatterHistory=1",
+   "scope_state": "reviewed_release_endpoint_scope",
+   "meeting_index_state": "not_a_meeting_index"
+  },
+  {
+   "source_id": "castle-rock-res2025-071-votes-json",
+   "config": "configs/states/co-castle-rock-archive.toml",
+   "url": "https://webapi.legistar.com/v1/castlerock-co/EventItems/66424/Votes",
+   "scope_state": "reviewed_release_endpoint_scope",
+   "meeting_index_state": "not_a_meeting_index"
+  },
+  {
+   "source_id": "commerce-ord2755-event-json",
+   "config": "configs/states/co-commerce-archive.toml",
+   "url": "https://webapi.legistar.com/v1/commerce/Events/4626?EventItems=1&AgendaNote=1&MinutesNote=1&EventItemAttachments=1",
+   "scope_state": "reviewed_release_endpoint_scope",
+   "meeting_index_state": "not_a_meeting_index"
+  },
+  {
+   "source_id": "commerce-ord2755-minutes",
+   "config": "configs/states/co-commerce-archive.toml",
+   "url": "https://commerce.legistar.com/View.ashx?GUID=C0ED2DA4-496A-4790-AA64-CB17DE0B1BBB&ID=1371690&M=M",
+   "scope_state": "reviewed_release_endpoint_scope",
+   "meeting_index_state": "not_a_meeting_index"
+  },
+  {
+   "source_id": "commerce-ord2755-votes-json",
+   "config": "configs/states/co-commerce-archive.toml",
+   "url": "https://webapi.legistar.com/v1/commerce/EventItems/70384/Votes",
+   "scope_state": "reviewed_release_endpoint_scope",
+   "meeting_index_state": "not_a_meeting_index"
+  },
+  {
+   "source_id": "commerce-ord2756-votes-json",
+   "config": "configs/states/co-commerce-archive.toml",
+   "url": "https://webapi.legistar.com/v1/commerce/EventItems/70385/Votes",
+   "scope_state": "reviewed_release_endpoint_scope",
+   "meeting_index_state": "not_a_meeting_index"
+  },
+  {
+   "source_id": "denver-25-0413-event-json",
+   "config": "configs/states/co-denver-archive.toml",
+   "url": "https://webapi.legistar.com/v1/denver/Events/9502?EventItems=1&AgendaNote=1&MinutesNote=1&EventItemAttachments=1",
+   "scope_state": "reviewed_release_endpoint_scope",
+   "meeting_index_state": "not_a_meeting_index"
+  },
+  {
+   "source_id": "denver-25-0413-matter-json",
+   "config": "configs/states/co-denver-archive.toml",
+   "url": "https://webapi.legistar.com/v1/denver/Matters/27055?MatterAttachments=1&MatterHistory=1",
+   "scope_state": "reviewed_release_endpoint_scope",
+   "meeting_index_state": "not_a_meeting_index"
+  },
+  {
+   "source_id": "denver-25-0413-minutes",
+   "config": "configs/states/co-denver-archive.toml",
+   "url": "https://denver.legistar.com/View.ashx?GUID=5306BD9D-0288-4AAE-8A29-B0B319A57C19&ID=14206445&M=F",
+   "scope_state": "reviewed_release_endpoint_scope",
+   "meeting_index_state": "not_a_meeting_index"
+  },
+  {
+   "source_id": "denver-25-0413-votes-json",
+   "config": "configs/states/co-denver-archive.toml",
+   "url": "https://webapi.legistar.com/v1/denver/EventItems/187514/Votes",
+   "scope_state": "reviewed_release_endpoint_scope",
+   "meeting_index_state": "not_a_meeting_index"
+  }
+ ],
+ "measurement_protocol": {
+  "fields": [
+   "body_id",
+   "source_id",
+   "permitted_scope",
+   "observed_meetings",
+   "meetings_in_window",
+   "cancelled_or_special",
+   "missing_packets",
+   "inaccessible_attachments",
+   "earliest_meeting",
+   "latest_meeting",
+   "body_months_covered",
+   "complete_interval",
+   "notes"
+  ],
+  "steps": [
+   "After an owner review is verified, enumerate the exact permitted index path over the target window and record every meeting/entry date.",
+   "Reconcile cancellations, special meetings, missing packets, archived periods and inaccessible attachments.",
+   "Record the shortest substantiated interval and body-months; a complete zero-qualifying-decision window is a useful documented result.",
+   "Screen captured documents only under the evidence rules; keep motion, vote, contract, spending and deployment distinct."
+  ],
+  "state": "blocked_no_reviewed_source"
+ },
+ "status": {
+  "first_lookback_state": "blocked_no_source_review",
+  "search_coverage_state": "not_established",
+  "bodies_with_completed_lookback": 0,
+  "bodies_with_measured_interval": 0,
+  "bodies_with_enumerated_meetings": 2,
+  "documents_screened": 0
+ }
+}

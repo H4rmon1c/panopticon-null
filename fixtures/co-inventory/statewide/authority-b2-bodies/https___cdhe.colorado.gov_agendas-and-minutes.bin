@@ -1,0 +1,2450 @@
+5210
+<!DOCTYPE html>
+<html  lang="en" dir="ltr">
+  <head>
+        <script src="https://use.typekit.net/vvp7pty.js"></script>
+    <script>try{Typekit.load({ async: true });}catch(e){}</script>
+    <meta charset="utf-8" />
+<link rel="canonical" href="https://cdhe.colorado.gov/agendas-and-minutes" />
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/sites/g/files/lrnvjt4296/themes/site/ci_xy/favicon.ico" type="image/vnd.microsoft.icon" />
+
+    <title>Agendas and Minutes | Colorado Department of Higher Education Home</title>
+
+        
+    <link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4296/files/css/css_jxkQnNcIChd2V4EtFXVabqnI1rMy0p4wFVUh-C0TyOY.css?delta=0&amp;language=en&amp;theme=ci_xy&amp;include=eJx1kVFywyAMRC-EzXH6qRGgYBJADMJNfPvKSet06ukPI73dAS1CERqQ6pX84G69yOzDQpApot8gFYwE0tCnGg2ezXdyF-4FqGDKsGANmToMKg1Uhkt6gMPeNxjbLng2jnnI6NigYceoxSL2gNMb_uNsE3rPPSSuxifAUFKFcSe8iX0206vZxbFQIeA21Cz2L9gdj83GzA7zJDrhHtLfKCSNB8cz9qjmS-c6qAajgGzoa8M84xUfJjLHTBqa7KvU6gMH9YL99lut_Ma_cn3f9SbzWtvqcpKFghH2CTMUHQ1Bx9SsZzQ_0xnZRP_fOhQyw6khYqG6nsGemMR8JrqLfZ5z4bBmMj9bPTZgT-QLmJzhYg" />
+<link rel="stylesheet" media="all" href="/modules/contrib/bootstrap_paragraphs/css/bootstrap-paragraphs-accordion.min.css?tp1fk9" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4296/files/css/css_iilkd3_yv0-RdpPA7EqIxzW6B9A4-ZhpTGUPcyb4F0s.css?delta=2&amp;language=en&amp;theme=ci_xy&amp;include=eJx1kVFywyAMRC-EzXH6qRGgYBJADMJNfPvKSet06ukPI73dAS1CERqQ6pX84G69yOzDQpApot8gFYwE0tCnGg2ezXdyF-4FqGDKsGANmToMKg1Uhkt6gMPeNxjbLng2jnnI6NigYceoxSL2gNMb_uNsE3rPPSSuxifAUFKFcSe8iX0206vZxbFQIeA21Cz2L9gdj83GzA7zJDrhHtLfKCSNB8cz9qjmS-c6qAajgGzoa8M84xUfJjLHTBqa7KvU6gMH9YL99lut_Ma_cn3f9SbzWtvqcpKFghH2CTMUHQ1Bx9SsZzQ_0xnZRP_fOhQyw6khYqG6nsGemMR8JrqLfZ5z4bBmMj9bPTZgT-QLmJzhYg" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4296/files/css/css_Sq-yQ1RNMlfKpk1Tevt54O874QiTDrVek734qqNJuOQ.css?delta=3&amp;language=en&amp;theme=ci_xy&amp;include=eJx1kVFywyAMRC-EzXH6qRGgYBJADMJNfPvKSet06ukPI73dAS1CERqQ6pX84G69yOzDQpApot8gFYwE0tCnGg2ezXdyF-4FqGDKsGANmToMKg1Uhkt6gMPeNxjbLng2jnnI6NigYceoxSL2gNMb_uNsE3rPPSSuxifAUFKFcSe8iX0206vZxbFQIeA21Cz2L9gdj83GzA7zJDrhHtLfKCSNB8cz9qjmS-c6qAajgGzoa8M84xUfJjLHTBqa7KvU6gMH9YL99lut_Ma_cn3f9SbzWtvqcpKFghH2CTMUHQ1Bx9SsZzQ_0xnZRP_fOhQyw6khYqG6nsGemMR8JrqLfZ5z4bBmMj9bPTZgT-QLmJzhYg" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4296/files/css/css_O1JwCZV3gRnFncYR3DQPOkW0gHOSzQeFH6CiAeqcf0g.css?delta=4&amp;language=en&amp;theme=ci_xy&amp;include=eJx1kVFywyAMRC-EzXH6qRGgYBJADMJNfPvKSet06ukPI73dAS1CERqQ6pX84G69yOzDQpApot8gFYwE0tCnGg2ezXdyF-4FqGDKsGANmToMKg1Uhkt6gMPeNxjbLng2jnnI6NigYceoxSL2gNMb_uNsE3rPPSSuxifAUFKFcSe8iX0206vZxbFQIeA21Cz2L9gdj83GzA7zJDrhHtLfKCSNB8cz9qjmS-c6qAajgGzoa8M84xUfJjLHTBqa7KvU6gMH9YL99lut_Ma_cn3f9SbzWtvqcpKFghH2CTMUHQ1Bx9SsZzQ_0xnZRP_fOhQyw6khYqG6nsGemMR8JrqLfZ5z4bBmMj9bPTZgT-QLmJzhYg" />
+
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/11606","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"gtag":{"tagId":"G-7XG9GW0184","consentMode":true,"otherIds":[],"events":[],"additionalConfigInfo":[]},"ajaxPageState":{"libraries":"eJx1UtGSwiAM_CFaPucemRQiRYEwJFX795fqqD0790I3u9tMshNgRnGpntELdeuZRx9mdBkj-NWlAhEdN_CpRgNH8w2nE_XisEDKboYaMnYnWJpT2Z3S3U3Q--pk3QRPZiISlg7NvpFrHbVtkp3YqNEV-44Roiypmd1v0CEqmPnTa_iQ_zjbAN5TD4mq8clBKKk6uSFc2D6K4Vk8xC7JZ00AZWn2T7XJMmNBR020F9tvYnPc191o7Htq8uJjpgnywJrMFu6T5Jz8Zdg27ymgWi8Ykobt3jPbNxpPnapgDeakX7ghU0G7wyNfo4lEUWf2jPYJFf2AYC_QL3u10oEWiDbq812PcIa72YUa-tIgjx9mXGpbppx4xmCYfILsiq4CTpfVoI_U-MjO8Mp6PXYCRiOTGiIUrMuR2HLTgK4Jb2wf71goLBnN6yY_p3NgfgHl5C0X","theme":"ci_xy","theme_token":null},"ajaxTrustedUrl":{"\/search\/search":true},"ckeditorAccordion":{"accordionStyle":{"collapseAll":1,"keepRowsOpen":1,"animateAccordionOpenAndClose":1,"openTabsWithHash":1,"allowHtmlInTitles":0}},"bootstrap":{"forms_has_error_value_toggle":1,"popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click","tooltip_enabled":1,"tooltip_animation":1,"tooltip_container":"body","tooltip_delay":"0","tooltip_html":0,"tooltip_placement":"auto left","tooltip_selector":"","tooltip_trigger":"hover"},"TBMegaMenu":{"TBElementsCounter":{"column":null},"theme":"ci_xy","66e5ebd1-5f1d-4176-8e99-09b5142c2912":{"arrows":"1"}},"googlePSE":{"language":"en","displayWatermark":0},"user":{"uid":0,"permissionsHash":"6073140bd3c2e7f1cf56262d435b7f191dfa82559b41cf4262b32f30232f90d4"}}</script>
+<script src="/sites/g/files/lrnvjt4296/files/js/js_SXmC25Jagd_jYcZ0bwJKOiEspchBOAjvPQ_0fFe96b8.js?scope=header&amp;delta=0&amp;language=en&amp;theme=ci_xy&amp;include=eJxlkFFywyAMRC-EzXH6yQgsE9WAGKHEye2Lk9px0x94uyuYBc-sTQWq9Tu5KuiokJrDspUr31BOjjInpWpOx0Agdrg06-sAIbBMxMUEcjBlKk5XhKXZpxhe4hmKUkjoGuq12j9qi_WCGR1X7Xc1-2lsE_fHu_zQglDV3Y-JPaSh6SNRib9mSxSWYXuP0IR9dMGJlMUdne1B4yxcFMtk5r7Dio0z2hOP7RZNZI69c2hoX9jpCxQlgyx7qhBt7MunHuEb7ka9yxghY7laDw3Nin5mye795f-cH1mrsGU"></script>
+<script src="https://kit.fontawesome.com/29dcdba56a.js" defer crossorigin="anonymous"></script>
+<script src="/modules/contrib/google_tag/js/gtag.js?tp1fk9"></script>
+
+  </head>
+  <body class="path-node page-node-type-page has-glyphicons">
+    <div class="site-wrapper">
+      <a href="#main-content" class="visually-hidden focusable skip-link">
+        Skip to main content
+      </a>
+      
+        <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+
+<header>
+    
+  <div class="region region-co-branding">
+      
+
+
+  
+   
+<section id="block-views-block-alert-bar-block-1" class="block block-views block-views-blockalert-bar-block-1 clearfix color__ice" aria-label="Announcement" role="region">
+    
+        
+
+          <div class="views-element-container form-group"><div class="view view-alert-bar view-id-alert_bar view-display-id-block_1 js-view-dom-id-8cd1c9bef8517949cc7413b85a56328b6a27c4314584cb8df44fb2fb432198e0">
+  
+    
+  
+    
+    
+
+      <div class="view-content">
+          <div class="views-row"><div class="views-field views-field-field-alert-summary"><div class="field-content"><p><strong>The 2027-28 </strong><a href="https://studentaid.gov/h/apply-for-aid/fafsa"><strong>FAFSA</strong></a><strong>&nbsp;and the 2027-2028 </strong><a href="https://casfa.grantpropathway.com/login"><strong>CASFA</strong></a><strong> are now open!</strong></p></div></div></div>
+
+    </div>
+  
+          </div>
+</div>
+
+    </section>
+
+    <div class="container">
+        <section id="block-googletranslatev2" class="block block-block-content block-block-contentce2a82d9-2097-45f4-94d7-68d7607c4464 clearfix">
+  
+    
+
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><div class="gtranslate_control">
+  <span class="gtranslate_placeholder">Select Language</span>
+  <div class="gtranslate_wrapper" style="display: none;"></div>
+</div>
+<script>
+// Check whether GTranslate previously stored a language selection in its cookie.
+window.gtranslateLanguageSelected = document.cookie.split(';').some(function (cookie) {
+  var item = cookie.trim();
+
+  if (item.indexOf('googtrans=') !== 0) {
+    return false;
+  }
+
+  var languages = decodeURIComponent(item.substring('googtrans='.length)).split('/');
+  return !!languages[2];
+});
+
+// Configure the GTranslate widget to render inside the hidden wrapper.
+window.gtranslateSettings = {"default_language":"en","wrapper_selector":".gtranslate_wrapper"};
+</script>
+<script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
+<script>
+(function () {
+  // Reveal the real dropdown and remove the temporary loading label.
+  function showDropdown(wrapper, placeholder) {
+    wrapper.style.display = '';
+    placeholder.style.display = 'none';
+  }
+
+  // Add and select the initial "Select Language" option for new visitors.
+  function addPlaceholderOption(select) {
+    var option = select.querySelector('option[value=""]');
+
+    if (!option) {
+      option = document.createElement('option');
+      option.value = '';
+      option.textContent = 'Select Language';
+      option.disabled = true;
+      option.hidden = true;
+      select.insertBefore(option, select.firstChild);
+    }
+
+    select.value = '';
+  }
+
+  // Wait for GTranslate to create its select element before configuring it.
+  function prepareLanguageDropdown() {
+    var wrapper = document.querySelector('.gtranslate_wrapper');
+    var placeholder = document.querySelector('.gtranslate_placeholder');
+    var select = wrapper && wrapper.querySelector('select.gt_selector');
+
+    if (!select) {
+      window.setTimeout(prepareLanguageDropdown, 50);
+      return;
+    }
+
+    var checks = 0;
+
+    // Poll briefly because GTranslate can restore a saved language asynchronously.
+    function useFinalSelection() {
+      var value = select.value || '';
+      var languages = value.split('|');
+      var selectedLanguage = languages.length > 1 ? languages[1] : value;
+
+      // Show a restored non-English language as soon as GTranslate selects it.
+      if (selectedLanguage && selectedLanguage !== 'en') {
+        showDropdown(wrapper, placeholder);
+        return;
+      }
+
+      checks += 1;
+
+      if (checks < 30) {
+        window.setTimeout(useFinalSelection, 100);
+        return;
+      }
+
+      // Preserve an existing selection; otherwise show the initial placeholder.
+      if (window.gtranslateLanguageSelected) {
+        showDropdown(wrapper, placeholder);
+      }
+      else {
+        addPlaceholderOption(select);
+        showDropdown(wrapper, placeholder);
+      }
+    }
+
+    useFinalSelection();
+  }
+
+  prepareLanguageDropdown();
+})();
+</script></div>
+      
+  </section>
+
+
+    </div>
+  </div>
+
+      <div class="header">
+    <div class="row">
+      <div class="container">
+        <div class="col-sm-7">
+            <div class="region region-global-header">
+                  <a class="header__logo navbar-btn" href="/" aria-label="Colorado Department of Higher Education Home" title="Colorado Department of Higher Education Home" rel="home">
+        <img class="header__logo--image" src="/sites/g/files/lrnvjt4296/files/logo.svg" alt="Colorado Department of Higher Education Home" />
+      </a>
+      
+  </div>
+
+        </div>
+        <div class="col-sm-5">
+          <div class="header__search googlesearch">
+            <div id="block-searchform" role="search" class="block block-search block-search-form-block">
+  
+    
+      <div class="search-block-form form-group"><form class="search-block-form google-cse" data-drupal-selector="search-block-form" action="/search/search" method="get" id="search-block-form" accept-charset="UTF-8">
+  <div class="form-item js-form-item form-type-search js-form-type-search form-item-keys js-form-item-keys form-no-label form-group">
+      <label for="edit-keys" class="control-label sr-only">Search</label>
+  
+  
+  <div class="input-group"><input title="Enter the terms you wish to search for." data-drupal-selector="edit-keys" class="form-search form-control" placeholder="Search" type="search" id="edit-keys" name="keys" value="" size="40" maxlength="128" data-toggle="tooltip" /><span class="input-group-btn"><button  type="submit" value="Search" class="button js-form-submit form-submit btn" >Search</button></span></div>
+
+  
+  
+  </div>
+<div class="form-actions form-group js-form-wrapper form-wrapper" data-drupal-selector="edit-actions" id="edit-actions"></div>
+
+</form>
+</div>
+
+  </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+                                                                          <div class="top-nav-wrapper">
+          <div class="top-nav color__ink">
+            <div class="container">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <div class="region region-navigation">
+    <section id="block-ci-xy-mainnavigation" class="block block-tb-megamenu block-tb-megamenu-menu-blockmain clearfix">
+  
+    
+
+      <nav  class="tbm tbm-main tbm-arrows" id="66e5ebd1-5f1d-4176-8e99-09b5142c2912" data-breakpoint="1024" aria-label="Main">
+      <button class="tbm-button" type="button">
+      <div class="tbm-button-hamburger-menu-text">Menu</div>
+      <span class="tbm-button-container">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+    <div class="tbm-collapse ">
+    <ul  class="tbm-nav level-0 items-7" >
+                      
+  <li  class="tbm-item level-1" aria-level="1">
+      <div class="tbm-link-container color__ink">
+            <a href="/resource-search" class="tbm-link level-1">
+                Programs and Services
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-1" aria-level="1">
+      <div class="tbm-link-container color__ink">
+            <a href="/students/attending-college/colorado-transfer" class="tbm-link level-1">
+                Colorado Transfer
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__ink">
+            <a href="/students" class="tbm-link level-1">
+                Students
+          </a>
+                <button aria-controls="menu-item-d6a7ae1e86934680b4ca5647001f7b26" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Students  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-d6a7ae1e86934680b4ca5647001f7b26">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-4">
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/preparing-for-college" class="tbm-link level-2">
+                Preparing for College
+          </a>
+                <button aria-controls="menu-item-d4a9c82fc4f55b44c1bd3a99a4a7c694" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Preparing for College  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-d4a9c82fc4f55b44c1bd3a99a4a7c694">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-6">
+                        
+  <li  class="tbm-item level-3 tbm-item--has-flyout" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/colorado-promise" class="tbm-link level-3">
+                Colorado Promise
+          </a>
+                <button aria-controls="menu-item-1c74b0fdfdd698bb2f02557b960a64bd" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Colorado Promise  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-1c74b0fdfdd698bb2f02557b960a64bd">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-3 items-8">
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/students/preparing-for-college/colorado-promise/colorado-promise-guidance-and-data-definitions" class="tbm-link level-4">
+                Colorado Promise Guidance and Data Definitions Guidance and Data Definitions
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/colorado-promise" class="tbm-link level-4">
+                Colorado Promise
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/promesa-de-colorado-dos-anos-de-universidad-gratis" class="tbm-link level-4">
+                Colorado Promise Spanish
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/students/preparing-for-college/colorado-promise/student-eligibility" class="tbm-link level-4">
+                Student Eligibility
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/students/preparing-for-college/colorado-promise/student-faq" class="tbm-link level-4">
+                Student FAQ
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/additional-institutional-affordability-programs" class="tbm-link level-4">
+                Institutional Promise Programs
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/colorado-promise/educational-partner-resource-page" class="tbm-link level-4">
+                IHE and Educational Partner Resources
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/students/preparing-for-college/colorado-promise/colorado-promise-ihe-faqs" class="tbm-link level-4">
+                Institutional FAQ
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-3 tbm-item--has-flyout" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/financial-aid-for-students" class="tbm-link level-3">
+                Financial Aid for Students
+          </a>
+                <button aria-controls="menu-item-71d8d201d116b9f26a505803c2485854" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Financial Aid for Students  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-71d8d201d116b9f26a505803c2485854">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-3 items-5">
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/empowered" class="tbm-link level-4">
+                EmpowerEd
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/state-aid-available" class="tbm-link level-4">
+                State Aid Available
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/fostered" class="tbm-link level-4">
+                FosterEd
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/fafsa-resources-for-parents-students" class="tbm-link level-4">
+                FAFSA for Students &amp; Parents English
+          </a>
+            </div>
+    
+</li>
+
+                      
+
+29fa
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/fafsa-para-estudiantes-y-padres" class="tbm-link level-4">
+                FAFSA for Students &amp; Parents Spanish
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-3 tbm-item--has-flyout" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/postsecondary-education-programs-and-services" class="tbm-link level-3">
+                Postsecondary Education Programs and Services
+          </a>
+                <button aria-controls="menu-item-64098b4e48c9b1a3e983fee0cf4baadf" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Postsecondary Education Programs and Services  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-64098b4e48c9b1a3e983fee0cf4baadf">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-3 items-7">
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="https://studentaid.gov/h/apply-for-aid/fafsa" class="tbm-link level-4">
+                Complete your CASFA
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/educator-financial-aid-training" class="tbm-link level-4">
+                FAFSA/CASFA Trainings
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/casfa-resources-for-parents-students" class="tbm-link level-4">
+                CASFA for Students &amp; Parents English
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/casfa-para-estudiantes-y-padres" class="tbm-link level-4">
+                CASFA for Students &amp; Parents Spanish
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/student-and-family-resources" class="tbm-link level-4">
+                Student and Family Resources
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/casfa-eligibility" class="tbm-link level-4">
+                CASFA Eligibility Expansion and Data Security
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/communications-resources" class="tbm-link level-4">
+                Communications Resources
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/residency-requirements" class="tbm-link level-3">
+                Residency Requirements
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-3 tbm-item--has-flyout" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/selecting-an-institution" class="tbm-link level-3">
+                Selecting an Institution
+          </a>
+                <button aria-controls="menu-item-3babe50126375504d5107368c2796394" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Selecting an Institution  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-3babe50126375504d5107368c2796394">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-3 items-1">
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="https://highered.colorado.gov/Data/Degrees.aspx" class="tbm-link level-4">
+                Degrees Offered
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/admissions-eligibility" class="tbm-link level-3">
+                Admissions Eligibility
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                                
+    <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <span class="tbm-link level-2 no-link">
+
+                Attending College
+          </span>
+                <button aria-controls="menu-item-c621c5400b6a36789a669a4282f59aec" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Attending College  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-c621c5400b6a36789a669a4282f59aec">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-2">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/students/attending-college/colorado-transfer" class="tbm-link level-3">
+                Colorado Transfer
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/military-deployment" class="tbm-link level-3">
+                Military Deployment
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                                
+    <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <span class="tbm-link level-2 no-link">
+
+                Post College
+          </span>
+                <button aria-controls="menu-item-c8fc1e390c9adf8ed1bcc7e47be0e355" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Post College  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-c8fc1e390c9adf8ed1bcc7e47be0e355">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-1">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/transcript-requests" class="tbm-link level-3">
+                Request a Transcript from a Closed Institution
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                                
+    <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <span class="tbm-link level-2 no-link">
+
+                How Do I...?
+          </span>
+                <button aria-controls="menu-item-671ad420a73cd2c8815c49d4e4048572" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle How Do I...?  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-671ad420a73cd2c8815c49d4e4048572">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-4">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/file-a-student-complaint" class="tbm-link level-3">
+                ...file a student complaint?
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/what-is-the-student-bill-of-rights" class="tbm-link level-3">
+                ...find the Student Bill of Rights?
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/educator-preparation" class="tbm-link level-3">
+                ...become a teacher?
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/title-ix" class="tbm-link level-3">
+                Policies and Resources
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__ink">
+            <a href="/educators" class="tbm-link level-1">
+                Educators
+          </a>
+                <button aria-controls="menu-item-6e8306237a926d2dda3403e295341f89" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Educators  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-6e8306237a926d2dda3403e295341f89">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-4">
+                                
+    <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color_
+3ff8
+_ink">
+            <span class="tbm-link level-2 no-link">
+
+                FAFSA/ CASFA Resources
+          </span>
+                <button aria-controls="menu-item-a9d4706e7b2e92971b79143eb05a0778" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle FAFSA/ CASFA Resources  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-a9d4706e7b2e92971b79143eb05a0778">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-5">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/casfa-resources-for-professionals" class="tbm-link level-3">
+                CASFA for Professionals English
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/casfa-para-profesionales" class="tbm-link level-3">
+                CASFA for Professionals Spanish
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/fafsa-for-professionals" class="tbm-link level-3">
+                FAFSA for Professionals English
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/fafsa-para-profesionales" class="tbm-link level-3">
+                FAFSA for Professionals Spanish
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/administrator-resources" class="tbm-link level-3">
+                Administrator Resources
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/administration" class="tbm-link level-2">
+                Administration
+          </a>
+                <button aria-controls="menu-item-ebf3b9c345d570a369e12711c0363fa4" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Administration  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-ebf3b9c345d570a369e12711c0363fa4">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-14">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/budget-and-finance" class="tbm-link level-3">
+                Budget &amp; Finance
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/transfer-agreements" class="tbm-link level-3">
+                General Education (GE) Council/GT Pathways/Transfer Agreements
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/institutional-groups" class="tbm-link level-3">
+                Institutional Groups
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/performance-contracts" class="tbm-link level-3">
+                Performance Contracts
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/degree-authorization-act" class="tbm-link level-3">
+                Degree Authorization Act
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-3 tbm-item--has-flyout" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/legislative-affairs" class="tbm-link level-3">
+                Legislative Affairs
+          </a>
+                <button aria-controls="menu-item-d21aef28e4faddc6b0d711229fcecf46" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Legislative Affairs  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-d21aef28e4faddc6b0d711229fcecf46">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-3 items-4">
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/educators/policy-and-funding-draft/legislative-affairs/improving-statewide-transfer" class="tbm-link level-4">
+                Improving Statewide Transfer (HB25-1038)
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/educators/policy-and-funding/legislative-affairs/colorado-resident-and-non-resident-student" class="tbm-link level-4">
+                Resident &amp; Non-Resident Report
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/higher-education-student-success-legislation-hb21" class="tbm-link level-4">
+                Higher Education Student Success legislation (HB21-1330)
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/colorado-minimum-value-threshold" class="tbm-link level-4">
+                Postsecondary Student Success Data System (HB22-1349)
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/prior-learning-assessment-process" class="tbm-link level-3">
+                Prior Learning Assessment Process
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/state-authorization-reciprocity-agreement" class="tbm-link level-3">
+                State Authorization Reciprocity Agreement
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-3 tbm-item--has-flyout" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/title-ix" class="tbm-link level-3">
+                Title IX - Student Protections Against Gender Discrimination
+          </a>
+                <button aria-controls="menu-item-4691836add566e34ce2db5266a61b1e4" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Title IX - Student Protections Against Gender Discrimination  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-4691836add566e34ce2db5266a61b1e4">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-3 items-1">
+                      
+  <li  class="tbm-item level-4" aria-level="4">
+      <div class="tbm-link-container color__ink">
+            <a href="/title-ix" class="tbm-link level-4">
+                Policies and Resources
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/teacher-education-glossary" class="tbm-link level-3">
+                Teacher Education Glossary
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/colorado-minimum-value-threshold" class="tbm-link level-3">
+                Colorado Minimum Value Threshold
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/educators/policy-and-funding/understanding-the-federal-implications-of-house-resolution-1" class="tbm-link level-3">
+                Understanding the Federal Implications of House Resolution 1
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/educator-funding-opportunities" class="tbm-link level-2">
+                Educator Funding Opportunities
+          </a>
+            </div>
+    
+</li>
+
+                                
+    <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <span class="tbm-link level-2 no-link">
+
+                How Do I...?
+          </span>
+                <button aria-controls="menu-item-f8575711e602b4be2d3b70590fb8dd36" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle How Do I...?  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-f8575711e602b4be2d3b70590fb8dd36">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-2">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/creation-modification-and-discontinuance" class="tbm-link level-3">
+                ... propose a new degree?
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/degree-authorization-act" class="tbm-link level-3">
+                ... open a new school?
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__ink">
+            <a href="/data-and-research" class="tbm-link level-1">
+                Data and Research
+          </a>
+                <button aria-controls="menu-item-19fc2528faf7b8702c6d1360de38fee8" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Data and Research  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-19fc2528faf7b8702c6d1360de38fee8">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-6">
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/data" class="tbm-link level-2">
+                About the Data
+          </a>
+                <button aria-controls="menu-item-1bbc7128f9525b436b6c61674501c74f" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle About the Data  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-1bbc7128f9525b436b6c61674501c74f">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-4">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/calendar" class="tbm-link level-3">
+                Data Collection Calendar
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/documentation" class="tbm-link level-3">
+                Data Documentation
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/data-sharing" class="tbm-link level-3">
+                Data Sharing
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/privacy" class="tbm-link level-3">
+                Data Privacy
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/data-and-research/data-advisory-group-dag" class="tbm-link level-2">
+                Data Advisory Group (DAG)
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/data-dashboards" class="tbm-link level-2">
+                Data Dashboards
+          </a>
+                <button aria-controls="menu-item-a3d47b98c741f864fa58fd411d68924a" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Data Dashboards  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-a3d47b98c741f864fa58fd411d68924a">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-8">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/enrollment" class="tbm-link level-3">
+                Enrollment
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/colorado-higher-education-financial-aid-landscape" class="tbm-link level-3">
+                Financial Aid
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/time-and-credits" class="tbm-link level-3">
+                Time and Credits to Degree
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/completion" class="tbm-link level-3">
+                Completion
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/first-gen" class="tbm-link level-3">
+     
+4000
+           First Generation-Serving Institution Designation
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/pathways-to-prosperity" class="tbm-link level-3">
+                Access and Success
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/postsecondary-degree-earnings-outcomes-tools" class="tbm-link level-3">
+                Earnings Outcomes
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/strategic-plan-dashboard" class="tbm-link level-3">
+                Strategic Plan Measures
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/data-tools" class="tbm-link level-2">
+                Data Tools
+          </a>
+                <button aria-controls="menu-item-c563327cd83ddb78b9ef3bf5144100db" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Data Tools  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-c563327cd83ddb78b9ef3bf5144100db">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-3">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="https://highered.colorado.gov/Data/InstSelect.aspx" class="tbm-link level-3">
+                Search College &amp; Universities
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="https://highered.colorado.gov/Data/Degrees.aspx" class="tbm-link level-3">
+                Search Degrees &amp; Certificates
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="https://highered.colorado.gov/Data/Search.aspx" class="tbm-link level-3">
+                Search and Download Data 
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/research" class="tbm-link level-2">
+                Research
+          </a>
+                <button aria-controls="menu-item-88c9e6036d36746aace73944de6b4ffc" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle Research  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-88c9e6036d36746aace73944de6b4ffc">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-2">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/postsecondary-access" class="tbm-link level-3">
+                Postsecondary Access
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/Education-and-Workforce" class="tbm-link level-3">
+                Education &amp; Workforce
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="https://highered.colorado.gov/data/reports.aspx" class="tbm-link level-2">
+                Reports &amp; Publications
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-1" aria-level="1">
+      <div class="tbm-link-container color__ink">
+            <a href="/employment-announcements" class="tbm-link level-1">
+                Careers
+          </a>
+            </div>
+    
+</li>
+
+                                
+  <li  class="tbm-item level-1 tbm-item--has-dropdown active active-trail" aria-level="1">
+      <div class="tbm-link-container color__ink">
+            <a href="/about-us" class="tbm-link level-1 active-trail">
+                About Us
+          </a>
+                <button aria-controls="menu-item-6296a3e3c2ba7b8b607f4db1b30d02ae" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle About Us  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-6296a3e3c2ba7b8b607f4db1b30d02ae">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-6">
+                                
+  <li  class="tbm-item level-2 tbm-item--has-flyout active active-trail" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/commissioners" class="tbm-link level-2 active-trail">
+                CCHE
+          </a>
+                <button aria-controls="menu-item-9b8d8f9d606e30cd887b84c4af4bd179" aria-expanded="false" class="tbm-submenu-toggle  always-show color__ink"> <span class="visually-hidden">Toggle CCHE  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-9b8d8f9d606e30cd887b84c4af4bd179">
+      <div class="color__ink">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-5">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/commissioners" class="tbm-link level-3">
+                Commissioners
+          </a>
+            </div>
+    
+</li>
+
+                              
+  <li  class="tbm-item level-3 active active-trail" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/agendas-and-minutes" class="tbm-link level-3 active-trail">
+                Agenda and Minutes
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/strategic-plan" class="tbm-link level-3">
+                Strategic Plan
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/cche-policy-review" class="tbm-link level-3">
+                CCHE Comprehensive Policy Review 
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__ink">
+            <a href="/colorado-minimum-value-threshold" class="tbm-link level-3">
+                Colorado Minimum Value Threshold
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2 tbm-left" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/dhe-leadership-and-senior-staff" class="tbm-link level-2">
+                DHE Leadership
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/legislative-affairs" class="tbm-link level-2">
+                Legislative Affairs
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/about-us/contact-us" class="tbm-link level-2">
+                Contact Us
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/cdhe-divisions" class="tbm-link level-2">
+                Divisions
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__ink">
+            <a href="/press-room" class="tbm-link level-2">
+                Press Room
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+  </ul>
+
+      </div>
+  </nav>
+
+<script>
+if (window.matchMedia("(max-width: 1024px)").matches) {
+  document.getElementById("66e5ebd1-5f1d-4176-8e99-09b5142c2912").classList.add('tbm--mobile');
+}
+
+
+</script>
+
+  </section>
+
+
+  </div>
+
+            </div>
+          </div>
+        </div>
+      </header>
+
+
+<div style="display:none;">
+  0
+</div>
+
+  
+
+  <div id="xyBackground">
+
+    <main tabindex="-1" class="main-container container js-quickedit-main-content">
+
+      
+
+
+
+      <div class="row">
+                              <nav aria-label="Breadcrumb">
+    <ol class="breadcrumb">
+              <li >
+                      <a href="/">Home</a>
+                  </li>
+              <li >
+                      <a href="/about-us">About Us</a>
+                  </li>
+              <li >
+                      <a href="/commissioners">CCHE</a>
+                  </li>
+              <li  class="active">
+                      <span aria-current="page">Agendas and Minutes</span>
+                  </li>
+          </ol>
+  </nav>
+
+
+                <div id="main-content"></div>
+
+                                    <div class="col-sm-12">
+                      <div class="region region-header">
+      
+  <h1>
+Agendas and Minutes
+</h1>
+
+
+  </div>
+
+                </div>
+                                      <div class="wrap">
+                                          <aside class="col-sm-3" role="complementary">
+                    <div class="region sidebar-nav region-sidebar-first">
+    <section id="block-menureferenceleft" class="block block-ctools-block block-entity-fieldnodefield-menu-reference-left clearfix">
+  
+    
+
+      
+            <div class="field field--name-field-menu-reference-left field--type-entity-reference field--label-hidden field--item">
+            <nav aria-label="About Us">
+        <ul class="menu menu--about-us nav">
+                      <li class="first"
+        >
+                                        <a href="/about-us" data-drupal-link-system-path="node/12746">Our Mission and Vision</a>
+              </li>
+                      <li class="expanded dropdown active active-trail"
+                  aria-expanded=
+                      "true"
+                  >
+                                                                    <a href="/commissioners" class="dropdown-toggle active-trail" data-toggle="dropdown" data-drupal-link-system-path="node/10796">CCHE</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first"
+        >
+                                        <a href="/commissioners" data-drupal-link-system-path="node/10796">Commissioners</a>
+              </li>
+                      <li
+        >
+                                        <a href="/previous-or-past-commissioners" data-drupal-link-system-path="node/10801">Previous or Past Commissioners</a>
+              </li>
+                      <li class="active active-trail"
+        >
+                                        <a href="/agendas-and-minutes" class="active-trail is-active" data-drupal-link-system-path="node/11606" aria-current="page">Agendas and Minutes</a>
+              </li>
+                      <li
+        >
+                                        <a href="/cche-policy-review" data-drupal-link-system-path="node/15206">CCHE Comprehensive Policy Review </a>
+              </li>
+                      <li
+        >
+                                        <a href="/board-documents" data-drupal-link-system-path="node/12761">Board Documents</a>
+              </li>
+                      <li
+        >
+                                        <a href="/policies-and-procedures" data-drupal-link-system-path="node/10366">Policies and Procedures</a>
+              </li>
+                      <li
+        >
+                                        <a href="/2024-25-initiatives-programs-and-goals" data-drupal-link-system-path="node/14011">2024-25 Initiatives, Programs and Goals</a>
+              </li>
+                      <li class="expanded dropdown"
+                  aria-expanded=
+                      "true"
+                  >
+                                        <a href="/strategic-plan" data-drupal-link-system-path="node/12186">Strategic Plan</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first"
+        >
+                                        <a href="/colorados-promising-practices" data-drupal-link-system-path="node/14296">Colorado’s Promising Practices</a>
+              </li>
+                      <li class="last"
+        >
+                                        <a href="/strategic-plan-faqs" data-drupal-link-system-path="node/14301">Strategic Plan FAQs</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li
+        >
+                                        <a href="/strategic-plan-dashboard" title="Strategic Plan Dashboard" data-drupal-link-system-path="node/12981">Strategic Plan Dashboard</a>
+              </li>
+                      <li
+        >
+                                        <a href="/title-23-the-commission" data-drupal-link-system-path="node/10826">Colorado Statutes: Title 23</a>
+              </li>
+                      <li
+        >
+                                        <a href="/cche-advisory-committee" data-drupal-link-system-path="node/10811">CCHE Advisory Committee</a>
+              </li>
+                      <li class="last"
+        >
+                                        <a href="/our-history" data-drupal-link-system-path="node/10806">Our History</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li class="expanded dropdown"
+                  aria-expanded=
+                      "true"
+                  >
+                                                                    <a href="/dhe-leadership-and-senior-staff" class="dropdown-toggle" data-toggle="dropdown" data-drupal-link-system-path="node/10851">DHE Leadership and Senior Staff</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first last"
+        >
+                                        <a href="/past-executive-directors" data-drupal-link-system-path="node/10841">Past Executive Directors</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li class="expanded dropdown"
+                  aria-expanded=
+                      "true"
+                  >
+                                                                    <a href="/cdhe-divisions" class="dropdown-toggle" data-toggle="dropdown" data-drupal-link-system-path="node/14031">Divisions</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first"
+        >
+                                        <a href="/budget-and-accounting" data-drupal-link-system-path="node/14071">Budget and Accounting</a>
+  
+4000
+            </li>
+                      <li
+        >
+                                        <a href="/communications-outreach-and-community-engagement-division" data-drupal-link-system-path="node/14046">Communications, Outreach and Community Engagement Division</a>
+              </li>
+                      <li
+        >
+                                        <a href="/data-research-policy" data-drupal-link-system-path="node/14086">Data, Research and Policy</a>
+              </li>
+                      <li class="expanded dropdown"
+                  aria-expanded=
+                      "true"
+                  >
+                                        <a href="/dpos" data-drupal-link-system-path="node/14091">Division of Private Occupational Schools</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first last"
+        >
+                                        <a href="/complaint-procedures" data-drupal-link-system-path="node/11031">Complaint Procedures</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li
+        >
+                                        <a href="/exec-division" data-drupal-link-system-path="node/14066">Executive Division</a>
+              </li>
+                      <li
+        >
+                                        <a href="/office-of-educational-equity" data-drupal-link-system-path="node/12866">Office of Educational Equity</a>
+              </li>
+                      <li class="last"
+        >
+                                        <a href="/student-success-and-academic-affairs" data-drupal-link-system-path="node/14081">Student Success and Academic Affairs</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li class="expanded dropdown"
+                  aria-expanded=
+                      "true"
+                  >
+                                                                    <a href="/press-room" class="dropdown-toggle" data-toggle="dropdown" data-drupal-link-system-path="node/10816">Press Room</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first last"
+        >
+                                        <a href="/press-releases" data-drupal-link-system-path="node/10821">Press Releases</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li class="expanded dropdown last"
+                  aria-expanded=
+                      "true"
+                  >
+                                                                    <a href="/policy-fellows" class="dropdown-toggle" data-toggle="dropdown" data-drupal-link-system-path="node/11516">Policy Fellows</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first"
+        >
+                                        <a href="/2023-policy-fellows" data-drupal-link-system-path="node/12991">2023 Policy Fellows </a>
+              </li>
+                      <li class="last"
+        >
+                                        <a href="/2022-policy-fellows" data-drupal-link-system-path="node/11656">2022 Policy Fellows</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+        </ul>
+          </nav>
+      
+</div>
+      
+  </section>
+
+
+  </div>
+
+                </aside>
+                                                              <section class="col-sm-9">
+                                                              <div class="highlighted">  <div class="region region-highlighted">
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+  </div>
+</div>
+                                                                                                                        
+                                                                          
+
+  <div class="region region-content" >
+      
+<div class="page full clearfix">
+
+  
+    
+
+  
+  <div>
+    
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color color__brand-dark-blue  ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+            <div class="field field--name-field-card-title field--type-string field--label-hidden field--item">2026 Scheduled Meetings</div>
+      
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><table class="table"><thead><tr><th scope="col">Upcoming Meetings</th><th scope="col">Agenda &amp; Minutes</th><th scope="col">Meeting Location</th></tr></thead><tbody><tr><td><p><strong>January 14, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Transfer Subcommittee Meeting</strong></p><p>Committee Meeting:<br><em>10:30 AM - 12:00 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/2026-01-14%20CCHE%20Transfer%20Subcommmittee%20AGENDA.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee January 14, 2026 Meeting Agenda word document" data-entity-type="file" data-entity-uuid="db94940b-192d-41dc-a659-d959f81ca625" data-entity-substitution="file" title="2026-01-14 CCHE Transfer Subcommmittee AGENDA.docx">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/2026-01-14%20CCHE%20Transfer%20Subcommmittee%20NOTES.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee January 14, 2026 Meeting Notes word document" data-entity-type="file" data-entity-uuid="132ae5c4-e3e8-4b7d-a2a0-f1d6ae893aed" data-entity-substitution="file" title="2026-01-14 CCHE Transfer Subcommmittee NOTES.docx">Minutes</a></p><p class="text-align-center">Handouts and Presentations</p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/dGrl5gC0L7O_frubZNBsJlyWwkWerF7h6_lY8KcTjXjQXtZo3qjojiBZhhWHvsj3.DcqHCPTWpZgMiVyd" target="_blank" aria-label="Recording of CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee January 14, 2026 meeting" data-entity-type="external">January 14 Recording</a></p></td></tr><tr><td><p><strong>January 20, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Jan%2020%202026_Updated.docx" aria-label="CCHE Student Success and Workforce Alignment January 20, 2026 Meeting Agenda word document" data-entity-type="file" data-entity-uuid="b2c23524-f0b8-48eb-8453-2b7a52dac104" data-entity-substitution="file" title="SSWA Standing Committee Jan 20 2026_Updated.docx">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Jan%2020%202026%20NOTES.docx" aria-label="CCHE Student Success &amp; Workforce Alignment January 20, 2026 Meeting Notes" data-entity-type="file" data-entity-uuid="e61451cd-a76b-406a-b7d4-a8b8500efda0" data-entity-substitution="file" title="SSWA Standing Committee Jan 20 2026 NOTES.docx">Minutes</a></p><p class="text-align-center"><a href="/sswa-standing-committee-meeting-january-20-2026" target="_blank" aria-label="CCHE Student Success and Workforce Alignment January 20, 2026 Meeting Handouts and Presentations webpage" data-entity-type="node" data-entity-uuid="11a380d1-0e86-46be-bc2d-0fcd3666663e" data-entity-substitution="canonical" title="SS&amp;WA Standing Committee Meeting - January 20, 2026">Handouts and Presentations</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/PBBJ78HyYZhQFI-hTh_nQTD6wQT3rfgODYmpXg0fAl6Q6IVVtYCtO_8NtNETxMFQ.4biDNTkLNRQKJCsZ" target="_blank" aria-label="Link to view recording of CCHE Student Success &amp; Workforce Alignment January 20, 2026 Standing Committee Meeting" data-entity-type="external">January 20 Recording</a></p></td></tr><tr><td><p><strong>January 22, 2026</strong><br><strong>CCHE Ad Hoc Task Force Meeting with the AG’s Office</strong></p><p>Committee Meeting:<br><em>11:00 AM - 12:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/1.22.26%20CCHE%20Ad%20Hoc%20Task%20Force%20Meeting%20with%20AG%E2%80%99s%20Office.pdf" target="_blank" data-entity-type="external">Agenda </a>| Minutes</p></td><td><p class="text-align-center">Zoom Recordings<br><a href="https://dhestatecous-my.sharepoint.com/:v:/g/personal/eblythe_dhe_state_co_us/IQDc0tTAo1UVQpsnqQsoScjtAbUQeU9Lh1_oGuQ7GW9qNuE?e=7E1UxT" target="_blank" data-entity-type="external">Start</a> | <a href="https://dhestatecous-my.sharepoint.com/:v:/g/personal/eblythe_dhe_state_co_us/IQBU-qbT9VgpRJXDaEs_OeXDAdipqd5QK9af99rvbfxn13g?e=LpYAzr" target="_blank" data-entity-type="external">Close</a></p></td></tr><tr><td><p><strong>January 23, 2026</strong><br><strong>Finance, Performance, and Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/January%20FPA%20Agenda.pdf" data-entity-type="external">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/FPA%20January%202026%20Meeting%20Minutes.pdf" data-entity-type="external">Minutes</a></p><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/January%20FPA%20Agenda%20Book.pdf" data-entity-type="external">Handouts and Presentations</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/yXvU81RNQCdJjZcI6r7O3BFL_dBZzvrtAvV6RvODGB-y6qoDft1dqHNU7sB1rtlv.muxCE3TDCp3Zs_4l " data-entity-type="external">Recording Link</a></p><p class="text-align-center">Passcode: #04d#sH=</p></td></tr><tr><td><p><strong>January 26, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Transfer Subcommittee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/2026-01-26%20CCHE%20Transfer%20Subcommmittee%20AGENDA.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee January 26, 2026 Meeting Agenda word document" data-entity-type="file" data-entity-uuid="5889c853-fc3b-4e16-8a78-a3e90fb41a6d" data-entity-substitution="file" title="2026-01-26 CCHE Transfer Subcommmittee AGENDA.docx">Agenda </a>| <a href="/sites/g/files/lrnvjt4296/files/documents/2026-01-26%20CCHE%20Transfer%20Subcommmittee%20NOTES.docx" aria-label="CCHE Student Success and Workforce Alignment Transfer Subcommittee January 26, 2026 Meeting Notes word document" data-entity-type="file" data-entity-uuid="40226f64-5791-4301-9e8b-1949a120a494" data-entity-substitution="file" title="2026-01-26 CCHE Transfer Subcommmittee NOTES.docx">Minutes</a></p><p class="text-align-center">Handouts and Presentations</p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/_IkkJhnIbVXmQil15fz1dF7CMILKHDTONF7ekSsDKStCUrMRIJgZvXt3MmfsEIR7.mmNa_KduPoGWINYz" target="_blank" aria-label="Link to view CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee January 26, 2026 virtual meeting" data-entity-type="external">January 26 Recording</a></p></td></tr><tr><td><p><strong>January 28, 2026</strong><br><strong>CCHE Ad Hoc Task Force Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 2:00 PM MST</em></p></td><td><p class="text-align-center">Agenda | Minutes</p></td><td><p class="text-align-center"><a href="https://us02web.zoom.us/j/88363221455?pwd=m7hfqhKVr7MGwLG7xNywP1DgnYZEi5.1&amp;jst=3" data-entity-type="external">Zoom Link</a></p></td></tr><tr><td><p><strong>January 30, 2026</strong><br><strong>Commission Meeting</strong><br>(Partial Joint Meeting with CWDC)&nbsp;</p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>12:50 PM - 4:00 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/CCHE%20January%202026%20Commission%20Meeting%20Agenda%20-%20v3.pdf" target="_blank" data-entity-type="external">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/CCHE%20Jan%202026%20Minutes.pdf" target="_blank" data-entity-type="external">Minutes</a></p><p class="text-align-center"><span style="font-size:10px;"><em>*Agenda updated with added location details 1/27/26</em></span></p></td><td><p class="text-align-center"><a href="https://us02web.zoom.us/rec/play/-orocQRJbFLVQ5voMug-WUXZMH80yMVVYr9OqNd_2GXW-CVIqr03CcuMY8Ww_gVcKqYWy82qK-rT9qQX.PeqROkFrn4dTTJRm?eagerLoadZvaPages=sidemenu.billing.plan_management&amp;accessLevel=meeting&amp;canPlayFromShare=true&amp;from=share_recording_detail&amp;startTime=1769787475000&amp;pwd=DFRjynZVDI8NNszZtAAAIAAAAJjTEOcYM_IX8hs1oZRolZDhzcMwEeelu6s2tu2WQZvcRG7NhlVuha26rrJuxpl9JTAwMDAwNA&amp;componentName=rec-play&amp;originRequestUrl=https%3A%2F%2Fus02web.zoom.us%2Frec%2Fshare%2FPFetwunQEgx-g1bubd-CX27vXDwTCdrik4_hXiYWkJWnoR373G-5KHXyfoasooDb.ZY7-XtL2Ja3-namd%3FstartTime%3D1769787475000%26pwd%3DDFRjynZVDI8NNszZtAAAIAAAAJjTEOcYM_IX8hs1oZRolZDhzcMwEeelu6s2tu2WQZvcRG7NhlVuha26rrJuxpl9JTAwMDAwNA" target="_blank" data-entity-type="external">Zoom Recording</a></p></td></tr><tr><td><p><strong>February 2, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td><strong>This meeting has been canceled.</strong></td><td><p class="text-align-center">Canceled</p></td></tr><tr><td><p><strong>February 12, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Transfer Subcommittee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/2026-02-12%20CCHE%20Transfer%20Subcommmittee%20AGENDA.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee February 12, 2026 Meeting Agenda" data-entity-type="file" data-entity-uuid="0787c28f-4df6-40ef-b7cc-511590c1ad8a" data-entity-substitution="file" title="2026-02-12 CCHE Transfer Subcommmittee AGENDA.docx">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/2026-02-12%20CCHE%20Transfer%20Subcommmittee%20NOTES.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee February 12, 2026 Meeting Notes word document" data-entity-type="file" data-entity-uuid="ec8faaff-5718-4f9e-bfd2-b839ce0bdbf9" data-entity-substitution="file" title="2026-02-12 CCHE Transfer Subcommmittee NOTES.docx">Minutes</a></p><p class="text-align-center">Handouts and Presentations</p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/kgHIjzCbB-vj7LGXQ6jDjXV0tBxulhE5_SMQTxRZB51-sufhw9RmzI97vlp5HLfT.Izvj6Apzk8HtCNC1" target="_blank" aria-label="Recording of CCHE Student Success and Workforce Alignment Transfer Subcommittee February 12, 2026 virtual meeting" data-entity-type="external">February 12 Recording</a></p></td></tr><tr><td><p><strong>February 13, 2026</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em></p></td><td style="text-align:center;"><a href="/sites/g/files/lrnvjt4296/files/CCHE%20FEB%202026%20Commission%20Meeting%20Agenda%20v4.pdf" target="_blank" data-entity-type="external">Agenda </a>| <a href="/sites/g/files/lrnvjt4296/files/Feb%20CCHE%20Meeting%20Minutes%20%281%29.pdf" target="_blank" data-entity-type="external">Minutes</a></td><td class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/8K3kQnwDdbiqOZiQhYIEaO_oRs67
+1dfa
+sI8FqZ5bRlZEr5zkt5k8SaI_-Pvb_KyfKtN-.FfV22ScW4UQbFQ_B" target="_blank" data-entity-type="external">February 13 Recording</a></td></tr><tr><td><p><strong>February 20, 2026</strong><br><strong>Finance, Performance, and Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/February%20FPA%20Agenda.pdf" data-entity-type="external">Agenda</a> | Minutes</p><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/February%202026%20-%20FPA%20Agenda%20Book.pdf" data-entity-type="external">Handouts and Presentations</a></p><p class="text-align-center">*minutes will be voted on</p><p class="text-align-center">during the April FPA meeting</p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/YvATYpvnYtAUc6VFDWlDiB-57w3JHVhpvtR8HKm_FpksigBM_WB45xJoWn3N_AH8.BJCWGzkpkFlO36S7?from=hub" data-entity-type="external">February 20 Recording</a></p><p class="text-align-center">Meeting ID: 865 0944 6162</p><p class="text-align-center">Passcode: kJ+1&amp;y+?</p></td></tr><tr><td><p><strong>February 23, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Feb%2023%202026%20AGENDA.docx" aria-label="CCHE Student Success &amp; Workforce Alignment February 23, 2026 Meeting Agenda word document" data-entity-type="file" data-entity-uuid="635749af-b315-457e-87b0-bd36309f8424" data-entity-substitution="file" title="SSWA Standing Committee Feb 23 2026 AGENDA.docx">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Feb%2023%202026%20NOTES.docx" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment February 23, 2026 Meeting Notes" data-entity-type="file" data-entity-uuid="7d12d8fd-7cb8-45dd-8db9-028b82d3bc13" data-entity-substitution="file" title="SSWA Standing Committee Feb 23 2026 NOTES.docx">Minutes</a></p><p class="text-align-center"><a href="/sswa-standing-committee-meeting-february-23-2026" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment February 23, 2026 Meeting Handouts &amp; Presentations" data-entity-type="node" data-entity-uuid="a895af6a-b016-497c-bfba-dbade1a60e1c" data-entity-substitution="canonical" title="SS&amp;WA Standing Committee Meeting - February 23, 2026">Handouts and Presentations</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/jY5L0Dxmks1wt-lIX1pX3yQUB6Fh5IMmOXqdG0RxwgID9ObBj9KRNERac8wb60KP.fsZDvuCvGkLSQTKz?startTime=1771876523000" target="_blank" aria-label="Recording of CCHE Student Success &amp; Workforce Alignment February 23, 2026 virtual meeting" data-entity-type="external">February 23 Recording</a></p></td></tr><tr><td><p><strong>February 24, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Transfer Subcommittee Meeting</strong></p><p>Committee Meeting:<br><em>10:30 AM - 12:00 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/2026-02-24%20CCHE%20Transfer%20Subcommmittee%20AGENDA.docx" aria-label="CCHE Student Success and Workforce Alignment Transfer Subcommittee February 24, 2026 Meeting Agenda" data-entity-type="file" data-entity-uuid="4d19d438-9f6b-4526-85f5-13a2118055ff" data-entity-substitution="file" title="2026-02-24 CCHE Transfer Subcommmittee AGENDA.docx">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/2026-02-24%20CCHE%20Transfer%20Subcommmittee%20NOTES.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee February 24, 2026 Meeting Notes word document" data-entity-type="file" data-entity-uuid="d43b9a3c-11bc-44e5-99ca-37402222e3b6" data-entity-substitution="file" title="2026-02-24 CCHE Transfer Subcommmittee NOTES.docx">Minutes</a></p><p class="text-align-center">Handouts and Presentations</p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/iaEUvEj5euyvjUfV6LdBzlJfm6xo2rZh-ltGd1SkyZA_eIH0KXK3NiH-W6SmtWwd.BQImqYifOTERIKbp" target="_blank" aria-label="Recording of CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee February 24, 2026 virtual meeting" data-entity-type="external">February 24 Recording</a></p></td></tr><tr><td><p><strong>March 2, 2026</strong><br><strong>CCHE Ad Hoc Task Force Meeting</strong></p><p>Work Session:<br><em>8:00 AM - 9:00 AM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/3.2.26%20CCHE%20Ad%20Hoc%20Task%20Force%20Meeting%20.pdf" target="_blank" data-entity-type="external">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/CCHE%20Ad%20Hoc%20Task%20Force%20Meeting%20Minutes%20March%206%202026.pdf" target="_blank" data-entity-type="external">Minutes</a></p></td><td><p class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQB2u0DqRH5dQZpspUR0dV9lAUPFsmrfdtkn65sW7JsU6qg?e=0iwUdO" target="_blank" data-entity-type="external">March 2 Recording</a></p></td></tr><tr><td><p><strong>March 6, 2026</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em></p></td><td style="text-align:center;"><a href="/sites/g/files/lrnvjt4296/files/March%206%20CCHE%202026%20Commission%20Meeting%20Agenda%20-%20v2_0.pdf" target="_blank" data-entity-type="external">Agenda </a>| <a href="/sites/g/files/lrnvjt4296/files/CCHE%20Minutes%20March%206.pdf" target="_blank" data-entity-type="external">Minutes</a><br>*<span style="font-size:10px;"><em>Agenda updated with additional details 3/5/26</em></span></td><td class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQDeVBUFjHD3RIe2qxxbK7QeAeB1FNxY5UvazCFK2qPJwiE?e=caNREC" target="_blank" data-entity-type="external">March 6 Recording</a><br><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQAyah1wCSyKTYo1VFkBqEjwAaAWrab5uKcrqOAFZ_Qoa2g?e=VyUfuT" target="_blank" data-entity-type="external">Breakout Group 1</a><br><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQCW_XotCQq6Qpy86RotyvHdARBtuHZFHas532QQKMF7wYA?e=VSQ5nY" target="_blank" data-entity-type="external">Breakout Group 2</a><br><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQC8TO_hy-pwSbTPOf-KYi1GAWeJlfNAYBOAP7vayJte0S0?e=TZ9ibf" target="_blank" data-entity-type="external">Breakout Group 3</a></td></tr><tr><td><p><strong>March 17, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Transfer Subcommittee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/2026-03-17%20CCHE%20Transfer%20Subcommmittee%20AGENDA.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee March 17, 2026 Meeting Agenda word document" data-entity-type="file" data-entity-uuid="e8a02c9b-5609-4df3-b10d-64d9dee7137a" data-entity-substitution="file" title="2026-03-17 CCHE Transfer Subcommmittee AGENDA.docx">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/2026-03-17%20CCHE%20Transfer%20Subcommmittee%20NOTES.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee March 17, 2026 Meeting Notes" 
+1ff8
+data-entity-type="file" data-entity-uuid="04226c17-9c2d-4cf1-82df-c32de89fcf09" data-entity-substitution="file" title="2026-03-17 CCHE Transfer Subcommmittee NOTES.docx">Minutes</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/j6p4M_tn3qrueRrWEsurQ-mBJqxvToNRkyql10mtGWT5Ae9nGvvHO4pFFaAf66w3.ISf2j67by_Hj1lCL" target="_blank" aria-label="Link to view CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee March 17, 2026 virtual meeting" data-entity-type="external">March 17 Recording</a></p></td></tr><tr><td><p><strong>March 24, 2026</strong><br><strong>Finance, Performance, and Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/March%20FPA%20Agenda.pdf" data-entity-type="external">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/March%20FPA%20Presentation.pptx" data-entity-type="external">Presentations</a></p></td><td><p class="text-align-center"><strong>MEETING CANCELLED&nbsp;</strong></p></td></tr><tr><td><strong>March 26 &amp; 27, 2026</strong><br><strong>CCHE Ad Hoc Task Force Committee Meeting</strong><br><br>Session 1: March 26, 2026 <em>3:00 PM - 4:00 PM MST</em><br>Session 2: March 27, 2026 <em>11:30 AM - 12:30 PM MST</em></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/3.26.26_%203.27.26%20Ad%20Hoc%20Task%20Force%20Meeting%20.pdf" data-entity-type="external">Agenda </a>| Minutes</p></td><td><p class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQAm8irx5j1XQpEDs6V6OV4jAT1rDOMpeNl4Zd1MZVthERM?e=RNDuvo" target="_blank" data-entity-type="external">Session 1 Recording</a><br>&nbsp;</p><p class="text-align-center"><strong>Session 2 Cancelled</strong></p></td></tr><tr><td><p><strong>March 30, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Mar%2030%202026%20AGENDA.docx" aria-label="CCHE Student Success &amp; Workforce Alignment March 30, 2026 Meeting Agenda word document" data-entity-type="file" data-entity-uuid="2921411c-8f33-4778-b941-3e4731fff97a" data-entity-substitution="file" title="SSWA Standing Committee Mar 30 2026 AGENDA.docx">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Mar%2030%202026%20NOTES.docx" aria-label="CCHE Student Success &amp; Workforce Alignment March 30, 2026 Meeting Notes" data-entity-type="file" data-entity-uuid="555fefcf-9e77-4953-ad2b-bf1e71dee248" data-entity-substitution="file" title="SSWA Standing Committee Mar 30 2026 NOTES.docx">Minutes</a></p><p class="text-align-center"><a href="/sswa-standing-committee-meeting-march-30-2026" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment March 30, 2026 Meeting Handouts and Presentations page" data-entity-type="node" data-entity-uuid="813a46b9-b4a3-4c45-ace6-d8ebd74950a0" data-entity-substitution="canonical" title="SS&amp;WA Standing Committee Meeting - March 30, 2026">Handouts and Presentations</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/S4U-ifv0X_Y6T2UV_9W-AHv3JzU7gS_RV8WPD0AYUovx5pg_zLzqPx8pJaHl1TvB.dZh67ZMllnpyRdni" target="_blank" aria-label="Recording of CCHE Student Success &amp; Workforce Alignment March 30, 2026 meeting" data-entity-type="external">March 30 Recording</a></p></td></tr><tr><td><p><strong>April 7, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Transfer Subcommittee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/2026-04-07%20CCHE%20Transfer%20Subcommmittee%20AGENDA.docx" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee April 7, 2026 Meeting Agenda" data-entity-type="file" data-entity-uuid="20f3c8c9-ad98-4b00-8bfe-f41b9d8250ea" data-entity-substitution="file" title="2026-04-07 CCHE Transfer Subcommmittee AGENDA.docx">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/2026-04-07%20CCHE%20Transfer%20Subcommmittee%20NOTES.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee April 7, 2026 Meeting Notes" data-entity-type="file" data-entity-uuid="7505e0ff-7bf1-45fa-be65-110d6d14749c" data-entity-substitution="file" title="2026-04-07 CCHE Transfer Subcommmittee NOTES.docx">Minutes</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/_TtmThLewMWV_O1MuzrDT_uovsJLMFK_zGicjSNOTnG9Lz3aV1S0bVdGmTlSBt8c.V8lV_i3YbJ11ER1F" target="_blank" aria-label="Recording of CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee April 7, 2026 virtual meeting" data-entity-type="external">April 7 Recording</a></p></td></tr><tr><td><p><strong>April 10, 2026</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/April%202026%20CCHE%20Commission%20Meeting%20Agenda.v3.pdf" target="_blank" data-entity-type="external">Agenda </a>| <a href="/sites/g/files/lrnvjt4296/files/CCHE%20Minutes%20April%2010%202026%20Business%20Meeting.pdf">Minutes</a><br><span style="background-color:rgb(255,255,255);color:rgb(0,0,0);"><span style="-webkit-text-stroke-width:0px;display:inline !important;float:none;font-family:&quot;Trebuchet MS&quot;, sans-serif;font-size:17.6px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:normal;orphans:2;text-align:center;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">*</span></span><span style="background-color:rgb(255,255,255);color:rgb(0,0,0);font-size:10px;"><em style="box-sizing:border-box;"><span style="-webkit-text-stroke-width:0px;box-sizing:border-box;font-family:&quot;Trebuchet MS&quot;, sans-serif;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:normal;orphans:2;text-align:center;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">Agenda updated with additional details 4/9/26</span></em></span></p></td><td><p class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQCBofA_VZMTR7V9mqJyq0WuAUB0jeA7sHGS8alO3kM1uoo?e=hoyl10" target="_blank" data-entity-type="external">April 10 Recording</a></p></td></tr><tr><td><p><strong>April 24, 2026</strong><br><strong>Finance, Performance, and Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/April%20FPA%20Agenda.docx" data-entity-type="external">Agenda</a> | Minutes</p><p class="text-align-center">Handouts and Presentations</p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/j/88942748376?pwd=fjK9a9ZnSgB75PMRWFSAgP7KIpp5Qz.1" data-entity-type="external">Zoom Link</a></p><p class="text-align-center">Meeting ID: 889 4274 8376<br>Passcode: 761336</p></td></tr><tr><td><p><strong>April 27, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Apr%2027%202026%20AGENDA.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Standing Committee April 27, 2026 Meeting Agenda" data-entity
+206
+-type="file" data-entity-uuid="c5085903-9765-4800-9a66-9cf98655b3e0" data-entity-substitution="file" title="SSWA Standing Committee Apr 27 2026 AGENDA.docx">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Apr%2027%202026%20NOTES.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Committee April 27, 2026 Meeting Notes" data-entity-type="file" data-entity-uuid="05d81c8d-7056-4672-9a77-9c332f90cdac" data-entity-substitution="file" title="SSWA Standing Commi
+3ff8
+ttee Apr 27 2026 NOTES.docx">Minutes</a></p><p class="text-align-center"><a href="/sswa-standing-committee-meeting-april-27-2026" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment Committee April 27, 2026 Meeting Handouts and Presentations" data-entity-type="node" data-entity-uuid="323adbed-4eb5-4413-9821-5ea4c8497e9c" data-entity-substitution="canonical" title="SS&amp;WA Standing Committee Meeting - April 27, 2026">Handouts and Presentations</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/7muzYIjSWMVL1zbf4Ih1lpWhPYxjo5njSPfU_sye0_MZlkYLJCo5mfqIeGJBIKVZ.g9wmQAz8QH2qIhEd" target="_blank" aria-label="Link to view CCHE Student Success &amp; Workforce Alignment April 27, 2026 virtual meeting">April 27 Recording</a></p></td></tr><tr><td><p><strong>April 28, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Transfer Subcommittee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/2026-04-28%20CCHE%20Transfer%20Subcommmittee%20AGENDA.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee April 28, 2026 Meeting Agenda" data-entity-type="file" data-entity-uuid="5637b49d-6d77-436a-9059-1dbdabf78cb1" data-entity-substitution="file" title="2026-04-28 CCHE Transfer Subcommmittee AGENDA.docx">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/2026-04-28%20CCHE%20Transfer%20Subcommmittee%20NOTES.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee April 28, 2026 Meeting Notes" data-entity-type="file" data-entity-uuid="b70e96fe-d625-4dd2-b8f5-2514790bd20c" data-entity-substitution="file" title="2026-04-28 CCHE Transfer Subcommmittee NOTES.docx">Minutes</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/Be6PlsjvuT_9p5COwwpsiNmoOhsJqbe2_-HlQpT7zOyJIf6OMEgpgh3hcQmPiO4J.8S4TqfN0E4wBHNie" target="_blank" aria-label="Link to view CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee April 28, 2026 virtual meeting">April 28 Recording</a></p></td></tr><tr><td><p><strong>May 8, 2026</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em></p></td><td style="text-align:center;"><a href="/sites/g/files/lrnvjt4296/files/May%202026%20CCHE%20Commission%20Meeting%20Agenda.pdf" target="_blank">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/CCHE%20Minutes%20May%208%202026%20Business%20Meeting%20-%20Copy.docx" target="_blank">Minutes</a></td><td class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQBE30I5TmZqS6HkCBS-kUaFAWNlJhIC3N7pyYSvyZkW3qo?e=L2Ea8K&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" target="_blank">May 8 Recording</a></td></tr><tr><td><p><strong>May 19, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Transfer Subcommittee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/2026-05-19%20CCHE%20Transfer%20Subcommmittee%20AGENDA.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee May 19, 2026 Meeting Agenda" data-entity-type="file" data-entity-uuid="77186699-0c9a-4582-ae9d-b9ad1658712d" data-entity-substitution="file" title="2026-05-19 CCHE Transfer Subcommmittee AGENDA.docx">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/2026-05-19%20CCHE%20Transfer%20Subcommmittee%20NOTES.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee May 19, 2026 Meeting Notes" data-entity-type="file" data-entity-uuid="633de3d2-9e2c-4417-a322-472b8890c7ab" data-entity-substitution="file" title="2026-05-19 CCHE Transfer Subcommmittee NOTES.docx">Minutes</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/oHqGlri3tJNPaBlYYlWIKKPxxUd9wx-H5yD-YW21oXkFm3vgdRwDPxB77V1nmyMN.8YvttnPkMh224APQ" target="_blank" aria-label="Link to view CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee May 19, 2026 meeting recording">May 19 Recording</a></p></td></tr><tr><td><p><strong>May 29, 2026</strong><br><strong>Finance, Performance, and Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/REVISED%20-%20FPA%20Agenda%20Book%20-%20May%202026.pdf">Agenda</a> | Minutes</p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/j/85305704524?pwd=4GcZucOshpa7NE6T4i0X9xawjhGvp8.1" data-entity-type="external">Zoom Link</a></p><p class="text-align-center">Meeting ID: 853 0570 4524<br>Passcode: 667001</p></td></tr><tr><td><p><strong>June 1, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Jun%201%202026%20AGENDA.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Committee June 1, 2026 Meeting Agenda" data-entity-type="file" data-entity-uuid="74ad04d6-ead0-45c3-ae94-2de4f61f7d04" data-entity-substitution="file" title="SSWA Standing Committee Jun 1 2026 AGENDA.docx">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Jun%201%202026%20NOTES.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Standing Committee June 1, 2026 Meeting Notes" data-entity-type="file" data-entity-uuid="02e96c30-a6ff-4524-9df4-835a03ba331a" data-entity-substitution="file" title="SSWA Standing Committee Jun 1 2026 NOTES.docx">Minutes</a></p><p class="text-align-center"><a href="/sswa-standing-committee-meeting-june-1-2026" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment Committee June 1, 2026 Meeting Handouts &amp; Presentations" data-entity-type="node" data-entity-uuid="3bfe8fdf-1f9c-4987-95c9-d3a57351277d" data-entity-substitution="canonical" title="SS&amp;WA Standing Committee Meeting - June 1, 2026">Handouts and Presentations</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/zO787sUeJ-5hkCLGgw2QfK223yEoaD6BgJqUGJCcf7y_sA9lQj5zpCrMjMpsDEXe.EG-iz6WitfJRWlVl" target="_blank" aria-label="Link to view the CCHE Student Success &amp; Workforce Alignment Committee's June 1, 2026 virtual meeting">June 1 Recording</a></p></td></tr><tr><td><p><strong>June 10, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Transfer Subcommittee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/2026-06-10%20CCHE%20Transfer%20Subcommmittee%20AGENDA.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee June 10, 2026 Meeting Agenda" data-entity-type="file" data-entity-uuid="c98e558c-a20f-44db-9e17-6e8ba222e721" data-entity-substitution="file" title="2026-06-10 CCHE Transfer Subcommmittee AGENDA.docx">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/2026-06-10%20CCHE%20Transfer%20Subcommmittee%20NOTES.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee June 10, 2026 Meeting Notes" data-entity-type="file" data-entity-uuid="3cde1cab-3983-4d66-b1ee-3b934cef8bf6" data-entity-substitution="file" title="2026-06-10 CCHE Transfer Subcommmittee NOTES.docx">Minutes</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/eSMyr3t__5V0gcMM2qbJiXIX__H4qvQxJu1igmU1qDqbk_J_vB_3_-S3tzEuhCnU.KGAXjybnL-t_0tA9" target="_blank" aria-label="Link to view CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee June 10, 2026 virtual meeting">June 10 Recording</a></p></td></tr><tr><td><p><strong>June 11, 2026</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/Final%20June%202026%20CCHE%20Commission%20Meeting%20Agenda.pdf" target="_blank">Agenda </a>| <a href="https://dhestatecous.sharepoint.com/:w:/s/CCHE2025CommissionMeetings/IQBzMsb8wxPeRZEHQj1j6kdZAd0Xf-E7TNZmEKT_T-d25tU?e=2jgaJY">Minutes</a></p></td><td><p class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQCk_EGvIaLrTbK_driOVqjeAXEZhq_xloyZ683zx4QSB68?e=RMDj7l">June 11 Recording</a></p></td></tr><tr><td><p><strong>June 26, 2026</strong><br><strong>Finance, Performance, and Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center">N/A</p></td><td><p class="text-align-center"><strong>MEETING CANCELLED</strong></p></td></tr><tr><td><p><strong>June 29, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td><p class="text-align-center"><strong>This meeting has been canceled.&nbsp;</strong></p></td><td><p class="text-align-center"><strong>Canceled</strong></p></td></tr><tr><td><p><strong>June 30, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Transfer Subcommittee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><strong>This meeting has been canceled.</strong></p></td><td><p class="text-align-center"><strong>Canceled</strong></p></td></tr><tr><td><p><strong>July 8-10, 2026</strong><br><strong>Commission Retreat</strong></p><p>July 8: 3:00 PM - 7:30 PM MST<br>July 9: 8:30 AM - 8:30 PM MST<br>July 10: 8:30 AM - 12:00 PM MST</p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/7%20-%20July%20-%20CCHE%20Retreat%20and%20Business%20Meeting%20Agenda_0.pdf">Agenda </a>| <a href="/sites/g/files/lrnvjt4296/files/July%20Retreat%20Meeting%20Minutes.pdf" target="_blank">Minutes</a></p></td><td><p class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQAyckM3aY8sRoEZk4FVOpu2AZGZV7D97tkcpiJmDUEZWgU?e=3cfPIL" target="_blank">July 9 Recording</a><br><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQAVNjpgGyfzRZuANQVttqJjARAdX600hBQdxFNZIiqBX9s?e=V20DhU">July 10 Recording</a></p></td></tr><tr><td><p><strong>July 21, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Transfer Subcommittee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/2026-07-21%20CCHE%20Transfer%20Subcommmittee%20AGENDA.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee July 21, 2026 Meeting Agenda" data-entity-type="file" data-entity-uuid="824cc70a-c946-4532-8117-37951b662334" data-entity-substitution="file" title="2026-07-21 CCHE Transfer Subcommmittee AGENDA.docx">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/2026-07-21%20CCHE%20Transfer%20Subcommmittee%20NOTES.docx" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee July 21, 2026 Meeting Notes" data-entity-type="file" data-entity-uuid="f55ef8ea-0a67-4e26-b135-7876a55d5324" data-entity-substitution="file" title="2026-07-21 CCHE Transfer Subcommmittee NOTES.docx">Minutes</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/hS0i8dnbrGT1BLDJbWNaK11MW7XTLTKK8eT7CIyL1WcwgC09NLhjK4X9JHkBAYTn.vZsPPzCV6p8jVtZi" target="_blank" aria-label="Link to view CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee July 21, 2026 virtual meeting">July 21 Recording</a></p></td></tr><tr><td><p><strong>July 31, 2026</strong><br><strong>Finance, Performance, and Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/July%20FPA%20Agenda%20Book%20-%20UPDATED%207.29.26.pdf">Agenda</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/q2Lj7bRdlIAQ09FBsrUEPldTBga6qCx-Q2srzqNa9IzhDQtDZB0JtFv4-Lr2mQag.1OzVX8XBsj9ltcp2 ">July 31 Recording</a><br>Passcode: 2W?c.zK1</p></td></tr><tr><td><p><strong>August 3, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20August%203%202026%20AGENDA.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Standing Committee August 3, 2026 Meeting Agenda" data-entity-type="file" data-entity-uuid="3441922c-fab1-4be8-ae42-3ac45979fd0e" data-entity-substitution="file" title="SSWA Standing Committee August 3 2026 AGENDA.docx">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20August%203%202026%20NOTES.docx" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment Standing Committee August 3, 2026 Meeting Notes" data-entity-type="file" data-entity-uuid="eff177ac-89e7-4586-9126-5565c5da9052" data-entity-substitution="file" title="SSWA Standing Committee August 3 2026 NOTES.docx">Minutes</a></p><p class="text-align-center"><a href="/sswa-standing-committee-meeting-august-3-2026" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment Standing Committee August 3, 2026 Meeting Handouts and Presentations" data-entity-type="node" data-entity-uuid="cd6952c5-b170-4353-9446-d2aeaca54280" data-entity-substitution="canonical" title="SS&amp;WA Standing Committee Meeting - August 3, 2026">Handouts and Presentations</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/IUtks6RwwEMF_j78DGH7SXloXG0xPHcmHEIzbqBqjqR3AgHJZyBH_501__g7e7hR.WA9RUmPE-4HRoC75" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment Standing Committee August 3, 2026 Virtual Meeting Recording">August 3 Recording</a></p></td></tr><tr><td><p><strong>August 12, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Transfer Subcommittee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/2026-08-12%20CCHE%20Transfer%20Subcommmittee%20AGENDA.pdf" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee August 12, 2026 Meeting Agenda" data-entity-type="file" data-entity-uuid="7d2e079f-7195-400c-af16-7cd7c1fc0723" data-entity-substitution="file" title="2026-08-12 CCHE Transfer Subcommmittee AGENDA.pdf">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/2026-08-12%20CCHE%20Transfer%20Subcommmittee%20NOTES.docx" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee August 12, 2026 Meeting Notes" data-entity-type="file" data-entity-uuid="eae169a6-3342-412e-9afd-516d5b44f2c0" data-entity-substitution="file" title="2026-08-12 CCHE Transfer Subcommmittee NOTES.docx">Minutes</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/ifLTqTnjti52r7vjlEeox_nlnae-gSP-8omA6ib6MLuvpVajACjz8oh6ZgisI3vA.ywDW9yl1FzeloAQu" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee August 12, 2026 virtual meeting recording">August 12 Recording</a></p></td></tr><tr><td><p><strong>August 13, 2026</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00
+a5f6
+ PM - 4:00 PM MST</em></p></td><td style="text-align:center;"><a href="/sites/g/files/lrnvjt4296/files/August%202026%20CCHE%20Commission%20Meeting%20Agenda5.pdf" target="_blank">Agenda</a> | <a href="https://dhestatecous.sharepoint.com/:w:/s/CCHE2025CommissionMeetings/IQCYm6aDuCjgToMCVgbofn6wAXd9dxfQyFhH0oV81Gp8XBA?e=wUD4Ng">Minutes</a></td><td class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQAhsxcAaRPFT4NBkUTZRme9AbHmfsbJLLDiH8dzkVDhY5s?e=YKSOPF">August 13 Recording</a></td></tr><tr><td><p><strong>August 28, 2026</strong><br><strong>Finance, Performance, and Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center">N/A</p></td><td><p class="text-align-center">Canceled&nbsp;</p></td></tr><tr><td><p><strong>August 31, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20August%2031%202026%20AGENDA.docx" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment August 31, 2026 Meeting Agenda" data-entity-type="file" data-entity-uuid="88613a4a-1217-4018-8f2a-d0dbf5d4e838" data-entity-substitution="file" title="SSWA Standing Committee August 31 2026 AGENDA.docx">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20August%2031%202026%20NOTES.docx" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment Standing Committee August 31, 2026 Meeting Notes" data-entity-type="file" data-entity-uuid="11e4804f-e5b5-421d-b0c9-e3b61fb30df9" data-entity-substitution="file" title="SSWA Standing Committee August 31 2026 NOTES.docx">Minutes</a></p><p class="text-align-center"><a href="/sswa-standing-committee-meeting-august-31-2026" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment August 31, 2026 Meeting Handouts and Presentations" data-entity-type="node" data-entity-uuid="e8a172c0-0339-4814-90c9-4392f9807798" data-entity-substitution="canonical" title="SS&amp;WA Standing Committee Meeting - August 31, 2026">Handouts and Presentations</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/U9wnqcixq_t2ElLib2ezl28jXxRJOLbt1mM-WKQg4Qi9eXQod2fAhUcyL2XXHKSY.r8DUzsEpPZ-CVSmD" target="_blank" aria-label="Link to view CCHE Student Success &amp; Workforce Alignment August 31, 2026 virtual meeting">August 31 Recording</a></p></td></tr><tr><td><p><strong>September 1, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Transfer Subcommittee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/2026-09-01%20CCHE%20Transfer%20Subcommmittee%20AGENDA.docx" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee September 1, 2026 Meeting Agenda" data-entity-type="file" data-entity-uuid="7e7f32ae-40ca-4c4f-8f6d-90d63884dcad" data-entity-substitution="file" title="2026-09-01 CCHE Transfer Subcommmittee AGENDA.docx">Agenda</a> | Minutes</p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/DxLtZT7YKAVcCaJMcgwtJGR71Xt628T7QMX3L-b4HUjht9P7SdIJqEAJHY6dSsEd.pklxoPsic3t_eb1-" target="_blank" aria-label="Link to view CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee September 1, 2026 virtual meeting">September 1 Recording</a></p></td></tr><tr><td><p><strong>September 10, 2026</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/September%202026%20CCHE%20Commission%20Meeting%20Agenda.pdf">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/Meeting%20Minutes%20for%20the%20Sept%2010%20Business%20Meeting.pdf">Minutes</a></p></td><td><p class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQAD5Qq7lvVDSIZq5Hu0JH8HAS6Kx_FT00uNiQRgXry1PDU?e=iltZdv" target="_blank">September 10 Recording</a></p></td></tr><tr><td><p><strong>September 22, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Transfer Subcommittee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/2026-09-22%20CCHE%20Transfer%20Subcommmittee%20AGENDA_0.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee September 22, 2026 Meeting Agenda" data-entity-type="file" data-entity-uuid="748874a1-ae01-4714-86fa-ed085f356cd5" data-entity-substitution="file" title="2026-09-22 CCHE Transfer Subcommmittee AGENDA_0.docx">Agenda</a> | Minutes</p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/Zaf9nnimwfWYkLJzLYWc1rmWryjHZLBa-BAugTiP-ahQ_rf-NgxN-9mMpA709aqr.mn3GORIZRAV9t9FJ?startTime=1790102982000" target="_blank" aria-label="Link to view CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee September 22, 2026 virtual meeting">September 22 Recording</a></p></td></tr><tr><td><p><strong>October 9, 2026</strong><br><strong>Finance, Performance, and Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/October%20FPA%20Agenda%20and%20Book%2010.9.26.pdf">Agenda</a> | Minutes</p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/ie8HriB2FMWBHIdsm_hhKhs0zOKoXEKVl1Fy_bh6hR3axpn2L3-QzvQoFxboBcQE.gToyVO8xRWnvvU8V ">October 9 Recording</a><br>Passcode: Az4r%*4d</p></td></tr><tr><td><p><strong>October 13, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20October%2013%202026%20AGENDA_0.docx" data-entity-type="file" data-entity-uuid="ac205956-5ade-40b0-aa28-49ced03525a8" data-entity-substitution="file" title="SSWA Standing Committee October 13 2026 AGENDA_0.docx">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20October%2013%202026%20NOTES.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Standing Committee October 13, 2026 Meeting Notes" data-entity-type="file" data-entity-uuid="fca8967d-da8f-4d2f-8cc5-3489dacf3f35" data-entity-substitution="file" title="SSWA Standing Committee October 13 2026 NOTES.docx">Minutes</a></p><p class="text-align-center"><a href="/sswa-standing-committee-meeting-october-13-2026" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment Standing Committee October 13, 2026 Meeting Handouts and Presentations webpage" data-entity-type="node" data-entity-uuid="3c92be44-bece-4246-af2c-de4285b9d197" data-entity-substitution="canonical" title="SS&amp;WA Standing Committee Meeting - October 13, 2026">Handouts and Presentations</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/bCQoYlq5zRQbDtgUXnqyxUArFXzPsGa8OBAzhu-aJbrVkYaAWe6oN28c34kAGpYJ.Qd8ycQAcKUeCRwJP" target="_blank" aria-label="Link to view CCHE Student Success &amp; Workforce Alignment October 13, 2026 virtual meeting">October 13 Recording</a></p></td></tr><tr><td><p><strong>October 22, 2026</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em></p></td><td style="text-align:center;"><p><a href="/sites/g/files/lrnvjt4296/files/October%202026%20CCHE%20Commission%20Meeting%20Agenda_0.pdf">Agenda</a> | <a href="/sites/g/files/lrnvjt4296/files/Meeting%20Minutes%20for%20the%20October%2022%202026%20Business%20Meeting.pdf">Minutes</a></p><p><em><span style="font-size:inherit;" data-teams="true">*Agenda updated with additional details 10/20/26</span></em></p></td><td class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQBP7C3Qzg1oRZQFDvsCqqnvAWM3d28vC74MK9Q05vw2sD8?e=XwOX7Z">October 22 Recording</a></td></tr><tr><td><p><strong>October 30, 2026</strong><br><strong>Finance, Performance, and Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/October%2030%20FPA%20Meeting%20Agenda%20Book.pdf">Agenda</a> | Minutes</p><p class="text-align-center"><a href="https://cdhe.colorado.gov/october-30th-fpa-materials">Handouts</a> and Presentations</p></td><td><a href="https://highered-colorado-gov.zoom.us/rec/share/yrlyA_b6fh2PRcdBgr1STmvgCfxbtIUXVzRwXPWGhIBRCDO8vtAPdCwHTZq36rIF.y5J5y7Sv7CFLRFVX ">October 30 Recording</a><br>Passcode: ^9rMydtZ</td></tr><tr><td><p><strong>November 2, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Nov%202%202026%20AGENDA.docx" aria-label="CCHE Student Success &amp; Workforce Alignment November 2, 2026 Meeting Agenda" data-entity-type="file" data-entity-uuid="7b16323a-4600-4bbf-a55f-fbb39ae5ee71" data-entity-substitution="file" title="SSWA Standing Committee Nov 2 2026 AGENDA.docx">Agenda</a> | Minutes</p><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/2026-11-02%20SSWA%20Standing%20Committee%20Meeting%20Agenda%20and%20Supporting%20Materials.pdf" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment November 2, 2026 Meeting Agenda and Supporting Materials" data-entity-type="file" data-entity-uuid="96ba5e73-4907-4137-8851-d7bed5bcf5ce" data-entity-substitution="file" title="2026-11-02 SSWA Standing Committee Meeting Agenda and Supporting Materials.pdf">Handouts and Presentations</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/Hk21Kp8Ifro81b91dKhQ3jKGt3cKnR35rVo1nd1jRlX9wqUHCUeScKdRBe63u-Yq.k42YTRdVeYAZde8X" target="_blank" aria-label="Link to view CCHE Student Success &amp; Workforce Alignment November 2, 2026 virtual meeting">November 2 Recording</a>&nbsp;</p></td></tr><tr><td><p><strong>November 10, 2026</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em><br><span style="font-size:12px;"><em>*</em>Moved from November 12, 2026 during the August 13, 2026 Business Meeting</span></p></td><td style="text-align:center;"><a href="/sites/g/files/lrnvjt4296/files/November%202026%20CCHE%20Commission%20Meeting%20Agenda%202%20%281%29.pdf">Agenda</a> | Minutes</td><td class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQBMvTe_-vThS4ktZXI_TAIxAReJc8fGZ69rLjSd6GIDHHI?e=Vs5rVf">November 10 Recording</a></td></tr><tr><td><p><strong>November 20, 2026</strong><br><strong>Finance, Performance, and Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center">Agenda | Minutes</p><p class="text-align-center">Handouts and Presentations</p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/j/85251937109?pwd=G4qZjEOsjrjalTs3rQbkD8zURKhQMl.1">Zoom Link</a></p><p class="text-align-center">Meeting ID: 852 5193 7109<br>Passcode: 746734</p></td></tr><tr><td><p><strong>November 30, 2026</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td><p class="text-align-center"><a class="menu-item__link" href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Nov%2030%202026%20AGENDA.docx" data-entity-type="file" data-entity-uuid="f2fa15cc-6ae8-4267-9e18-5d44ee4e8adf" data-entity-substitution="file" title="SSWA Standing Committee Nov 30 2026 AGENDA.docx">Agenda</a>&nbsp;| Minutes</p><p class="text-align-center"><a href="/sswa-standing-committee-meeting-november-30-2026" target="_blank" aria-label="CCHE Student Success &amp; Workforce Alignment Standing Committee November 30, 2026 Handouts and Presentations webpage" data-entity-type="node" data-entity-uuid="ba5f57b0-b592-4b27-af00-d0fc2dc8f62d" data-entity-substitution="canonical" title="SS&amp;WA Standing Committee Meeting - November 30, 2026">Handouts and Presentations</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/GqZuq5YSDMzB92458dAP_u2yxfYw-9Sp7rN5d1KDjnZynH3ISq676MfQvy9FOgrc.25RK14S6Oyiht9vm" target="_blank" aria-label="Link to review CCHE Student Success &amp; Workforce Alignment Standing Committee November 30, 2026 virtual meeting">November 30 Recording</a></p></td></tr><tr><td><p><strong>December 10, 2026</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em></p></td><td style="text-align:center;"><a href="https://cdhe.colorado.gov/sites/g/files/lrnvjt4296/files/December%202026%20CCHE%20Commission%20Meeting%20Agenda_0.pdf">Agenda</a> | Minutes</td><td class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/j/84482415481?pwd=S38GYEURRM6BKkfKNfGz7U5F3sPNot.1" target="_blank">Zoom Link</a><br>Meeting ID: 844 8241 5481<br>Passcode: 461109</td></tr></tbody></table><p>&nbsp;</p></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class= "paragraph--bp-accordion-container accordion-wrapper container">
+  
+    <div class="paragraph paragraph--type--bp-accordion paragraph--view-mode--default" id="accordion-24236">
+    <div class="paragraph__column">
+      
+      <div class="card panel panel-default">
+                                                                                                                                                                                                                                                                                                                                                                                    <h2 class="card-header panel-heading color__brand-dark-blue" id="heading-accordion-24236-1">
+              <div class="panel-title">
+
+                <button class=" accordion-button button collapsed " data-toggle="collapse" data-parent="accordion-24236" href="#collapse-accordion-24236-1" aria-controls="collapse-accordion-24236-1">
+                                    <span class="accordion-toggle"></span>
+                  2025 Past Meetings
+                </button>
+              </div>
+            </h2>
+            <div id="collapse-accordion-24236-1" class="card-block panel-collapse collapse" role="region" aria-labelledby="heading-accordion-24236-1">
+                                                                                                                                                            
+
+
+    
+    
+
+    
+    
+    <div class="paragraph paragraph--type--section-body paragraph--view-mode--default">
+                <div class="paragraph__column">          
+            
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><table class="table"><thead><tr><th scope="col">Upcoming Meetings</th><th scope="col">Agenda &amp; Minutes</th><th scope="col">Meeting Location</th></tr></thead><tbody><tr><td><p><strong>January 3, 2025</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/highered/files/Book%201.3.25-1_0%20-%20Taryn%20Omran%20-%20OIT%20External.pdf" target="_blank">January 3, 2025 Agenda</a> / <a href="https://cdhe.colorado.gov/sites/highered/files/Minutes%20from%20CCHE%201.3.25%20Meeting.docx" target="_blank">January 3, 2025 Minutes</a></p><p class="text-align-center">Handouts and Presentations</p></td><td><p class="text-align-center"><strong>Virtual Only</strong></p><p class="text-align-center"><a href="https://dhestatecous-my.sharepoint.com/:v:/g/personal/rpatilla_dhe_state_co_us/EW8xUSFMKghBkHAb7VxPv08Bff9LJIq0UIYJiSUjnWdjtg?e=hhXKah" target="_blank">January 3, 2025 Recording</a></p></td></tr><tr><td><p><strong>January 17, 2025</strong><br><strong>Finance, Performance &amp; Accountability Subcommittee: Funding Formula Working Group</strong></p><p>Subcommittee Meeting:<br><em>12:30 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="https://cdhe.colorado.gov/sites/highered/files/2025_17_1_Funding_Review_WorkingGroup_Meeting_2_Agenda_0.pdf" target="_blank">January 17, 2025 Agenda</a> / Minutes</p></td><td><p class="text-align-center"><a href="https://dhestatecous-my.sharepoint.com/:v:/g/personal/rpatilla_dhe_state_co_us/ESrv5lr9SU9CkXwsZ2uqV5cBRMQlByyWxpz8b20M7kVhPQ?e=PtuVqO" target="_blank">January 17, 2025 Recording</a></p></td></tr><tr><td><p><strong>January 24, 2025</strong><br><strong>Finance, Performance &amp; Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:00 PM MST</em></p></td><td style="text-align:center;">Agenda / Minutes<br>Handouts and Presentations</td><td class="text-align-center">Cancelled</td></tr><tr><td><p><strong>January 27, 2025</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td style="text-align:center;"><a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Jan%2027%202025%20AGENDA.docx" target="_blank" data-entity-type="file" data-entity-uuid="74ea25ed-50d0-4106-b813-67fa97b3025e" data-entity-substitution="file" title="SSWA Standing Committee Jan 27 2025 AGENDA.docx">January 27, 2025 Agenda</a> / <a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Jan%2027%202025%20NOTES.docx" target="_blank" data-entity-type="file" data-entity-uuid="4f5619e7-1ed7-44a3-bf8c-93147bb28d6e" data-entity-substitution="file" title="SSWA Standing Committee Jan 27 2025 NOTES.docx">January 27, 2025 Minutes</a><br><a href="/sswa-standing-committee-meeting-january-27-2025" target="_blank" data-entity-type="node" data-entity-uuid="9b904d1d-d38a-4bad-ba53-4912c82480d6" data-entity-substitution="canonical" title="SS&amp;WA Standing Committee Meeting - January 27, 2025">January 27, 2025 Handouts and Presentations</a></td><td class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/s6RbZz3Pj-ZSbJ21GQgovkAsv3giQ_JTRUYDmJbT5L6cl5OKBGfzA7RJ1oRvzlf4.rvGJC7ABN76KKfkA" target="_blank">January 27, 2025 Recording</a></td></tr><tr><td><p><strong>February 7, 2025</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em><br>&nbsp;</p></td><td style="text-align:center;"><a href="https://cdhe.colorado.gov/sites/highered/files/Agenda%20Book%202.7.25.pdf" target="_blank">February 7, 2025 Agenda</a> / <a href="/sites/highered/files/Minutes%20from%20CCHE%202.7.25%20Meeting.docx" target="_blank">February 7, 2025 Minutes</a><br><a href="https://cdhe.colorado.gov/sites/highered/files/CCHE_Survey_on_the_Higher_Education_Funding_Formula.pdf" target="_blank">Handouts</a> and <a href="https://cdhe.colorado.gov/sites/highered/files/Funding_Fomula_Survey_Analysis.pptx" target="_blank">February 7, 2025 Presentations</a></td><td class="text-align-center"><p class="text-align-center"><a href="https://dhestatecous-my.sharepoint.com/:v:/g/personal/rpatilla_dhe_state_co_us/EUMLl1CsHylGvaRJPDRYOeUBg_xsthSqzh7SfJ4pkz6baQ?e=48FkNQ" target="_blank">February 7, 2025 Recording</a></p></td></tr><tr><td><p><strong>February 14, 2025</strong><br><strong>Finance, Performance &amp; Accountability Subcommittee: Funding Formula Working Group</strong></p><p>Subcommittee Meeting:<br><em>12:30 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="https://cdhe.colorado.gov/sites/highered/files/2025_14_2_Funding_Review_Working_Group_Meeting_3_Agenda_1.pdf" target="_blank">February 14, 2025 Agenda</a><br><a href="https://cdhe.colorado.gov/sites/highered/files/CCHE_Survey_on_the_Higher_Education_Funding_Formula.pdf">Handouts </a>and <a href="https://cdhe.colorado.gov/sites/highered/files/Funding_Fomula_Survey_Analysis.pptx" target="_blank">February 14, 2025 Presentations</a></p></td><td><p class="text-align-center"><a href="https://dhestatecous-my.sharepoint.com/:v:/g/personal/rpatilla_dhe_state_co_us/EaXSIG2QZnNDvkYx0KyAdVUBriFQOwZf59uQOjYjP6fkgg?e=SsUJPT" target="_blank">February 14, 2025 Recording</a></p></td></tr><tr><td><p><strong>February 21, 2025</strong><br><strong>Finance, Performance &amp; Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:00 PM MST</em></p></td><td><p class="text-align-center"><a href="https://cdhe.colorado.gov/sites/highered/files/documents/CCHE%20FPA%20February%202025%20Agenda.pdf" target="_blank">February 21, 2025 Agenda </a>/ Minutes</p></td><td><p class="text-align-center">&nbsp;</p></td></tr><tr><td><p><strong>February 24, 2025</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td style="text-align:center;"><a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Feb%2024%202025%20AGENDA.docx" target="_blank" data-entity-type="file" data-entity-uuid="acebe9b2-1b60-48eb-8135-456ebe329350" data-entity-substitution="file" title="SSWA Standing Committee Feb 24 2025 AGENDA.docx">February 24, 2025 Agenda</a> / <a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Feb%2024%202025%20NOTES.docx" target="_blank" data-entity-type="file" data-entity-uuid="f4574ab9-fb6f-4ee3-9b8a-077b6a42cd32" data-entity-substitution="file" title="SSWA Standing Committee Feb 24 2025 NOTES.docx">February 24, 2025 Minutes</a><br><a href="/sswa-standing-committee-meeting-february-24-2025" target="_blank" data-entity-type="node" data-entity-uuid="d52576cc-fdca-46d8-ab9f-27e29a8d3f12" data-entity-substitution="canonical" title="SS&amp;WA Standing Committee Meeting - February 24, 2025">February 24, 2025 Handouts and Presentations</a></td><td class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/0GP21ZJrutPuHN44LeNkqcH_u_4B5Nt4oK8RHa4_mSWiGLwFEuHa4hVIP1yw3UDb.VibQzc9JJDD_k3MJ" target="_blank">February 24, 2025 Recording</a></td></tr><tr><td><p><strong>March 7, 2025</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em></p></td><td style="text-align:center;"><a href="https://cdhe.colorado.gov/sites/highered/files/Agenda%20Book%203.7.25_1.docx" target="_blank">March 7, 2025 Agenda</a> /<a href="https://dhestatecous-my.sharepoint.com/:w:/g/personal/emcdonnell_dhe_state_co_us/ESKb6Jc1XABLiMmnPcMICvgBfBC01D2v27ZkXWIGHcpBxg?e=XVvnhp&amp;xsdata=MDV8MDJ8UmVuZWUuUGF0aWxsYUBkaGUuc3RhdGUuY28udXN8ZmFhYTNjNThjOWM1NDEwNGJmOTcwOGRkNzc4ODk1NTN8NDcyYjJkZTYwOTQ2NDg4NDljOTVhODMyNmI1ZTk5ZjV8MHwwfDYzODc5ODE1MDcwNDYyMDk0MnxVbmtub3dufFRXRnBiR1pzYjNkOGV5SkZiWEIwZVUxaGNHa2lPblJ5ZFdVc0lsWWlPaUl3TGpBdU1EQXdNQ0lzSWxBaU9pSlhhVzR6TWlJc0lrRk9Jam9pVFdGcGJDSXNJbGRVSWpveWZRPT18MHx8fA%3d%3d&amp;sdata=ekx0QXRPdEFPQ3pveUM0UTBoWkNRY2szU2o3VytSS3Z4Rk9vZGovNTJMZz0%3d"> March 7, 2025 Minutes</a><br>Handouts and Presentations</td><td class="text-align-center"><p class="text-align-center"><a href="https://dhestatecous-my.sharepoint.com/:v:/g/personal/rpatilla_dhe_state_co_us/EaftDixvselBjUBKmU_NbqMBLk-n5zEsg8tbltlHtGqW3g?e=tU5pAF">March 7, 2025 Recording</a></p></td></tr><tr><td><p><strong>March 28, 2025</strong><br><strong>Finance, Performance &amp; Accountability Subcommittee: Funding Formula Working Group</strong></p><p>Subcommittee Meeting:<br><em>12:30 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><strong>This meeting has been cancelled.</strong></p></td><td><p class="text-align-center">&nbsp;</p></td></tr><tr><td><p><strong>March 21, 2025</strong><br><strong>Finance, Performance &amp; Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:00 PM MST</em></p></td><td style="text-align:center;"><a href="https://cdhe.colorado.gov/sites/highered/files/CCHE%20FPA%20March%202025%20Agenda_0.docx" target="_blank">March 21, 2025 Agenda</a> / <a href="https://cdhe.colorado.gov/sites/highered/files/documents/CCHE%20FPA%20March%202025%20Meeting%20Notes%201.docx" target="_blank">March 21, 2025 Minutes</a></td><td class="text-align-center"><a href="https://dhestatecous-my.sharepoint.com/:v:/g/personal/kevans_dhe_state_co_us/ETgMFomi4KJJqgmjopgyyWQBKkK6OTmOYaoo4DSp2uYW0Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&amp;e=DJOev0" target="_blank">March 21, 2025 Recording</a></td></tr><tr><td><p><strong>March 24, 2025</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td style="text-align:center;"><a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Mar%2024%202025%20AGENDA.docx" target="_blank" data-entity-type="file" data-entity-uuid="4f0c6e5b-cfe4-4198-8525-c73cb0be6074" data-entity-substitution="file" title="SSWA Standing Committee Mar 24 2025 AGENDA.docx">March 24, 2025 Agenda</a> / <a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Mar%2024%202025%20NOTES.docx" target="_blank" data-entity-type="file" data-entity-uuid="e98df144-ab64-41f6-8dd3-8cd727b1657f" data-entity-substitution="file" title="SSWA Standing Committee Mar 24 2025 NOTES.docx">March 24, 2025 Minutes</a>/ Handouts and Presentations</td><td class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/RUOicSNYoBiOdpyDBE3U7C_96CYR8TV_Vvj9pJxUT_0WfYkJaPJAo7IV_LM-ud2y.sp7Lm06AXXBtlO2U" target="_blank">March 24, 2025 Recording</a></td></tr><tr><td><p><strong>April 4, 2025</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em></p></td><td style="text-align:center;"><a href="https://cdhe.colorado.gov/sites/highered/files/CCHE%20Agenda%20Book%204.4.25%20%282%29%20%281%29.docx" target="_blank">April 4, 2025 Agenda </a>/ <a href="https://cdhe.colorado.gov/sites/highered/files/CCHE%20Meeting_4.4.25_Minutes%20FINAL.docx">April 4 Minutes</a><br><a href="https://cdhe.colorado.gov/sites/highered/files/%20CCHE%204.4.25%20Presentations.zip" target="_blank">April 4, 2025 Handouts and Presentations</a></td><td class="text-align-center"><p class="text-align-center"><a href="https://dhestatecous-my.sharepoint.com/:v:/g/personal/rpatilla_dhe_state_co_us/EV1Vtse68YhIsDDUnHYuvrEB0v96Ed7pWNHrdysDcbzjNg?e=AWY9zn">April 4, 2025 Recording</a></p></td></tr><tr><td><p><strong>April 11, 2025</strong><br><strong>Finance, Performance &amp; Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:00 PM MST</em></p></td><td><p class="text-align-center"><a href="https://cdhe.colorado.gov/sites/highered/files/documents/FPA%20April%202025%20Agenda%20-%20CCHE.docx" target="_blank">April 11 Agenda</a> / Minutes / <a href="https://cdhe.colorado.gov/sites/highered/files/documents/April%20FPA%20Meeting%20Materials.pdf" target="_blank">April 11, 2025 Handouts and Presentations</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/rS8bih8bbJco8F4EvGNeyefya_JyG11nTnzdPpR0BdDI6HzVltjoFt5Vw4nvpT-G._kF8A-hb3l0VVhvx " target="_blank">April 11, 2025 Recording</a></p></td></tr><tr><td><p><strong>April 18, 2025</strong><br><strong>Finance, Performance &amp; Accountability Subcommittee: Funding Formula Working Group</strong></p><p>Subcommittee Meeting:<br><em>12:30 PM - 2:30 PM MST</em></p></td><td style="text-align:center;"><a href="https://cdhe.colorado.gov/sites/highered/files/2025_18_4_Funding_Review_Working_Group_Meeting_4_Agenda_0.pdf">April 18 Agenda</a> / <a href="https://cdhe.colorado.gov/sites/highered/files/documents/1%20-%20CCHE%20FPA%20April%202025%20Meeting%20Notes.pdf">Minutes</a><br><a href="https://cdhe.colorado.gov/sites/highered/files/2025-04-18_OBF_FF_Working_Group_0.pptx">April 18, 2025 Handouts and Presentations</a></td><td class="text-align-center"><a href="https://dhestatecous-my.sharepoint.com/:v:/g/personal/rpatilla_dhe_state_co_us/ET3D1VTFx8dMrRkN2B4Rp_gBNGzgVMemTEKxn2ebSoL_NA?e=sYJvGa">April 18, 2025 Recording</a></td></tr><tr><td><p><strong>April 21, 2025</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td style="text-align:center;"><a href="/sites/highered/files/documents/SSWA%20Standing%20Committee%20Apr%2021%202025%20AGENDA.docx" target="_blank">April 21, 2025 Agenda</a> / <a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Apr%2021%202025%20NOTES.docx" target="_blank" data-entity-type="file" data-entity-uuid="c22998c5-0e3c-4f81-a748-59bc40b1e1a2" data-entity-substitution="file" title="SSWA Standing Committee Apr 21 2025 NOTES.docx">April 21, 2025 Minutes</a><br><a href="/sswa-standing-committee-meeting-april-21-2025" target="_blank" data-entity-type="node" data-entity-uuid="98e6b078-6289-4c95-b295-ddb372faf1cd" data-entity-substitution="canonical" title="SS&amp;WA Standing Committee Meeting - April 21, 2025">April 21, 2025 Handouts and Presentations</a></td><td class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/ERuZT9tYsNeE9UDus0j8Qz_RWi4fnSE36ahq7GwW2pW7qw2v9EOP79zd2l5f754H.zn5nZ7Adky0pBS3K" target="_blank">April 21, 2025 Recording&nbsp;</a></td></tr><tr><td><p><strong>May 2, 2025</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em></p></td><td style="text-align:center;"><a href="https://cdhe.colorado.gov/sites/highered/files/CCHE%20Agenda%20Book%205.2.25_Version%203.pdf">May 2, 2025 Agenda</a> / <a href="https://dhestatecous.sharepoint.com/:b:/s/CCHE2025CommissionMeetings/IQDNDVBQ0OdaQ5rsmzZFAzNaAfGn0SG9SAr73Fa7uXnEhYo?e=oFIQe2" target="_blank" data-entity-type="external">May 2, 2025 Minutes</a><br><a href="https://cdhe.colorado.gov/sites/highered/files/agenda-items.zip">Additional Agenda Item Attachments</a><br><a href="https://cdhe.colorado.gov/sites/highered/files/CCHE%20Meeting_5.2.25_SLDS%20presentation.pdf">May 2, 2025 Presentations</a></td><td class="text-align-center"><p class="text-align-center"><a href="https://www.youtube.com/watch?v=LfiZ-1MlDQQ&amp;ab_channel=ColoradoDepartmentofHigherEducation">May 2, 2025 Recording</a></p></td></tr><tr><td><p><strong>May 15, 2025</strong><br><strong>Finance, Performance &amp; Accountability Subcommittee: Funding Formula Working Group</strong></p><p>Subcommittee Meeting:<br><em>12:30 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="https://cdhe.colorado.gov/sites/highered/files/2025_15_5_Funding_Review_Working_Group_Meeting_5_Agenda.pdf" target="_blank">May 15, 2025 Agenda</a><br><a href="https://cdhe.colorado.gov/sites/highered/files/2025-05-15_Stabilization_vs_Performance_Presentation.pdf" target="_blank">Presentation</a></p></td><td><p class="text-align-center"><a href="https://drive.google.com/file/d/1TWxAvbHLOfK3W-r1nWHR_2TYE_IqhK04/view?usp=sharing" target="_blank">May 15, 2025 Recording</a></p></td></tr><tr><td><p><strong>May 23, 2025</strong><br><strong>Finance, Performance &amp; Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:00 PM MST</em></p></td><td style="text-align:center;"><a href="https://cdhe.colorado.gov/sites/highered/files/documents/CCHE%20FPA%20May%202025%20Agenda_0.docx" target="_blank">May 23, 2025 Agenda</a> / <a href="https://cdhe.colorado.gov/sites/highered/files/documents/2%20-%20CCHE%20FPA%20May%202025%20Meeting%20Notes.pdf">May 23, 2025 Minutes</a><br><a href="https://cdhe.colorado.gov/sites/highered/files/documents/FPA%20-%20Combined%20May%20Agenda%20Materials_0.pdf" target="_blank">May 23, 2025 Handouts and Presentations</a></td><td class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/a8pLorIrr1aX6o0TYsZQ9s60JctXoxToyF-r4VQyWV7ZY13wXIeOZ-CBh145LC3G.PCkr9YNekUvmr-dp" target="_blank">May 23, 2025 Recording</a></td></tr><tr><td><p><strong>June 2, 2025</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td style="text-align:center;"><a href="/sites/highered/files/documents/SSWA%20Standing%20Committee%20Jun%202%202025%20AGENDA.docx" target="_blank">June 2, 2025 Agenda</a> / <a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Jun%202%202025%20NOTES.docx" target="_blank" data-entity-type="file" data-entity-uuid="789951c2-d102-439a-a137-d4fa82c55db7" data-entity-substitution="file" title="SSWA Standing Committee Jun 2 2025 NOTES.docx">June 2, 2025 Minutes</a><br><a href="/sites/g/files/lrnvjt4296/files/documents/Agenda%20Item%20III%2C%20A%20-%20Renewal%20of%20Dual%20Authorization%20for%20Baylor%20University%20.docx" target="_blank" data-entity-type="file" data-entity-uuid="914a4a81-3868-433a-8026-1fc6f60f7cf4" data-entity-substitution="file" title="Agenda Item III, A - Renewal of Dual Authorization for Baylor University .docx">June 2, 2025 Handouts and Presentations</a></td><td class="text-align-center"><a href="https://dhestatecous-my.sharepoint.com/:v:/g/personal/ccarrillo_dhe_state_co_us/EeiMrR78LTZGlfL_MDEJ9YkBMlgktcpO5HJuv-6XBEM9rw?e=egowpS" target="_blank">June 2, 2025 Recording</a></td></tr><tr><td><p><strong>June 5, 2025</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em></p></td><td style="text-align:center;"><a href="https://cdhe.colorado.gov/sites/highered/files/June%202025%20CCHE%20Agenda%20Book.pdf">June 5, 2025 Agenda </a>/ <a href="https://dhestatecous-my.sharepoint.com/:b:/g/personal/eblythe_dhe_state_co_us/EdtUiqDnFDZAkFgOZ_fUX2sBDG6r3-dyRRwpnT9yyBKfGQ?e=0kdXbv" target="_blank">June 5, 2025 Minutes</a><br>Handouts and Presentations</td><td class="text-align-center"><p class="text-align-center">&nbsp;</p><p class="text-align-center"><a href="https://dhestatecous-my.sharepoint.com/:v:/g/personal/rpatilla_dhe_state_co_us/EekiLQzbd4pGiUzw4oksTMYBimQUGST3uCe653L1kvkzHw?e=9UQeIB&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" target="_blank">June 5, 2025 Recording</a></p></td></tr><tr><td><p><strong>June 17, 2025</strong><br><strong>Finance, Performance &amp; Accountability Subcommittee: Funding Formula Working Group</strong></p><p>Subcommittee Meeting:<br><em>10:00 AM - 2:00 PM MST</em></p></td><td><p class="text-align-center"><a href="https://cdhe.colorado.gov/sites/highered/files/2025_17_6_Funding_Review_Working_Group_Meeting_6_Agenda_0.docx">June 17, 2025 Agenda</a> / Handouts and <a href="https://cdhe.colorado.gov/sites/highered/files/2025-17-6_Funding_Formula_Meeting_In-Person.pptx" target="_blank">June 17, 2025 Presentations</a></p></td><td><p class="text-align-center"><a href="https://drive.google.com/file/d/1Bs9GZrUXN9KMAXzNrfy1cahQTOjx2U7f/view?usp=sharing" target="_blank">June 17, 2025 Recording</a></p></td></tr><tr><td><p><strong>June 27, 2025</strong><br><strong>Finance, Performance &amp; Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:00 PM MST</em></p></td><td style="text-align:center;"><a href="https://cdhe.colorado.gov/sites/highered/files/documents/June%20FPA%20Agenda%20%26%20Meeting%20Items.pdf">June 27, 2025 Agenda </a>/ Minutes<br><a href="https://cdhe.colorado.gov/sites/highered/files/documents/June%20FPA%20Agenda%20%26%20Meeting%20Items.pdf">June 27, 2025 Handouts and Presentations</a></td><td class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/wzvo9LyXX60SMwo_VJfJrMy8TgIlTnGw7FvSXpg9ywmhC-Ys9KzSj6CL0vTsF3wr.m0ijvO6zmfYfYQBD">June 27th Recording</a></td></tr><tr><td><p><strong>July 9-11, 2025</strong><br><strong>Retreat &amp; Business Meeting</strong></p><p>Retreat:<br><em>July 9: 3:30 PM - 5:30 PM MST</em><br><em>July 10: 8:00 AM - 4:30 PM MST</em><br><em>July 11: 9:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>July 11: 12:30 PM - 1:30 PM MST</em></p></td><td style="text-align:center;"><a href="https://cdhe.colorado.gov/cche-2025-july-retreat-and-business-meeting-materials" target="_blank">July 2025 Agendas | July 2025 Materials</a> | <a href="https://acrobat.adobe.com/id/urn:aaid:sc:US:b6408e83-4375-4bae-b46e-af692c3abec8" target="_blank">Minutes</a></td><td class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:u:/s/CCHE2025CommissionMeetings/IQBuD_9ZDVnNR5wAJPisIpzXAZnGwCadD6MeT7_1hgV7fj0?e=Vmdjn1&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" target="_blank" data-entity-type="external">July 11, 2025 Recording</a></td></tr><tr><td><p><strong>July 18, 2025</strong><br><strong>Finance, Performance &amp; Accountability Subcommittee: Funding Formula Working Group</strong></p><p>Subcommittee Meeting:<br><em>12:30 PM - 2:30 PM MST</em></p></td><td><p class="text-align-center"><a href="https://cdhe.colorado.gov/sites/highered/files/2025_18_7_Funding_Review_Working_Group_Meeting_7_Agenda.pdf" target="_blank">July 18, 2025 Agenda</a> / <a href="https://cdhe.colorado.gov/sites/highered/files/2025-18-07_Funding_Review_Working_Group_7_Presentation.pptx" target="_blank">Presentations</a></p></td><td><p class="text-align-center"><a href="https://drive.google.com/file/d/124Ra9ClwsNH7VUMc0q49ZOF0BvUoT3NF/view?usp=sharing" target="_blank">July 18, 2025 Recording</a></p></td></tr><tr><td><p><strong>July 21, 2025</strong><br><span data-olk-copy-source="MessageBody"><strong>Task Force: Commission’s Role</strong></span></p><p>Task Force Meeting:<br><em>9:00 AM - 10:00 AM MST</em></p></td><td><p class="text-align-center"><a href="https://cdhe.colorado.gov/sites/highered/files/CCHE%20Task%20Force%20July%202025%20Agenda.pdf" target="_blank">July 21 Agenda</a> | <a href="https://acrobat.adobe.com/id/urn:aaid:sc:US:45fba4d6-6986-4859-8e9c-65bd907c54b6" target="_blank">Minutes</a></p></td><td><p class="text-align-center">&nbsp;</p></td></tr><tr><td><p><strong>July 25, 2025</strong><br><strong>Finance, Performance &amp; Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:00 PM MST</em></p></td><td style="text-align:center;"><a href="https://cdhe.colorado.gov/sites/highered/files/documents/CCHE%20FPA%20July%202025%20Agenda%20FINAL.pdf">July 25 Agenda</a> / <a href="https://cdhe.colorado.gov/sites/highered/files/documents/CCHE%20FPA%20JULY%202025%20Meeting%20Minutes.docx">Minutes</a><br><a href="https://cdhe.colorado.gov/sites/highered/files/documents/July%202025%20FPA%20Pre-Meeting%20Resources.pdf">July 25, 2025 Handouts and Presentations</a></td><td class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/omItVjjQ0Z-hM0K6iD5jBBnJoHGheKFo0Ot3_NDAtVhGz9Wj0H1s47Hxi3uaznH8._uW8PfYYfuLVg1r9 ">July 25th Recording</a></td></tr><tr><td><p><strong>July 31, 2025</strong><br><span data-olk-copy-source="MessageBody"><strong>Special Meeting</strong></span></p><p>Special Meeting:<br><em>12:30 PM - 1:30 PM MST</em></p></td><td><p class="text-align-center"><a href="https://cdhe.colorado.gov/sites/highered/files/CCHE%20July%20Special%20meeting%20-%20Final.pdf" target="_blank">July 31 Agenda | Materials</a><br><a href="https://acrobat.adobe.com/id/urn:aaid:sc:us:820303e8-1ad2-49ad-9311-2d988f304cf4" target="_blank">Minutes</a></p></td><td><p class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQCXv0v1hPONT5f9TOBobl9VAUT51TRAdyWERJgMDagdEZM?e=RGfJel&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" data-entity-type="external">July 31 Zoom Recording</a></p></td></tr><tr><td><p><strong>August 5, 2025</strong><br><span data-olk-copy-source="MessageBody"><strong>Task Force: Commission’s Role</strong></span></p><p>Task Force Meeting:<br><em>10:00 AM - 11:00 AM MST</em></p></td><td><p class="text-align-center"><a href="https://cdhe.colorado.gov/sites/highered/files/CCHE%20Task%20Force%20August%202025%20Agenda%20v1-%20DRAFT.pdf" target="_blank">August 5 Agenda</a> | <a href="https://acrobat.adobe.com/id/urn:aaid:sc:US:8f9016e6-2bee-439e-8d9b-40eb0044ad2d" target="_blank">Minutes</a></p></td><td><p class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQDyJT8RPvGNT7hgSnLsGT92AcjjBvwNduDV1J8Ep9upG2A?e=XryGui&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" target="_blank" data-entity-type="external">August 5 Zoom Recording</a></p></td></tr><tr><td><p><strong>August 7, 2025</strong><br><strong>Commission
+59fa
+ Meeting</strong></p><p>Business Meeting:<br><em>11:30 AM - 12:30 PM MST</em></p></td><td style="text-align:center;"><a href="https://cdhe.colorado.gov/sites/highered/files/CCHE%20August%20Agenda%20-%20Final.pdf" target="_blank">August 7 Agenda</a> | <a href="https://acrobat.adobe.com/id/urn:aaid:sc:US:6d3b2c16-a266-4db8-868c-5d9863a1bc67" target="_blank">Minutes</a></td><td class="text-align-center">&nbsp;</td></tr><tr><td><p><strong>August 22, 2025</strong><br><strong>Finance, Performance &amp; Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:00 PM MST</em></p></td><td style="text-align:center;">August Agenda / Minutes<br>Handouts and Presentations</td><td class="text-align-center">CANCELED</td></tr><tr><td><p><strong>August 25, 2025</strong><br><span data-olk-copy-source="MessageBody"><strong>Task Force: Commission’s Role</strong></span></p><p>Task Force Meeting:<br><em>11:30 AM - 12:30 PM MST</em></p></td><td><p class="text-align-center"><a href="https://acrobat.adobe.com/id/urn:aaid:sc:US:f8bac57a-5305-43ef-ae42-a13499db7ac9" target="_blank">Agenda</a> | <a href="https://acrobat.adobe.com/id/urn:aaid:sc:US:8fa3d2a5-3e2d-40d5-b9e8-b2fc3da89871" target="_blank">Minutes</a></p></td><td><p class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQC1433u18R9S6IiDX5i0HQ6Abzc5axXuiz1xzYDXac7HHY?e=5gNYIk&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" data-entity-type="external">August 25 Zoom Recording</a>&nbsp;</p></td></tr><tr><td><p><strong>August 25, 2025</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td style="text-align:center;"><a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Aug%2025%202025.docx" target="_blank" data-entity-type="file" data-entity-uuid="e422f999-5d5f-4b7e-a5af-fdf9933fb444" data-entity-substitution="file" title="SSWA Standing Committee Aug 25 2025.docx">Agenda</a> / <a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Aug%2025%202025%20NOTES.docx" aria-label="CCHE SS&amp;WA Standing Committee August 25, 2025 meeting minutes word document" data-entity-type="file" data-entity-uuid="27e4b951-23dc-4fe1-9488-21c976f56e7e" data-entity-substitution="file" title="SSWA Standing Committee Aug 25 2025 NOTES.docx">Minutes</a><br><a href="/sswa-standing-committee-meeting-august-25-2025" target="_blank" data-entity-type="node" data-entity-uuid="96f050bb-e8c1-42fb-b044-8b1b85e5e113" data-entity-substitution="canonical" title="SS&amp;WA Standing Committee Meeting - August 25, 2025">Handouts and Presentations</a></td><td class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/eCIYatDoLxqR2XQfvhLHr2uz7T8BR8HiYoNZfmIELjkqTbAi8BZC-WUl49W1Kakl.duH7H1lEaL4jqoX8" target="_blank">August 25 Zoom Recording</a></td></tr><tr><td><p><strong>September 4, 2025</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em></p></td><td style="text-align:center;"><p><a href="https://cdhe.colorado.gov/sites/highered/files/CCHE%20Agenda%20-%20September%204%2C%202025%20v2.pdf" target="_blank">Agenda</a> / <a href="https://cdhe.colorado.gov/sites/highered/files/Pages%20from%20CCHE%20October%202025%20Agenda-2.pdf" target="_blank">Minutes</a></p><p>&nbsp;</p></td><td class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQCeiU833xnBR4UJZysWfTbfAQRxEoisYgL6XILDrcLYqKI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&amp;e=k2bJad" target="_blank" data-entity-type="external">September 4 Zoom Recording</a></td></tr><tr><td><p><strong>September 8, 2025</strong><br><span data-olk-copy-source="MessageBody"><strong>Task Force: Commission’s Role</strong></span></p><p>Task Force Meeting:<br>2<em>:00 PM - 3:00 PM MST</em></p></td><td><p class="text-align-center"><a href="https://acrobat.adobe.com/id/urn:aaid:sc:us:86992d99-84e8-4f2a-813e-b51f1c087931" target="_blank">Agenda</a> / <a href="https://acrobat.adobe.com/id/urn:aaid:sc:US:a9c46754-551a-4e22-8a24-2daa61f6d983" target="_blank">Minutes</a></p></td><td><p class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQBmr3Lo4rgwQbDbh5_kiPT_Adh8EQQvhoNIXZDGhLrgp8Q?e=stwWH4&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" target="_blank" data-entity-type="external">September 8 Zoom Recording</a></p></td></tr><tr><td><p><strong>September 26, 2025</strong><br><strong>Finance, Performance &amp; Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:00 PM MST</em></p></td><td style="text-align:center;"><a href="https://cdhe.colorado.gov/sites/highered/files/documents/CCHE%20FPA%20September%202025%20Agenda.docx">Agenda</a> / Minutes<br><a href="https://cdhe.colorado.gov/sites/highered/files/documents/Combined%20September%20FPA%20Meeting%20Book.pdf">Handouts and Presentations</a></td><td class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/-1l8X21sLEeQPDUw1WsmcX-ZvlUvaNHeD-fVhVOfmr21pDm0r4D3M2wInTvaFoAY.Mfr8LZToFyoUqQRw">September 26 Zoom Recording</a></td></tr><tr><td><p><strong>October 7, 2025</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td style="text-align:center;"><a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Oct%207%202025.docx" aria-label="CCHE SS&amp;WA Standing Committee October 7, 2025 meeting agenda word document " data-entity-type="file" data-entity-uuid="d4fb18b9-5d98-49cc-b6c4-17e3d104eafc" data-entity-substitution="file" title="SSWA Standing Committee Oct 7 2025.docx">Agenda</a> / <a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Oct%207%202025%20NOTES.docx" aria-label="CCHE Student Success &amp; Workforce Alignment October 7, 2025 Meeting Notes word document " data-entity-type="file" data-entity-uuid="a68b7de9-b403-4a1a-9e96-c277b3bf3ecd" data-entity-substitution="file" title="SSWA Standing Committee Oct 7 2025 NOTES.docx">Minutes</a><br><a href="/sswa-standing-committee-meeting-october-7-2025" target="_blank" data-entity-type="node" data-entity-uuid="91836164-66ee-4d48-b3fd-ad9b76655771" data-entity-substitution="canonical" title="SS&amp;WA Standing Committee Meeting - October 7, 2025">Handouts and Presentation</a></td><td class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/XQ7zbj9LVXdeS4fepzbiRnWYg5oHKahMivjalwGtmFVclGPd-Aik66AxoUi0BqZn.S0dqUuHKdgthy0Q9" target="_blank">October 7 Zoom Recording</a></td></tr><tr><td><strong>October 13, 2025</strong><br><strong>Finance, Performance &amp; Accountability Subcommittee: Funding Formula Working Group</strong><br><br>Sub-Committee Meeting:<br>12:30 PM - 2:00 PM</td><td><p class="text-align-center"><a href="https://cdhe.colorado.gov/sites/highered/files/2025_13_10_Funding_Review_Working_Group_Meeting_8_Agenda.pdf">Agenda</a> / <a href="https://cdhe.colorado.gov/sites/highered/files/2025_13_10_Formula_Working_Group_Meeting_8_Presentation_1.pptx">Presentation</a></p></td><td><p class="text-align-center"><a href="https://drive.google.com/file/d/1z5EgtewWw3wqmYda2YD-vSCYvg7y8xob/view?usp=sharing">October 13 Zoom Recording</a></p></td></tr><tr><td><p><strong>October 16, 2025</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em></p></td><td style="text-align:center;"><a href="https://cdhe.colorado.gov/sites/highered/files/CCHE%20October%202025%20Agenda%20v3_0.pdf" target="_blank">Agenda</a> / <a href="https://cdhe.colorado.gov/sites/highered/files/CCHE%20October%202025%20Commission%20Meeting%20Minutes.pdf" target="_blank">Minutes</a><br><span style="font-size:10px;"><em>Additional Materials were added to the agenda 10/15/25</em></span></td><td class="text-align-center"><p class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQBV_9nfxY1LQ4epE2UJxJRrAYDHUE7JbWv3aSJUYUKE54U?e=6ifhCO&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" target="_blank" data-entity-type="external">October 16 Zoom Recording</a></p></td></tr><tr><td><p><strong>October 24, 2025</strong><br><strong>Finance, Performance and Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:00 PM MST</em></p></td><td><p class="text-align-center"><a href="https://cdhe.colorado.gov/sites/highered/files/documents/FPA%20October%20Agenda%20Book%20-%20V1.pdf">Agenda</a> / Minutes<br>Handouts and Presentations</p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/j/85780086280?pwd=XuYMTNYPbq6MaLqM13avxb3xPIgmHn.1">Join the October 24, 2025 Zoom Meeting</a></p></td></tr><tr><td><p><strong>October 31, 2025</strong><br><span data-olk-copy-source="MessageBody"><strong>Task Force: Commission’s Role</strong></span></p><p>Task Force Meeting:<br>12<em>:00 PM - 2:00 PM MST</em></p></td><td><p class="text-align-center"><a href="https://cdhe.colorado.gov/sites/highered/files/CCHE%20Ad%20Hoc%20Task%20Force%20Meeting%20Oct.pdf" target="_blank">Agenda</a> / Minutes</p></td><td><p class="text-align-center">N/A</p></td></tr><tr><td><p><strong>November 3, 2025</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Nov%203%202025.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Standing Committee November 3, 2025 Meeting Agenda word document" data-entity-type="file" data-entity-uuid="438a7800-6de2-4071-bb28-7f167af96168" data-entity-substitution="file" title="SSWA Standing Committee Nov 3 2025.docx">Agenda</a> / <a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Nov%203%202025%20NOTES.docx" aria-label="CCHE Student Success &amp; Workforce Alignment November 3, 2025 meeting minutes word document" data-entity-type="file" data-entity-uuid="fd4585df-8822-474d-ac9a-22318ae302aa" data-entity-substitution="file" title="SSWA Standing Committee Nov 3 2025 NOTES.docx">Minutes</a><br><a href="/sswa-standing-committee-meeting-november-3-2025" target="_blank" data-entity-type="node" data-entity-uuid="f183580d-e045-450b-945c-7b7e0f64892b" data-entity-substitution="canonical" title="SS&amp;WA Standing Committee Meeting - November 3, 2025">Handouts and Presentation</a></p></td><td><p class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/h6EpPv88Tjji1I1QyRPVFlaw-i0BUOghqWme3lzO4301jRBvpq_H2hJTi-8aCTuU.y4LJDj3YOh1URrtV" target="_blank">November 3 Zoom Recording</a></p></td></tr><tr><td><p><strong>November 13, 2025</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em></p></td><td style="text-align:center;"><p><a href="https://cdhe.colorado.gov/sites/highered/files/CCHE%20November%202026%20Commission%20Meeting%20Agenda%20V4.pdf" target="_blank">Agenda</a> / <a href="https://cdhe.colorado.gov/sites/highered/files/CCHE%20November%202025%20Meeting%20Minutes.pdf" target="_blank">Minutes</a></p><p><span style="font-size:10px;"><em>Additional Materials were added to the agenda 11/12/25</em></span></p></td><td class="text-align-center"><p class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQB5mtee8JOTQ7YWpuXBSk6uAVf32gb6lgTBdHs8CHyFfto?e=mo9fb0&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" target="_blank" data-entity-type="external">November 13 Zoom Recording</a></p></td></tr><tr><td><p><strong>November 21, 2025</strong><br><strong>Finance, Performance &amp; Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:00 PM MST</em></p></td><td style="text-align:center;">Agenda / Minutes<br>Handouts and Presentations</td><td class="text-align-center"><span data-teams="true">Canceled</span></td></tr><tr><td><p><strong>November 24, 2025</strong><br><strong>Student Success &amp; Workforce Alignment Committee Meeting</strong></p><p>Committee Meeting:<br><em>1:00 PM - 3:00 PM MST</em></p></td><td style="text-align:center;"><a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Nov%2024%202025%20.docx" aria-label="CCHE Student Success and Workforce Alignment Standing Committee November 24, 2025 Meeting Agenda word document" data-entity-type="file" data-entity-uuid="14df2087-83b4-4c66-b80c-54997d94d24f" data-entity-substitution="file" title="SSWA Standing Committee Nov 24 2025 .docx">Agenda </a>/ <a href="/sites/g/files/lrnvjt4296/files/documents/SSWA%20Standing%20Committee%20Nov%2024%202025%20NOTES.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Standing Committee November 24, 2025 Meeting Notes word document" data-entity-type="file" data-entity-uuid="5d7dfb05-cb32-4199-901d-fa569e4015ed" data-entity-substitution="file" title="SSWA Standing Committee Nov 24 2025 NOTES.docx">Minutes</a><br><a href="/sswa-standing-committee-meeting-november-24-2025" target="_blank" data-entity-type="node" data-entity-uuid="1870068f-06c5-4b07-8210-a23a469b5471" data-entity-substitution="canonical" title="SS&amp;WA Standing Committee Meeting - November 24, 2025">Handouts and Presentation</a></td><td class="text-align-center"><a href="https://highered-colorado-gov.zoom.us/rec/share/y1Ji0ffXHZRD6rikktfWLDub2b6_ricS23R8gbn0fOinocSwMxj7f-b0qS1BFOVV.42E9sgfuC1lf_J5t?startTime=1764014467000" target="_blank">November 24 Zoom Recording</a></td></tr><tr><td><p><strong>December 4, 2025</strong><br><strong>Commission Meeting</strong></p><p>Work Session:<br><em>11:30 AM - 12:30 PM MST</em><br>Business Meeting:<br><em>1:00 PM - 4:00 PM MST</em></p></td><td style="text-align:center;"><a href="https://cdhe.colorado.gov/sites/highered/files/CCHE%20December%202025%20Commission%20Meeting%20Agenda%20Final.pdf" target="_blank">Agenda</a> / <a href="https://cdhe.colorado.gov/sites/highered/files/CCHE%20Dec%202025%20Meeting%20Minutes.pdf" target="_blank" data-entity-type="external">Minutes</a><br><span style="font-size:10px;"><em>Updated Materials were added to the agenda 12/3/25</em></span></td><td class="text-align-center"><p class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQD4aG0MA6fSSpBvETmZUR-7AQNc6dGtLGSatX27h4VsWYM?e=kN9NuT&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" target="_blank" data-entity-type="external">December 4 Zoom Recording</a></p></td></tr><tr><td><p><strong>December 10, 2025</strong><br><strong>Student Success &amp; Workforce Alignment Transfer Subcommittee Meeting</strong></p><p>Subcommittee Meeting:<br>2<em>:00 PM - 3:00 PM MST</em></p></td><td><p class="text-align-center"><a href="/sites/g/files/lrnvjt4296/files/documents/2025-12-10%20CCHE%20Transfer%20Subcommmittee%20AGENDA.docx" aria-label="CCHE Student Success &amp; Workforce Alignment Transfer Subcommittee December 10, 2025 Meeting Agenda Word document" data-entity-type="file" data-entity-uuid="96631f7a-0ed7-47f7-bc64-7eaee9baee36" data-entity-substitution="file" title="2025-12-10 CCHE Transfer Subcommmittee AGENDA.docx">Agenda</a> / Minutes</p><p class="text-align-center">Handouts and Presentations</p></td><td><p class="text-align-center"><a href="https://dhestatecous.sharepoint.com/:v:/s/CCHE2025CommissionMeetings/IQD4aG0MA6fSSpBvETmZUR-7AQNc6dGtLGSatX27h4VsWYM?e=6hCwk2" target="_blank" data-entity-type="external">December 10 Recording</a></p></td></tr><tr><td><p><strong>December 19, 2025</strong><br><strong>Finance, Performance &amp; Accountability Committee Meeting</strong></p><p>Committee Meeting:<br><em>12:30 PM - 2:00 PM MST</em></p></td><td style="text-align:center;">Agenda / <a href="https://cdhe.colorado.gov/sites/highered/files/documents/FPA%20December%202025%20Meeting%20Minutes.pdf" data-entity-type="external">Minutes</a><br>Handouts and Presentations</td><td class="text-align-center"><p><a href="https://highered-colorado-gov.zoom.us/j/85922041743?pwd=CARtJ44VOwHZdfkmRggTDK0JHmxy6F.1">Join the December 19, 2025 Zoom Meeting</a></p><p>Meeting ID:&nbsp;859 2204 1743<br>Passcode: 522698</p></td></tr></tbody></table></div>
+      
+        </div>
+            </div>  
+
+                          </div>
+                                                            </div>
+    </div>
+  </div>
+</div>
+</div>
+  
+  </div>
+
+</div>
+
+
+  </div>
+
+                          </section>
+                                  </div>
+      </div>
+    </main>
+  </div>
+<footer>
+                  <div class="footer__content-footer color__brand-dark-blue">
+              <div class="container">
+                    <div class="region region-footer">
+    <section id="block-blockmainfooter" class="block block-block-content block-block-content8e0f4fc5-1848-4e37-892d-08efb5472307 clearfix">
+  
+    
+
+      
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><div class="row" style="align-items:center;display:flex;margin-top:20px;"><div class="col-md-3 col-sm-12"><p><img src="https://cdhe.colorado.gov/sites/highered/files/styles/flexslider_full/public/co-cdhe.png" alt="Colorado Department of Higher Education Logo" width="100%" height="100%"></p></div><div class="col-md-1 col-sm-12">&nbsp;</div><div class="col-md-4 col-sm-12"><p>&nbsp;</p><h2 style="font-size:calc(.9rem + 1vmin);margin-bottom:0;">Our Mission</h2><p>We support students, advocate and develop policies to maximize higher education opportunities for all.<br>&nbsp;</p><h2 style="font-size:calc(.9rem + 1vmin);margin-bottom:0;margin-top:0;">Our Vision</h2><p>All Coloradans will have an education beyond high school to pursue their dreams and improve our communities.</p></div><div class="col-md-1 col-sm-12">&nbsp;</div><div class="col-md-3 col-sm-12"><h2 style="font-size:calc(1.1rem + 1vmin);"><a href="/about-us/contact-us" data-entity-type="node" data-entity-uuid="390fb6ac-3549-44cb-afac-9619b8ed9c1d" data-entity-substitution="canonical" title="Contact Us">Contact Us</a></h2><p>Colorado Department of Higher Education<br>1600 Broadway, Suite 2200<br>Denver, CO 80202</p><p>Main: <a class="white" href="tel:+3038623001">(303) 862-3001</a><br>email: <a href="mailto:questions@dhe.state.co.us">questions@dhe.state.co.us</a>&nbsp;</p></div></div><div class="row"><style type="text/css">.region-custom-footer .block-social-media-links .row ul {
+                                            margin-bottom: 0;
+                                            display: none;
+                                        }
+                                        </style><div class="col-md-12 col-sm-12"><hr><p style="font-size:.9em;">The State of Colorado is committed to providing equitable access to our services to all Coloradans. Our ongoing accessibility effort works towards being in line with the Web Content Accessibility Guidelines (WCAG) version 2.1, level AA criteria. We welcome comments on how to improve this website’s accessibility for users with disabilities and for requests for accommodations to any State of Colorado services. Please submit <a style="color:#fff;" href="/website-feedback">questions or comments via this form</a>.</p><p style="font-size:.9em;">Submit questions, make an accommodation request, or file an Accessibility Discrimination Complaint via this <a style="color:#fff;" href="https://cdhe.colorado.gov/website-feedback">accessibility form</a> or via email to <a href="mailto:accessibility@dhe.state.co.us">accessibility@dhe.state.co.us</a>.</p><p style="font-size:.9em;"><a href="https://cdhe.colorado.gov/privacy">&nbsp;Privacy Policy&nbsp;</a></p></div></div></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+
+    
+    
+    <div class="paragraph paragraph--type--card-open-embed paragraph--view-mode--default">
+                <div class="paragraph__column">          
+            
+  <div class="field field--name-field-open-embed field--type-text-long field--label-visually_hidden">
+              <div class="field--item"><style>
+.btn-slate.border-color {color:#515861 !important;border:0.0625rem solid #515861 !important;}
+.btn-dark-blue.bg-color {background-color:#022952;}
+table tbody tr:nth-child(even) {
+    background-color: #EDF2F7 !important;}
+.cdhe {font-size:calc(1.0rem + 1vmin);}
+.top-nav.color__brand-dark-blue, .top-nav ul.sf-menu li.color__brand-dark-blue, .paragraph--type--bp-columns.color__brand-dark-blue {background:#022952;}
+.view-article-blocks .views-row .views-field-title .field-content {font-size:.9em !important;} }
+
+.btn-slate.border-color {border: 0.0625rem solid #515961 !important;color:#515961 !important;}
+.region-custom-footer .block-social-media-links .row ul {
+    display: none;
+    mar
+2883
+gin-bottom: 0;
+}
+.slick-dots li button:focus {outline-color:#062F4F;}
+
+.btn-default {color:#515961 !important;border-color:#515961 !important;}
+.btn-default:hover, .btn-default:focus {background-color:#515961 !important;}
+.btn-slate a:hover {color:#fff !important;}
+.paragraph__card.color__slate {background:#515961;}
+.screen-reader-only {
+  position: absolute;
+  width: 1px;
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+  white-space: nowrap;
+}
+.footer__content-footer.color__brand-dark-blue {background:#022952;}
+.paragraph__title.color__brand-dark-blue, .paragraph__card.color__brand-dark-blue, .top-nav.color__brand-dark-blue, .top-nav ul.sf-menu li.color__brand-dark-blue, .paragraph--type--card-icon.color__brand-dark-blue, .field--name-field-card-title.color__brand-dark-blue, .field--name-field-card-body.color__brand-dark-blue, .field--name-field-row-title.color__brand-dark-blue, .field--name-field-icon svg.color__brand-dark-blue, .global__footer-color.color__brand-dark-blue, .footer__content-footer.color__brand-dark-blue, .footer__global-footer--links li.color__brand-dark-blue, .footer__global-footer--links li a.color__brand-dark-blue, .jumbo_slide__title.color__brand-dark-blue, .jumbo_slide__body.color__brand-dark-blue, .panel-default .panel-heading.color__brand-dark-blue {background:#022952;}
+.region-jumbotron {background:#fff;}
+.paragraph__title.color__brand-tree-green, .paragraph__card.color__brand-tree-green {background:#6cbf49;color:#000;}
+.paragraph__title.color__charcoal, .paragraph__card.color__charcoal {background:#515961;}
+.paragraph__title.color__sky-blue, .paragraph__card.color__sky-blue {background:#47a1cf;color:#000;}
+.paragraph__title.color__brand-dark-blue, .paragraph__card.color__brand-dark-blue {background:#022952;}
+.footer__global-footer {background-color:#4e4e4e;}
+#block-socialmedialinks {display:none;}
+.u-floatLeft {display:none;}
+body {font-size: 1.1em;
+    line-height: 1.5;}
+.testimonial {color:#022954;font-size:1.2em;}
+.name {color:#444;margin-bottom:0;}
+.testimonial-title {color:#444;margin-top:0;margin-left:17px;font-size:0.9em;}
+
+.card {
+  position: relative;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  /*min-width: 90px;
+  max-width: 550px;*/
+  width: 100%;
+  word-wrap: break-word;
+  background-color: #fff;
+  background-clip: border-box;
+  border: 1px solid rgba(0, 0, 0, 0.125);
+  border-radius: 0.25rem;
+}
+.division {font-size:1.7em;padding-left:5px;font-family:"museo-sans",sans-serif;font-weight:300 !important;border-bottom:3px solid #ccc;padding: 0 0 5px 0;margin-top: 11px;line-height: 1.5;}
+.right {text-align:right;}
+.card-body {
+  -ms-flex: 1 1 auto;
+  flex: 1 1 auto;
+  padding: 0 15px;
+  color: #ffffff;
+  vertical-align: middle;
+}
+
+.card-body h3{
+  color: #ffffff;
+position: initial;
+  font-size: 1.3em;
+  text-transform: inherit;
+  margin-top: 0 !important;
+}
+.screen-reader-only {
+  position: absolute;
+  width: 1px;
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+  white-space: nowrap;
+}
+.card-body h3 a, .card-body h3 a:hover {
+  color: #ffffff;
+position:initial;
+  font-family: 'Trebuchet MS Regular';
+text-decoration:none;
+}
+
+.card-body.focus-height{
+  padding: 15px;}
+
+.card-body.blue{
+  background-color: #022952;
+}
+.card-body.dkblue{
+  background-color: #01203f;
+}
+.card-body.green{
+  background-color: #6cbf49;
+  }
+.card-body.dkgreen{
+  background-color: #58AE32;
+  }
+.card-body.dkcharcoal{
+  background-color: #444d54;
+  }
+.card-body.charcoal{
+  background-color: #515961;
+  }
+.card-title {
+  margin-bottom: 0.75rem;
+margin-top:0px;
+  font-weight:500;
+  letter-spacing: 1px;
+  font-size:1.4em;
+}
+
+.card-subtitle {
+  margin-top: -0.375rem;
+  margin-bottom: 0;
+}
+
+.card-text:last-child {
+  margin-bottom: 0;
+}
+
+.card-link:hover {
+  text-decoration: none;
+}
+.card-header:first-child {
+  border-radius: calc(0.25rem - 1px) calc(0.25rem - 1px) 0 0;
+}
+
+.card-img,
+.card-img-top,
+.card-img-bottom {
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  width: 100%;
+}
+
+.card-img,
+.card-img-top {
+  border-top-left-radius: calc(0.25rem - 1px);
+  border-top-right-radius: calc(0.25rem - 1px);
+}
+
+.card-img,
+.card-img-bottom {
+  border-bottom-right-radius: calc(0.25rem - 1px);
+  border-bottom-left-radius: calc(0.25rem - 1px);
+}.row.display-flex {
+  display: flex;
+  flex-wrap: wrap;
+}
+.row.display-flex > [class*='col-'] {
+  flex-grow: 1;
+}
+.webform-flexbox .webform-flexbox {margin: 0;}
+.box {
+    height: 100%;
+}
+.view-jumbo-sliders .slider-link, .page-node-type-jumbo-slides .slider-link a:focus {color:#fff;}
+.region-custom-footer .block-social-media-links .row ul {
+    margin-bottom: 0;
+    display: none;
+}
+.field--name-field-card-title {font-weight:300 !important;}
+.tighten {font-size:1.3em !important;}
+.region-content :not(.region-footer) .paragraph .paragraph__column .paragraph__column--container-wrapper .paragraph--type--card-basic .paragraph__column .paragraph__title .field--name-field-card-title {font-size:.9em;padding-left:5px;}
+.view-article-blocks .views-row .views-field-created {color:#444;}
+h2, .h2 {font-size: calc(1.5rem + 1vmin);}
+h3, .h3 {font-size: calc(1.3rem + 1vmin);}
+h4, .h4 {font-size: calc(1.1rem + 1vmin);}
+h5, .h5 {font-size: calc(.9rem + 1vmin);}
+h6, .h6 {font-size: calc(.7rem + 1vmin);}
+
+ }
+</style></div>
+          </div>
+
+        </div>
+            </div>  
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+  
+  </section>
+
+<section id="block-ci-xy-socialmedialinks" class="block-social-media-links block block-social-media-links-block clearfix">
+  
+    
+
+      
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-sm-4"> 
+          <ul class="social-media-links--platforms platforms inline horizontal">
+                          <li>
+                <a href="https://www.facebook.com/cohighered"  >
+                  <span class='fab fa-facebook fa-2x'></span>
+                </a>
+
+                              </li>
+                          <li>
+                <a href="https://www.instagram.com/cohighered"  >
+                  <span class='fab fa-instagram fa-2x'></span>
+                </a>
+
+                              </li>
+                          <li>
+                <a href="https://www.linkedin.com/company/cohighered"  >
+                  <span class='fab fa-linkedin fa-2x'></span>
+                </a>
+
+                              </li>
+                          <li>
+                <a href="https://x.com/CoHigherEd"  >
+                  <span class='fab fa-x-twitter fa-2x'></span>
+                </a>
+
+                              </li>
+                          <li>
+                <a href="https://www.youtube.com/channel/UCgC2ZAEDYb1JRpId9d8os_g "  >
+                  <span class='fab fa-youtube fa-2x'></span>
+                </a>
+
+                              </li>
+                      </ul>
+        </div>
+    </div>
+</div>
+  </section>
+
+
+  </div>
+
+                  <div style="display:none">
+                    <p>placeholder</p>
+                    </div>
+
+              </div>
+          </div>
+          
+          <div class="global__footer-color color__brand-dark-blue">
+          <div class="footer__global-footer">
+              <div class="container">
+                  <div class="row">
+                      <div class="col-lg-9">
+                          <ul class="footer__global-footer--links">
+                              <li>&#169; 2026 State of Colorado</li>
+                              <li><a href="https://data.colorado.gov/stories/s/fjyf-bdat">Transparency Online</a></li>
+                              <li><a href="https://www.colorado.gov/general-notices">General Notices</a></li>
+                          </ul>
+                      </div>
+                      <div class="col-lg-3">
+                          <div class="footer__logo">
+                              <a class="logo--cogov" aria-label="Colorado Official State Web Portal" href="https://www.colorado.gov">Colorado Official State Web Portal</a>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </footer>
+
+
+
+  </div>
+
+    </div>
+        <div id="disable_messages-debug-div" style="display:none;">
+      <pre></pre>
+    </div>
+    <script src="/sites/g/files/lrnvjt4296/themes/site/ci_xy/js/jquery-3.7.1.min.js?v=3.7.1"></script>
+<script src="/sites/g/files/lrnvjt4296/files/js/js_taQ-lWAy4Bc9ZXfujuVQzgqNrPWlb-pk7Pbl1Ejt6qw.js?scope=footer&amp;delta=1&amp;language=en&amp;theme=ci_xy&amp;include=eJxlkFFywyAMRC-EzXH6yQgsE9WAGKHEye2Lk9px0x94uyuYBc-sTQWq9Tu5KuiokJrDspUr31BOjjInpWpOx0Agdrg06-sAIbBMxMUEcjBlKk5XhKXZpxhe4hmKUkjoGuq12j9qi_WCGR1X7Xc1-2lsE_fHu_zQglDV3Y-JPaSh6SNRib9mSxSWYXuP0IR9dMGJlMUdne1B4yxcFMtk5r7Dio0z2hOP7RZNZI69c2hoX9jpCxQlgyx7qhBt7MunHuEb7ka9yxghY7laDw3Nin5mye795f-cH1mrsGU"></script>
+<script src="/modules/contrib/bootstrap_paragraphs/js/bootstrap-paragraphs-accordion.js?tp1fk9"></script>
+<script src="/sites/g/files/lrnvjt4296/files/js/js_lKeit_NvYwKpYmrsefs_8hPkHJxU7PkP09sPWRrYjis.js?scope=footer&amp;delta=3&amp;language=en&amp;theme=ci_xy&amp;include=eJxlkFFywyAMRC-EzXH6yQgsE9WAGKHEye2Lk9px0x94uyuYBc-sTQWq9Tu5KuiokJrDspUr31BOjjInpWpOx0Agdrg06-sAIbBMxMUEcjBlKk5XhKXZpxhe4hmKUkjoGuq12j9qi_WCGR1X7Xc1-2lsE_fHu_zQglDV3Y-JPaSh6SNRib9mSxSWYXuP0IR9dMGJlMUdne1B4yxcFMtk5r7Dio0z2hOP7RZNZI69c2hoX9jpCxQlgyx7qhBt7MunHuEb7ka9yxghY7laDw3Nin5mye795f-cH1mrsGU"></script>
+<script src="/modules/contrib/ckeditor_accordion/js/accordion.frontend.min.js?tp1fk9"></script>
+<script src="/sites/g/files/lrnvjt4296/files/js/js_xyhGm1cJnY63ib_P2ddIiF4NB_Q_v3xrhG2M-QZ7ies.js?scope=footer&amp;delta=5&amp;language=en&amp;theme=ci_xy&amp;include=eJxlkFFywyAMRC-EzXH6yQgsE9WAGKHEye2Lk9px0x94uyuYBc-sTQWq9Tu5KuiokJrDspUr31BOjjInpWpOx0Agdrg06-sAIbBMxMUEcjBlKk5XhKXZpxhe4hmKUkjoGuq12j9qi_WCGR1X7Xc1-2lsE_fHu_zQglDV3Y-JPaSh6SNRib9mSxSWYXuP0IR9dMGJlMUdne1B4yxcFMtk5r7Dio0z2hOP7RZNZI69c2hoX9jpCxQlgyx7qhBt7MunHuEb7ka9yxghY7laDw3Nin5mye795f-cH1mrsGU"></script>
+
+    <script type="text/javascript">
+      /*<![CDATA[*/
+      (function() {
+      var sz = document.createElement('script'); sz.type = 'text/javascript'; sz.async = true;
+      sz.src = 'https://siteimproveanalytics.com/js/siteanalyze_6340083.js';
+      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz, s);
+      })();
+      /*]]>*/
+    </script>
+  </body>
+  </html>
+
+0
+

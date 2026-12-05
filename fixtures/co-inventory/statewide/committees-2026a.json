@@ -1,0 +1,274 @@
+{
+ "source": "https://leg.colorado.gov/committees/2026A",
+ "publisher": "Colorado General Assembly",
+ "retrieved_at": "2026-12-01T22:45:00Z",
+ "page_sha256": "sha256:5956ce238ea11c194506cc5702863724bebe38122bbb40be89a7e780b8e9b4c3",
+ "note": "2026A session committee index. It lists 53 committees: 10 House, 10 Senate, 13 year-round, 9 interim, 11 internal 'other'. The parent /committees page's 'Show all' counts include entries from other sessions and do not add current-session bodies.",
+ "entries": [
+  {
+   "name": "Agriculture, Water & Natural Resources",
+   "section": "house",
+   "url": "https://leg.colorado.gov/committees/2026A/house/AgricultureWaterNaturalResources"
+  },
+  {
+   "name": "Appropriations",
+   "section": "house",
+   "url": "https://leg.colorado.gov/committees/2026A/house/Appropriations"
+  },
+  {
+   "name": "Business Affairs & Labor",
+   "section": "house",
+   "url": "https://leg.colorado.gov/committees/2026A/house/BusinessAffairsLabor"
+  },
+  {
+   "name": "Education",
+   "section": "house",
+   "url": "https://leg.colorado.gov/committees/2026A/house/Education"
+  },
+  {
+   "name": "Energy & Environment",
+   "section": "house",
+   "url": "https://leg.colorado.gov/committees/2026A/house/EnergyEnvironment"
+  },
+  {
+   "name": "Finance",
+   "section": "house",
+   "url": "https://leg.colorado.gov/committees/2026A/house/Finance"
+  },
+  {
+   "name": "Health & Human Services",
+   "section": "house",
+   "url": "https://leg.colorado.gov/committees/2026A/house/HealthHumanServices"
+  },
+  {
+   "name": "Judiciary",
+   "section": "house",
+   "url": "https://leg.colorado.gov/committees/2026A/house/Judiciary"
+  },
+  {
+   "name": "State, Civic, Military, & Veterans Affairs",
+   "section": "house",
+   "url": "https://leg.colorado.gov/committees/2026A/house/StateCivicMilitaryVeteransAffairs"
+  },
+  {
+   "name": "Transportation, Housing & Local Government",
+   "section": "house",
+   "url": "https://leg.colorado.gov/committees/2026A/house/TransportationHousingLocalGovernment"
+  },
+  {
+   "name": "Artificial Intelligence Impact Task Force",
+   "section": "interim",
+   "url": "https://leg.colorado.gov/committees/2026A/interim/ArtificialIntelligenceImpactTaskForce"
+  },
+  {
+   "name": "Colorado Youth Advisory Council Committee",
+   "section": "interim",
+   "url": "https://leg.colorado.gov/committees/2026A/interim/ColoradoYouthAdvisoryCouncilCommittee"
+  },
+  {
+   "name": "Commission on Medicaid",
+   "section": "interim",
+   "url": "https://leg.colorado.gov/committees/2026A/interim/CommissiononMedicaid"
+  },
+  {
+   "name": "Legislative Oversight Committee Concerning Colorado Jail Standards",
+   "section": "interim",
+   "url": "https://leg.colorado.gov/committees/2026A/interim/LegislativeOversightCommitteeConcerningColoradoJailStandards"
+  },
+  {
+   "name": "Legislative Oversight Committee Concerning Tax Policy & Task Force",
+   "section": "interim",
+   "url": "https://leg.colorado.gov/committees/2026A/interim/LegislativeOversightCommitteeConcerningTaxPolicyTaskForce"
+  },
+  {
+   "name": "Pension Review Commission",
+   "section": "interim",
+   "url": "https://leg.colorado.gov/committees/2026A/interim/PensionReviewCommission"
+  },
+  {
+   "name": "Pension Review Subcommittee",
+   "section": "interim",
+   "url": "https://leg.colorado.gov/committees/2026A/interim/PensionReviewSubcommittee"
+  },
+  {
+   "name": "Transportation Legislation Review Committee",
+   "section": "interim",
+   "url": "https://leg.colorado.gov/committees/2026A/interim/TransportationLegislationReviewCommittee"
+  },
+  {
+   "name": "Treatment of Persons with Behavioral Health Disorders in the Criminal and Juvenile Justice Systems",
+   "section": "interim",
+   "url": "https://leg.colorado.gov/committees/2026A/interim/TreatmentofPersonswithBehavioralHealthDisordersintheCriminalandJuvenileJusticeSystems"
+  },
+  {
+   "name": "House Committee on Ethics",
+   "section": "other",
+   "url": "https://leg.colorado.gov/committees/2026A/other/HouseCommitteeonEthics"
+  },
+  {
+   "name": "House Democrats Leadership Election",
+   "section": "other",
+   "url": "https://leg.colorado.gov/committees/2026A/other/HouseDemocratsLeadershipElection"
+  },
+  {
+   "name": "House Majority Caucus",
+   "section": "other",
+   "url": "https://leg.colorado.gov/committees/2026A/other/HouseMajorityCaucus"
+  },
+  {
+   "name": "House Republican Leadership Elections",
+   "section": "other",
+   "url": "https://leg.colorado.gov/committees/2026A/other/HouseRepublicanLeadershipElections"
+  },
+  {
+   "name": "House Workplace Harassment",
+   "section": "other",
+   "url": "https://leg.colorado.gov/committees/2026A/other/HouseWorkplaceHarassment"
+  },
+  {
+   "name": "Senate Committee on Ethics",
+   "section": "other",
+   "url": "https://leg.colorado.gov/committees/2026A/other/SenateCommitteeonEthics"
+  },
+  {
+   "name": "Senate Democrats Leadership Election",
+   "section": "other",
+   "url": "https://leg.colorado.gov/committees/2026A/other/SenateDemocratsLeadershipElection"
+  },
+  {
+   "name": "Senate Majority Caucus",
+   "section": "other",
+   "url": "https://leg.colorado.gov/committees/2026A/other/SenateMajorityCaucus"
+  },
+  {
+   "name": "Senate Minority Caucus",
+   "section": "other",
+   "url": "https://leg.colorado.gov/committees/2026A/other/SenateMinorityCaucus"
+  },
+  {
+   "name": "Senate Republicans Leadership Elections",
+   "section": "other",
+   "url": "https://leg.colorado.gov/committees/2026A/other/SenateRepublicansLeadershipElections"
+  },
+  {
+   "name": "Senate Workplace Harassment Committee",
+   "section": "other",
+   "url": "https://leg.colorado.gov/committees/2026A/other/SenateWorkplaceHarassmentCommittee"
+  },
+  {
+   "name": "Agriculture & Natural Resources",
+   "section": "senate",
+   "url": "https://leg.colorado.gov/committees/2026A/senate/AgricultureNaturalResources"
+  },
+  {
+   "name": "Appropriations",
+   "section": "senate",
+   "url": "https://leg.colorado.gov/committees/2026A/senate/Appropriations"
+  },
+  {
+   "name": "Business, Labor, & Technology",
+   "section": "senate",
+   "url": "https://leg.colorado.gov/committees/2026A/senate/BusinessLaborTechnology"
+  },
+  {
+   "name": "Education",
+   "section": "senate",
+   "url": "https://leg.colorado.gov/committees/2026A/senate/Education"
+  },
+  {
+   "name": "Finance",
+   "section": "senate",
+   "url": "https://leg.colorado.gov/committees/2026A/senate/Finance"
+  },
+  {
+   "name": "Health & Human Services",
+   "section": "senate",
+   "url": "https://leg.colorado.gov/committees/2026A/senate/HealthHumanServices"
+  },
+  {
+   "name": "Judiciary",
+   "section": "senate",
+   "url": "https://leg.colorado.gov/committees/2026A/senate/Judiciary"
+  },
+  {
+   "name": "Local Government & Housing",
+   "section": "senate",
+   "url": "https://leg.colorado.gov/committees/2026A/senate/LocalGovernmentHousing"
+  },
+  {
+   "name": "State, Veterans, & Military Affairs",
+   "section": "senate",
+   "url": "https://leg.colorado.gov/committees/2026A/senate/StateVeteransMilitaryAffairs"
+  },
+  {
+   "name": "Transportation & Energy",
+   "section": "senate",
+   "url": "https://leg.colorado.gov/committees/2026A/senate/TransportationEnergy"
+  },
+  {
+   "name": "Black Coloradan Racial Equity Study Commission",
+   "section": "year-round",
+   "url": "https://leg.colorado.gov/committees/2026A/year-round/BlackColoradanRacialEquityStudyCommission"
+  },
+  {
+   "name": "Capital Development Committee",
+   "section": "year-round",
+   "url": "https://leg.colorado.gov/committees/2026A/year-round/CapitalDevelopmentCommittee"
+  },
+  {
+   "name": "Capitol Building Advisory Committee",
+   "section": "year-round",
+   "url": "https://leg.colorado.gov/committees/2026A/year-round/CapitolBuildingAdvisoryCommittee"
+  },
+  {
+   "name": "Colorado Commission on Uniform State Laws",
+   "section": "year-round",
+   "url": "https://leg.colorado.gov/committees/2026A/year-round/ColoradoCommissiononUniformStateLaws"
+  },
+  {
+   "name": "Colorado Health Insurance Exchange Oversight Committee",
+   "section": "year-round",
+   "url": "https://leg.colorado.gov/committees/2026A/year-round/ColoradoHealthInsuranceExchangeOversightCommittee"
+  },
+  {
+   "name": "Committee on Legal Services",
+   "section": "year-round",
+   "url": "https://leg.colorado.gov/committees/2026A/year-round/CommitteeonLegalServices"
+  },
+  {
+   "name": "Executive Committee of the Legislative Council",
+   "section": "year-round",
+   "url": "https://leg.colorado.gov/committees/2026A/year-round/ExecutiveCommitteeoftheLegislativeCouncil"
+  },
+  {
+   "name": "Joint Budget Committee",
+   "section": "year-round",
+   "url": "https://leg.colorado.gov/committees/2026A/year-round/JointBudgetCommittee"
+  },
+  {
+   "name": "Joint Technology Committee",
+   "section": "year-round",
+   "url": "https://leg.colorado.gov/committees/2026A/year-round/JointTechnologyCommittee"
+  },
+  {
+   "name": "Legislative Audit Committee",
+   "section": "year-round",
+   "url": "https://leg.colorado.gov/committees/2026A/year-round/LegislativeAuditCommittee"
+  },
+  {
+   "name": "Legislative Council",
+   "section": "year-round",
+   "url": "https://leg.colorado.gov/committees/2026A/year-round/LegislativeCouncil"
+  },
+  {
+   "name": "Statutory Revision Committee",
+   "section": "year-round",
+   "url": "https://leg.colorado.gov/committees/2026A/year-round/StatutoryRevisionCommittee"
+  },
+  {
+   "name": "Water Resources and Agriculture Review Committee",
+   "section": "year-round",
+   "url": "https://leg.colorado.gov/committees/2026A/year-round/WaterResourcesandAgricultureReviewCommittee"
+  }
+ ]
+}

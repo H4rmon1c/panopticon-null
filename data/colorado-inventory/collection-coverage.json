@@ -83,7 +83,8 @@
   "largest_verifiable_group": {
    "group": "documents_failed (incomplete page/part or parser failure)",
    "count": 28884,
-   "share_of_attempts_with_any_screen": 0.9402,
+   "share_of_document_screen_outcomes": 0.9402,
+   "share_of_attempts_with_any_screen": 0.3532,
    "repairability": "blocked: the private capture store, OCR/Tesseract sandbox, and bwrap are absent in this checkout"
   }
  },

@@ -1,11 +1,12 @@
 {
  "schema_version": "pnull-co-inventory-v1",
- "generated_at": "2026-12-01T18:55:00Z",
+ "generated_at": "2026-12-04T12:00:00Z",
  "baseline": {
   "main": "ddadf89c926b3390123976c6c74d040eae3aa00c",
   "inventory_branch": "co-inventory",
   "atlas_branch": "co-launch",
-  "integration_branch": "co-launch-integration"
+  "integration_branch": "co-launch-integration",
+  "integration_candidate": "d9dd13638b00b959f83c3ddb71439a9a13b0cac4"
  },
  "artifacts": {
   "register_reconciliation": {
@@ -25,13 +26,83 @@
   },
   "collection_coverage": {
    "path": "data/colorado-inventory/collection-coverage.json",
-   "bytes": 4441,
-   "sha256": "sha256:78347b17e9c61cc961fa928e4cf4f32e1ba63b06255edc114a8f4e04b2c92ab9"
+   "bytes": 4489,
+   "sha256": "sha256:a227221a53b26050a34571b252365244731a8245ef3e013b38c4aae841566f96"
   },
   "evidence_review": {
    "path": "data/colorado-inventory/evidence-review.json",
    "bytes": 22510,
    "sha256": "sha256:fa8d97b8cbceab5b7f01d401e228b9fd2fa2f00a19bba7bd70f782334fdc422e"
+  },
+  "boards_directory": {
+   "path": "data/colorado-inventory/boards-directory.json",
+   "bytes": 225103,
+   "sha256": "sha256:32dfd786d1faaa77fdee8f4f43e05cde98b31728986081a00a32194166b9bda1"
+  },
+  "board_records_review_packet": {
+   "path": "data/colorado-inventory/board-records-review-packet.json",
+   "bytes": 87609,
+   "sha256": "sha256:0c2cc4476b6811e2b845d533add31304f215221aae304f774ad79e20dfa3c21f"
+  },
+  "school_records_audit": {
+   "path": "fixtures/co-inventory/statewide/school-records-audit.json",
+   "bytes": 98719,
+   "sha256": "sha256:3b0fbd3b17c3943874335d8374bed306b73a29df5a0a07c58ce4f3a75effdb85"
+  },
+  "dola_type_reconciliation": {
+   "path": "data/colorado-inventory/dola-type-reconciliation.json",
+   "bytes": 144972,
+   "sha256": "sha256:4c2e5550a8dc132359b2a41c3abfec6cc0071937c0722f258a1156bd54bec645"
+  },
+  "lookback_shortlist": {
+   "path": "data/colorado-inventory/lookback-shortlist.json",
+   "bytes": 55937,
+   "sha256": "sha256:deb024ab68afb4f715380e102e014ee444c395f62e354f9e2d6ea8b8737493a2"
+  },
+  "statewide_additions": {
+   "path": "data/colorado-inventory/statewide-additions.json",
+   "bytes": 37569,
+   "sha256": "sha256:f9e53a19fcf7d35866b1adf7be81d11ad2f1733c746591031a53ae6d66e83cee"
+  },
+  "authorities": {
+   "path": "data/colorado-inventory/authorities.json",
+   "bytes": 23540,
+   "sha256": "sha256:2775badf280ce2bcdaa99bc1d0c5e953625fef5e50188d61eb7ac23cc3313096"
+  },
+  "board_official_sources": {
+   "path": "fixtures/co-inventory/statewide/board-official-sources.json",
+   "bytes": 29905,
+   "sha256": "sha256:a97b77d76b5891161e24f80c7979b084dedf3ddf3ece43944145443cd3d35f9a"
+  },
+  "ccdhhdb_tenant_sources": {
+   "path": "fixtures/co-inventory/statewide/ccdhhdb-tenant-sources.json",
+   "bytes": 5171,
+   "sha256": "sha256:db08387f451c36676c4b0ef96535fa5109683e15c77dc9fa5d1b911f3564658d"
+  },
+  "robots_blocked_oedit_sources": {
+   "path": "fixtures/co-inventory/statewide/robots-blocked-oedit-sources.json",
+   "bytes": 7309,
+   "sha256": "sha256:9051e5663714498ae0f61b94e2bfeae8dfa0a3abc3b906442873219a7c9bffbe"
+  },
+  "robots_blocked_cdphe_sources": {
+   "path": "fixtures/co-inventory/statewide/robots-blocked-cdphe-sources.json",
+   "bytes": 9594,
+   "sha256": "sha256:a31b84ba75cadd3e5d322b6f4e285aa62430d51f1e533257d5dc557b77aabcf7"
+  },
+  "robots_blocked_dpo_sources": {
+   "path": "fixtures/co-inventory/statewide/robots-blocked-dpo-sources.json",
+   "bytes": 38047,
+   "sha256": "sha256:30d8c96f6bb94499bd8509734d3c79bbe55bdd898df49743bbbb53665920af0f"
+  },
+  "robots_blocked_mixed_sources": {
+   "path": "fixtures/co-inventory/statewide/robots-blocked-mixed-sources.json",
+   "bytes": 11142,
+   "sha256": "sha256:3215c13100501418535c14404e2e5fc970b348e7d4a7ba1775eb97aaeaa906f6"
+  },
+  "robots_blocked_sweep_sources": {
+   "path": "fixtures/co-inventory/statewide/robots-blocked-sweep-sources.json",
+   "bytes": 48804,
+   "sha256": "sha256:c3f0b25bed63c217bf72b90d5c4d3f8992e523466e39318af5ff068ce544105f"
   },
   "public_snapshot": {
    "path": "web/panopticon-terminal/public/public-snapshot.json",
@@ -51,8 +122,12 @@
  },
  "totals": {
   "roster_entries": 4111,
-  "institutional_bodies": 34,
-  "registered_classes_with_denominator": 7,
+  "institutional_bodies": 370,
+  "statewide_additions": 76,
+  "authorities_verified": 25,
+  "boards_directory_rows": 258,
+  "boards_directory_new": 235,
+  "registered_classes_with_denominator": 8,
   "classes_without_denominator": 1,
   "published_decisions": 5,
   "jurisdictions_with_published_records": 4,
@@ -70,11 +145,23 @@
    "publisher": null,
    "version": null,
    "denominator": null,
-   "represented": 0,
+   "represented": 25,
    "excluded": 0,
-   "unresolved": null,
-   "artifact": "institutional-bodies.json",
-   "note": "no reliable denominator; examples listed but not counted"
+   "unresolved": 1,
+   "artifact": "authorities.json",
+   "note": "no reliable denominator; 26 unique DOLA candidate rows: 25 individually verified against official pages/records, 1 unresolved (Poudre Fire Authority, HTTP 403); type codes 81/85 remain unclassified"
+  },
+  {
+   "class": "board_or_commission",
+   "register": "governor_boards_directory",
+   "publisher": "Office of the Governor, State of Colorado",
+   "version": "2026-12-01T21:35:00Z",
+   "denominator": 249,
+   "represented": 249,
+   "excluded": 6,
+   "unresolved": 0,
+   "artifact": "boards-directory.json",
+   "note": "14 directory entries are already represented in other classes; 235 are new records in this class."
   },
   {
    "class": "county",
@@ -171,12 +258,111 @@
   "website_reached": 967,
   "portal_or_agenda_page": 7
  },
+ "boards_directory": {
+  "register": "governor_boards_directory",
+  "raw_rows": 258,
+  "new_bodies": 235,
+  "matched_existing": 14,
+  "excluded": 6,
+  "unresolved": 0,
+  "records_indexes_content_verified": 40,
+  "records_policy_reviewed": 0
+ },
+ "lookback": {
+  "target_months": 24,
+  "candidate_sources": 34,
+  "permitted_sources": 0,
+  "owner_reviews_needed": 34,
+  "bodies_one_shared_tenant_review_could_unlock": 5,
+  "measured_body_months": 0,
+  "completed_body_lookbacks": 0,
+  "state": "blocked_no_source_review"
+ },
+ "records_endpoint_audits": {
+  "board_sources": {
+   "content_verified_bodies": 40,
+   "unique_sources": 36,
+   "policy_reviewed": 0,
+   "owner_decisions_needed": 36,
+   "triage": {
+    "homepage_robots_skipped": 88,
+    "candidate_link_robots_blocked": 25,
+    "unlinked_bodies": 23
+   }
+  },
+  "robots_blocked_sweep_batch": {
+   "in_batch": 49,
+   "with_independent_official_source": 35,
+   "unresolved": 14
+  },
+  "robots_blocked_total": {
+   "in_register": 88,
+   "with_independent_official_source": 74
+  },
+  "robots_blocked_mixed_batch": {
+   "in_batch": 9,
+   "with_independent_official_source": 9,
+   "unresolved": 0
+  },
+  "robots_blocked_dpo_family": {
+   "in_batch": 19,
+   "with_independent_official_source": 19,
+   "name_variants_documented": 1,
+   "unresolved": 0
+  },
+  "robots_blocked_cdphe_family": {
+   "in_batch": 7,
+   "with_independent_official_source": 7,
+   "unresolved": 0
+  },
+  "robots_blocked_oedit_family": {
+   "in_batch": 6,
+   "with_independent_official_source": 4,
+   "unresolved": 2
+  },
+  "ccdhhdb_tenant_independent_sources": {
+   "boards_bound_to_tenant": 5,
+   "with_independent_official_source": 5,
+   "single_host_could_cover_three_boards": "cdhs.colorado.gov"
+  },
+  "unlinked_boards": {
+   "unlinked_in_register": 23,
+   "with_independent_official_source": 22,
+   "name_variants_documented": 3,
+   "unresolved": 1
+  },
+  "dola_types": {
+   "rows": 3813,
+   "classified_type_codes": 34,
+   "unclassified_rows": 2,
+   "authority_candidates": 27,
+   "authority_bodies_added": 0,
+   "live_dictionary_state": "official_report_reproduction_applied; live_dola_dictionary_pending"
+  },
+  "school_districts": {
+   "leads_audited": 177,
+   "verified_indexes": 4,
+   "verified_meeting_pages": 1,
+   "unverified_candidates": 7,
+   "http_only_leads": 53,
+   "remaining_leads": 0
+  }
+ },
  "known_gaps": [
   "authorities/intergovernmental bodies have no authoritative exhaustive register",
   "Governor/Lieutenant Governor offices, General Assembly, and Judicial Branch are outside the state-department register",
   "boards, commissions, and divisions inside the 20 principal departments are not separate rows",
   "3,595 DOLA district rows are provisional; 10 carry a non-active source status",
   "no body has a complete screened date window; no lookback is established",
+  "36 deduplicated board records sources are content-verified but await owner source-policy attestation (policy-reviewed 0)",
+  "the live DOLA lgTypeId dictionary is unavailable; 2 current type codes remain unclassified (81 Confluence Early Childhood Development Special District, 85 Front Range Passenger Rail District)",
+  "of the 26 unique authority/intergovernmental DOLA candidate rows, 25 are individually verified (authorities.json) and 1 remains unresolved (Poudre Fire Authority, official site HTTP 403 from this egress, re-verified 2026-12-04)",
+  "the first measured lookback is blocked: 0 of 28 candidate record sources is permitted (0 measured body-months)",
+  "88 board pages and 25 candidate links are robots-blocked; 74 of the 88 robots-blocked boards now have independent official sources (batches of 2026-12-04/05), 14 remain unresolved with demonstrated blockers; of the 23 previously unlinked board bodies, 22 now have independent official sources (19 exact-name, 3 documented name variants); 1 remains unresolved (Colorado River Adaptive Management Work Group)",
+  "robots-blocked oedit family worked 2026-12-04: 4 of 6 boards (Economic Development Commission, Venture Capital Authority, Creative Industries Council, Employee Ownership Commission) have independent official sources; Tourism Board and Minority Business Advisory Council remain unresolved (CID-encoded minutes / legacy leg host unreachable)",
+  "robots-blocked cdphe family closed 2026-12-04: 7 of 7 boards (State Board of Health, WQCC, SHWC, WWFOCB, Radiation Advisory Committee, Nursing Homes Innovation Grant Board, Environmental Justice Advisory Board) have accessible official CDPHE pages",
+  "robots-blocked dpo family closed 2026-12-04: 19 of 19 DORA licensing boards named in the official SOS CCR numerical agency list (17 exact-name, NPATCH via the official DORA boards listing) or documented name variant (Board of Registered / State Board of Unlicensed Psychotherapists)",
+  "robots-blocked mixed batch closed 2026-12-04: 9 of 9 boards (Charitable Gaming, CCHSE, Real Estate Commission, Medical Services Board, Family Medicine Commission, Utility Consumers, Veterans Affairs, Juvenile Parole, State Board of Equalization) have independent official records",
   "0 of 11 motion sidecars is a released atlas decision",
   "private capture store, OCR sandbox, and bwrap are absent in this checkout; no live collection or OCR repair was run",
   "two C.R.S. PDFs were hashed but not committed (size); section extracts are committed",

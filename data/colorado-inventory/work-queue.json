@@ -1,0 +1,278 @@
+{
+ "schema_version": "pnull-work-queue-v1",
+ "updated_at": "2026-12-05T08:15:00Z",
+ "batches": [
+  {
+   "id": "baseline-reproduction",
+   "status": "complete",
+   "register": "none; checked-in artifacts",
+   "bodies_added": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "notes": "4,111 roster rows, 5 decisions, 289 references reproduced; six discrepancies recorded."
+  },
+  {
+   "id": "core-registers",
+   "status": "complete",
+   "register": "Census counties/places/schools; DOLA special districts",
+   "bodies_added": 0,
+   "duplicates_flagged": 15,
+   "inactive_statuses": 10,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "notes": "4,110 register rows matched, 0 unresolved; 4,111 geography rows preserved."
+  },
+  {
+   "id": "institutional-bodies",
+   "status": "complete",
+   "register": "C.R.S. 24-1-110; C.R.S. 23-5-124 + 23-71-301; official tribal sites",
+   "bodies_added": 34,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "notes": "20 departments, 12 higher-ed boards, 2 tribal governments."
+  },
+  {
+   "id": "statewide-executive-legislative-judicial",
+   "status": "complete",
+   "register": "Colo. Const. art. IV/V; leg.colorado.gov/committees; C.R.S. Title 13",
+   "bodies_added": 76,
+   "committees_unresolved": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "notes": "2 executive offices, 45 legislative bodies/committees, 26 judicial bodies, 3 DORA boards; 2026A index resolves the 42 in-scope committees and 11 internal exclusions; 23 judicial districts.",
+   "committees_excluded_internal": 11
+  },
+  {
+   "id": "district-exceptions",
+   "status": "complete",
+   "register": "DOLA 7rar-v5z8 richer fields",
+   "bodies_added": 0,
+   "statuses_resolved": 9,
+   "statuses_unresolved": 1,
+   "identity_groups_resolved": 2,
+   "identity_groups_provisional": 13,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 1,
+   "notes": "9 dissolved from dateDisso; Twin Mesa status unresolved; 1 rename, 1 succession, 1 possible duplicate, 12 distinct-provisional."
+  },
+  {
+   "id": "boards-commissions-directory",
+   "status": "complete",
+   "register": "Governor's Boards and Commissions Directory 2026-12-01",
+   "bodies_added": 235,
+   "matched_existing": 14,
+   "excluded": 6,
+   "duplicate_rows": 3,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "notes": "258 rows; 249 in scope; 235 new; 82 candidates; 40 content-verified indexes; 88 robots-blocked pages; 0 policy-reviewed.",
+   "parent_linked": 75,
+   "parent_not_established": 160,
+   "records_endpoints_verified": 0,
+   "records_pages_audited": 212,
+   "records_index_candidates": 82,
+   "records_pages_unreachable": 13,
+   "records_pages_skipped_robots": 88,
+   "records_indexes_content_verified": 40,
+   "records_policy_reviewed": 0
+  },
+  {
+   "id": "board-records-policy-packet",
+   "status": "blocked_owner_attestation",
+   "register": "Governor's Boards and Commissions Directory 2026-12-01",
+   "bodies_advanced": 40,
+   "reviewed_source_scopes": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "notes": "40 content-verified board indexes deduped to 36 exact sources: 23 likely indexes, 16 official hosts, 20 tenant-unverified, 4 duplicate body bindings, 6 HTTP-only, 0 overlap with the 12 release reviews; policy-reviewed 0. Triage retains 88 homepage robots blocks and 25 candidate-link blocks as different stages (intersection 0), 14 unreachable candidates, 3 no-signal candidates, 42 no-link pages, 23 unlinked bodies."
+  },
+  {
+   "id": "dola-lgtype-reconciliation",
+   "status": "complete_with_gaps",
+   "register": "DOLA 7rar-v5z8 district extract + official Colorado Division of Property Taxation type table",
+   "bodies_added": 0,
+   "authority_candidates": 27,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "notes": "3,813 DOLA rows classified with the official type table (36 present codes, 34 classified); 2 current codes (81 Confluence Early Childhood Development Special District, 85 Front Range Passenger Rail District) remain unclassified without the live dictionary; 27 authority/intergovernmental candidates recorded, 0 bodies added; 10 named non-active rows and 56 shared hosts preserved; institutional/geography identity overlap 0. Batch 2 (2026-12-04) verified 19 of the 20 unresolved candidates against official pages/records; Poudre Fire Authority remains unresolved (HTTP 403)."
+  },
+  {
+   "id": "first-lookback-shortlist",
+   "status": "blocked_no_source_review",
+   "register": "34 candidate record sources (23 board likely indexes + 11 school: 4 calendars, 1 blocked page, 6 enumerated archives)",
+   "bodies_added": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "notes": "Target 2024-12-01..2026-12-01 (24 months). 0/34 sources permitted; 0 body-months measured; 0 completed body lookbacks. 203 school meetings enumerated (Dolores 45, Steamboat 27 unbound, Lake 35, Cripple Creek-Victor 32, St Vrain 58, Big Sandy 33); 0 captured, 0 screened. The 12 release-endpoint reviews (expiry 2026-12-09T22:30:23Z) are not meeting indexes. Measurement protocol and per-source blockers are in data/colorado-inventory/lookback-shortlist.json."
+  },
+  {
+   "id": "authority-batch2",
+   "status": "complete",
+   "register": "DOLA 7rar-v5z8 candidate rows (27 rows / 26 unique LGIDs) + official county/city/town records",
+   "bodies_added": 19,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "unresolved": 1,
+   "notes": "20 unresolved batch-1 candidates worked individually: 19 verified (HTTP 200 + every significant name token on the official page or official record; robots preserved), 1 unresolved (Poudre Fire Authority, HTTP 403 on all paths from this egress). 8 verified record endpoints carried as records_source. Codes 81/85 remain explicitly unresolved (raw DOLA rows: 81=Confluence ECD SD 68260, 85=Front Range Passenger Rail 67661). Evidence: fixtures/co-inventory/statewide/authority-verifications-b2.json + raw fetch files. docs/colorado-authorities-batch2.md."
+  },
+  {
+   "id": "unlinked-board-sources",
+   "status": "complete",
+   "register": "Governor's Boards and Commissions Directory 2026-12-01 (23 unlinked rows) + independent official records",
+   "bodies_added": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "unresolved": 1,
+   "notes": "23 previously unlinked board bodies investigated against independent official sources: 19 exact-name verified (official page/record, HTTP 200, every significant name token), 3 verified with a documented register-vs-official name variant (Examiners 'Heath'/'Heat'; School Safety 'Research'/'Resource' Center; CBI 'Commission'/'Committee' per Executive Order B 2024 002), 1 unresolved (Colorado River Adaptive Management Work Group; the federal Glen Canyon Dam AMWG is a distinct entity). Bodies are not re-added (already in boards-directory.json); this links them to official sources. Evidence: fixtures/co-inventory/statewide/board-official-sources.json + board-sources-verify*.json + board-sources-bodies/. docs/colorado-unlinked-boards-sources.md."
+  },
+  {
+   "id": "ccdhhdb-tenant-independent-sources",
+   "status": "complete",
+   "register": "board-records-review-packet.json (ccdhhdb.colorado.gov tenant, 5 body bindings) + official CDHS/SENSE/leg records",
+   "bodies_added": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "notes": "All 5 boards bound to the ccdhhdb.colorado.gov tenant now have independent official sources (HTTP 200, full register-name match, preserved bytes + SHA-256): Commission on the Aging and Child Support Commission and State Board of Human Services (cdhs.colorado.gov), Traumatic Brain Injury Board (SL 02-324, leg.colorado.gov), CSPD Enterprise (sensecolorado.gov). One cdhs.colorado.gov tenant review could cover 3 boards. The ccdhhdb tenant row itself remains unverified (redirects to SENSE Colorado). Evidence: fixtures/co-inventory/statewide/ccdhhdb-tenant-sources.json + ccdhhdb-tenant-bodies/."
+  },
+  {
+   "id": "robots-blocked-oedit-sources",
+   "status": "complete",
+   "register": "board-records-review-packet.json (homepage_robots_skipped, oedit.colorado.gov rows) + official OEDIT/governor records",
+   "bodies_added": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "unresolved": 2,
+   "notes": "oedit family: 4 of 6 robots-blocked boards have independent official sources (Economic Development Commission, Venture Capital Authority, Creative Industries Council, Employee Ownership Commission); Tourism Office Board of Directors and Minority Business Advisory Council unresolved (CID-encoded official minutes without OCR; legacy leg.state.co.us host NXDOMAIN). The register pages remain robots-blocked; these are independent sources. Evidence: fixtures/co-inventory/statewide/robots-blocked-oedit-sources.json."
+  },
+  {
+   "id": "robots-blocked-cdphe-sources",
+   "status": "complete",
+   "register": "board-records-review-packet.json (homepage_robots_skipped, cdphe.colorado.gov rows) + official CDPHE board pages",
+   "bodies_added": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "unresolved": 0,
+   "notes": "cdphe family closed: 7 of 7 robots-blocked boards have accessible official CDPHE pages (State Board of Health meetings page with current agenda, WQCC meetings, SHWC meeting-information, WWFOCB meeting-information, Radiation Advisory Committee /hm/radregs, Nursing Homes Innovation Grant Board health-facilities page, Environmental Justice Advisory Board /ej/advisory-board). All HTTP 200, full register-name match, preserved bytes + SHA-256. Evidence: fixtures/co-inventory/statewide/robots-blocked-cdphe-sources.json."
+  },
+  {
+   "id": "robots-blocked-dpo-sources",
+   "status": "complete",
+   "register": "board-records-review-packet.json (homepage_robots_skipped, dpo.colorado.gov rows) + official SOS CCR list and DORA listing",
+   "bodies_added": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "unresolved": 0,
+   "notes": "dpo family closed: 19 of 19 DORA licensing boards named in the official SOS CCR numerical agency list (17 exact-name) or the official DORA divisions/programs/boards listing (NPATCH); 1 documented name variant (Board of Registered Psychotherapists / State Board of Unlicensed Psychotherapists, C.R.S. 12-125). Evidence: fixtures/co-inventory/statewide/robots-blocked-dpo-sources.json."
+  },
+  {
+   "id": "robots-blocked-mixed-sources",
+   "status": "complete",
+   "register": "board-records-review-packet.json (homepage_robots_skipped, 9 hosts) + official records",
+   "bodies_added": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "unresolved": 0,
+   "notes": "mixed batch closed: 9 of 9 boards have independent official records (Charitable Gaming SOS agenda, CCHSE December 2026 agenda, Real Estate DRE minutes, Medical Services HCPF rule-review page, Family Medicine governor serial, Utility Consumers UCB minutes, Veterans Affairs board-meetings page, Juvenile Parole CDHS DCP page, State Board of Equalization DOLA press release). Evidence: fixtures/co-inventory/statewide/robots-blocked-mixed-sources.json."
+  },
+  {
+   "id": "robots-blocked-sweep",
+   "status": "complete",
+   "register": "board-records-review-packet.json (remaining 49 homepage_robots_skipped rows) + official second pages",
+   "bodies_added": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "unresolved": 14,
+   "notes": "sweep closed: 35 of 49 verified (including Concurrent Enrollment Advisory Board, 1192 Commission, State Housing Board (doh.colorado.gov), Financial Services Board, Rail Industry Safety Advisory Committee, Minority Business Advisory Council \u2014 closing the oedit family), 14 unresolved with demonstrated blockers. Global: 74 of 88 robots-blocked boards now have independent official sources. Evidence: fixtures/co-inventory/statewide/robots-blocked-sweep-sources.json."
+  }
+ ],
+ "next_batch": {
+  "id": "first-lookback-after-owner-review",
+  "status": "blocked",
+  "objective": "After one owner source review is recorded and verified, enumerate the permitted index over 2024-12-01..2026-12-01, reconcile cancellations/special meetings/missing packets/inaccessible attachments, and record body-months plus the shortest substantiated interval for the first body.",
+  "inputs": [
+   "data/colorado-inventory/lookback-shortlist.json",
+   "docs/colorado-lookback-shortlist.md"
+  ],
+  "blocked_by": [
+   "owner-source-attestation",
+   "private-capture-store"
+  ],
+  "notes": "No source may be enumerated before a verified human review; the shortlist names the smallest unlock."
+ },
+ "blocked": [
+  {
+   "group": "private-store screening replay",
+   "blocker": "private capture store, OCR/Tesseract sandbox, and owner-reviewed source policies are absent",
+   "operator_action": "run screen-documents --retry-errors --ocr and ocr-saved with PNUL_TESSDATA_DIR; collect before/after"
+  },
+  {
+   "group": "decision promotion",
+   "blocker": "private fetch receipts + atlas_release allowlist; exporter cannot be run from a bare clone",
+   "operator_action": "run the Rust exporter with the private store and reviewed manifests"
+  },
+  {
+   "group": "live host verification",
+   "blocker": "VPS/DNS/TLS/firewall/backup restore not available",
+   "operator_action": "commission the host and run the production checks"
+  },
+  {
+   "group": "source-review renewal",
+   "blocker": "private review store; reviews expire 2026-12-09T22:30:23Z",
+   "operator_action": "renew the 12 release-endpoint reviews before 2026-12-09T22:30:23Z"
+  },
+  {
+   "group": "board source-policy attestation",
+   "blocker": "36 deduped board records sources have content evidence but no human robots/terms review; the private review store and a human attestation are absent",
+   "operator_action": "review data/colorado-inventory/board-records-review-packet.json, then run pnull source review capture/record/verify for the scopes the owner approves"
+  },
+  {
+   "group": "live DOLA type dictionary and authority register",
+   "blocker": "the pinned DOLA extract has no code dictionary; the official report reproduction predates current codes 81/85 and no independently named exhaustive authority register is available",
+   "operator_action": "obtain the current DOLA lgTypeId data dictionary or another authoritative classification, and an official authority/intergovernmental register, before adding authority bodies"
+  },
+  {
+   "group": "first measured lookback",
+   "blocker": "0 of 28 board/school candidate sources is permitted; 12 existing reviews cover exact release endpoints, not meeting indexes; private capture store absent for screening",
+   "operator_action": "record one owner review for the shared ccdhhdb.colorado.gov tenant (five bodies) or the CODOT group (three sources), then run the shortlist measurement protocol"
+  },
+  {
+   "group": "parent-agency shared calendars",
+   "blocker": "the six audited parent landing pages expose no accessible shared board/meeting calendar (robots 403/disallow/redirect scope)",
+   "operator_action": "obtain official permission or a published parent-agency calendar for DORA/CDPHE/DNR/CDHS/CDE/DOLA before attributing parent-hosted records"
+  }
+ ]
+}

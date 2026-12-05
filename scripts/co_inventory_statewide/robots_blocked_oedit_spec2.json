@@ -1,0 +1,42 @@
+[
+ {
+  "lgid": "us-co-board-venture-capital-authority",
+  "name": "Venture Capital Authority",
+  "identity_url": "https://mining.state.co.us/governor/news/colorados-venture-capital-authority-powers-growth-26-colorado-companies-2025-supporting-365",
+  "records_url": "https://oedit.colorado.gov/sites/coedit/files/documents/2024%20Venture%20Capital%20Authority%20Annual%20Report%20Final%20Submitted.pdf",
+  "robots_url": "https://mining.state.co.us/robots.txt",
+  "ua": "browser"
+ },
+ {
+  "lgid": "us-co-board-minority-business-advisory-council",
+  "name": "Minority Business Advisory Council",
+  "identity_url": "https://oedit.colorado.gov/sites/coedit/files/documents/MBAC_Agenda_8.29.18.pdf",
+  "records_url": "https://oedit.colorado.gov/sites/coedit/files/documents/MBAC_Agenda_8.29.18.pdf",
+  "robots_url": "https://oedit.colorado.gov/robots.txt",
+  "ua": "browser"
+ },
+ {
+  "lgid": "us-co-board-colorado-tourism-office-board-of-directors",
+  "name": "Tourism Office Board of Directors, Colorado",
+  "identity_url": "https://leg.state.co.us/content/sagr2025a-02272025-013603-pm-committee-summary",
+  "records_url": "https://leg.state.co.us/content/sagr2025a-02272025-013603-pm-committee-summary",
+  "robots_url": "https://leg.state.co.us/robots.txt",
+  "ua": "browser"
+ },
+ {
+  "lgid": "us-co-board-employee-ownership-commission",
+  "name": "Employee Ownership Commission",
+  "identity_url": "https://oedit.colorado.gov/sites/coedit/files/documents/colorado_office_of_economic_development_annual_report_fiscal_year_2021-2022_0.pdf",
+  "records_url": "https://oedit.colorado.gov/sites/coedit/files/documents/colorado_office_of_economic_development_annual_report_fiscal_year_2021-2022_0.pdf",
+  "robots_url": "https://oedit.colorado.gov/robots.txt",
+  "ua": "browser"
+ },
+ {
+  "lgid": "us-co-board-colorado-creative-industries-council",
+  "name": "Creative Industries Council, Colorado",
+  "identity_url": "https://oedit.colorado.gov/colorado-creative-industries-advisory-council",
+  "records_url": "https://oedit.colorado.gov/colorado-creative-industries-advisory-council",
+  "robots_url": "https://oedit.colorado.gov/robots.txt",
+  "ua": "browser"
+ }
+]

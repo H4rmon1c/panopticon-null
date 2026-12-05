@@ -1,0 +1,324 @@
+{
+ "pass": 2,
+ "fetched_at_utc": "2026-12-05T00:15:42.148744+00:00",
+ "entries": [
+  {
+   "lgid": "us-co-board-venture-capital-authority",
+   "name": "Venture Capital Authority",
+   "name_tokens": [
+    "Venture",
+    "Capital",
+    "Authority"
+   ],
+   "roles": {
+    "identity": {
+     "requested_url": "https://mining.state.co.us/governor/news/colorados-venture-capital-authority-powers-growth-26-colorado-companies-2025-supporting-365",
+     "final_url": "https://mining.state.co.us/governor/news/colorados-venture-capital-authority-powers-growth-26-colorado-companies-2025-supporting-365",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=UTF-8",
+     "bytes": 40715,
+     "sha256": "sha256:ca82b418f81699734ff13afdbe708020dc33a22d2401633ba40249e8f43a7fa5",
+     "server": "nginx",
+     "date": "Sat, 05 Dec 2026 00:15:42 GMT",
+     "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___mining.state.co.us_governor_news_colorados-venture-capital-authority-powers-growth-26-colorado-companies-2025-su.bin",
+     "text_length": 11066,
+     "name_tokens": 3,
+     "name_token_matches": 3,
+     "matched": [
+      "Venture",
+      "Capital",
+      "Authority"
+     ],
+     "missing": []
+    },
+    "records": {
+     "requested_url": "https://oedit.colorado.gov/sites/coedit/files/documents/2024%20Venture%20Capital%20Authority%20Annual%20Report%20Final%20Submitted.pdf",
+     "final_url": "https://oedit.colorado.gov/sites/g/files/lrnvjt4431/files/documents/2024%20Venture%20Capital%20Authority%20Annual%20Report%20Final%20Submitted.pdf",
+     "redirects": [
+      {
+       "status": 301,
+       "to": "https://oedit.colorado.gov/sites/g/files/lrnvjt4431/files/documents/2024%20Venture%20Capital%20Authority%20Annual%20Report%20Final%20Submitted.pdf"
+      }
+     ],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "application/pdf",
+     "bytes": 994860,
+     "sha256": "sha256:a02388aac4ee82a395a3f93186fde893a146820c3f822df53f93818e180bfbea",
+     "server": "nginx",
+     "date": "Sat, 05 Dec 2026 00:15:46 GMT",
+     "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___oedit.colorado.gov_sites_g_files_lrnvjt4431_files_documents_2024_20Venture_20Capital_20Authority_20Annual_20Repo.bin",
+     "text_length": 6074666,
+     "name_tokens": 3,
+     "name_token_matches": 0,
+     "matched": [],
+     "missing": [
+      "Venture",
+      "Capital",
+      "Authority"
+     ]
+    },
+    "robots": {
+     "requested_url": "https://mining.state.co.us/robots.txt",
+     "final_url": "https://mining.state.co.us/robots.txt",
+     "redirects": [],
+     "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+     "http": 200,
+     "content_type": "text/plain; charset=UTF-8",
+     "bytes": 1775,
+     "sha256": "sha256:d5bd56038140d849d2eef7a553dfb5bd326d1767967a6063d01b026e85cc332e",
+     "server": "Apache",
+     "date": "Sat, 05 Dec 2026 00:15:47 GMT"
+    }
+   }
+  },
+  {
+   "lgid": "us-co-board-minority-business-advisory-council",
+   "name": "Minority Business Advisory Council",
+   "name_tokens": [
+    "Minority",
+    "Business",
+    "Advisory",
+    "Council"
+   ],
+   "roles": {
+    "identity": {
+     "requested_url": "https://oedit.colorado.gov/sites/coedit/files/documents/MBAC_Agenda_8.29.18.pdf",
+     "final_url": "https://oedit.colorado.gov/sites/g/files/lrnvjt4431/files/documents/MBAC_Agenda_8.29.18.pdf",
+     "redirects": [
+      {
+       "status": 301,
+       "to": "https://oedit.colorado.gov/sites/g/files/lrnvjt4431/files/documents/MBAC_Agenda_8.29.18.pdf"
+      }
+     ],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "application/pdf",
+     "bytes": 91569,
+     "sha256": "sha256:b220a6b4864780588e6b61fd0c179a655bce250ab038ddceff6476cf51ae9117",
+     "server": "nginx",
+     "date": "Sat, 05 Dec 2026 00:15:52 GMT",
+     "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___oedit.colorado.gov_sites_g_files_lrnvjt4431_files_documents_MBAC_Agenda_8.29.18.pdf.bin",
+     "text_length": 164443,
+     "name_tokens": 4,
+     "name_token_matches": 0,
+     "matched": [],
+     "missing": [
+      "Minority",
+      "Business",
+      "Advisory",
+      "Council"
+     ]
+    },
+    "records": {
+     "requested_url": "https://oedit.colorado.gov/sites/coedit/files/documents/MBAC_Agenda_8.29.18.pdf",
+     "final_url": "https://oedit.colorado.gov/sites/g/files/lrnvjt4431/files/documents/MBAC_Agenda_8.29.18.pdf",
+     "redirects": [
+      {
+       "status": 301,
+       "to": "https://oedit.colorado.gov/sites/g/files/lrnvjt4431/files/documents/MBAC_Agenda_8.29.18.pdf"
+      }
+     ],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "application/pdf",
+     "bytes": 91569,
+     "sha256": "sha256:b220a6b4864780588e6b61fd0c179a655bce250ab038ddceff6476cf51ae9117",
+     "server": "nginx",
+     "date": "Sat, 05 Dec 2026 00:15:52 GMT",
+     "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___oedit.colorado.gov_sites_g_files_lrnvjt4431_files_documents_MBAC_Agenda_8.29.18.pdf.bin",
+     "text_length": 164443,
+     "name_tokens": 4,
+     "name_token_matches": 0,
+     "matched": [],
+     "missing": [
+      "Minority",
+      "Business",
+      "Advisory",
+      "Council"
+     ]
+    },
+    "robots": {
+     "requested_url": "https://oedit.colorado.gov/robots.txt",
+     "final_url": "https://oedit.colorado.gov/robots.txt",
+     "redirects": [],
+     "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+     "http": 403,
+     "content_type": "text/html",
+     "bytes": 919,
+     "sha256": "sha256:7c6f375597958983f1b6618cae65fd3d99f00c6cdc32b87889cc130b80fdff3e",
+     "server": "CloudFront",
+     "date": "Sat, 05 Dec 2026 00:16:00 GMT"
+    }
+   }
+  },
+  {
+   "lgid": "us-co-board-colorado-tourism-office-board-of-directors",
+   "name": "Tourism Office Board of Directors, Colorado",
+   "name_tokens": [
+    "Tourism",
+    "Office",
+    "Board",
+    "Directors",
+    "Colorado"
+   ],
+   "roles": {
+    "identity": {
+     "requested_url": "https://leg.state.co.us/content/sagr2025a-02272025-013603-pm-committee-summary",
+     "final_url": "https://leg.state.co.us/content/sagr2025a-02272025-013603-pm-committee-summary",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "error": "[Errno -5] No address associated with hostname",
+     "http": null
+    },
+    "records": {
+     "requested_url": "https://leg.state.co.us/content/sagr2025a-02272025-013603-pm-committee-summary",
+     "final_url": "https://leg.state.co.us/content/sagr2025a-02272025-013603-pm-committee-summary",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "error": "[Errno -5] No address associated with hostname",
+     "http": null
+    },
+    "robots": {
+     "requested_url": "https://leg.state.co.us/robots.txt",
+     "final_url": "https://leg.state.co.us/robots.txt",
+     "redirects": [],
+     "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+     "error": "[Errno -5] No address associated with hostname",
+     "http": null
+    }
+   }
+  },
+  {
+   "lgid": "us-co-board-employee-ownership-commission",
+   "name": "Employee Ownership Commission",
+   "name_tokens": [
+    "Employee",
+    "Ownership",
+    "Commission"
+   ],
+   "roles": {
+    "identity": {
+     "requested_url": "https://oedit.colorado.gov/sites/coedit/files/documents/colorado_office_of_economic_development_annual_report_fiscal_year_2021-2022_0.pdf",
+     "final_url": "https://oedit.colorado.gov/sites/g/files/lrnvjt4431/files/documents/colorado_office_of_economic_development_annual_report_fiscal_year_2021-2022_0.pdf",
+     "redirects": [
+      {
+       "status": 301,
+       "to": "https://oedit.colorado.gov/sites/g/files/lrnvjt4431/files/documents/colorado_office_of_economic_development_annual_report_fiscal_year_2021-2022_0.pdf"
+      }
+     ],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 404,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 30158,
+     "sha256": "sha256:160277777db4bcabe33c09076b56467c9206f77595a7d5d5777cf212b32f1299",
+     "server": "nginx",
+     "date": "Sat, 05 Dec 2026 00:16:10 GMT",
+     "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___oedit.colorado.gov_sites_g_files_lrnvjt4431_files_documents_colorado_office_of_economic_development_annual_repor.bin"
+    },
+    "records": {
+     "requested_url": "https://oedit.colorado.gov/sites/coedit/files/documents/colorado_office_of_economic_development_annual_report_fiscal_year_2021-2022_0.pdf",
+     "final_url": "https://oedit.colorado.gov/sites/g/files/lrnvjt4431/files/documents/colorado_office_of_economic_development_annual_report_fiscal_year_2021-2022_0.pdf",
+     "redirects": [
+      {
+       "status": 301,
+       "to": "https://oedit.colorado.gov/sites/g/files/lrnvjt4431/files/documents/colorado_office_of_economic_development_annual_report_fiscal_year_2021-2022_0.pdf"
+      }
+     ],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 404,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 30158,
+     "sha256": "sha256:160277777db4bcabe33c09076b56467c9206f77595a7d5d5777cf212b32f1299",
+     "server": "nginx",
+     "date": "Sat, 05 Dec 2026 00:16:10 GMT",
+     "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___oedit.colorado.gov_sites_g_files_lrnvjt4431_files_documents_colorado_office_of_economic_development_annual_repor.bin"
+    },
+    "robots": {
+     "requested_url": "https://oedit.colorado.gov/robots.txt",
+     "final_url": "https://oedit.colorado.gov/robots.txt",
+     "redirects": [],
+     "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+     "http": 403,
+     "content_type": "text/html",
+     "bytes": 919,
+     "sha256": "sha256:7f3f297361c0f82125c3fe2ec8327ac4455a69adde740226018935ddb37a8538",
+     "server": "CloudFront",
+     "date": "Sat, 05 Dec 2026 00:16:19 GMT"
+    }
+   }
+  },
+  {
+   "lgid": "us-co-board-colorado-creative-industries-council",
+   "name": "Creative Industries Council, Colorado",
+   "name_tokens": [
+    "Creative",
+    "Industries",
+    "Council",
+    "Colorado"
+   ],
+   "roles": {
+    "identity": {
+     "requested_url": "https://oedit.colorado.gov/colorado-creative-industries-advisory-council",
+     "final_url": "https://oedit.colorado.gov/colorado-creative-industries-advisory-council",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 56071,
+     "sha256": "sha256:be6051ee2d9bcc31273d54319d1588376042faa19232e8739de61fb754014d4b",
+     "server": "nginx",
+     "date": "Sat, 05 Dec 2026 00:16:23 GMT",
+     "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___oedit.colorado.gov_colorado-creative-industries-advisory-council.bin",
+     "text_length": 15772,
+     "name_tokens": 4,
+     "name_token_matches": 4,
+     "matched": [
+      "Creative",
+      "Industries",
+      "Council",
+      "Colorado"
+     ],
+     "missing": []
+    },
+    "records": {
+     "requested_url": "https://oedit.colorado.gov/colorado-creative-industries-advisory-council",
+     "final_url": "https://oedit.colorado.gov/colorado-creative-industries-advisory-council",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 56034,
+     "sha256": "sha256:90141b4794aba42c2af139644f0496a0b96be3ce0b0dba39a333809f552e2792",
+     "server": "nginx",
+     "date": "Sat, 05 Dec 2026 00:16:25 GMT",
+     "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___oedit.colorado.gov_colorado-creative-industries-advisory-council.bin",
+     "text_length": 15751,
+     "name_tokens": 4,
+     "name_token_matches": 4,
+     "matched": [
+      "Creative",
+      "Industries",
+      "Council",
+      "Colorado"
+     ],
+     "missing": []
+    },
+    "robots": {
+     "requested_url": "https://oedit.colorado.gov/robots.txt",
+     "final_url": "https://oedit.colorado.gov/robots.txt",
+     "redirects": [],
+     "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+     "http": 403,
+     "content_type": "text/html",
+     "bytes": 919,
+     "sha256": "sha256:d044ca70c416f6f23081d59cc00b1d20b902dbf2ab459c8228748f583247c1c3",
+     "server": "CloudFront",
+     "date": "Sat, 05 Dec 2026 00:16:28 GMT"
+    }
+   }
+  }
+ ]
+}

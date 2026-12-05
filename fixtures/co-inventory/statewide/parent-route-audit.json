@@ -1,0 +1,78 @@
+{
+ "schema_version": "pnull-parent-route-audit-v1",
+ "retrieved_at": "2026-12-02T03:20:00Z",
+ "note": "Bounded one-request-per-host audit of parent-agency landing pages as potential shared board/meeting calendars. A robots denial or blocked path is preserved as a blocker, not a no-record finding. No page was archived and no source policy was recorded.",
+ "summary": {
+  "hosts_audited": 6,
+  "robots_blocked": 6,
+  "accessible_board_meeting_pages": 0,
+  "shared_parent_calendars_verified": 0
+ },
+ "rows": [
+  {
+   "parent": "dora",
+   "url": "https://dora.colorado.gov/",
+   "robots": null,
+   "http": null,
+   "title": null,
+   "links": [],
+   "state": "robots_or_fetch_blocked",
+   "error": "RobotsDenied: robots HTTP 403"
+  },
+  {
+   "parent": "cdphe",
+   "url": "https://cdphe.colorado.gov/",
+   "robots": null,
+   "http": null,
+   "title": null,
+   "links": [],
+   "state": "robots_or_fetch_blocked",
+   "error": "RobotsDenied: robots HTTP 403"
+  },
+  {
+   "parent": "dnr",
+   "url": "https://dnr.colorado.gov/",
+   "robots": null,
+   "http": null,
+   "title": null,
+   "links": [],
+   "state": "robots_or_fetch_blocked",
+   "error": "RobotsDenied: robots HTTP 403"
+  },
+  {
+   "parent": "cde",
+   "url": "https://www.cde.state.co.us/",
+   "robots": {
+    "allowed": true,
+    "status": 200
+   },
+   "http": null,
+   "title": null,
+   "links": [],
+   "state": "robots_denied"
+  },
+  {
+   "parent": "cdhs",
+   "url": "https://cdhs.colorado.gov/",
+   "robots": null,
+   "http": null,
+   "title": null,
+   "links": [],
+   "state": "robots_or_fetch_blocked",
+   "error": "RobotsDenied: robots HTTP 403"
+  },
+  {
+   "parent": "dola",
+   "url": "https://dola.colorado.gov/",
+   "robots": {
+    "allowed": false,
+    "status": 404
+   },
+   "http": null,
+   "title": null,
+   "links": [],
+   "state": "robots_or_fetch_blocked",
+   "error": "ValueError: URL outside HTTPS host scope"
+  }
+ ]
+}

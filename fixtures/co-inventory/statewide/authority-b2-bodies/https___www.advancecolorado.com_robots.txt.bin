@@ -1,0 +1,11 @@
+10a
+# This virtual robots.txt file was created by the Virtual Robots.txt WordPress plugin: https://www.wordpress.org/plugins/pc-robotstxt/
+User-agent: *
+Disallow: /visit/
+Disallow: */visit/*
+Disallow: /login/
+Disallow: /search/
+Disallow: /wp-admin/
+Disallow: /*?s=
+0
+

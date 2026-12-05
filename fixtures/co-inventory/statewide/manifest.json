@@ -1,0 +1,52 @@
+{
+ "retrieved_at": "2026-12-01T19:40:00Z",
+ "note": "C.R.S. Title 13 (5.6 MB) is hashed but not committed; the exact section extract is committed. Committee and DORA lists are committed extracts of the official pages.",
+ "sources": {
+  "crs_title_13": {
+   "url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-13.pdf",
+   "publisher": "Colorado General Assembly, Office of Legislative Legal Services",
+   "bytes": 5639800,
+   "sha256": "1e6004c382b54d4e5741e57a172df232c2639a299451c5ed5f793831ab7981aa",
+   "extract": "crs13-5-101-123_1-extract.txt",
+   "locator": "C.R.S. 13-5-101..13-5-123.1; 13-2; 13-3"
+  },
+  "leg_committees": {
+   "url": "https://leg.colorado.gov/committees",
+   "publisher": "Colorado General Assembly",
+   "bytes": 82832,
+   "sha256": "d69f7489958c3022a98718e89d9b4f30225f8a5e608384c80cb4268a2de4a10b",
+   "extract": "committees.json",
+   "locator": "Committees of Reference / Year-Round / Interim"
+  },
+  "dora_boards": {
+   "url": "https://dora.colorado.gov/dora-divisions-programs-boards",
+   "publisher": "Colorado Department of Regulatory Agencies",
+   "bytes": 73441,
+   "sha256": "114d577db30eebd3e96d0efced4efe5f2a5495c965a594ca5566ffc8d616d041",
+   "extract": "dora-boards-extract.json",
+   "locator": "Divisions, Programs, & Boards"
+  },
+  "dola_exceptions": {
+   "url": "https://data.colorado.gov/resource/7rar-v5z8.json",
+   "publisher": "Colorado Department of Local Affairs",
+   "bytes": 1277017,
+   "sha256": "92aae5cef1c9fa8190f29df97fdca396e63bbbdd9ffae6ead9c3569778aa1adf",
+   "extract": "dola-exceptions.json",
+   "locator": "lgId/status/formation/dissolution/previous-name fields"
+  },
+  "governor": {
+   "url": "https://www.colorado.gov/governor/",
+   "publisher": "Office of the Governor",
+   "sha256": "44a4e1510efd05bc98dea844d04d164d031d5621a87ebf992d91d8ecabcedb8f",
+   "locator": "official homepage",
+   "bytes": 59569
+  },
+  "lt_governor": {
+   "url": "https://ltgovernor.colorado.gov/",
+   "publisher": "Office of the Lieutenant Governor",
+   "sha256": "0a7ba994e70e370b8a9a4fe742d28ae4eaaa702fb87f1bb93f7be0627a540641",
+   "locator": "official homepage",
+   "bytes": 36765
+  }
+ }
+}

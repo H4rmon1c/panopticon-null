@@ -1,0 +1,2168 @@
+7c2a
+<!DOCTYPE html>
+<html  lang="en" dir="ltr">
+  <head>
+    <script src="https://use.typekit.net/vvp7pty.js"></script>
+    <script>try{Typekit.load({ async: true });}catch(e){}</script>
+    <meta charset="utf-8" />
+<link rel="canonical" href="https://ecmc.colorado.gov/hearings" />
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/sites/g/files/lrnvjt1211/themes/site/ci_xy/favicon.ico" type="image/vnd.microsoft.icon" />
+
+    <title>Hearings | Colorado Energy &amp; Carbon Management Commission</title>
+
+        
+    <link rel="stylesheet" media="all" href="/modules/custom/ci_theme_options/css/ci_theme_style.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/misc/components/progress.module.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/misc/components/ajax-progress.module.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/align.module.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/fieldgroup.module.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/container-inline.module.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/clearfix.module.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/details.module.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/hidden.module.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/item-list.module.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/js.module.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/nowrap.module.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/position-container.module.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/reset-appearance.module.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/resize.module.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-counter.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-counters.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-general-info.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/tablesort.module.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/modules/contrib/bootstrap_paragraphs/css/bootstrap-paragraphs.min.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/modules/contrib/bootstrap_paragraphs/css/bootstrap-paragraphs-columns.min.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/modules/contrib/bootstrap_paragraphs/css/bootstrap-paragraphs-colors.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/modules/filter/css/filter.caption.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/core/modules/media/css/filter.caption.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/modules/contrib/ckeditor_accordion/css/accordion.frontend.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/modules/contrib/collapsiblock/theme/dist/collapsiblock.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/modules/contrib/google_cse/css/google_cse.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/modules/contrib/paragraphs/css/paragraphs.unpublished.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/modules/contrib/social_media_links/css/social_media_links.theme.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/modules/contrib/tb_megamenu/dist/base.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/modules/contrib/tb_megamenu/dist/styles.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt1211/themes/site/ci_xy/css/style.css?tp1ljs" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt1211/files/asset_injector/css/webform_email_handler_temp_css_fix_barry_tyler_co-f7b9202a8bd60ff489b10e84aef3d94c.css?tp1ljs" />
+
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/10056","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"gtag":{"tagId":"G-K9FZQ6HB7N","consentMode":false,"otherIds":["G-88VZSX5HMQ"],"events":[],"additionalConfigInfo":[]},"ajaxPageState":{"libraries":"eJxlUluSwzAIu5AbH2c_PcQhLo0TPED6uP2Sbh_Z9scjS6AB2aCKlmg5YTaWmFW7C_Yjy5xwBqrpCMtQUZLh3JLLaaRr6kHkluy2CZlDz2xqAi2-UGqCbku2Exs3PqPsGGOuRi3s2kCgODjq2-vwJkOmBGKUKyYffG3x322T7YgzJm5GvGj8JLaK623nrVmo2ZMvlXuoB_XVaCkPUivl6bCNLjSgl044kKeVIGeWwW3jC3Wj8GK4DCFzrdCU-sp5ii5j2I44yNqgdlvEYfRauKDyjHGHOz2XUJiL75UV4x909AOGMoNMT9WgxOLH572DE1zD7HNCHKl6V5fhnkDYJfwY5c1069LWvpIecQjKmaCmu0nyOCaN31R3TzeogZH6S7xM30zQm_rviT0oBuu9u8CMy_pNbLGj_gL88wT9","theme":"ci_xy","theme_token":null},"ajaxTrustedUrl":{"\/search\/search":true},"ckeditorAccordion":{"accordionStyle":{"collapseAll":1,"keepRowsOpen":1,"animateAccordionOpenAndClose":1,"openTabsWithHash":0,"allowHtmlInTitles":0}},"collapsiblock":{"active_pages":false,"slide_speed":200,"cookie_lifetime":null,"switcher_enabled":null,"switcher_class":null},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click","tooltip_enabled":1,"tooltip_animation":1,"tooltip_container":"body","tooltip_delay":"0","tooltip_html":0,"tooltip_placement":"auto left","tooltip_selector":"","tooltip_trigger":"hover"},"statistics":{"data":{"nid":"10056"},"url":"\/core\/modules\/statistics\/statistics.php"},"TBMegaMenu":{"TBElementsCounter":{"column":null},"theme":"ci_xy","3479fc33-79fa-415f-b417-fdcb65261f55":{"arrows":"1"}},"googlePSE":{"language":"en","displayWatermark":false},"ckeditor5Premium":{"isMediaInstalled":true},"user":{"uid":0,"permissionsHash":"8d2d19892f3b74e2866a382c1ee3382702d4971625dbf7d026481d6fd8194392"}}</script>
+<script src="/core/misc/drupalSettingsLoader.js?v=10.6.22"></script>
+<script src="https://kit.fontawesome.com/29dcdba56a.js" defer crossorigin="anonymous"></script>
+<script src="/modules/contrib/google_tag/js/gtag.js?tp1ljs"></script>
+
+  </head>
+  <body class="acquia-cms-toolbar acquia-cms-environment-prod page-node-10056 page-node-type-page path-node has-glyphicons">
+    <div class="site-wrapper">
+      <a href="#main-content" class="visually-hidden focusable skip-link">
+        Skip to main content
+      </a>
+      
+        <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+
+<header>
+    
+  <div class="region region-co-branding">
+    
+    <div class="container">
+        <section id="block-googletranslatev2" class="block block-block-content block-block-contentce2a82d9-2097-45f4-94d7-68d7607c4464 clearfix">
+  
+    
+
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><div class="gtranslate_control">
+  <span class="gtranslate_placeholder">Select Language</span>
+  <div class="gtranslate_wrapper" style="display: none;"></div>
+</div>
+<script>
+// Check whether GTranslate previously stored a language selection in its cookie.
+window.gtranslateLanguageSelected = document.cookie.split(';').some(function (cookie) {
+  var item = cookie.trim();
+
+  if (item.indexOf('googtrans=') !== 0) {
+    return false;
+  }
+
+  var languages = decodeURIComponent(item.substring('googtrans='.length)).split('/');
+  return !!languages[2];
+});
+
+// Configure the GTranslate widget to render inside the hidden wrapper.
+window.gtranslateSettings = {"default_language":"en","wrapper_selector":".gtranslate_wrapper"};
+</script>
+<script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
+<script>
+(function () {
+  // Reveal the real dropdown and remove the temporary loading label.
+  function showDropdown(wrapper, placeholder) {
+    wrapper.style.display = '';
+    placeholder.style.display = 'none';
+  }
+
+  // Add and select the initial "Select Language" option for new visitors.
+  function addPlaceholderOption(select) {
+    var option = select.querySelector('option[value=""]');
+
+    if (!option) {
+      option = document.createElement('option');
+      option.value = '';
+      option.textContent = 'Select Language';
+      option.disabled = true;
+      option.hidden = true;
+      select.insertBefore(option, select.firstChild);
+    }
+
+    select.value = '';
+  }
+
+  // Wait for GTranslate to create its select element before configuring it.
+  function prepareLanguageDropdown() {
+    var wrapper = document.querySelector('.gtranslate_wrapper');
+    var placeholder = document.querySelector('.gtranslate_placeholder');
+    var select = wrapper && wrapper.querySelector('select.gt_selector');
+
+    if (!select) {
+      window.setTimeout(prepareLanguageDropdown, 50);
+      return;
+    }
+
+    var checks = 0;
+
+    // Poll briefly because GTranslate can restore a saved language asynchronously.
+    function useFinalSelection() {
+      var value = select.value || '';
+      var languages = value.split('|');
+      var selectedLanguage = languages.length > 1 ? languages[1] : value;
+
+      // Show a restored non-English language as soon as GTranslate selects it.
+      if (selectedLanguage && selectedLanguage !== 'en') {
+        showDropdown(wrapper, placeholder);
+        return;
+      }
+
+      checks += 1;
+
+      if (checks < 30) {
+        window.setTimeout(useFinalSelection, 100);
+        return;
+      }
+
+      // Preserve an existing selection; otherwise show the initial placeholder.
+      if (window.gtranslateLanguageSelected) {
+        showDropdown(wrapper, placeholder);
+      }
+      else {
+        addPlaceholderOption(select);
+        showDropdown(wrapper, placeholder);
+      }
+    }
+
+    useFinalSelection();
+  }
+
+  prepareLanguageDropdown();
+})();
+</script></div>
+      
+  </section>
+
+
+    </div>
+  </div>
+
+      <div class="header">
+    <div class="row">
+      <div class="container">
+        <div class="col-sm-7">
+            <div class="region region-global-header">
+                  <a class="header__logo navbar-btn" href="/" aria-label="Colorado Energy &amp; Carbon Management Commission" title="Colorado Energy &amp; Carbon Management Commission" rel="home">
+        <img class="header__logo--image" src="/sites/g/files/lrnvjt1211/files/logo.svg" alt="Colorado Energy &amp; Carbon Management Commission" />
+      </a>
+      
+  </div>
+
+        </div>
+        <div class="col-sm-5">
+          <div class="header__search googlesearch">
+            <div class="search-block-form google-cse block block-search block-search-form-block" data-drupal-selector="search-block-form" id="block-searchform" role="search">
+  
+    
+      <form action="/search/search" method="get" id="search-block-form" accept-charset="UTF-8">
+  <div class="form-item js-form-item form-type-search js-form-type-search form-item-keys js-form-item-keys form-no-label form-group">
+      <label for="edit-keys" class="control-label sr-only">Search</label>
+  
+  
+  <div class="input-group"><input title="Enter the terms you wish to search for." data-drupal-selector="edit-keys" class="form-search form-control" placeholder="Search" type="search" id="edit-keys" name="keys" value="" size="40" maxlength="128" data-toggle="tooltip" /><span class="input-group-btn"><button  type="submit" value="Search" class="button js-form-submit form-submit btn" >Search</button></span></div>
+
+  
+  
+  </div>
+<div class="form-actions form-group js-form-wrapper form-wrapper" data-drupal-selector="edit-actions" id="edit-actions"></div>
+
+</form>
+
+  </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+                                                                          <div class="top-nav-wrapper">
+          <div class="top-nav color__brand-dark-blue">
+            <div class="container">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <div class="region region-navigation">
+    <section id="block-ci-xy-mainnavigation" class="block block-tb-megamenu block-tb-megamenu-menu-blockmain clearfix">
+  
+    
+
+      <nav  class="tbm tbm-main tbm-arrows" id="3479fc33-79fa-415f-b417-fdcb65261f55" data-breakpoint="1024" aria-label="Main">
+      <button class="tbm-button" type="button">
+      <div class="tbm-button-hamburger-menu-text">Menu</div>
+      <span class="tbm-button-container">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+    <div class="tbm-collapse ">
+    <ul  class="tbm-nav level-0 items-7" >
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/programs" class="tbm-link level-1">
+                Programs
+          </a>
+                <button aria-controls="menu-item-fcb678d7a899abbf6ce8f4cd7cf20b22" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Programs  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-fcb678d7a899abbf6ce8f4cd7cf20b22">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-5">
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/programs/cumulative-impacts" class="tbm-link level-2">
+                Cumulative Impacts
+          </a>
+                <button aria-controls="menu-item-fd18f80c53abf2be6913d0b2cbc870e8" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Cumulative Impacts  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-fd18f80c53abf2be6913d0b2cbc870e8">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-1">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/programs/cumulative-impacts/2025-cumulative-impacts-report" class="tbm-link level-3">
+                2025 Cumulative Impacts Report
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/programs/geothermal-program-overview" class="tbm-link level-2">
+                Geothermal
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/regulation/oil-and-gas" class="tbm-link level-2">
+                Oil and Gas
+          </a>
+                <button aria-controls="menu-item-5fbdef8959b52c117cc27af82fa95ace" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Oil and Gas  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-5fbdef8959b52c117cc27af82fa95ace">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-5">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/regulation/flowlines/integrity-group" class="tbm-link level-3">
+                Flowlines
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/regulation/marginal-wells" class="tbm-link level-3">
+                Marginal Wells
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/regulation/orphaned-well-program" class="tbm-link level-3">
+                Orphaned Well Program
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/regulation/orphan-wells-mitigation-enterprise" class="tbm-link level-3">
+                Orphan Wells Mitigation Enterprise
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/regulation/rulemaking/underground-natural-gas-storage" class="tbm-link level-3">
+                Underground Natural Gas Storage
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/programs/solar-wind-battery-storage" class="tbm-link level-2">
+                Solar, Wind &amp; Battery Storage
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/programs/underground-injection-control" class="tbm-link level-2">
+                Underground Injection Control
+          </a>
+                <button aria-controls="menu-item-86772003cc99c0fb3bf68466421f3c82" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Underground Injection Control  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-86772003cc99c0fb3bf68466421f3c82">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-2">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/programs/underground-injection-control/uic-class-ii-wells" class="tbm-link level-3">
+                Class II
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/programs/underground-injection-control/class-vi/program-overview" class="tbm-link level-3">
+                Class VI
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/regulation" class="tbm-link level-1">
+                Regulation
+          </a>
+                <button aria-controls="menu-item-1426d8bb066a2c21b2e94fe334ab56f0" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Regulation  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-1426d8bb066a2c21b2e94fe334ab56f0">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-7">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/inspections/compliance" class="tbm-link level-2">
+                Compliance
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/regulation/enforcement" class="tbm-link level-2">
+                Enforcement
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/inspections/environmental" class="tbm-link level-2">
+                Environmental
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/regulation/financial-assurance" class="tbm-link level-2">
+                Financial Assurance
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/regulation/permitting" class="tbm-link level-2">
+                Permitting
+          </a>
+                <button aria-controls="menu-item-1b17d2156d1d73a97cfa49fcff6362d8" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Permitting  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-1b17d2156d1d73a97cfa49fcff6362d8">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-5">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://ecmc.state.co.us/permits/?t=9" class="tbm-link level-3">
+                CAP Applications
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://ecmc.state.co.us/permits/?t=1" class="tbm-link level-3">
+                Drilling Permit Applications
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://ecmc.state.co.us/permits/?t=0" class="tbm-link level-3">
+                OGDP and Location Applications
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/regulation/permitting/permits-help-and-information" class="tbm-link level-3">
+                Permits Help
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://ecmc.state.co.us/permits/?t=2" class="tbm-link level-3">
+                Underground Injection (UIC) Permit Applications
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/regulation/policies" class="tbm-link level-2">
+                Policies
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/regulation/rules" class="tbm-link level-2">
+                Rules
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                                
+  <li  class="tbm-item level-1 tbm-item--has-dropdown active active-trail" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/hearings" class="tbm-link level-1 active-trail">
+                Hearings
+          </a>
+                <button aria-controls="menu-item-29aa685768517c0d8d047aee9c5cfd73" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Hearings  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-29aa685768517c0d8d047aee9c5cfd73">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-7">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/hearings/attend-the-upcoming-hearing" class="tbm-link level-2">
+                Attend the Upcoming Hearing
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/hearings/commission-orders" class="tbm-link level-2">
+                Commission Orders
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/hearings/efiling-system" class="tbm-link level-2">
+                eFiling System
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/hearings/public-comment" class="tbm-link level-2">
+                Public Comment
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/hearings/rulemaking" class="tbm-link level-2">
+                Rulemaking
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/hearings/sign-up-for-hearings-notifications" class="tbm-link level-2">
+                Sign Up for Hearings Notifications
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/hearings/tentative-hearing-agendas" class="tbm-link level-2">
+                Tentative Hearing Agendas
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/community-resources" class="tbm-link level-1">
+                Community Resources
+          </a>
+                <button aria-controls="menu-item-cbb93b4fd6002af74b38774c0d449def" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Community Resources  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-cbb93b4fd6002af74b38774c0d449def">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-11">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/community-resources/careers" class="tbm-link level-2">
+                Careers
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/community-resources/colorado-open-records-act-cora" class="tbm-link level-2">
+                Colorado Open Records Act (CORA)
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/community-resources/cumulative-impact-plain-language-summaries" class="tbm-link level-2">
+                Cumulative Impact Plain Language Summaries
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/community-resources/environmental-justice" class="tbm-link level-2">
+                Environmental Justice
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/community-resources/government" class="tbm-link level-2">
+                Government
+          </a>
+                <button aria-controls="menu-item-424620fc206e4c322559aa2e73b22ff9" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Government  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-424620fc206e4c322559aa2e73b22ff9">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-4">
+          
+3ff8
+            
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/community-resources/government/federal-government" class="tbm-link level-3">
+                Federal Government
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/community-resources/government/local-government" class="tbm-link level-3">
+                Local Government
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/community-resources/government/state-government" class="tbm-link level-3">
+                State Government
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/community-resources/government/tribal-governments" class="tbm-link level-3">
+                Tribal Government
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/community-resources/help-instructions" class="tbm-link level-2">
+                Help
+          </a>
+                <button aria-controls="menu-item-b0a776ff2f1887f73c61f8b6803dce42" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Help  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-b0a776ff2f1887f73c61f8b6803dce42">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-2">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/community-resources/help/new-visitor-page" class="tbm-link level-3">
+                New Visitor Page
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/regulatory-bodies-for-a-typical-upstream-oil-and-gas-site" class="tbm-link level-3">
+                Upstream Oil and Gas Regulators
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/community-resources/mark-martinez-and-joey-irwin-memorial-public-projects-fund" class="tbm-link level-2">
+                Martinez - Irwin Memorial Fund
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/community-resources/press-releases" class="tbm-link level-2">
+                Media
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/community-resources/sign-up-for-ecmcs-newsletter" class="tbm-link level-2">
+                Sign up for ECMC&#039;s Newsletter
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/community-resources/submit-a-complaint/request-an-investigation" class="tbm-link level-2">
+                Submit a Complaint/Request an Investigation
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/community-resources/upcoming-community-events-meetings" class="tbm-link level-2">
+                Upcoming Community Events &amp; Meetings
+          </a>
+                <button aria-controls="menu-item-ccf3235b26c93691b3f0eb507e0bbd22" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Upcoming Community Events &amp; Meetings  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-ccf3235b26c93691b3f0eb507e0bbd22">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-1">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/informational-community-meetings" class="tbm-link level-3">
+                Informational Community Meetings
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-maps-reports" class="tbm-link level-1">
+                Data, Maps, &amp; Reports
+          </a>
+                <button aria-controls="menu-item-acc1922ecec18316166d8885d206afb1" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Data, Maps, &amp; Reports  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-acc1922ecec18316166d8885d206afb1">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-10">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-maps-reports/area-reports" class="tbm-link level-2">
+                Area Reports
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-maps/cogis-database" class="tbm-link level-2">
+                COGIS Database
+          </a>
+                <button aria-controls="menu-item-4bee83c68b88b0d785865ea0a95168d9" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle COGIS Database  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-4bee83c68b88b0d785865ea0a95168d9">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-9">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/hb22-1348" class="tbm-link level-3">
+                Chemical Disclosures &amp; HB22-1348
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-maps-reports/cogis-database/cogis-facility-inquiry" class="tbm-link level-3">
+                Facility Inquiry
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-maps-reports/cogis-database/cogis-inspection/incident-inquiry" class="tbm-link level-3">
+                Inspection/Incident Inquiry
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-maps-reports/cogis-database/cogis-levy-search" class="tbm-link level-3">
+                Levy Search
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-maps-reports/cogis-database/local-government-information" class="tbm-link level-3">
+                Local Government Information
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-maps-reports/cogis-database/cogis-operator-name-address-and-financial-assurance" class="tbm-link level-3">
+                Operator &amp; Financial Assurance
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-maps-reports/cogis-database/cogis-production-data-inquiry" class="tbm-link level-3">
+                Production Data Inquiry
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-maps-reports/cogis-database/reclamation-inspection-status" class="tbm-link level-3">
+                Reclamation Inspection Status
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-maps-reports/cogis-database/cogis-sample-site-inquiry" class="tbm-link level-3">
+                Sample Site Inquiry
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-dashboard" class="tbm-link level-2">
+                Dashboard
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-maps-reports/downloadable-data-documents" class="tbm-link level-2">
+                Downloadable Data &amp; Documents
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-maps-reports/imaged-documents" class="tbm-link level-2">
+                Imaged Documents
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-maps-reports/ecmc-interactive-map" class="tbm-link level-2">
+                Maps &amp; GIS
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-maps-reports/presentations" class="tbm-link level-2">
+                Presentations
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-maps/production-by-county" class="tbm-link level-2">
+                Production By County
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-maps-reports/special-projects" class="tbm-link level-2">
+                Special Projects
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data-maps-reports/technical-reports" class="tbm-link level-2">
+                Technical Reports
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/forms-operator-guidance" class="tbm-link level-1">
+                Forms &amp; Guidance
+          </a>
+                <button aria-controls="menu-item-9262e08308582303e47d3a2eb4ca0f38" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Forms &amp; Guidance  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-9262e08308582303e47d3a2eb4ca0f38">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-4">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/forms-and-operator-guidance/forms" class="tbm-link level-2">
+                Forms
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/forms/form-1-1A-operator-registration-and-designation-of-agents" class="tbm-link level-2">
+                New Operator Registration
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/forms-and-operator-guidance/operator-guidance" class="tbm-link level-2">
+                Operator Guidance
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/SB230-guidance" class="tbm-link level-2">
+                Oil and Gas Production Fee Guidance
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-ecmc" class="tbm-link level-1">
+                About Us
+          </a>
+                <button aria-controls="menu-item-c4dedecc100f8a5f01c9e0a1f72bd797" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle About Us  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-c4dedecc100f8a5f01c9e0a1f72bd797">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-4">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us/contact-us" class="tbm-link level-2">
+                Contact Us
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2
+9074
+" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us/ecmc-a-to-z-index" class="tbm-link level-2">
+                ECMC A to Z Index
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/history" class="tbm-link level-2">
+                History
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-us/leadership" class="tbm-link level-2">
+                Leadership
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+  </ul>
+
+      </div>
+  </nav>
+
+<script>
+if (window.matchMedia("(max-width: 1024px)").matches) {
+  document.getElementById("3479fc33-79fa-415f-b417-fdcb65261f55").classList.add('tbm--mobile');
+}
+
+
+</script>
+
+  </section>
+
+
+  </div>
+
+            </div>
+          </div>
+        </div>
+      </header>
+
+
+<div style="display:none;">
+  0
+</div>
+
+  
+            <div class="field field--name-field-featured-image field--type-entity-reference field--label-hidden field--item"><div>
+  
+  
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field--item">    <picture>
+                  <source srcset="/sites/g/files/lrnvjt1211/files/styles/mobile_featured_image_1x_767px/public/hearings_0.png?itok=O6rzGeiF 767w, /sites/g/files/lrnvjt1211/files/styles/tablet_featured_image_1x_1024px/public/hearings_0.png?itok=3W-1t_88 1024w, /sites/g/files/lrnvjt1211/files/styles/desktop_featured_image_1x_1440px/public/hearings_0.png?itok=2moE8iH1 1280w, /sites/g/files/lrnvjt1211/files/styles/desktop_wide_featured_image_1x_1281px/public/hearings_0.png?itok=sN81Yl87 1281w, /sites/g/files/lrnvjt1211/files/styles/mobile_featured_image_2x_767px/public/hearings_0.png?itok=7fl7iv51 1534w, /sites/g/files/lrnvjt1211/files/styles/tablet_featured_image_2x_1024px/public/hearings_0.png?itok=JIDa7mL5 1920w" media="all and (min-width: 1281px)" type="image/png" sizes="100vw" width="1920" height="450"/>
+              <source srcset="/sites/g/files/lrnvjt1211/files/styles/mobile_featured_image_1x_767px/public/hearings_0.png?itok=O6rzGeiF 767w, /sites/g/files/lrnvjt1211/files/styles/tablet_featured_image_1x_1024px/public/hearings_0.png?itok=3W-1t_88 1024w, /sites/g/files/lrnvjt1211/files/styles/desktop_featured_image_1x_1440px/public/hearings_0.png?itok=2moE8iH1 1280w, /sites/g/files/lrnvjt1211/files/styles/desktop_wide_featured_image_1x_1281px/public/hearings_0.png?itok=sN81Yl87 1281w, /sites/g/files/lrnvjt1211/files/styles/mobile_featured_image_2x_767px/public/hearings_0.png?itok=7fl7iv51 1534w, /sites/g/files/lrnvjt1211/files/styles/tablet_featured_image_2x_1024px/public/hearings_0.png?itok=JIDa7mL5 1920w" media="all and (min-width: 1025px) and (max-width: 1280px)" type="image/png" sizes="100vw" width="1920" height="450"/>
+              <source srcset="/sites/g/files/lrnvjt1211/files/styles/mobile_featured_image_1x_767px/public/hearings_0.png?itok=O6rzGeiF 767w, /sites/g/files/lrnvjt1211/files/styles/tablet_featured_image_1x_1024px/public/hearings_0.png?itok=3W-1t_88 1024w, /sites/g/files/lrnvjt1211/files/styles/mobile_featured_image_2x_767px/public/hearings_0.png?itok=7fl7iv51 1534w, /sites/g/files/lrnvjt1211/files/styles/tablet_featured_image_2x_1024px/public/hearings_0.png?itok=JIDa7mL5 1920w" media="all and (min-width: 768px) and (max-width: 1024px)" type="image/png" sizes="100vw" width="1920" height="450"/>
+              <source srcset="/sites/g/files/lrnvjt1211/files/styles/mobile_featured_image_1x_767px/public/hearings_0.png?itok=O6rzGeiF 767w, /sites/g/files/lrnvjt1211/files/styles/tablet_featured_image_1x_1024px/public/hearings_0.png?itok=3W-1t_88 1024w, /sites/g/files/lrnvjt1211/files/styles/mobile_featured_image_2x_767px/public/hearings_0.png?itok=7fl7iv51 1534w, /sites/g/files/lrnvjt1211/files/styles/tablet_featured_image_2x_1024px/public/hearings_0.png?itok=JIDa7mL5 1920w" type="image/png" sizes="100vw" width="1920" height="450"/>
+                  <img loading="eager" width="767" height="180" src="/sites/g/files/lrnvjt1211/files/styles/mobile_featured_image_1x_767px/public/hearings_0.png?itok=O6rzGeiF" alt="People sitting in a hearing." class="img-responsive" />
+
+  </picture>
+
+</div>
+      
+</div>
+</div>
+      
+
+  <div id="xyBackground">
+
+    <main tabindex="-1" class="main-container container js-quickedit-main-content">
+
+      
+
+
+
+      <div class="row">
+                              <nav aria-label="Breadcrumb">
+    <ol class="breadcrumb">
+              <li >
+                      <a href="/">Home</a>
+                  </li>
+              <li  class="active">
+                      <span aria-current="page">Hearings</span>
+                  </li>
+          </ol>
+  </nav>
+
+
+                <div id="main-content"></div>
+
+                                    <div class="col-sm-12">
+                      <div class="region region-header">
+      
+  <h1>
+Hearings
+</h1>
+
+
+  </div>
+
+                </div>
+                                      <div class="wrap">
+                                                <section class="col-sm-12">
+                                                              <div class="highlighted">  <div class="region region-highlighted">
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+  </div>
+</div>
+                                                                                                                                  
+
+  <div class="region region-content" >
+      
+<div class="page full clearfix">
+
+  
+    
+
+  
+  <div>
+    
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><p>The Commission hears and decides applications made by operators, mineral owners, local governments, affected citizens, ECMC staff and other interested parties regarding the industries and operations ECMC regulates in Colorado.&nbsp;</p><p>The Commission meets every Wednesday. Commission hearings normally begin at 9:00 AM.</p><p>Are you looking for the materials associated with an upcoming hearing or topic? All materials associated with any permit or agenda item are posted publicly in the <a href="/hearings/efiling-system">efiling docket system</a>.</p><h2>Resources</h2></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__3col">
+      
+
+
+
+
+
+
+    
+        
+    
+   
+    
+
+
+    
+    
+    
+    
+    
+
+    <div class="icon-card-top"> <div class="paragraph__card paragraph paragraph--type--card-icon paragraph--view-mode--default color__brand-dark-blue">
+        <div class="paragraph__column">
+            <div class="paragraph__title">
+                <h3><h3>
+            </div>
+            
+                                     <a class="paragraph__card--icon-link" href="/hearings/attend-the-upcoming-hearing">
+                                                               <div class="paragraph__card--icon">
+                    <i class="fa fa-gavel"></i>
+                </div>
+                                <div class="paragraph__card--icon-text">
+                    
+            <div class="field field--name-field-text field--type-string field--label-hidden field--item">Commission Hearings</div>
+      
+                </div>
+            </a>
+                  </div>
+    </div>
+</div>
+
+    </div><div class="paragraph--type--bp-columns__3col">
+      
+
+
+
+
+
+
+    
+        
+    
+   
+    
+
+
+    
+    
+    
+    
+    
+
+    <div class="icon-card-top"> <div class="paragraph__card paragraph paragraph--type--card-icon paragraph--view-mode--default color__brand-dark-blue">
+        <div class="paragraph__column">
+            <div class="paragraph__title">
+                <h3><h3>
+            </div>
+            
+                                     <a class="paragraph__card--icon-link" href="/hearings/commission-orders">
+                                                               <div class="paragraph__card--icon">
+                    <i class="fa fa-send-back"></i>
+                </div>
+                                <div class="paragraph__card--icon-text">
+                    
+            <div class="field field--name-field-text field--type-string field--label-hidden field--item">Commission Orders</div>
+      
+                </div>
+            </a>
+                  </div>
+    </div>
+</div>
+
+    </div><div class="paragraph--type--bp-columns__3col">
+      
+
+
+
+
+
+
+    
+        
+    
+   
+    
+
+
+    
+    
+    
+    
+    
+
+    <div class="icon-card-top"> <div class="paragraph__card paragraph paragraph--type--card-icon paragraph--view-mode--default color__brand-dark-blue">
+        <div class="paragraph__column">
+            <div class="paragraph__title">
+                <h3><h3>
+            </div>
+            
+                                     <a class="paragraph__card--icon-link" href="/hearings/efiling-system">
+                                                               <div class="paragraph__card--icon">
+                    <i class="fa fa-cabinet-filing"></i>
+                </div>
+                                <div class="paragraph__card--icon-text">
+                    
+            <div class="field field--name-field-text field--type-string field--label-hidden field--item">eFiling System</div>
+      
+                </div>
+            </a>
+                  </div>
+    </div>
+</div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__4col">
+      
+
+
+
+
+
+
+    
+        
+    
+   
+    
+
+
+    
+    
+    
+    
+    
+
+    <div class="icon-card-top"> <div class="paragraph__card paragraph paragraph--type--card-icon paragraph--view-mode--default color__brand-dark-blue">
+        <div class="paragraph__column">
+            <div class="paragraph__title">
+                <h3><h3>
+            </div>
+            
+                                     <a class="paragraph__card--icon-link" href="/hearings/sign-up-for-hearings-notifications">
+                                                               <div class="paragraph__card--icon">
+                    <i class="fa fa-square-envelope"></i>
+                </div>
+                                <div class="paragraph__card--icon-text">
+                    
+            <div class="field field--name-field-text field--type-string field--label-hidden field--item">Email Updates</div>
+      
+                </div>
+            </a>
+                  </div>
+    </div>
+</div>
+
+    </div><div class="paragraph--type--bp-columns__4col">
+      
+
+
+
+
+
+
+    
+        
+    
+   
+    
+
+
+    
+    
+    
+    
+    
+
+    <div class="icon-card-top"> <div class="paragraph__card paragraph paragraph--type--card-icon paragraph--view-mode--default color__brand-dark-blue">
+        <div class="paragraph__column">
+            <div class="paragraph__title">
+                <h3><h3>
+            </div>
+            
+                                     <a class="paragraph__card--icon-link" href="/hearings/public-comment">
+                                                               <div class="paragraph__card--icon">
+                    <i class="fa fa-comment-nodes"></i>
+                </div>
+                                <div class="paragraph__card--icon-text">
+                    
+            <div class="field field--name-field-text field--type-string field--label-hidden field--item">Public Comment</div>
+      
+                </div>
+            </a>
+                  </div>
+    </div>
+</div>
+
+    </div><div class="paragraph--type--bp-columns__4col">
+      
+
+
+
+
+
+
+    
+        
+    
+   
+    
+
+
+    
+    
+    
+    
+    
+
+    <div class="icon-card-top"> <div class="paragraph__card paragraph paragraph--type--card-icon paragraph--view-mode--default color__brand-dark-blue">
+        <div class="paragraph__column">
+            <div class="paragraph__title">
+                <h3><h3>
+            </div>
+            
+                                     <a class="paragraph__card--icon-link" href="/hearings/rulemaking">
+                                                               <div class="paragraph__card--icon">
+                    <i class="fa fa-gavel"></i>
+                </div>
+                                <div class="paragraph__card--icon-text">
+                    
+            <div class="field field--name-field-text field--type-string field--label-hidden field--item">Rulemaking</div>
+      
+                </div>
+            </a>
+                  </div>
+    </div>
+</div>
+
+    </div><div class="paragraph--type--bp-columns__4col">
+      
+
+
+
+
+
+
+    
+        
+    
+   
+    
+
+
+    
+    
+    
+    
+    
+
+    <div class="icon-card-top"> <div class="paragraph__card paragraph paragraph--type--card-icon paragraph--view-mode--default color__brand-dark-blue">
+        <div class="paragraph__column">
+            <div class="paragraph__title">
+                <h3><h3>
+            </div>
+            
+                                     <a class="paragraph__card--icon-link" href="/hearings/tentative-hearing-agendas">
+                                                               <div class="paragraph__card--icon">
+                    <i class="fa fa-book-user"></i>
+                </div>
+                                <div class="paragraph__card--icon-text">
+                    
+            <div class="field field--name-field-text field--type-string field--label-hidden field--item">Tentative Hearing Agendas</div>
+      
+                </div>
+            </a>
+                  </div>
+    </div>
+</div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2>Public Comment</h2><p>Public comments are an important part of decision-making at ECMC. &nbsp;Input aids ECMC staff and the Commission in implementing ECMC’s rules. The Commission welcomes public comments in several formats and venues.&nbsp;</p><h3><span style="font-size:18px;">Comments during a public meeting</span></h3><p>The Commission hears public comment at its weekly hearings. These comments may be general or relating to a specific agenda item. To provide public comment (orally or written) at a Commission Hearing, you must sign-up by the time indicated on the sign-up sheet.</p><p><a class="btn btn-slate border-color btn-dark-blue" href="https://forms.gle/ih4z91bsdALLpuNE8">Commission Hearing Public comment sign-up sheet</a></p><h3><span style="font-size:18px;">Written comments</span></h3><p>You may provide written comments at any time. To provide written public comment on a docket pending before the Commission, follow the link below to submit your written comment.</p><p><a class="btn btn-dark-blue border-color" href="https://oitco.hylandcloud.com/UnityForm/UnityForm.aspx?d1=ASypQsI9GNxrLA9zd1sj7QspTxZ0cIEByu4y%2fFoj2ddOaymd0%2bam%2fGCyI%2fLwvITxdTcwm8yeEKqGqoHWZwObjOTb%2f19UgeUYTP2kOoifiG2QAeFUTuFAwCJslckWsAGAsNDlnkc1UB9rNY8w4A9Nr1Z957QrDce9Fhr2thUDptVABuD%2b37aZovRL%2bHN0R%2bS51ff%2b1cfpXbPSiHDGN2PmajzPkd3W4UH3A8SGLYcQZ%2b4X">eFiling Public Comment Portal</a></p><h2>Work Sessions</h2><p>Additionally, the Commissioners periodically hold work sessions.</p><p><a class="btn btn-dark-blue border-color" href="https://www.youtube.com/playlist?list=PLpwAEXLpeKyeubcdLMcfcd-ZCVqgMgoWC">Commissioner work session on YouTube</a></p></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2>Decisionmaking Hierarchy</h2><p>Most hearing applications begin with the Commission’s hearing officers, who consider the merits of an application and recommend decisions on those applications to the Commission. Permits that are heard by the Commission have already completed the rigorous application submission process. To complete the application submission process, the applicant must comply with all applicable <a href="/regulation/rules">rules</a>. Staff determines when an application is complete. <strong>Application completion does not mean the application is approved</strong>. The Commission requires a post-completeness public comment period. Additionally, the Commission requires pre-application and post-completeness local community meetings for many applications.&nbsp;</p><p>Finally, the application is heard at a public Commission hearing at which time the Commission can vote to deny, stay, continue, or approve the matter. The Commission roots all decisions in the agency's mission and takes into account many factors when the evaluating a matter, including <a href="/regulation/rules">rule compliance</a>, community feedback, and more.&nbsp;</p><p>To fulfill its mission of regulating energy development in a manner that protects public health, safety, welfare, the environment and wildlife resource, ECMC uses a mitigation hierarchy to ensure that adverse impacts are first avoided, then minimized. Where not avoided or minimized, they must be then mitigated.</p><div class="align-left">
+  
+  
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field--item">    <picture>
+                  <source srcset="/sites/g/files/lrnvjt1211/files/styles/mobile_featured_image_1x_767px/public/Mitigation-Hierarchy-img.jpg?itok=bbpiHXru 767w, /sites/g/files/lrnvjt1211/files/styles/tablet_featured_image_1x_1024px/public/Mitigation-Hierarchy-img.jpg?itok=8eH-z1V_ 1024w, /sites/g/files/lrnvjt1211/files/styles/desktop_featured_image_1x_1440px/public/Mitigation-Hierarchy-img.jpg?itok=f7pHhK0c 1280w, /sites/g/files/lrnvjt1211/files/styles/desktop_wide_featured_image_1x_1281px/public/Mitigation-Hierarchy-img.jpg?itok=o7HQB52U 1281w, /sites/g/files/lrnvjt1211/files/styles/mobile_featured_image_2x_767px/public/Mitigation-Hierarchy-img.jpg?itok=cJZToUlF 1534w, /sites/g/files/lrnvjt1211/files/styles/tablet_featured_image_2x_1024px/public/Mitigation-Hierarchy-img.jpg?itok=rlWuazdr 2048w" media="all and (min-width: 1281px)" type="image/jpeg" sizes="100vw" width="2048" height="1583">
+              <source srcset="/sites/g/files/lrnvjt1211/files/styles/mobile_featured_image_1x_767px/public/Mitigation-Hierarchy-img.jpg?itok=bbpiHXru 767w, /sites/g/files/lrnvjt1211/files/styles/tablet_featured_image_1x_1024px/public/Mitigation-Hierarchy-img.jpg?itok=8eH-z1V_ 1024w, /sites/g/files/lrnvjt1211/files/styles/desktop_featured_image_1x_1440px/public/Mitigation-Hierarchy-img.jpg?itok=f7pHhK0c 1280w, /sites/g/files/lrnvjt1211/files/styles/desktop_wide_featured_image_1x_1281px/public/Mitigation-Hierarchy-img.jpg?itok=o7HQB52U 1281w, /sites/g/files/lrnvjt1211/files/styles/mobile_featured_image_2x_767px/public/Mitigation-Hierarchy-img.jpg?itok=cJZToUlF 1534w, /sites/g/files/lrnvjt1211/files/styles/tablet_featured_image_2x_1024px/public/Mitigation-Hierarchy-img.jpg?itok=rlWuazdr 2048w" media="all and (min-width: 1025px) and (max-width: 1280px)" type="image/jpeg" sizes="100vw" width="2048" height="1583">
+              <source srcset="/sites/g/files/lrnvjt1211/files/styles/mobile_featured_image_1x_767px/public/Mitigation-Hierarchy-img.jpg?itok=bbpiHXru 767w, /sites/g/files/lrnvjt1211/files/styles/tablet_featured_image_1x_1024px/public/Mitigation-Hierarchy-img.jpg?itok=8eH-z1V_ 1024w, /sites/g/files/lrnvjt1211/files/styles/mobile_featured_image_2x_767px/public/Mitigation-Hierarchy-img.jpg?itok=cJZToUlF 1534w, /sites/g/files/lrnvjt1211/files/styles/tablet_featured_image_2x_1024px/public/Mitigation-Hierarchy-img.jpg?itok=rlWuazdr 2048w" media="all and (min-width: 768px) and (max-width: 1024px)" type="image/jpeg" sizes="100vw" width="2048" height="1583">
+              <source srcset="/sites/g/files/lrnvjt1211/files/styles/mobile_featured_image_1x_767px/public/Mitigation-Hierarchy-img.jpg?itok=bbpiHXru 767w, /sites/g/files/lrnvjt1211/files/styles/tablet_featured_image_1x_1024px/public/Mitigation-Hierarchy-img.jpg?itok=8eH-z1V_ 1024w, /sites/g/files/lrnvjt1211/files/styles/mobile_featured_image_2x_767px/public/Mitigation-Hierarchy-img.jpg?itok=cJZToUlF 1534w, /sites/g/files/lrnvjt1211/files/styles/tablet_featured_image_2x_1024px/public/Mitigation-Hierarchy-img.jpg?itok=rlWuazdr 2048w" type="image/jpeg" sizes="100vw" width="2048" height="1583">
+                  <img loading="eager" width="767" height="593" src="/sites/g/files/lrnvjt1211/files/styles/mobile_featured_image_1x_767px/public/Mitigation-Hierarchy-img.jpg?itok=bbpiHXru" alt="triangle graphic with the word avoid at base, level 1, minimize in the middle, level 2, and mitigate at the top, level 3" title="Mitigation Hierarchy" class="img-responsive">
+
+  </picture>
+
+</div>
+      
+</div>
+</div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+  
+  </div>
+
+</div>
+
+
+  </div>
+
+                          </section>
+                                  </div>
+      </div>
+    </main>
+  </div>
+<footer>
+                  <div class="footer__content-footer color__silver">
+              <div class="container">
+                    <div class="region region-footer">
+    <section id="block-blockmainfooter" class="block block-block-content block-block-content8e0f4fc5-1848-4e37-892d-08efb5472307 clearfix">
+  
+    
+
+      
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__4col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><p><span style="font-size:22px;"><strong>ECMC Mission</strong></span></p><p>To regulate the development and production of oil and gas, deep geothermal resources, the geologic storage of captured carbon, and the underground storage of natural gas in a manner that protects public health, safety, welfare, the environment and wildlife resources.</p><p><a class="btn btn-dark-blue border-color" style="min-height:44px;min-width:44px;" href="/about-ecmc" data-entity-type="node" data-entity-uuid="40aa6e4a-e7a9-4f36-8690-dbb8de0df5a4" data-entity-substitution="canonical" title="About ECMC">More information</a></p></div>
+      
+                
+            </div>
+    </div>
+
+    </div><div class="paragraph--type--bp-columns__4col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><p><span style="font-size:22px;"><strong>ECMC contact information</strong></span></p><p>Energy &amp; Carbon Management Commission<br>1120 Lincoln Street, Suite 801<br>Denver, CO 80203</p><p>Phone: (303) 894-2100<br>Fax: (303) 894-2109</p><p><a class="btn btn-dark-blue border-color" style="min-height:44px;min-width:44px;" href="/about-us/contact-us" data-entity-type="node" data-entity-uuid="2198b518-7322-45ac-8a6b-2449757daf48" data-entity-substitution="canonical" title="Contact Us">Full contact information</a></p></div>
+      
+                
+            </div>
+    </div>
+
+    </div><div class="paragraph--type--bp-columns__4col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><p><span style="font-size:22px;"><strong>Accessibility</strong></span></p><p>ECMC is committed to providing all Coloradans with equitable access to our services. That includes working to ensure the information on our websites, and all other digital content, is fully accessible.</p><p><a class="btn btn-dark-blue border-color" style="min-height:44px;min-width:44px;" href="/accessibility" data-entity-type="node" data-entity-uuid="2ad4c53d-64c3-4ded-b6c7-19a31a25c8b9" data-entity-substitution="canonical" title="Accessibility">Accessibility statement</a></p></div>
+      
+                
+            </div>
+    </div>
+
+    </div><div class="paragraph--type--bp-columns__4col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><p><span style="font-size:22px;"><strong>Help</strong></span></p><p><a href="/about-us/ecmc-a-to-z-index" data-entity-type="node" data-entity-uuid="b6263dc8-ea48-4c1f-9d7b-204722317240" data-entity-substitution="canonical" title="ECMC A to Z Index">A-Z Website Index</a></p><p><a href="/community-resources/help">Website Guides, Tools &amp; Codes</a></p><p><a href="https://docs.google.com/forms/d/e/1FAIpQLSegr5qNVbfQ5s96VDKxyQUdKWSwOcsbGFMYudrD7o9mtzGmGw/viewform">Submit Feedback</a></p><p><span style="font-size:22px;"><strong>Connect</strong></span></p><p><i class="fa-solid fa-envelope fa-lg">&nbsp;</i><span class="fontawesome-icon-inline">&nbsp;</span><a style="min-height:44px;min-width:44px;" href="/hearings/sign-up-for-hearings-notifications" target="_blank" data-entity-type="node" data-entity-uuid="0f6c1f4d-ebbc-448b-b557-760609f053aa" data-entity-substitution="canonical" title="Sign Up for Hearings Notifications "><span class="fontawesome-icon-inline">Weekly Hearing Notifications</span></a></p><p><i class="fa-brands fa-facebook fa-lg">&nbsp;</i><span class="fontawesome-icon-inline">&nbsp;</span><a href="https://www.facebook.com/people/Colorado-Energy-and-Carbon-Management-Commission/61558296659456/?mibextid=LQQJ4d" target="_blank">Facebook</a></p><p><i class="fa-brands fa-youtube fa-lg">&nbsp;</i><span class="fontawesome-icon-inline">&nbsp;</span><a href="https://www.youtube.com/channel/UC85gdSA3EWoxH1kzjE-USbw" target="_blank">YouTube</a></p><p><i class="fa-brands fa-linkedin fa-lg">&nbsp;</i><span class="fontawesome-icon-inline">&nbsp;</span><a href="https://www.linkedin.com/company/colorado-energy-and-carbon-management-commission/" target="_blank">LinkedIn</a></p><!--
+<p>
+                <a href="https://www.facebook.com/people/Colorado-Energy-and-Carbon-Management-Commission/61558296659456/?mibextid=LQQJ4d" aria-label="Follow us on Facebook"><i class="fa-brands fa-facebook fa-sm fa-pull-left">&nbsp;</i></a><a href="https://www.youtube.com/channel/UC85gdSA3EWoxH1kzjE-USbw" aria-label="Subscribe on YouTube"><i class="fa-brands fa-youtube fa-sm fa-pull-left">&nbsp;</i></a><a href="https://twitter.com/coloradoecmc" aria-label="Follow us on X"><i class="fa-brands fa-x-twitter fa-sm fa-pull-left">&nbsp;</i></a><a href="https://www.linkedin.com/company/colorado-energy-and-carbon-management-commission/" aria-label="Follow us on LinkedIn"><i class="fa-brands fa-linkedin fa-sm fa-pull-left">&nbsp;</i></a>
+</p>
+--></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+  
+  </section>
+
+
+  </div>
+
+                  <div style="display:none">
+                    <p>placeholder</p>
+                    </div>
+
+              </div>
+          </div>
+          
+          <div class="global__footer-color color__silver">
+          <div class="footer__global-footer">
+              <div class="container">
+                  <div class="row">
+                      <div class="col-lg-9">
+                          <ul class="footer__global-footer--links">
+                              <li>&#169; 2026 State of Colorado</li>
+                              <li><a href="https://data.colorado.gov/stories/s/fjyf-bdat">Transparency Online</a></li>
+                              <li><a href="https://www.colorado.gov/general-notices">General Notices</a></li>
+                          </ul>
+                      </div>
+                      <div class="col-lg-3">
+                          <div class="footer__logo">
+                              <a class="logo--cogov" aria-label="Colorado Official State Web Portal" href="https://www.colorado.gov">Colorado Official State Web Portal</a>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </footer>
+
+
+
+  </div>
+
+    </div>
+        
+    <script src="/core/assets/vendor/jquery/jquery.min.js?v=3.7.1"></script>
+<script src="/core/assets/vendor/underscore/underscore-min.js?v=1.13.8"></script>
+<script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/core/misc/drupal.js?v=10.6.22"></script>
+<script src="/core/misc/drupal.init.js?v=10.6.22"></script>
+<script src="/core/misc/debounce.js?v=10.6.22"></script>
+<script src="/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0"></script>
+<script src="/themes/contrib/bootstrap/js/bootstrap-pre-init.js?tp1ljs"></script>
+<script src="/themes/contrib/bootstrap/js/drupal.bootstrap.js?tp1ljs"></script>
+<script src="/themes/contrib/bootstrap/js/attributes.js?tp1ljs"></script>
+<script src="/themes/contrib/bootstrap/js/theme.js?tp1ljs"></script>
+<script src="/themes/contrib/bootstrap/js/popover.js?tp1ljs"></script>
+<script src="/themes/contrib/bootstrap/js/tooltip.js?tp1ljs"></script>
+<script src="/modules/custom/ci_article_setup/js/article_setup.js?v=1.x"></script>
+<script src="/modules/custom/ci_theme_options/js/ci_theme_options.js?v=1.x"></script>
+<script src="/sites/g/files/lrnvjt1211/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/affix.js?tp1ljs"></script>
+<script src="/sites/g/files/lrnvjt1211/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/alert.js?tp1ljs"></script>
+<script src="/sites/g/files/lrnvjt1211/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/button.js?tp1ljs"></script>
+<script src="/sites/g/files/lrnvjt1211/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/carousel.js?tp1ljs"></script>
+<script src="/sites/g/files/lrnvjt1211/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/collapse.js?tp1ljs"></script>
+<script src="/sites/g/files/lrnvjt1211/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/dropdown.js?tp1ljs"></script>
+<script src="/sites/g/files/lrnvjt1211/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/modal.js?tp1ljs"></script>
+<script src="/sites/g/files/lrnvjt1211/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/tooltip.js?tp1ljs"></script>
+<script src="/sites/g/files/lrnvjt1211/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/popover.js?tp1ljs"></script>
+<script src="/sites/g/files/lrnvjt1211/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/scrollspy.js?tp1ljs"></script>
+<script src="/sites/g/files/lrnvjt1211/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/tab.js?tp1ljs"></script>
+<script src="/sites/g/files/lrnvjt1211/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/transition.js?tp1ljs"></script>
+<script src="/sites/g/files/lrnvjt1211/themes/site/ci_xy/js/scripts.js?tp1ljs"></script>
+<script src="/sites/g/files/lrnvjt1211/themes/site/ci_xy/js/cke5_overrides.js?tp1ljs"></script>
+<script src="/sites/g/files/lrnvjt1211/themes/site/ci_xy/js/slick-script.js?tp1ljs"></script>
+<script src="/modules/contrib/ckeditor_accordion/js/accordion.frontend.min.js?tp1ljs"></script>
+<script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js"></script>
+<script src="/modules/contrib/collapsiblock/theme/dist/collapsiblock.js?tp1ljs" type="module"></script>
+<script src="/core/misc/form.js?v=10.6.22"></script>
+<script src="/themes/contrib/bootstrap/js/misc/form.js?tp1ljs"></script>
+<script src="/modules/contrib/google_cse/js/google_cse.js?tp1ljs"></script>
+<script src="/core/misc/progress.js?v=10.6.22"></script>
+<script src="/themes/contrib/bootstrap/js/misc/progress.js?tp1ljs"></script>
+<script src="/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0"></script>
+<script src="/core/misc/announce.js?v=10.6.22"></script>
+<script src="/core/misc/message.js?v=10.6.22"></script>
+<script src="/themes/contrib/bootstrap/js/misc/message.js?tp1ljs"></script>
+<script src="/core/misc/ajax.js?v=10.6.22"></script>
+<script src="/themes/contrib/bootstrap/js/misc/ajax.js?tp1ljs"></script>
+<script src="/modules/contrib/google_tag/js/gtag.ajax.js?tp1ljs"></script>
+<script src="/core/modules/statistics/statistics.js?v=10.6.22"></script>
+<script src="/sites/g/files/lrnvjt1211/themes/site/ci_xy/js/tb-megamenu-frontend.js?v=1.x"></script>
+
+    <script type="text/javascript">
+      /*<![CDATA[*/
+      (function() {
+      var sz = document.createElement('script'); sz.type = 'text/javascript'; sz.async = true;
+      sz.src = 'https://siteimproveanalytics.com/js/siteanalyze_6340083.js';
+      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz, s);
+      })();
+      /*]]>*/
+    </script>
+  </body>
+  </html>
+
+0
+

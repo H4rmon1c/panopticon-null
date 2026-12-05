@@ -1,0 +1,144 @@
+{
+ "source": "C.R.S. 13-5-101 through 13-5-123.1 (2024)",
+ "note": "23 judicial districts effective January 7, 2025 (HB 20-1026). The 23rd district is Douglas, Elbert, and Lincoln.",
+ "districts": [
+  {
+   "number": 1,
+   "name": "First",
+   "counties": "Gilpin and Jefferson",
+   "locator": "C.R.S. 13-5-102"
+  },
+  {
+   "number": 2,
+   "name": "Second",
+   "counties": "Denver (city and county)",
+   "locator": "C.R.S. 13-5-103"
+  },
+  {
+   "number": 3,
+   "name": "Third",
+   "counties": "Las Animas and Huerfano",
+   "locator": "C.R.S. 13-5-104"
+  },
+  {
+   "number": 4,
+   "name": "Fourth",
+   "counties": "El Paso and Teller",
+   "locator": "C.R.S. 13-5-105"
+  },
+  {
+   "number": 5,
+   "name": "Fifth",
+   "counties": "Clear Creek, Eagle, Lake, and Summit",
+   "locator": "C.R.S. 13-5-106"
+  },
+  {
+   "number": 6,
+   "name": "Sixth",
+   "counties": "Archuleta, La Plata, and San Juan",
+   "locator": "C.R.S. 13-5-107"
+  },
+  {
+   "number": 7,
+   "name": "Seventh",
+   "counties": "Delta, Gunnison, Hinsdale, Montrose, Ouray, and San Miguel",
+   "locator": "C.R.S. 13-5-108"
+  },
+  {
+   "number": 8,
+   "name": "Eighth",
+   "counties": "Larimer and Jackson",
+   "locator": "C.R.S. 13-5-109"
+  },
+  {
+   "number": 9,
+   "name": "Ninth",
+   "counties": "Garfield, Pitkin, and Rio Blanco",
+   "locator": "C.R.S. 13-5-110"
+  },
+  {
+   "number": 10,
+   "name": "Tenth",
+   "counties": "Pueblo",
+   "locator": "C.R.S. 13-5-111"
+  },
+  {
+   "number": 11,
+   "name": "Eleventh",
+   "counties": "Chaffee, Custer, Fremont, and Park",
+   "locator": "C.R.S. 13-5-112"
+  },
+  {
+   "number": 12,
+   "name": "Twelfth",
+   "counties": "Alamosa, Conejos, Costilla, Mineral, Rio Grande, and Saguache",
+   "locator": "C.R.S. 13-5-113"
+  },
+  {
+   "number": 13,
+   "name": "Thirteenth",
+   "counties": "Kit Carson, Logan, Morgan, Phillips, Sedgwick, Washington, and Yuma",
+   "locator": "C.R.S. 13-5-114"
+  },
+  {
+   "number": 14,
+   "name": "Fourteenth",
+   "counties": "Grand, Moffat, and Routt",
+   "locator": "C.R.S. 13-5-115"
+  },
+  {
+   "number": 15,
+   "name": "Fifteenth",
+   "counties": "Baca, Cheyenne, Kiowa, and Prowers",
+   "locator": "C.R.S. 13-5-116"
+  },
+  {
+   "number": 16,
+   "name": "Sixteenth",
+   "counties": "Bent, Crowley, and Otero",
+   "locator": "C.R.S. 13-5-117"
+  },
+  {
+   "number": 17,
+   "name": "Seventeenth",
+   "counties": "Adams and Broomfield",
+   "locator": "C.R.S. 13-5-118"
+  },
+  {
+   "number": 18,
+   "name": "Eighteenth",
+   "counties": "Arapahoe",
+   "locator": "C.R.S. 13-5-119"
+  },
+  {
+   "number": 19,
+   "name": "Nineteenth",
+   "counties": "Weld",
+   "locator": "C.R.S. 13-5-120"
+  },
+  {
+   "number": 20,
+   "name": "Twentieth",
+   "counties": "Boulder",
+   "locator": "C.R.S. 13-5-121"
+  },
+  {
+   "number": 21,
+   "name": "Twenty-first",
+   "counties": "Mesa",
+   "locator": "C.R.S. 13-5-122"
+  },
+  {
+   "number": 22,
+   "name": "Twenty-second",
+   "counties": "Dolores and Montezuma",
+   "locator": "C.R.S. 13-5-123"
+  },
+  {
+   "number": 23,
+   "name": "Twenty-third",
+   "counties": "Douglas, Elbert, and Lincoln",
+   "locator": "C.R.S. 13-5-123.1"
+  }
+ ]
+}

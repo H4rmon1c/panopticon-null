@@ -1,0 +1,586 @@
+{
+ "schema_version": "pnull-school-enumerations-batch-v1",
+ "retrieved_at": "2026-12-02T03:45:00Z",
+ "target_window": {
+  "start": "2024-12-01",
+  "end": "2026-12-01"
+ },
+ "note": "Index-level discovery only. Document links are observed, not captured or screened. External tenants and robots outcomes are recorded per district.",
+ "districts": [
+  {
+   "body_id": "us-co-school-0805190",
+   "name": "Lake County R-1",
+   "status": "enumerated_partial",
+   "official_page": "https://www.lakecountyschools.net/meetings-and-minutes/",
+   "page_sha256": "sha256:4f561c6c48c1835289d753f8a393ebef36350539dbb90162647e4c226d2b7c20",
+   "platform": "official WordPress site",
+   "binding": "official district page hosts the PDFs",
+   "meetings": [
+    {
+     "date": "2025-07-21",
+     "type": "Special",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/July-21-2025-Special-Meeting-Minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/July-21-2025-Special-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2025-08-11",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Aug.-11-2025-Rgular-Meeting-Minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Aug.-11-2025-Regular-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2025-08-25",
+     "type": "Special",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Aug.-25-2025-Special-Meeting-Minutes-signed-1.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/August-25-2025-Special-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2025-09-08",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Sept.-8-2025-Regular-Meeting-Minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Sept.-8-2025-Regular-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2025-09-22",
+     "type": "Special",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Sept.-22-2025-Special-Meeting-Minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Sept.-22-2025-Special-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2025-10-13",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Oct.-13-2025-Regular-Meeting-Minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Oct.-13-2025-Regular-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2025-10-27",
+     "type": "Special",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Oct.-27-2025-Special-Meeting-minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Oct.-27-2025-Special-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2025-11-10",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": null,
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Nov.-10-2025-Regular-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2025-11-10",
+     "type": "Special",
+     "agenda": null,
+     "minutes": null,
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Nov.-10-2025-Special-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2025-12-15",
+     "type": "Special",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Dec.-15-2025-Special-Meeting-Minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Dec.-15-2025-Special-Meeting-Minutes-signed.pdf"
+    },
+    {
+     "date": "2026-01-12",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Jan.-12-2026-Regular-Meeting-Minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Jan.-12-2026-Regular-Meeting-Minutes-signed.pdf"
+    },
+    {
+     "date": "2026-01-26",
+     "type": "Special",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Jan.-26-2026-Special-Meeting-Minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Jan.-26-2026-Special-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2026-02-09",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Feb.-9-2026-Regular-Meeting-Minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Feb.-9-2026-Regular-Meeting-Minutes-signed.pdf"
+    },
+    {
+     "date": "2026-02-23",
+     "type": "Workshop",
+     "agenda": null,
+     "minutes": null,
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Feb.-23-2026-Work-Session-Agenda.pdf"
+    },
+    {
+     "date": "2026-03-23",
+     "type": "Special",
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/March-23-2026-Special-Meeting-Agenda.pdf",
+     "minutes": null,
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/March-23-2026-Special-Meeting-Agenda.pdf"
+    },
+    {
+     "date": "2026-04-13",
+     "type": "Regular",
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/April-13-2026-Regular-Meeting-Agenda.pdf",
+     "minutes": null,
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/April-13-2026-Regular-Meeting-Agenda.pdf"
+    },
+    {
+     "date": "2026-04-24",
+     "type": "Other",
+     "agenda": null,
+     "minutes": null,
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/April-24-2026-LCSD-and-LCEA-Negotiations-1.pdf"
+    },
+    {
+     "date": "2026-04-27",
+     "type": "Workshop",
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/April-27-2026-Work-Session-Agenda.pdf",
+     "minutes": null,
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/April-27-2026-Work-Session-Packet.pdf"
+    },
+    {
+     "date": "2026-05-08",
+     "type": "Other",
+     "agenda": null,
+     "minutes": null,
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-8-2026-LCSD-and-AFSCME-Negotiations.pdf"
+    },
+    {
+     "date": "2026-05-11",
+     "type": "Regular",
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-11-2026-Regular-Meeting-Agenda.pdf",
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-11-2026-Regular-Meeting-Minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-11-2026-Regular-Meeting-Packet-1.pdf"
+    },
+    {
+     "date": "2026-05-26",
+     "type": "Special",
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-26-2026-Special-Meeting-Agenda-1.pdf",
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-26-2026-Special-Meeting-Minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-26-2026-Special-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2026-06-08",
+     "type": "Regular",
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/June-8-2026-Regular-Meeting-Agenda.pdf",
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/June-8-2026-regular-Meeting-Minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/June-8-2026-Regular-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2026-06-22",
+     "type": "Special",
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/June-22-2026-Special-Meeting-Agenda.pdf",
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/June-22-2026-Special-Meeting-Minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/June-22-2026-Special-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2026-08-10",
+     "type": "Regular",
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/07/Aug.-10-2026-Regular-Meeting-Agenda.pdf",
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/07/Aug.-10-2026-Regular-Meeting-minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/07/Aug.-10-2026-Regular-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2026-09-14",
+     "type": "Regular",
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/09/Sept.-14-2026-Regular-Meeting-Agenda.pdf",
+     "minutes": null,
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/09/Sept.-14-2026-Regular-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2026-09-28",
+     "type": "Special",
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/09/Sept.-28-2026-Special-Meeting-Agenda.pdf",
+     "minutes": null,
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/09/Sept.-28-2026-Special-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2026-10-12",
+     "type": "Regular",
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/09/Oct.-12-2026-Regular-Meeting-Agenda.pdf",
+     "minutes": null,
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/09/Oct.-12-2026-Regular-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2026-10-15",
+     "type": "Special",
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/10/Oct.-15-2026-Special-Meeting-Agenda.pdf",
+     "minutes": null,
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/10/Oct.-15-2026-Special-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2026-10-26",
+     "type": "Special",
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/10/Oct.-26-2026-Special-Meeting-Agenda.pdf",
+     "minutes": null,
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/10/Oct.-26-2026-Special-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2026-11-09",
+     "type": "Regular",
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/10/Nov.-9-2026-Regular-Meeting-Agenda.pdf",
+     "minutes": null,
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/10/Nov.-9-2026-Regular-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2026-11-10",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Nov.-10-2026-Regular-Meeting-minutes-signed-1.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Nov.-10-2026-Regular-Meeting-minutes-signed-1.pdf"
+    },
+    {
+     "date": "2026-11-10",
+     "type": "Special",
+     "agenda": null,
+     "minutes": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Nov.-10-2026-Special-Meeting-minutes-signed.pdf",
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/05/Nov.-10-2026-Special-Meeting-minutes-signed.pdf"
+    },
+    {
+     "date": "2026-11-16",
+     "type": "Special",
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/11/Nov.-16-2026-Special-Meeting-Agenda.pdf",
+     "minutes": null,
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/11/Nov.-16-2026-Special-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2026-11-23",
+     "type": "Special",
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/10/Nov.-23-2026-Special-Meeting-Agenda.pdf",
+     "minutes": null,
+     "packet": "https://www.lakecountyschools.net/wp-content/uploads/2026/10/Nov.-23-2026-Special-Meeting-Packet.pdf"
+    },
+    {
+     "date": "2026-11-30",
+     "type": "Special",
+     "agenda": "https://www.lakecountyschools.net/wp-content/uploads/2026/11/Nov.-30-2026-Special-Meeting-Agenda.pdf",
+     "minutes": null,
+     "packet": null
+    }
+   ],
+   "interval": {
+    "start": "2025-07-21",
+    "end": "2026-11-30"
+   },
+   "totals": {
+    "meetings": 35,
+    "agendas": 17,
+    "packets": 34,
+    "minutes": 18
+   },
+   "missing_intervals": [
+    {
+     "start": "2024-12-01",
+     "end": "2025-07-20",
+     "reason": "official page exposes only current year; WordPress media API exposes 2025-07-21 onward"
+    }
+   ],
+   "limit": "Page has no prior-year archive; official wp-json media API recovers 2025-07-21 onward only. 2024-12-01\u20262025-07-20 remains unavailable.",
+   "documents_in_window": 76
+  },
+  {
+   "body_id": "us-co-school-0803180",
+   "name": "Cripple Creek-Victor RE-1",
+   "status": "enumerated_edges_missing",
+   "official_page": "https://ccvschools.com/school-board-agendas/",
+   "page_sha256": "sha256:04b361af1fbd1e26a13982f4d39dc66a499221647796cf13c2da35ae335de93b",
+   "platform": "official WordPress site + official media API",
+   "binding": "official board agenda/minutes pages and official wp-json media index host the PDFs",
+   "document_range": {
+    "start": "2021-07-26",
+    "end": "2024-06-03"
+   },
+   "window_documents": 0,
+   "missing_intervals": [
+    {
+     "start": "2024-12-01",
+     "end": "2024-12-01",
+     "reason": "first indexed meeting is 2024-12-02"
+    },
+    {
+     "start": "2026-11-03",
+     "end": "2026-12-01",
+     "reason": "last indexed meeting is 2026-11-02"
+    }
+   ],
+   "limit": "Official media API recovered 77 meeting PDFs; multiple search terms were needed because the HTML pages are incomplete. No page capture or screening.",
+   "meetings": [
+    {
+     "date": "2024-12-02",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2024/12/Board-Meeting-Minutes-December-2-2024.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2024/11/Electronic-December-2-2024-Board-Packet-1.pdf"
+    },
+    {
+     "date": "2025-01-13",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/02/Board-Meeting-Minutes-January-132025.pdf",
+     "packet": null
+    },
+    {
+     "date": "2025-02-03",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/02/Board-Meeting-Minutes-February-32025.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2025/01/Electronic-Board-Packet-February-3-2025-combined.pdf"
+    },
+    {
+     "date": "2025-02-18",
+     "type": "Special",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/01/February-18-2025-SpecialBoardAgenda.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/02/Board-Meeting-Minutes-Feb-18th-2025.pdf",
+     "packet": null
+    },
+    {
+     "date": "2025-03-03",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/02/March-3rd-2025-BoardAgenda.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/03/Board-Meeting-Minutes-March-32025.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2025/03/Electronic-Board-Packet-March-3-2025.pdf"
+    },
+    {
+     "date": "2025-03-10",
+     "type": "Special",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/02/Special-Meeting-March-10-2025-Board-Agenda.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/03/Special-Board-Meeting-Minutes-March-10-2025.pdf",
+     "packet": null
+    },
+    {
+     "date": "2025-03-11",
+     "type": "Special",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/03/Special-Meeting-March-11-2025-BoardAgenda.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/03/Special-Board-Meeting-Minutes-March-11-2025.pdf",
+     "packet": null
+    },
+    {
+     "date": "2025-03-13",
+     "type": "Special",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/03/Special-Meeting-March-13-2025-Board-Agenda.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/03/Special-Board-Meeting-Minutes-March-13-2025.pdf",
+     "packet": null
+    },
+    {
+     "date": "2025-04-07",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/04/School-Board-Meeting-Minutes-April-72025.pdf",
+     "packet": null
+    },
+    {
+     "date": "2025-05-12",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/06/CCV-School-Board-Regular-Board-Minutes-May-12th-2025.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2025/05/Electronic-Board-Packet-May-12-2025.pdf"
+    },
+    {
+     "date": "2025-06-02",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/05/Agenda-June-2-2025.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/06/Board-Meeting-Minutes-June-22025.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2025/05/Electronic-Board-Packet-June-2-2025.pdf"
+    },
+    {
+     "date": "2025-07-15",
+     "type": "Workshop",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/06/Work-Session-July-15-2025-BoardAgenda.pdf",
+     "minutes": null,
+     "packet": null
+    },
+    {
+     "date": "2025-08-04",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": null,
+     "packet": "https://ccvschools.com/wp-content/uploads/2025/07/Electronic-Board-Packet-August-4-2025.pdf"
+    },
+    {
+     "date": "2025-08-06",
+     "type": "Special",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/07/Special-Session-August-6-2025-Board-Agenda.pdf",
+     "minutes": null,
+     "packet": null
+    },
+    {
+     "date": "2025-08-19",
+     "type": "Workshop",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/08/Work-Session-August-19-2025-Agenda.pdf",
+     "minutes": null,
+     "packet": null
+    },
+    {
+     "date": "2025-09-08",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/08/Board-Agenda-September-8-2025.pdf",
+     "minutes": null,
+     "packet": "https://ccvschools.com/wp-content/uploads/2025/09/Electronic-Board-Packet-September-8-2025-1.pdf"
+    },
+    {
+     "date": "2025-10-06",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/10/Board-Agenda-October-6-2025.pdf",
+     "minutes": null,
+     "packet": "https://ccvschools.com/wp-content/uploads/2025/10/Electronic-Board-Packet-October-6-2025-1.pdf"
+    },
+    {
+     "date": "2025-11-03",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/09/Board-Agenda-November-3-2025.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2025/11/Board-Meeting-Minutes-November-32025.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2025/11/Electronic-Board-Packet-November-3-2025.pdf"
+    },
+    {
+     "date": "2025-12-01",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/11/Board-Agenda-December-1-2025.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2026/01/School-Board-Meeting-Minutes-December-1st-2025.pdf",
+     "packet": null
+    },
+    {
+     "date": "2025-12-11",
+     "type": "Special",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2025/12/Special-Session-December-11-2025-Board-Agenda.docx-Google-Docs.pdf",
+     "minutes": null,
+     "packet": null
+    },
+    {
+     "date": "2026-01-12",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2026/01/School-Board-Minutes-Jan12th-2026.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/01/Electronic-Board-Packet-January-12-2026.pdf"
+    },
+    {
+     "date": "2026-02-02",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2026/02/Feb-2nd-2026-School-Board-Minutes.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/01/Electronic-Board-Packet-February-2-2026.pdf"
+    },
+    {
+     "date": "2026-03-02",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2026/01/March-2-2026-School-Board-Agenda.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2026/04/Board-Meeting-Minutes-March-22026.pdf",
+     "packet": null
+    },
+    {
+     "date": "2026-04-06",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2026/05/Meeting-Minutes-April-6-2026.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/02/Electronic-Board-Packet-April-6-2026.pdf"
+    },
+    {
+     "date": "2026-05-04",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2026/04/Board-Agenda-May-4-2026.pdf",
+     "minutes": null,
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/05/Electronic-Board-Packet-May-42026.pdf"
+    },
+    {
+     "date": "2026-06-01",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2026/06/Board-Agenda-June-1-2026.pdf",
+     "minutes": null,
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/06/Electronic-Board-Packet-June-1-2026.pdf"
+    },
+    {
+     "date": "2026-06-15",
+     "type": "Special",
+     "agenda": null,
+     "minutes": null,
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/06/Electronic-Special-Session-June-15-2026-1.pdf"
+    },
+    {
+     "date": "2026-08-03",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2026/08/Regular-Board-Minutes-August-3rd-2026.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/08/Electronic-Board-Packet-August-3-2026-signed.pdf"
+    },
+    {
+     "date": "2026-08-13",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2026/08/School-Board-Minutes-August-13th-2026.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/07/Electronic-Board-Packet-August-132026.pdf"
+    },
+    {
+     "date": "2026-09-14",
+     "type": "Regular",
+     "agenda": null,
+     "minutes": "https://ccvschools.com/wp-content/uploads/2026/10/Board-Meeting-Minutes-September-142026.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/09/Electronic-Board-Packet-September-14-2026.pdf"
+    },
+    {
+     "date": "2026-10-05",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2026/10/Board-Agenda-October-5-2026.pdf",
+     "minutes": null,
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/10/Electronic-Board-Packet-October-52026.pdf"
+    },
+    {
+     "date": "2026-11-02",
+     "type": "Regular",
+     "agenda": "https://ccvschools.com/wp-content/uploads/2026/10/Board-Agenda-November-2-2026.pdf",
+     "minutes": "https://ccvschools.com/wp-content/uploads/2026/11/Regular-Board-Minutes-November-2nd2026.pdf",
+     "packet": "https://ccvschools.com/wp-content/uploads/2026/10/Electronic-Board-Packet-November-2-2026.pdf"
+    }
+   ],
+   "interval": {
+    "start": "2024-12-02",
+    "end": "2026-11-02"
+   },
+   "totals": {
+    "meetings": 32,
+    "agendas": 19,
+    "minutes": 21,
+    "packets": 20
+   },
+   "documents_in_window": 77
+  },
+  {
+   "body_id": "us-co-school-0804650",
+   "name": "Hoehne Reorganized 3",
+   "status": "blocked_external_robots",
+   "official_page": "https://www.hoehnesd.org/36766_1",
+   "page_sha256": "sha256:e6439ded7877fb3cfac64bcfd220477a373bbfcf341cb8e570fa5f029f87495c",
+   "platform": "ParentSquare file host",
+   "binding": "official board page links 37 agenda PDFs on files.smartsites.parentsquare.com",
+   "observed_documents": 61,
+   "window_documents": 61,
+   "robots": "files.smartsites.parentsquare.com robots.txt: User-agent * Disallow /",
+   "missing_intervals": [
+    {
+     "start": "2024-12-01",
+     "end": "2026-12-01",
+     "reason": "external file host disallows all crawling"
+    }
+   ],
+   "limit": "Only the official page and links were observed; no document fetched."
+  },
+  {
+   "body_id": "us-co-school-0802310",
+   "name": "Ault-Highland RE-9",
+   "status": "blocked_http_403",
+   "official_page": "https://www.weldre9.org/board-of-education/",
+   "page_sha256": null,
+   "http": 403,
+   "missing_intervals": [
+    {
+     "start": "2024-12-01",
+     "end": "2026-12-01",
+     "reason": "board pages return HTTP 403 to this agent"
+    }
+   ],
+   "limit": "No official board archive reachable; news article is not an index."
+  }
+ ]
+}

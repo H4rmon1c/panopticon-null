@@ -1,0 +1,2098 @@
+{
+ "schema_version": "pnull-school-platform-scan-v1",
+ "retrieved_at": "2026-12-03T00:00:00Z",
+ "note": "Homepage platform-link scan of 94 reachable school leads. Platform links are candidates, not review approvals.",
+ "rows": [
+  {
+   "jurisdiction_ref": "us-co-school-0801920",
+   "name": "Academy 20",
+   "url": "https://www.asd20.org/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://directory.asd20.org/district/teams/board-of-education",
+     "text": "Directory"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0801980",
+   "name": "Agate 300",
+   "url": "https://www.agateschools.net/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802220",
+   "name": "Arickaree R-2",
+   "url": "https://www.arickaree.org/",
+   "platforms": [
+    {
+     "url": "https://drive.google.com/file/d/1Ezpk-z7rvCqUQDS-wA1oMNOFq1mnbl2D/view?usp=sharing",
+     "text": "Bison Athletics - Sports Paperwork - Arickaree Athletics Packet",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1tMNGUQ071Nyeyy_IQ_wMvZRdAwc-IyOF/view?usp=sharing",
+     "text": "Bison Athletics - Sports Paperwork - CHSAA REQUIRED Sports Physical Provider For",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1dzK8ug4OqjNcOTv3fpTkmnCdVC411IAd/view?usp=sharing",
+     "text": "Bison Athletics - Sports Paperwork - Pre-evaluation/Medical History Parent & Pro",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1Pw65m8HJY7n4_GekJyHtPeiEo3F5WwpD/view?usp=drive_link",
+     "text": "Bison Athletics - Sports Paperwork - Athletes with Disabilities Form",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1ESfvkWKYDqtEApcYNBLXuGaPDubTKG0G/view?usp=sharing",
+     "text": "Bison Athletics - Sports Paperwork - Spanish - Arickaree Athletics Packet",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1Pbe7JhjjqekA2R0jZLKTZDi9ZFp4S4W1/view?usp=drive_link",
+     "text": "Bison Athletics - Sports Paperwork - Spanish - CHSAA REQUIRED Sports Physical Pr",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1xheP619iDQe30frgh1Hq-VUvRwv2G6a7/view?usp=sharing",
+     "text": "Bison Athletics - Sports Paperwork - Spanish - Pre-evaluation/Medical History Pa",
+     "host": "drive.google.com"
+    }
+   ],
+   "board_links": [
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/School%7CBoard%20of%20Education",
+     "text": "School - Board of Education"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/School%7CBoard%20of%20Education",
+     "text": "School - Go to Board of Education..."
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/School%7CBoard%20of%20Education%3E%3EBoard%20Minutes",
+     "text": "School - Board of Education - Board Minutes"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education",
+     "text": "Board of Education"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education",
+     "text": "Board of Education"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education",
+     "text": "Go to Board of Education..."
+    },
+    {
+     "url": "https://arickaree.org/vimages/shared/vnews/stories/5b9a818335e71/SB.jpg",
+     "text": "Board of Education - Board Members"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Minutes",
+     "text": "Board of Education - Board Minutes"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Minutes",
+     "text": "Board of Education - Go to Board Minutes..."
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Minutes%3E%3E2026-2027",
+     "text": "Board of Education - Board Minutes - 2026-2027"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Minutes%3E%3E2025-2026",
+     "text": "Board of Education - Board Minutes - 2025-2026"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Minutes%3E%3E2024-2025",
+     "text": "Board of Education - Board Minutes - 2024-2025"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Minutes%3E%3E2023-2024",
+     "text": "Board of Education - Board Minutes - 2023-2024"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Minutes%3E%3E2022-2023",
+     "text": "Board of Education - Board Minutes - 2022-2023"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Minutes%3E%3E2021-2022",
+     "text": "Board of Education - Board Minutes - 2021-2022"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Minutes%3E%3E2020-2021",
+     "text": "Board of Education - Board Minutes - 2020-2021"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Minutes%3E%3E2019-2020",
+     "text": "Board of Education - Board Minutes - 2019-2020"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Minutes%3E%3E2018-2019",
+     "text": "Board of Education - Board Minutes - 2018-2019"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Minutes%3E%3E2017-2018",
+     "text": "Board of Education - Board Minutes - 2017-2018"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Minutes%3E%3E2016-2017",
+     "text": "Board of Education - Board Minutes - 2016-2017"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Policies",
+     "text": "Board of Education - Board Policies"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Policies",
+     "text": "Board of Education - Go to Board Policies..."
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Policies%3E%3ESection%20A%3A%20Foundations%20and%20Basic%20Commitments",
+     "text": "Board of Education - Board Policies - Section A: Foundations and Basic Commitmen"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Policies%3E%3ESection%20B%3A%20School%20Board%20Governance%20and%20Operations",
+     "text": "Board of Education - Board Policies - Section B: School Board Governance and Ope"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Policies%3E%3ESection%20C%3A%20General%20School%20Administration",
+     "text": "Board of Education - Board Policies - Section C: General School Administration"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Policies%3E%3ESection%20D%3A%20Fiscal%20Management",
+     "text": "Board of Education - Board Policies - Section D: Fiscal Management"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Policies%3E%3ESection%20E%3A%20Support%20Services",
+     "text": "Board of Education - Board Policies - Section E: Support Services"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Policies%3E%3ESection%20F%3A%20Facilities%20Planning%20and%20Development",
+     "text": "Board of Education - Board Policies - Section F: Facilities Planning and Develop"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Policies%3E%3ESection%20G%3A%20Personnel",
+     "text": "Board of Education - Board Policies - Section G: Personnel"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Policies%3E%3ESection%20H%3A%20Negotiations",
+     "text": "Board of Education - Board Policies - Section H: Negotiations"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Policies%3E%3ESection%20I%3A%20Instruction",
+     "text": "Board of Education - Board Policies - Section I: Instruction"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Policies%3E%3ESection%20J%3A%20Students",
+     "text": "Board of Education - Board Policies - Section J: Students"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Policies%3E%3ESection%20K%3A%20School%20Community-Home%20Relations",
+     "text": "Board of Education - Board Policies - Section K: School Community-Home Relations"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Policies%3E%3ESection%20L%3A%20Educational%20Agency%20Relations",
+     "text": "Board of Education - Board Policies - Section L: Educational Agency Relations"
+    },
+    {
+     "url": "https://www.arickaree.org/vnews/display.v/ART/6851f3caddb69",
+     "text": "Board Meeting Agenda November 9, 2026, Monday"
+    },
+    {
+     "url": "https://www.arickaree.org/vcalendar/?FROMPAGE=View_Event&Event_ID=2891",
+     "text": "6pm School Board Meeting All Day"
+    },
+    {
+     "url": "https://www.arickaree.org/vcalendar/?FROMPAGE=View_Event&Event_ID=2890",
+     "text": "Accountability Meeting 5:15pm All Day"
+    }
+   ],
+   "http": 0,
+   "state": "platform_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802260",
+   "name": "Arriba-Flagler C-20",
+   "url": "https://www.af20.net/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802310",
+   "name": "Ault-Highland RE-9",
+   "url": "https://www.weldre9.org/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://www.weldre9.org/apps/news/article/2102778?categoryId=24795",
+     "text": "Weld Re-9 School Board President Receives CASB McGuffey Award"
+    },
+    {
+     "url": "https://www.weldre9.org/apps/events/2026/11/17/61690868/?REC_ID=61690868&id=0",
+     "text": "Board of Education Meeting meet.google.com/ybh-stng-vgn"
+    },
+    {
+     "url": "https://www.weldre9.org/apps/events/2026/10/27/60732223/?REC_ID=60732223&id=0",
+     "text": "Board of Education Meeting meet.google.com/dne-xitq-vun"
+    },
+    {
+     "url": "https://www.weldre9.org/apps/events/2026/9/22/55522952/?REC_ID=55522952&id=0",
+     "text": "Board of Education Meeting meet.google.com/zen-uwvt-nks"
+    },
+    {
+     "url": "https://www.weldre9.org/apps/events/2026/8/25/51428992/?REC_ID=51428992&id=0",
+     "text": "Board of Education Meeting meet.google.com/oyp-kxmr-knv"
+    },
+    {
+     "url": "https://www.weldre9.org/apps/events/2026/7/28/48884306/?REC_ID=48884306&id=0",
+     "text": "Board of Education Meeting meet.google.com/fzv-fnqd-igx"
+    },
+    {
+     "url": "https://www.weldre9.org/apps/events/2026/12/7/52842689/?REC_ID=52842689&id=1",
+     "text": "StuCo Meeting"
+    },
+    {
+     "url": "https://www.weldre9.org/apps/events/2026/12/9/60824485/?REC_ID=60824485&id=1",
+     "text": "PTO Meeting"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802430",
+   "name": "Bennett 29J",
+   "url": "https://www.bsd29j.com/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "javascript:;",
+     "text": "Board"
+    },
+    {
+     "url": "https://www.bsd29j.com/apps/pages/index.jsp?uREC_ID=1300858&type=d&pREC_ID=1506312",
+     "text": "Agendas & Minutes"
+    },
+    {
+     "url": "https://www.bsd29j.com/apps/pages/index.jsp?uREC_ID=1300858&type=d&pREC_ID=1506309",
+     "text": "Board Meetings"
+    },
+    {
+     "url": "https://www.bsd29j.com/apps/pages/index.jsp?uREC_ID=1300858&type=d&pREC_ID=2163059",
+     "text": "Board Meeting Recordings"
+    },
+    {
+     "url": "https://www.bsd29j.com/apps/pages/index.jsp?uREC_ID=1300858&type=d&pREC_ID=1506319",
+     "text": "Board Members"
+    },
+    {
+     "url": "https://www.bsd29j.com/apps/pages/index.jsp?uREC_ID=1298375&type=d&pREC_ID=1504036",
+     "text": "Board Policies"
+    },
+    {
+     "url": "https://www.bsd29j.com/apps/pages/index.jsp?uREC_ID=1300858&type=d&pREC_ID=2211601",
+     "text": "Board News & Notices"
+    },
+    {
+     "url": "https://ed.cde.state.co.us/coloradoliteracy/datareportinganddashboard/literacycurriculumtransparency",
+     "text": ""
+    },
+    {
+     "url": "https://www.bsd29j.com/apps/pages/index.jsp?uREC_ID=1300858&type=d&pREC_ID=1506312",
+     "text": "School Board"
+    },
+    {
+     "url": "https://www.bsd29j.com/apps/pages/index.jsp?uREC_ID=1300858&type=d&pREC_ID=1506312",
+     "text": "Board"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802730",
+   "name": "Calhan RJ-1",
+   "url": "https://www.calhanschool.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802760",
+   "name": "Campo RE-6",
+   "url": "https://www.campok12.org/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://www.campok12.org/school-board",
+     "text": "School Board"
+    },
+    {
+     "url": "https://www.campok12.org/school-board",
+     "text": "School Board"
+    },
+    {
+     "url": "https://www.campok12.org/school-board",
+     "text": "School Board"
+    },
+    {
+     "url": "https://www.campok12.org/school-board",
+     "text": "Board Minutes"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0802880",
+   "name": "Cheraw 31",
+   "url": "https://www.cheraw.k12.co.us/",
+   "platforms": [
+    {
+     "url": "https://drive.google.com/file/d/13CGUerU0k_MBIsgcv7U68hYrp9LQh62J/view",
+     "text": "Please click here!",
+     "host": "drive.google.com"
+    }
+   ],
+   "board_links": [
+    {
+     "url": "https://www.cheraw.k12.co.us/en-US/pages/b0a30143-6e03-4641-a763-6ddf17599a30",
+     "text": "Board of Education"
+    },
+    {
+     "url": "https://ed.cde.state.co.us/coloradoliteracy/datareportinganddashboard/literacycurriculumtransparency",
+     "text": "Literacy Curriculum Transparency - Colorado Read Act"
+    },
+    {
+     "url": "https://www.cheraw.k12.co.us/en-US/pages/b0a30143-6e03-4641-a763-6ddf17599a30",
+     "text": "Board of Education"
+    }
+   ],
+   "http": 0,
+   "state": "platform_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803000",
+   "name": "Clear Creek RE-1",
+   "url": "https://www.ccsdre1.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803030",
+   "name": "Plateau Valley 50",
+   "url": "https://www.pvsd50.org/",
+   "platforms": [
+    {
+     "url": "https://drive.google.com/drive/folders/1nmYAyv1zSJS_q7K-3Cm58R-ZNR24hS9u",
+     "text": "2026 Board Agendas",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1pv-BqOATGEveFAeS_dJVS_KG_efwjVd7/view?usp=sharing",
+     "text": "Lunch Menu",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1naD1jnVd0nOE5vC10PPkGnpySOhvwOoV/view?usp=sharing",
+     "text": "JR/SR High Handbook",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/14YcTwaKbkh_-foa6oj_Vwa8R1b3fu6YF/view",
+     "text": "Elementary Handbook",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1ncr5ctM_90p73EGSd7803qANzr_4HDkS/view",
+     "text": "2026-27 Supply List",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1Ol1yK3kw_BdmIaD5muuLaKeh0CvxLaEt/view?usp=sharing",
+     "text": "Plateau Valley Online Program Handbook",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/drive/folders/1nmYAyv1zSJS_q7K-3Cm58R-ZNR24hS9u?usp=drive_link",
+     "text": "2026",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/drive/folders/1Csd4GPwDVeZl26wIh7NXbl6t4EnFuFLM?usp=drive_link",
+     "text": "2025",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/drive/folders/1qDWEdwuzVeSllE036AGRhKLRUqYyF3UP?usp=drive_link",
+     "text": "2024",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/drive/folders/1hFJx0rFf9yZ47ecokmnahY32DmUiyvRk?usp=drive_link",
+     "text": "2023",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/drive/folders/1N5JCEmr8f0kIrHsFy8YMj90DIqDTtDqB?usp=drive_link",
+     "text": "2022",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1IEcHnNKs306O7CgfAGhoDBFlOjxMdkyr/view?usp=sharing",
+     "text": "https://drive.google.com/file/d/1IEcHnNKs306O7CgfAGhoDBFlOjxMdkyr/view?usp=shari",
+     "host": "drive.google.com"
+    }
+   ],
+   "board_links": [
+    {
+     "url": "https://www.pvsd50.org/en-US/pages/3c5d81e8-c3ce-473a-8697-e341df0f6337",
+     "text": "School Board"
+    },
+    {
+     "url": "https://www.pvsd50.org/en-US/pages/3c5d81e8-c3ce-473a-8697-e341df0f6337",
+     "text": "School Board"
+    }
+   ],
+   "http": 0,
+   "state": "platform_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803120",
+   "name": "Cotopaxi RE-3",
+   "url": "https://www.cotopaxire3.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803150",
+   "name": "Creede School District",
+   "url": "https://www.creedek12.net/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803180",
+   "name": "Cripple Creek-Victor RE-1",
+   "url": "https://ccvschools.com/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://ccvschools.com/district-policies/",
+     "text": "Board of Education Policies"
+    },
+    {
+     "url": "https://ccvschools.com/school-board/",
+     "text": "SCHOOL BOARD"
+    },
+    {
+     "url": "https://ccvschools.com/cc-v-school-board-directory/",
+     "text": "School Board Directory"
+    },
+    {
+     "url": "https://ccvschools.com/school-board-minutes/",
+     "text": "School Board Minutes"
+    },
+    {
+     "url": "https://ccvschools.com/school-board-vide/",
+     "text": "School Board Video"
+    },
+    {
+     "url": "https://ccvschools.com/school-board-agendas/",
+     "text": "School Board Agendas"
+    },
+    {
+     "url": "https://ccvschools.com/2026/10/28/school-board-work-session-tuesday-april-29th-2025/",
+     "text": "Community\u2026"
+    },
+    {
+     "url": "https://ccvschools.com/2026/10/28/school-board-work-session-tuesday-april-29th-2025/",
+     "text": "School Board Meeting on Monday, Nov 2nd 2026."
+    },
+    {
+     "url": "https://ccvschools.com/2026/10/28/school-board-work-session-tuesday-april-29th-2025/",
+     "text": "28 Oct 2026 28 Oct 2026"
+    },
+    {
+     "url": "https://ccvschools.com/2026/10/28/school-board-work-session-tuesday-april-29th-2025/",
+     "text": "Board Agenda November 2nd 2026Download Electronic Board Packet November 2, 2026D"
+    },
+    {
+     "url": "https://ccvschools.com/2026/02/10/ccvs-mission-vision-and-values/",
+     "text": "As the new School Board settles into place, we thought it appropriate to send ou"
+    },
+    {
+     "url": "https://ed.cde.state.co.us/coloradoliteracy/datareportinganddashboard/literacycurriculumtransparency",
+     "text": ""
+    },
+    {
+     "url": "https://ccvschools.com/2026/10/28/school-board-work-session-tuesday-april-29th-2025/",
+     "text": "School Board Meeting on Monday, Nov 2nd 2026."
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803210",
+   "name": "Crowley County RE-1-J",
+   "url": "https://www.cck12.net/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803240",
+   "name": "De Beque 49JT",
+   "url": "https://www.dbschools.org/",
+   "platforms": [
+    {
+     "url": "https://drive.google.com/drive/folders/17bfXAQ3X4dwq6k2gceaaS6vYHEyg2ree?usp=sharing",
+     "text": "https://drive.google.com/drive/folders/17bfXAQ3X4dwq6k2gceaaS6vYHEyg2ree?usp=sha",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1sK7EPSfiOIyQUnSz62dcgVY8qe9-Jiqz/view?usp=drive_link",
+     "text": "25-26 School Profile",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1oHKhfUBKsnjgMg_P5jTCY_HDX0dTKcn4/view?usp=sharing",
+     "text": "Breakfast Menu",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1zqfFlpO6zEMLt0qyuuLLXWmMsivUWOvf/view?usp=sharing",
+     "text": "Lunch Menu",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/19ZWhSuKb3TkrAIf-SlkHGSLU7wTAFNxh/view?usp=drive_link",
+     "text": "File: AC-E-1- Nondiscrimination/Equal Opportunity",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1hblVmWfP0l2fOgaownlMhgEYQ7dS_y63/view?usp=sharing",
+     "text": "Board of Education Resolution",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1X05v_LPmgqgjgrFpBPv2yj0cRxjdZTpZ/view?usp=drive_link",
+     "text": "Justice Engaged Youth",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://policies.boardbook.org/casb/browse/debeque-casb",
+     "text": "https://policies.boardbook.org/casb/browse/debeque-casb",
+     "host": "policies.boardbook.org"
+    },
+    {
+     "url": "https://drive.google.com/drive/folders/1K8y-CI5YGoQ5K6-7SJfJWm4fc32ZRzPi?usp=sharing",
+     "text": "Title 9 Refresher Training",
+     "host": "drive.google.com"
+    }
+   ],
+   "board_links": [
+    {
+     "url": "https://www.dbschools.org/en-US/pages/28517d02-6b15-4d36-914c-e34baedf9de8",
+     "text": "School Board"
+    },
+    {
+     "url": "https://www.dbschools.org/en-US/pages/28517d02-6b15-4d36-914c-e34baedf9de8",
+     "text": "School Board"
+    }
+   ],
+   "http": 0,
+   "state": "platform_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803300",
+   "name": "Upper Rio Grande School District C-7",
+   "url": "https://www.dncsd.org/",
+   "platforms": [
+    {
+     "url": "https://drive.google.com/file/d/1ujNz_sRCFXiMyDmDyLWCd9Hzg-y6W1cC/view?usp=sharing",
+     "text": "District Strategic Plan",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1ujNz_sRCFXiMyDmDyLWCd9Hzg-y6W1cC/view?usp=sharing",
+     "text": "District Strategic Plan",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1ujNz_sRCFXiMyDmDyLWCd9Hzg-y6W1cC/view?usp=sharing",
+     "text": "District Strategic Plan",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1ujNz_sRCFXiMyDmDyLWCd9Hzg-y6W1cC/view?usp=sharing",
+     "text": "District Strategic Plan",
+     "host": "drive.google.com"
+    }
+   ],
+   "board_links": [],
+   "http": 0,
+   "state": "platform_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803330",
+   "name": "Delta County 50(J)",
+   "url": "https://www.deltaschools.com/",
+   "platforms": [
+    {
+     "url": "https://drive.google.com/file/d/1JwzISlor2xds-ULHM0eoj3gaGSrAEmnX/view?usp=drive_link",
+     "text": "STAR Day Brings District Educators Together",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1bsBnKDye_WdrhftIHfdqoB_EgIenfEvX/view?usp=drive_link",
+     "text": "A Seat At The Table: North Fork Students Show What Inclusion Looks Like",
+     "host": "drive.google.com"
+    }
+   ],
+   "board_links": [],
+   "http": 0,
+   "state": "platform_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803390",
+   "name": "Dolores RE-4a",
+   "url": "https://doloresschools.org/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://doloresschools.org/school-board/",
+     "text": "School Board"
+    },
+    {
+     "url": "https://doloresschools.org/board-agenda-minutes/",
+     "text": "Board Meetings/ Attend Via Zoom"
+    },
+    {
+     "url": "https://doloresschools.org/community-input-meeting-developing-a-new-mission-statement/",
+     "text": ""
+    },
+    {
+     "url": "https://doloresschools.org/community-input-meeting-developing-a-new-mission-statement/",
+     "text": "Community Input Meeting: Developing a new Mission Statement"
+    },
+    {
+     "url": "https://doloresschools.org/community-input-meeting-developing-a-new-mission-statement/",
+     "text": "Read More"
+    },
+    {
+     "url": "https://doloresschools.org/school-board/",
+     "text": "School Board"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803480",
+   "name": "Durango 9-R",
+   "url": "https://www.durangoschools.org/",
+   "platforms": [
+    {
+     "url": "https://durango-schools.community.diligentoneplatform.com/Portal/Default.aspx",
+     "text": "School Board Work Session is Dec. 1",
+     "host": "durango-schools.community.diligentoneplatform.com"
+    }
+   ],
+   "board_links": [
+    {
+     "url": "https://www.durangoschools.org/apps/pages/index.jsp?uREC_ID=458611&type=d&pREC_ID=1000450",
+     "text": "Board of Education"
+    },
+    {
+     "url": "https://www.durangoschools.org/apps/pages/index.jsp?uREC_ID=459019&type=d&pREC_ID=2716695",
+     "text": "Abre Student Dashboard"
+    },
+    {
+     "url": "https://www.durangoschools.org/apps/news/article/2257178?categoryId=7036",
+     "text": "Durango School Board honors Native American Heritage Month as districtwide celeb"
+    },
+    {
+     "url": "https://www.durangoschools.org/apps/events/2026/12/1/48010328/?REC_ID=48010328&id=0",
+     "text": "Board of Education Work Session"
+    },
+    {
+     "url": "https://www.durangoschools.org/apps/events/2026/12/8/48189251/?REC_ID=48189251&id=0&d=2026-12-8",
+     "text": "Sustainability Committee Meeting"
+    }
+   ],
+   "http": 0,
+   "state": "platform_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803510",
+   "name": "Eads RE-1",
+   "url": "https://www.eadseagles.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803600",
+   "name": "Eaton RE-2",
+   "url": "https://www.eaton.k12.co.us/",
+   "platforms": [
+    {
+     "url": "https://drive.google.com/file/d/1N8ZqR4vPx2vbG95U5YJtl-JB1tXVRj9o/view?usp=sharing",
+     "text": "CORA Request",
+     "host": "drive.google.com"
+    }
+   ],
+   "board_links": [
+    {
+     "url": "https://www.eaton.k12.co.us/apps/pages/index.jsp?uREC_ID=4456383&type=d&pREC_ID=2718433",
+     "text": "Board of Education"
+    },
+    {
+     "url": "https://www.eaton.k12.co.us/apps/pages/index.jsp?uREC_ID=4456383&type=d&pREC_ID=2718433",
+     "text": "Board of Education"
+    },
+    {
+     "url": "https://www.eaton.k12.co.us/apps/events/2026/12/14/42934918/?REC_ID=42934918&id=0&d=2026-12-14",
+     "text": "Board of Education Meeting"
+    }
+   ],
+   "http": 0,
+   "state": "platform_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803630",
+   "name": "Edison 54 JT",
+   "url": "https://www.edison54jt.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803690",
+   "name": "Elbert 200",
+   "url": "https://www.elbertschool.org/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/5470cd28e4b011a1687710e7/1420153277774-SGT8KOQJ7FKICOTU5RX3/favicon.ico?format=100w",
+     "text": "/* latin */ @font-face { font-family: 'Josefin Slab'; font-style: italic; font-w"
+    },
+    {
+     "url": "https://www.elbertschool.org/school-board",
+     "text": "School Board"
+    },
+    {
+     "url": "https://www.elbertschool.org/school-board-policies",
+     "text": "Policies"
+    },
+    {
+     "url": "https://www.elbertschool.org/school-board",
+     "text": "School Board"
+    },
+    {
+     "url": "https://www.elbertschool.org/school-board-policies",
+     "text": "Policies"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803720",
+   "name": "Elizabeth School District",
+   "url": "https://www.elizabethschooldistrict.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803780",
+   "name": "Englewood 1",
+   "url": "https://www.englewoodschools.net/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803840",
+   "name": "Park County RE-2",
+   "url": "https://www.parkcountyre2.org/",
+   "platforms": [
+    {
+     "url": "https://drive.google.com/file/d/19-tDg-X7oiLAxA27JG5liIQSXvd716nb/view?usp=drive_link",
+     "text": "Food Menus",
+     "host": "drive.google.com"
+    }
+   ],
+   "board_links": [
+    {
+     "url": "https://www.parkcountyre2.org/en-US/pages/e7304c02-25c7-4bfb-abc4-7273b56a22c5",
+     "text": "Board of Education"
+    }
+   ],
+   "http": 0,
+   "state": "platform_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803930",
+   "name": "Frenchman RE-3",
+   "url": "https://www.flemingschools.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0803960",
+   "name": "Fremont RE-2",
+   "url": "https://www.re-2.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804020",
+   "name": "Weld Re-8 Schools",
+   "url": "https://www.weld8.org/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://www.weld8.org/apps/pages/index.jsp?uREC_ID=4472576&type=d",
+     "text": "Board of Education"
+    },
+    {
+     "url": "https://www.weld8.org/apps/pages/index.jsp?uREC_ID=1186602&type=d&pREC_ID=1823882",
+     "text": "District Accountability Committee (DAC) Meeting Information"
+    },
+    {
+     "url": "https://www.weld8.org/apps/pages/index.jsp?uREC_ID=4472576&type=d&pREC_ID=2749862",
+     "text": "Board of Education"
+    },
+    {
+     "url": "https://www.weld8.org/apps/pages/index.jsp?uREC_ID=4472576&type=d&pREC_ID=2749862",
+     "text": "Board of Education"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804110",
+   "name": "Fowler R-4J",
+   "url": "https://www.fowler.k12.co.us/",
+   "platforms": [
+    {
+     "url": "https://drive.google.com/drive/folders/1RZt8nGGbv7DzDBz4FEqUDH1Ug2Xwtada?usp=sharing",
+     "text": "Menus",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/drive/folders/1RZt8nGGbv7DzDBz4FEqUDH1Ug2Xwtada?usp=sharing",
+     "text": "",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1hKUw7PKzkeT1n-qAf-8TAujualiKTeDW/view?usp=sharing",
+     "text": "District Facilities Map",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/drive/folders/1RZt8nGGbv7DzDBz4FEqUDH1Ug2Xwtada?usp=sharing",
+     "text": "Menus",
+     "host": "drive.google.com"
+    }
+   ],
+   "board_links": [],
+   "http": 0,
+   "state": "platform_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804140",
+   "name": "Sierra Grande R-30",
+   "url": "https://www.sierragrandeschool.net/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804200",
+   "name": "Weld County RE-1",
+   "url": "https://www.wcsdre1.org/en",
+   "platforms": [
+    {
+     "url": "https://drive.google.com/drive/folders/1YX5O1Mzi8sATvLcZV45jIHjGgWZwQj37",
+     "text": "Current Meetings",
+     "host": "drive.google.com"
+    }
+   ],
+   "board_links": [
+    {
+     "url": "https://meet.google.com/gez-cztn-bhw",
+     "text": "Board Meeting Google Meets Link"
+    }
+   ],
+   "http": 0,
+   "state": "platform_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804230",
+   "name": "Gilpin County RE-1",
+   "url": "https://www.gilpin.k12.co.us/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://www.gilpin.k12.co.us/boardofeducation",
+     "text": "Board of Education"
+    },
+    {
+     "url": "https://www.gilpin.k12.co.us/127045_2",
+     "text": "Board of Cooperative Education Services"
+    },
+    {
+     "url": "https://www.gilpin.k12.co.us/boardofeducation",
+     "text": "Board of Education"
+    },
+    {
+     "url": "https://www.gilpin.k12.co.us/127045_2",
+     "text": "Board of Cooperative Education Services"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804260",
+   "name": "Roaring Fork RE-1",
+   "url": "https://www.rfsd.k12.co.us/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://www.rfschools.com/en-US/board-of-education-af2dc6c7",
+     "text": "Board of Education"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804290",
+   "name": "Granada RE-1",
+   "url": "https://www.granadaschools.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804320",
+   "name": "East Grand 2",
+   "url": "https://www.egsd.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804350",
+   "name": "Mesa County Valley 51",
+   "url": "https://www.mesa.k12.co.us/index.cfm",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804440",
+   "name": "Pawnee RE-12",
+   "url": "https://www.pawneeschool.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804530",
+   "name": "Harrison 2",
+   "url": "https://www.hsd2.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804590",
+   "name": "Hayden RE-1",
+   "url": "https://www.haydenschools.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804650",
+   "name": "Hoehne Reorganized 3",
+   "url": "https://www.hoehnesd.org/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://www.hoehnesd.org/36766_1",
+     "text": "Hoehne School Board"
+    },
+    {
+     "url": "https://www.hoehnesd.org/36766_1",
+     "text": "Hoehne School Board"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804680",
+   "name": "Holly RE-3",
+   "url": "https://www.hollyschool.org/",
+   "platforms": [
+    {
+     "url": "https://drive.google.com/file/d/1v49aWIr0apHBj17i-0PQL3LYkGaFGzoe/view?usp=drive_link",
+     "text": "SPORTS FLYER",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1nz7BABF_4aOeM371gl-yWNht1JbsCux7/view?usp=drive_link",
+     "text": "Exhibitor Registration Form",
+     "host": "drive.google.com"
+    }
+   ],
+   "board_links": [],
+   "http": 0,
+   "state": "platform_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804710",
+   "name": "Holyoke RE-1J",
+   "url": "https://www.hcosd.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804740",
+   "name": "Genoa-Hugo C113",
+   "url": "https://www.genoahugo.org/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://www.genoahugo.org/en-US/pages/bc7547eb-af47-4295-89a9-3c1662dfc7f3",
+     "text": "School Board"
+    },
+    {
+     "url": "https://www.genoahugo.org/en-US/pages/bc7547eb-af47-4295-89a9-3c1662dfc7f3",
+     "text": "School Board"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804770",
+   "name": "Ignacio 11 JT",
+   "url": "https://www.ignacioschools.org/",
+   "platforms": [
+    {
+     "url": "https://drive.google.com/file/d/1wBKq6aejDlykOKwL6DqYsT9fw_rM8OSm/view?usp=sharing",
+     "text": "Menu",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1wBKq6aejDlykOKwL6DqYsT9fw_rM8OSm/view?usp=sharing",
+     "text": "Menu",
+     "host": "drive.google.com"
+    }
+   ],
+   "board_links": [],
+   "http": 0,
+   "state": "platform_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804860",
+   "name": "Julesburg RE-1",
+   "url": "https://www.julesburg.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804890",
+   "name": "Karval RE-23",
+   "url": "https://www.karvalschool.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804920",
+   "name": "Weld County School District RE-3J",
+   "url": "https://www.re3j.com/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://www.re3j.com/board",
+     "text": "Board"
+    },
+    {
+     "url": "https://www.re3j.com/board-of-education-policies",
+     "text": "Board of Education Policies"
+    },
+    {
+     "url": "https://www.re3j.com/board-home",
+     "text": "Board Members"
+    },
+    {
+     "url": "https://www.re3j.com/425551_2",
+     "text": "2026-2027 Board Meeting Agendas & Minutes"
+    },
+    {
+     "url": "https://www.re3j.com/218099_2",
+     "text": "ARCHIVED 2025-2026 Board Meeting Agendas/Minutes"
+    },
+    {
+     "url": "https://www.re3j.com/218100_2",
+     "text": "ARCHIVED 2024-2025 Board Meeting Agendas/Minutes"
+    },
+    {
+     "url": "https://re3j.com/218095_2",
+     "text": "School Board Information"
+    },
+    {
+     "url": "https://www.re3j.com/board",
+     "text": "Board"
+    },
+    {
+     "url": "https://www.re3j.com/board-of-education-policies",
+     "text": "Board of Education Policies"
+    },
+    {
+     "url": "https://www.re3j.com/board-home",
+     "text": "Board Members"
+    },
+    {
+     "url": "https://www.re3j.com/425551_2",
+     "text": "2026-2027 Board Meeting Agendas & Minutes"
+    },
+    {
+     "url": "https://www.re3j.com/218099_2",
+     "text": "ARCHIVED 2025-2026 Board Meeting Agendas/Minutes"
+    },
+    {
+     "url": "https://www.re3j.com/218100_2",
+     "text": "ARCHIVED 2024-2025 Board Meeting Agendas/Minutes"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0804980",
+   "name": "Kim Reorganized 88",
+   "url": "https://www.kimk12.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0805190",
+   "name": "Lake County R-1",
+   "url": "https://www.lakecountyschools.net/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://www.lakecountyschools.net/board-of-education/",
+     "text": "Board of Education"
+    },
+    {
+     "url": "https://www.lakecountyschools.net/board-of-education/",
+     "text": "Board of Education Contact Information"
+    },
+    {
+     "url": "https://www.lakecountyschools.net/introduction-to-the-lake-county-school-district-board-of-education/",
+     "text": "Introduction to the Lake County School District Board of Education"
+    },
+    {
+     "url": "https://www.lakecountyschools.net/board-policies/",
+     "text": "Board Policies"
+    },
+    {
+     "url": "https://www.lakecountyschools.net/meetings-and-minutes/",
+     "text": "Meetings and Minutes"
+    },
+    {
+     "url": "https://www.lakecountyschools.net/blog/2026/11/20/lcsd-board-of-education-begins-superintendent-search-for-2027-28/",
+     "text": ""
+    },
+    {
+     "url": "https://www.lakecountyschools.net/blog/2026/11/20/lcsd-board-of-education-begins-superintendent-search-for-2027-28/",
+     "text": "LCSD Board of Education begins Superintendent Search for 2027-28"
+    },
+    {
+     "url": "https://www.lakecountyschools.net/blog/2026/11/19/board-of-education-to-discuss-facilities-planning-road-map/",
+     "text": ""
+    },
+    {
+     "url": "https://www.lakecountyschools.net/blog/2026/11/19/board-of-education-to-discuss-facilities-planning-road-map/",
+     "text": "Board of Education to Discuss Facilities Planning Road Map"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0805250",
+   "name": "Las Animas RE-1",
+   "url": "https://www.la-schools.com/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://www.la-schools.com/school-board",
+     "text": "School Board"
+    },
+    {
+     "url": "https://www.la-schools.com/school-board-home",
+     "text": "School Board Home"
+    },
+    {
+     "url": "https://www.la-schools.com/agendas",
+     "text": "Agendas"
+    },
+    {
+     "url": "https://www.la-schools.com/minutes",
+     "text": "Minutes"
+    },
+    {
+     "url": "https://www.la-schools.com/424451_2",
+     "text": "School Board"
+    },
+    {
+     "url": "https://www.la-schools.com/school-board",
+     "text": "School Board"
+    },
+    {
+     "url": "https://www.la-schools.com/school-board-home",
+     "text": "School Board Home"
+    },
+    {
+     "url": "https://www.la-schools.com/agendas",
+     "text": "Agendas"
+    },
+    {
+     "url": "https://www.la-schools.com/minutes",
+     "text": "Minutes"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0805340",
+   "name": "Lone Star 101",
+   "url": "https://lonestarschool.net/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0805370",
+   "name": "St Vrain Valley RE 1J",
+   "url": "https://www.svvsd.org/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://www.svvsd.org/about/board-of-education/",
+     "text": "Board of Education"
+    },
+    {
+     "url": "https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-december-10/",
+     "text": "Dec 1 Board of Education Member Events for December December 1, 2026 \u2013 \u2013"
+    },
+    {
+     "url": "https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-181/",
+     "text": "Dec 9 Board of Education Regular Meeting December 9, 2026 \u2013 6:00 p.m."
+    },
+    {
+     "url": "https://www.svvsd.org/boardmeetings/board-of-education-study-session-123/",
+     "text": "Dec 16 Board of Education Study Session December 16, 2026 \u2013 6:00 p.m."
+    },
+    {
+     "url": "https://www.svvsd.org/boardmeetings/board-of-education-study-session-121/",
+     "text": "Nov 18 Board of Education Study Session November 18, 2026 \u2013 6:00 p.m."
+    },
+    {
+     "url": "https://www.svvsd.org/boardmeetings/board-of-education-study-session-122/",
+     "text": "Nov 11 Board of Education Study Session November 11, 2026 \u2013 4:30 p.m."
+    },
+    {
+     "url": "https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-180/",
+     "text": "Nov 11 Board of Education Regular Meeting November 11, 2026 \u2013 6:00 p.m."
+    },
+    {
+     "url": "https://svvsd.org/about/board-of-education/board-meetings/",
+     "text": "All Board Meetings"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0805520",
+   "name": "Manzanola 3J",
+   "url": "https://www.manzanola.k12.co.us/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0805610",
+   "name": "Meeker RE1",
+   "url": "https://www.meeker.k12.co.us/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0805760",
+   "name": "Monte Vista C-8",
+   "url": "https://www.monte.k12.co.us/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0805850",
+   "name": "West End RE-2",
+   "url": "https://www.westendschools.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0805910",
+   "name": "South Routt RE 3",
+   "url": "https://www.southroutt.k12.co.us/",
+   "platforms": [
+    {
+     "url": "https://drive.google.com/file/d/1K0bvPKOKTYI9ydjXnWkvgCbq0LTcIDfQ/view?usp=sharing",
+     "text": "26-27 Back to School Flyer",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1vzwoEncDdgEjIGzoMnqiKX3J5fVuy-eP/view?usp=sharing",
+     "text": "Registration Instructions",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1LJH82RRAj0BeI242aIICum2jVTMuQT6i/view?usp=sharing",
+     "text": "26-27 District Calendar",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1Ek4D1_npLlRL7wmqM1vWCF4l-S0f6UmM/view?usp=sharing",
+     "text": "Elementary Supply List",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1MVY3waJiVDYVwuhAY9IptuTJkBtq3k4f/view?usp=sharing",
+     "text": "SOA Registration Instructions",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1yBXMiH6Y08EzMZPtu2OuZf5wrHZNBjKH/view?usp=drive_link",
+     "text": "Community Facilities Presentation",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1xBo-bBjQrBNLxZ06-IpmH0tFmP_4WS98/view?usp=sharing",
+     "text": "2025-26 Back to School Flyer",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1ZGvPbNqTyPO1eOcptJ85uDlzR5exW4eD/view?usp=sharing",
+     "text": "25-26 District Calendar",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1iQwiguOYv4YbaSP4F2dMcpFFMQKO3uA5/view?usp=sharing",
+     "text": "Registration Instructions",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1t5hQORxXPmwYL-8tTcvI6loRvivedawQ/view?usp=sharing",
+     "text": "Elementary Supply List",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1LJH82RRAj0BeI242aIICum2jVTMuQT6i/view?usp=sharing",
+     "text": "26-27 District Calendar",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1QNzYrfyNnZ_8TO_ZGDTJl0KqQH-ahPnq/view?usp=sharing",
+     "text": "Access Directions",
+     "host": "drive.google.com"
+    }
+   ],
+   "board_links": [
+    {
+     "url": "https://www.southroutt.k12.co.us/en-US/pages/43455c2f-e5ae-4db9-9550-ab332dedc8b1",
+     "text": "Board of Education"
+    },
+    {
+     "url": "https://www.southroutt.k12.co.us/en-US/school-board-43455c2f",
+     "text": "Click Here to view BOE Page"
+    },
+    {
+     "url": "https://www.southroutt.k12.co.us/en-US/pages/43455c2f-e5ae-4db9-9550-ab332dedc8b1",
+     "text": "Board of Education"
+    }
+   ],
+   "http": 0,
+   "state": "platform_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0805940",
+   "name": "Otis R-3",
+   "url": "https://www.otisr3.com/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0805970",
+   "name": "Ouray R-1",
+   "url": "https://www.ourayschool.org/",
+   "platforms": [
+    {
+     "url": "https://drive.google.com/file/d/16-Lk8IXI2a9pbrykcubP7i2VuM8fzZH3/view?usp=drive_link",
+     "text": "Open Gym Waiver",
+     "host": "drive.google.com"
+    }
+   ],
+   "board_links": [
+    {
+     "url": "https://www.ourayschool.org/apps/pages/index.jsp?uREC_ID=2126375&type=d&pREC_ID=2156176",
+     "text": "Board of Education"
+    },
+    {
+     "url": "https://www.ourayschool.org/apps/events/2026/12/8/52047998/?REC_ID=52047998&id=0",
+     "text": "PATT Meeting in APAC"
+    },
+    {
+     "url": "https://www.ourayschool.org/apps/events/2026/12/9/63859737/?REC_ID=63859737&id=0",
+     "text": "KURA Public Meeting"
+    }
+   ],
+   "http": 0,
+   "state": "platform_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806000",
+   "name": "Revere School District",
+   "url": "https://www.revereschool.com/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806030",
+   "name": "Plateau RE-5",
+   "url": "https://www.peetzschool.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806060",
+   "name": "Peyton 23 JT",
+   "url": "https://www.peyton.k12.co.us/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806090",
+   "name": "Pritchett RE-3",
+   "url": "https://www.pritchettre3.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806180",
+   "name": "Rangely RE-4",
+   "url": "https://www.rangelyk12.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806210",
+   "name": "Ridgway R-2",
+   "url": "https://www.ridgway.k12.co.us/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806270",
+   "name": "Rocky Ford R-2",
+   "url": "https://www.rockyfordk12.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806300",
+   "name": "Mountain Valley RE 1",
+   "url": "https://mountainvalleyschool.org/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://docs.google.com/document/d/1kdSnNaIYOwPmXnqKE26UGJSX5Rorj63N/edit?usp=sharing&ouid=110755867860457494867&rtpof=true&sd=true",
+     "text": "Agenda"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806330",
+   "name": "Salida R-32",
+   "url": "https://www.salidaschools.com/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806360",
+   "name": "Centennial R-1",
+   "url": "https://www.centennialschool.net/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806390",
+   "name": "Sanford 6J",
+   "url": "https://www.sanfordschools.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806420",
+   "name": "Sangre De Cristo RE-22J",
+   "url": "https://www.sangreschools.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806510",
+   "name": "Hi-Plains R-23",
+   "url": "https://www.hp-patriots.com/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806570",
+   "name": "Silverton 1",
+   "url": "https://www.silvertonschool.org/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://static.parastorage.com/client/pfavico.ico",
+     "text": "--> if (!window.Intl || !window.Intl.Segmenter) { (function() { var script = doc"
+    },
+    {
+     "url": "https://www.silvertonschool.org/partnerships-support/school-board",
+     "text": "School Board"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806600",
+   "name": "Big Sandy 100J",
+   "url": "https://bigsandy100j.com/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://bigsandy100j.com/board-of-education/",
+     "text": "Board of Education"
+    },
+    {
+     "url": "https://bigsandy100j.com/board-policies/",
+     "text": "Board Policies"
+    },
+    {
+     "url": "https://bigsandy100j.com/board-meeting-minutes/",
+     "text": "Board Meeting Minutes"
+    },
+    {
+     "url": "https://bigsandy100j.com/open-board-position/",
+     "text": "Open Board Position"
+    },
+    {
+     "url": "https://ed.cde.state.co.us/coloradoliteracy/datareportinganddashboard/literacycurriculumtransparency",
+     "text": ""
+    },
+    {
+     "url": "https://bigsandy100j.com/board-of-education/",
+     "text": "Board of Education"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806630",
+   "name": "Springfield RE-4",
+   "url": "https://www.spre4.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806720",
+   "name": "Prairie RE-11",
+   "url": "https://www.prairieschool.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806780",
+   "name": "Stratton R-4",
+   "url": "https://www.strattonschools.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806810",
+   "name": "Summit RE-1",
+   "url": "https://www.summitk12.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806840",
+   "name": "Swink 33",
+   "url": "https://www.swinkk12.net/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806870",
+   "name": "Telluride R-1",
+   "url": "https://www.tellurideschool.org/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://www.tellurideschool.org/board",
+     "text": "Board"
+    },
+    {
+     "url": "https://www.tellurideschool.org/aboutboe",
+     "text": "About the Board"
+    },
+    {
+     "url": "https://www.tellurideschool.org/boardmembers",
+     "text": "Board Members"
+    },
+    {
+     "url": "https://www.tellurideschool.org/boardgovernance",
+     "text": "Board Governance"
+    },
+    {
+     "url": "https://www.tellurideschool.org/boardsuperintendentrelationship",
+     "text": "Board/Superintendent Relationship (B/SR)"
+    },
+    {
+     "url": "https://www.tellurideschool.org/boardadministrativepolicies",
+     "text": "Board Administrative Policies"
+    },
+    {
+     "url": "https://www.tellurideschool.org/boardgovernanceandoperations",
+     "text": "School Board Governance & Operations (B)"
+    },
+    {
+     "url": "https://www.tellurideschool.org/boardmeetings",
+     "text": "Board Meetings"
+    },
+    {
+     "url": "https://www.tellurideschool.org/agendasandminutes",
+     "text": "Agendas & Minutes"
+    },
+    {
+     "url": "https://www.tellurideschool.org/boardmeetingarchives",
+     "text": "Archives"
+    },
+    {
+     "url": "https://www.tellurideschool.org/boardelections",
+     "text": "Election Day November 3rd, 2026"
+    },
+    {
+     "url": "https://www.tellurideschool.org/districtaccountability",
+     "text": "District Accountability Meetings"
+    },
+    {
+     "url": "https://www.tellurideschool.org/board",
+     "text": "Board"
+    },
+    {
+     "url": "https://www.tellurideschool.org/aboutboe",
+     "text": "About the Board"
+    },
+    {
+     "url": "https://www.tellurideschool.org/boardmembers",
+     "text": "Board Members"
+    },
+    {
+     "url": "https://www.tellurideschool.org/boardgovernance",
+     "text": "Board Governance"
+    },
+    {
+     "url": "https://www.tellurideschool.org/boardsuperintendentrelationship",
+     "text": "Board/Superintendent Relationship (B/SR)"
+    },
+    {
+     "url": "https://www.tellurideschool.org/boardadministrativepolicies",
+     "text": "Board Administrative Policies"
+    },
+    {
+     "url": "https://www.tellurideschool.org/boardgovernanceandoperations",
+     "text": "School Board Governance & Operations (B)"
+    },
+    {
+     "url": "https://www.tellurideschool.org/boardmeetings",
+     "text": "Board Meetings"
+    },
+    {
+     "url": "https://www.tellurideschool.org/agendasandminutes",
+     "text": "Agendas & Minutes"
+    },
+    {
+     "url": "https://www.tellurideschool.org/boardmeetingarchives",
+     "text": "Archives"
+    },
+    {
+     "url": "https://www.tellurideschool.org/boardelections",
+     "text": "Election Day November 3rd, 2026"
+    },
+    {
+     "url": "https://www.tellurideschool.org/districtaccountability",
+     "text": "District Accountability Meetings"
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806930",
+   "name": "Plainview RE-2",
+   "url": "https://www.plainviewhawks.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0806960",
+   "name": "Trinidad 1",
+   "url": "https://www.tsd1.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0807080",
+   "name": "Huerfano RE-1",
+   "url": "https://huerfano.k12.co.us/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0807110",
+   "name": "Walsh RE-1",
+   "url": "https://www.walsheagles.com/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0807140",
+   "name": "Weldon Valley RE-20(J)",
+   "url": "https://www.weldonvalley.org/",
+   "platforms": [
+    {
+     "url": "https://drive.google.com/file/d/13cvani4STOAcEeojMdaodsx21DRWWyeI/view?usp=sharing",
+     "text": "Booster Club",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1mOY7Hw_Zb5E8LSOdRqT3RZqFNJ_sTphn/view?usp=sharing",
+     "text": "District Calendar",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1IuvywUMkX0keocl_PzMIwa8jyb2BjM60/view?usp=sharing",
+     "text": "26-27 Class Supply List",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1Z7zbCcDMbKdH9MYda63P049mL2KGZwTI/view?usp=sharing",
+     "text": "Out of District Student Registration",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://weldonvalleyschooldistrict.diligent.community/Portal/",
+     "text": "Board of Education Agendas/Minutes",
+     "host": "weldonvalleyschooldistrict.diligent.community"
+    },
+    {
+     "url": "https://go.boarddocs.com/co/weldonvalley/Board.nsf/vpublic?open&id=policies",
+     "text": "Policies",
+     "host": "go.boarddocs.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/13cvani4STOAcEeojMdaodsx21DRWWyeI/view?usp=sharing",
+     "text": "Booster Club",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1mOY7Hw_Zb5E8LSOdRqT3RZqFNJ_sTphn/view?usp=sharing",
+     "text": "District Calendar",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1IuvywUMkX0keocl_PzMIwa8jyb2BjM60/view?usp=sharing",
+     "text": "26-27 Class Supply List",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1Z7zbCcDMbKdH9MYda63P049mL2KGZwTI/view?usp=sharing",
+     "text": "Out of District Student Registration",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://weldonvalleyschooldistrict.diligent.community/Portal/",
+     "text": "Board of Education Agendas/Minutes",
+     "host": "weldonvalleyschooldistrict.diligent.community"
+    },
+    {
+     "url": "https://go.boarddocs.com/co/weldonvalley/Board.nsf/vpublic?open&id=policies",
+     "text": "Policies",
+     "host": "go.boarddocs.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1n65T4KSNxIc8_RLRtAMFG8E5RAq2w6bk/view?usp=sharing",
+     "text": "Meal Menu",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1mOY7Hw_Zb5E8LSOdRqT3RZqFNJ_sTphn/view?usp=sharing",
+     "text": "District Calendar",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1Z7zbCcDMbKdH9MYda63P049mL2KGZwTI/view?usp=sharing",
+     "text": "Out of District Application",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/12R46JCtyrzB1F5B5BjIO5htCzsGC9WUL/view?usp=sharing",
+     "text": "Technology Accessibility Statement",
+     "host": "drive.google.com"
+    }
+   ],
+   "board_links": [
+    {
+     "url": "https://www.weldonvalley.org/apps/pages/index.jsp?uREC_ID=4436583&type=d&pREC_ID=2678208",
+     "text": "Board of Education Members"
+    },
+    {
+     "url": "https://www.weldonvalley.org/apps/pages/index.jsp?uREC_ID=4436583&type=d&pREC_ID=2678208",
+     "text": "Board of Education Members"
+    },
+    {
+     "url": "https://www.weldonvalley.org/apps/events/2026/12/1/53165989/?REC_ID=53165989&id=0&d=2026-12-1",
+     "text": "FBLA Member Meeting"
+    },
+    {
+     "url": "https://www.weldonvalley.org/apps/events/2026/12/1/56970481/?REC_ID=56970481&id=0&d=2026-12-1",
+     "text": "NJHS Meeting"
+    }
+   ],
+   "http": 0,
+   "state": "platform_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0807200",
+   "name": "Custer County School District C-1",
+   "url": "https://www.custercountyschools.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0807230",
+   "name": "Westminster Public Schools",
+   "url": "https://www.wps.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0807260",
+   "name": "Primero Reorganized 2",
+   "url": "https://www.primeroschool.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0807320",
+   "name": "Wiley RE-13 JT",
+   "url": "https://www.wileyschool.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0807350",
+   "name": "Weld RE-4",
+   "url": "https://weldre4.org/",
+   "platforms": [],
+   "board_links": [
+    {
+     "url": "https://weldre4.org/parent-applications-dashboard-079e8097",
+     "text": ""
+    },
+    {
+     "url": "https://weldre4.org/student-applications-dashboard-4847ebef",
+     "text": ""
+    }
+   ],
+   "http": 0,
+   "state": "board_link"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0807380",
+   "name": "Woodland Park RE-2",
+   "url": "https://www.wpsdk12.org/",
+   "platforms": [],
+   "board_links": [],
+   "http": 0,
+   "state": "none"
+  },
+  {
+   "jurisdiction_ref": "us-co-school-0807410",
+   "name": "Woodlin R-104",
+   "url": "https://www.woodlinschool.com/",
+   "platforms": [
+    {
+     "url": "https://drive.google.com/drive/folders/1QPGwgunN3z_evG8iQf56lfPuI-hNzSl0?usp=drive_link",
+     "text": "ECBOCES Gifted & Talented English Handbook",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1tEfDr1B4qVqwC912rNEH-rzFuwVNAr7k/view?usp=drive_link",
+     "text": "ECBOCES Gifted & Talented Spanish Handbook",
+     "host": "drive.google.com"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1sFsddLiMwe_y47NPg-7RK_xN56b8khN0/view",
+     "text": "especially harmful to young children",
+     "host": "drive.google.com"
+    }
+   ],
+   "board_links": [
+    {
+     "url": "https://www.woodlinschool.com/en-US/pages/c52ee12d-d90d-4afc-8bbf-1e54e199e4be",
+     "text": "School Board"
+    },
+    {
+     "url": "https://www.woodlinschool.com/en-US/pages/c52ee12d-d90d-4afc-8bbf-1e54e199e4be",
+     "text": "School Board"
+    }
+   ],
+   "http": 0,
+   "state": "platform_link"
+  }
+ ]
+}

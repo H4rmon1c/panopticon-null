@@ -1,0 +1,1207 @@
+{
+ "pass": "blocked42",
+ "results": [
+  {
+   "board_id": "us-co-board-cherry-creek-basin-water-quality-authority",
+   "register_name": "Cherry Creek Basin Water Quality Authority",
+   "register_url": "http://www.cherrycreekbasin.org/",
+   "register": {
+    "http": 200,
+    "final_url": "http://www.cherrycreekbasin.org/",
+    "sha256": "sha256:fb23a1cf5b0494610db83b04a08c0796a155ff4302af4c33850947352d0ef2d1",
+    "bytes": 105893
+   },
+   "candidate_links": [
+    "https://www.cherrycreekbasin.org/board-of-directors",
+    "https://www.cherrycreekbasin.org/board-members",
+    "https://www.cherrycreekbasin.org/board",
+    "https://www.cherrycreekbasin.org/notice-of-events",
+    "https://www.cherrycreekbasin.org/meetings",
+    "https://www.cherrycreekbasin.org/2026-12-17-board-meeting"
+   ],
+   "verified_source": {
+    "requested_url": "https://www.cherrycreekbasin.org/board-of-directors",
+    "final_url": "https://www.cherrycreekbasin.org/board-of-directors",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:3ad0605c1b4deb70eb3f7ab59783c9e07c96d399eb871a4a695be40c4b6f5be0",
+    "bytes": 96071,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___www.cherrycreekbasin.org_board-of-directors.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-concurrent-enrollment-advisory-board",
+   "register_name": "Concurrent Enrollment Advisory Board",
+   "register_url": "https://www.cde.state.co.us/postsecondary/ce_advisoryboard",
+   "register": {
+    "http": 301,
+    "final_url": "https://www.cde.state.co.us/postsecondary/ce_advisoryboard",
+    "sha256": null,
+    "bytes": null
+   },
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-council-of-advisors-on-consumer-credit",
+   "register_name": "Consumer Credit, Council of Advisors on",
+   "register_url": "https://coag.gov/office-sections/consumer-protection/consumer-credit-unit/uniform-consumer-credit-code/general-information/",
+   "register": {
+    "http": 200,
+    "final_url": "https://coag.gov/office-sections/consumer-protection/consumer-credit-unit/uniform-consumer-credit-code/general-information/",
+    "sha256": "sha256:ae1b05354aecfd0ce1a82919bcfb4251d8cead36410eb7b64cb224c70d6d3af0",
+    "bytes": 74413
+   },
+   "candidate_links": [
+    "https://coag.gov/app/uploads/2025/05/Administrators-Interpretive-Opinion-Letter-GAP-Refund-Notices-.pdf",
+    "https://coag.gov/app/uploads/2019/07/1978-11-13_3.408-7802_change_in_terms_notice.pdf"
+   ],
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-correctional-industries-advisory-committee",
+   "register_name": "Correctional Industries Advisory Committee",
+   "register_url": "https://cci.colorado.gov/about",
+   "register": {
+    "http": 200,
+    "final_url": "https://cci.colorado.gov/about",
+    "sha256": "sha256:1a85930ccef8e0b6fe663d7e53fb195ab5e143f722af3e2c44d2ab2def33d62f",
+    "bytes": 56335
+   },
+   "candidate_links": [
+    "https://cci.colorado.gov/https://www.colorado.gov/general-notices"
+   ],
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-cumbres-toltec-scenic-railroad-commission",
+   "register_name": "Cumbres & Toltec Scenic Railroad Commission",
+   "register_url": "https://cumbrestoltec.com/about-us-2/",
+   "register": {
+    "http": 200,
+    "final_url": "https://cumbrestoltec.com/about-us/",
+    "sha256": "sha256:ff19058c388593dfc8eb15faca0e328865e0d5b2203a8cbd84b1aa086bc13978",
+    "bytes": 140394
+   },
+   "candidate_links": [
+    "https://cumbrestoltec.com/http://commission.ctsrr.com/"
+   ],
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-educator-safety-task-force",
+   "register_name": "Educator Safety Task Force",
+   "register_url": "https://oss.colorado.gov/educator-safety-task-force",
+   "register": {
+    "http": 200,
+    "final_url": "https://oss.colorado.gov/educator-safety-task-force",
+    "sha256": "sha256:b451c7997dc9d5403dd677448abd94f648351375e1f04742916b64cacd5904bb",
+    "bytes": 69239
+   },
+   "candidate_links": [
+    "https://oss.colorado.gov/about-us/advisory-board",
+    "https://oss.colorado.gov/https://cdpsdocs.state.co.us/safeschools/estf/ESTF_Minutes_3-27-25.pdf",
+    "https://oss.colorado.gov/https://cdpsdocs.state.co.us/safeschools/estf/ESTF_Main_Task_Force_Minutes_2-27-25.pdf",
+    "https://oss.colorado.gov/https://cdpsdocs.state.co.us/safeschools/estf/ESTF_Main_Task_Force_Minutes_1-30-25.pdf",
+    "https://oss.colorado.gov/https://cdpsdocs.state.co.us/safeschools/estf/ESTF_Main_Task_Force_Minutes_12-12-24.docx.pdf",
+    "https://oss.colorado.gov/https://cdpsdocs.state.co.us/safeschools/estf/ESTF_Minutes_November_2024.pdf"
+   ],
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-energy-impact-assistance-state-advisory-committee",
+   "register_name": "Energy Impact Assistance State Advisory Committee",
+   "register_url": "https://dlg.colorado.gov/eiaf-advisory-committee",
+   "register": {
+    "http": 200,
+    "final_url": "https://dlg.colorado.gov/eiaf-advisory-committee",
+    "sha256": "sha256:ca9488f3386ba3304451ee39335303f59bd956369f59d735d5353930a688f5c2",
+    "bytes": 135534
+   },
+   "candidate_links": [
+    "https://dlg.colorado.gov/https://www.colorado.gov/general-notices"
+   ],
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-facility-provider-fee-enterprise-support-board",
+   "register_name": "Facility Provider Fee Enterprise Support Board",
+   "register_url": "https://hcpf.colorado.gov/facility-provider-fee-enterprise-support-board#:~:text=The%20Facility%20Provider%20Fee%20Enterprise,Nursing%20and%20Intermediate%20Care%20facilities.",
+   "register": {
+    "http": 200,
+    "final_url": "https://hcpf.colorado.gov/facility-provider-fee-enterprise-support-board#:~:text=The%20Facility%20Provider%20Fee%20Enterprise,Nursing%20and%20Intermediate%20Care%20facilities.",
+    "sha256": "sha256:0a341e8bdc09afc8c1eaa1dc7bb751106726ecfde5aad1b7fd968af662589366",
+    "bytes": 31444
+   },
+   "candidate_links": [
+    "https://hcpf.colorado.gov/facility-provider-fee-enterprise-support-board",
+    "https://hcpf.colorado.gov/sites/g/files/lrnvjt4251/files/Facility%20Provider%20Fee%20Enterprise%20Support%20Board%20Agenda%20-%20December%2015%2C%202026.pdf",
+    "https://hcpf.colorado.gov/sites/g/files/lrnvjt4251/files/Facility%20Provider%20Fee%20Enterprise%20Support%20Board%20Slides%20-%20December%2015%2C%202026.pdf",
+    "https://hcpf.colorado.gov/sites/hcpf/files/Facility%20Provider%20Fee%20Enterprise%20Support%20Board%20Agenda%20-%20September%2015%2C%202026.pdf",
+    "https://hcpf.colorado.gov/sites/hcpf/files/Facility%20Provider%20Fee%20Enterprise%20Support%20Board%20Slides%20-%20September%2015%2C%202026.pdf",
+    "https://hcpf.colorado.gov/sites/hcpf/files/Facility%20Provider%20Fee%20Enterprise%20Support%20Board%20Agenda%20-%20July%2021%2C%202026.pdf"
+   ],
+   "verified_source": {
+    "requested_url": "https://hcpf.colorado.gov/facility-provider-fee-enterprise-support-board",
+    "final_url": "https://hcpf.colorado.gov/facility-provider-fee-enterprise-support-board",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:c9860ed7e0d189db80e934ca79fcbe3b4a7a851b36ef2ac080788b9d0c60d7fc",
+    "bytes": 31431,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___hcpf.colorado.gov_facility-provider-fee-enterprise-support-board.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-financial-services-board",
+   "register_name": "Financial Services Board",
+   "register_url": "https://financialservices.colorado.gov/",
+   "register": {
+    "http": 200,
+    "final_url": "https://financialservices.colorado.gov/",
+    "sha256": "sha256:9f75e57bfb42c4b1fe9ca7b80f49eb4f9cf47af996e2db50d2646c3f57bcf902",
+    "bytes": 42708
+   },
+   "candidate_links": [
+    "https://financialservices.colorado.gov/sites/g/files/lrnvjt3021/files/documents/Financial_Services_Agenda_July_2026.pdf",
+    "https://financialservices.colorado.gov/sites/g/files/lrnvjt3021/files/documents/Financial-Services-Board-Agenda-10-9-26.pdf",
+    "https://financialservices.colorado.gov/https://www.colorado.gov/general-notices"
+   ],
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-fire-and-police-pension-association-board-of-directors",
+   "register_name": "Fire and Police Pension Association Board of Directors",
+   "register_url": "https://www.fppaco.org/board-of-directors",
+   "register": {
+    "http": 200,
+    "final_url": "https://www.fppaco.org/board-of-directors",
+    "sha256": "sha256:b440e83928380b06ccec3176dc02a772d32b37797d4f74f102457c6efbf6ec8a",
+    "bytes": 152592
+   },
+   "candidate_links": [
+    "https://www.fppaco.org/pension-review-commission-prc-report",
+    "https://www.fppaco.org/board-of-directors?year=2026",
+    "https://www.fppaco.org/board-of-directors?year=2025",
+    "https://www.fppaco.org/2026-12-10-board-of-directors-meeting",
+    "https://www.fppaco.org/2026-12-09-board-of-directors-investment-committee",
+    "https://www.fppaco.org/files/82ff364fd/Investment-Committee-Agenda-2026-12-09.pdf"
+   ],
+   "verified_source": {
+    "requested_url": "https://www.fppaco.org/pension-review-commission-prc-report",
+    "final_url": "https://www.fppaco.org/pension-review-commission-prc-report",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:17899cd836a06d3f41b0bfdc601d4ee2e16ae33a6edf787ad3602b73a824df01",
+    "bytes": 129408,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___www.fppaco.org_pension-review-commission-prc-report.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-fire-service-training-and-certification-advisory-board",
+   "register_name": "Fire Service Training and Certification Advisory Board",
+   "register_url": "https://dfpc.colorado.gov/fire-service-training-and-certification-advisory-board",
+   "register": {
+    "http": 200,
+    "final_url": "https://dfpc.colorado.gov/fire-service-training-and-certification-advisory-board",
+    "sha256": "sha256:c6abb48060531a78fd0d5499b52e52e4309bde7bbb4ed13a094851d2d9a9e084",
+    "bytes": 86444
+   },
+   "candidate_links": [
+    "https://dfpc.colorado.gov/sections/colorado-fire-commission",
+    "https://dfpc.colorado.gov/sections/colorado-fire-commission/past-cfc-quarterly-meetings",
+    "https://dfpc.colorado.gov/sections/colorado-fire-commission/annual-reports-fact-sheets",
+    "https://dfpc.colorado.gov/sections/colorado-fire-commission/commission-members",
+    "https://dfpc.colorado.gov/sections/colorado-fire-commission/recommendations",
+    "https://dfpc.colorado.gov/sections/colorado-fire-commission/subcommittees"
+   ],
+   "verified_source": {
+    "requested_url": "https://dfpc.colorado.gov/sections/colorado-fire-commission/commission-members",
+    "final_url": "https://dfpc.colorado.gov/sections/colorado-fire-commission/commission-members",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:25cee263377233e9c7b2d47a5f671482a4d08bde1b6b3bf6b603079fde5ac1f8",
+    "bytes": 99118,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___dfpc.colorado.gov_sections_colorado-fire-commission_commission-members.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-denver-metropolitan-football-stadium-district-board-of-directors",
+   "register_name": "Football Stadium District Board of Directors , Denver Metropolitan",
+   "register_url": "http://mfsd.com/#board",
+   "register": {
+    "http": 200,
+    "final_url": "https://www.mfsd.com/",
+    "sha256": "sha256:f53874e52381e35c4c70da4a962e4167489d81a2c460ca3fc7f4ae066761dc95",
+    "bytes": 99838
+   },
+   "candidate_links": [
+    "https://mfsd.com/board-members",
+    "https://mfsd.com/public-notices",
+    "https://mfsd.com/board-meetings",
+    "https://mfsd.com/press-release-city-council-approves-community-vision-for-area-south-of-broncos-stadium"
+   ],
+   "verified_source": {
+    "requested_url": "https://mfsd.com/board-members",
+    "final_url": "https://www.mfsd.com/board-members",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:d04e64589548f196bcdfa2118bba2a5b047bd60014078cf69ce54c8c5fc9d3d5",
+    "bytes": 95690,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___www.mfsd.com_board-members.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-forest-health-advisory-council",
+   "register_name": "Forest Health Advisory Council",
+   "register_url": "https://dnr.colorado.gov/divisions/forestry/colorado-forest-health-council",
+   "register": {
+    "http": 200,
+    "final_url": "https://dnr.colorado.gov/divisions/forestry/colorado-forest-health-council",
+    "sha256": "sha256:d883bdd8b25cb01703da61831f54c4345761318bd36a9aadb0c413cc9afc626e",
+    "bytes": 107610
+   },
+   "candidate_links": [
+    "https://dnr.colorado.gov/about-us/notices",
+    "https://dnr.colorado.gov/divisions/colorado-energy-carbon-management-commission",
+    "https://dnr.colorado.gov/divisions/state-land-board",
+    "https://dnr.colorado.gov/divisions/colorado-water-conservation-board",
+    "https://dnr.colorado.gov/colorado-geographic-naming-advisory-board",
+    "https://dnr.colorado.gov/https://www.colorado.gov/general-notices"
+   ],
+   "verified_source": {
+    "requested_url": "https://dnr.colorado.gov/about-us/notices",
+    "final_url": "https://dnr.colorado.gov/about-us/notices",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e6c3fd4387e8c9d8f291849b8393c99a0ed0028d79453cda8fcb7d93bd385a10",
+    "bytes": 39099,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___dnr.colorado.gov_about-us_notices.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-health-insurance-affordability-enterprise-board",
+   "register_name": "Health Insurance Affordability Enterprise Board",
+   "register_url": "https://doi.colorado.gov/insurance-products/health-insurance/health-insurance-legislation/health-insurance-affordability",
+   "register": {
+    "http": 200,
+    "final_url": "https://doi.colorado.gov/types-of-insurance/health-insurance/health-insurance-initiatives/health-insurance-affordability",
+    "sha256": "sha256:ab1c5d278f7fd1eab4bc5035f73f532d627692dcaf59a2919f474d5e560c9a1f",
+    "bytes": 121010
+   },
+   "candidate_links": [
+    "https://doi.colorado.gov/for-consumers/consumer-resources/consumer-insurance-council",
+    "https://doi.colorado.gov/colorado-option/public-hearings",
+    "https://doi.colorado.gov/types-of-insurance/health-insurance/prescription-drug-affordability-review-board",
+    "https://doi.colorado.gov/insurance-industry/producers/agents/producer-advisory-council",
+    "https://doi.colorado.gov/statutes-regulations-bulletins/notice-of-rulemaking-hearings-proposed-regulations",
+    "https://doi.colorado.gov/sites/doi/files/Health%20Insurance%20Affordability%20Enterprise_%20FY27%20Board%20Webinar%20Schedule%20%285%29%20%281%29.pdf"
+   ],
+   "verified_source": {
+    "requested_url": "https://doi.colorado.gov/for-consumers/consumer-resources/consumer-insurance-council",
+    "final_url": "https://doi.colorado.gov/for-consumers/consumer-resources/consumer-insurance-council",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:2a707169b5d6f5824fde57a671c5e5f68f3a457da0e7fbc3afd5722c0bbd4ee9",
+    "bytes": 124680,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___doi.colorado.gov_for-consumers_consumer-resources_consumer-insurance-council.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-and-civil-government-in-education-commission-history-culture-social-contributions",
+   "register_name": "History, Culture, Social Contributions, and Civil Government in Education Commission",
+   "register_url": "https://www.cde.state.co.us/standardsandinstruction/1192commission",
+   "register": {
+    "http": 301,
+    "final_url": "https://www.cde.state.co.us/standardsandinstruction/1192commission",
+    "sha256": null,
+    "bytes": null
+   },
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-state-housing-board",
+   "register_name": "Housing Board, State",
+   "register_url": "https://cdola.colorado.gov/state-housing-board",
+   "register": {
+    "http": 301,
+    "final_url": "https://cdola.colorado.gov/state-housing-board",
+    "sha256": null,
+    "bytes": null
+   },
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-colorado-human-trafficking-council",
+   "register_name": "Human Trafficking Council, Colorado",
+   "register_url": "https://dcj.colorado.gov/dcj-offices/ovp/human-trafficking-council",
+   "register": {
+    "http": 200,
+    "final_url": "https://dcj.colorado.gov/dcj-offices/ovp/human-trafficking-council",
+    "sha256": "sha256:fe3509570eec4a162f472f9fb8600b53df2dd891e3e704b4c0b3e6c2687ab2e5",
+    "bytes": 64980
+   },
+   "candidate_links": [
+    "https://dcj.colorado.gov/dcj-boards-commissions",
+    "https://dcj.colorado.gov/boards-commissions/amwg",
+    "https://dcj.colorado.gov/boards-commissions/crime-victim-services-advisory-board",
+    "https://dcj.colorado.gov/boards-commissions/domestic-violence-offender-management-board",
+    "https://dcj.colorado.gov/boards-commissions/justice-assistance-grant-jag-board",
+    "https://dcj.colorado.gov/boards-commissions/oajja-juvenile-justice-and-delinquency-prevention-council-jjdp"
+   ],
+   "verified_source": {
+    "requested_url": "https://dcj.colorado.gov/dcj-boards-commissions",
+    "final_url": "https://dcj.colorado.gov/dcj-boards-commissions",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:4875a3acc94859101ea7534f726fa1c6bcf7849e0f226349fd6fb33cecbd0936",
+    "bytes": 49703,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___dcj.colorado.gov_dcj-boards-commissions.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-interbasin-compact-committee",
+   "register_name": "Interbasin Compact Committee",
+   "register_url": "https://cwcb.colorado.gov/about-us/interbasin-compact-committee",
+   "register": {
+    "http": 200,
+    "final_url": "https://cwcb.colorado.gov/about-us/interbasin-compact-committee",
+    "sha256": "sha256:3ffeec8a65679ffb3c1a6c2bcc57a15b1263ede8969b9e73f0e3c0b13172d7e3",
+    "bytes": 144541
+   },
+   "candidate_links": [
+    "https://cwcb.colorado.gov/https://snodas.cdss.state.co.us/latest/#/dashboard",
+    "https://cwcb.colorado.gov/colorado-river-commissioners-corner",
+    "https://cwcb.colorado.gov/board-meetings",
+    "https://cwcb.colorado.gov/events/interbasin-compact-committee-ibcc-low-no-regrets-subcommittee-meeting-december-2026",
+    "https://cwcb.colorado.gov/events/interbasin-compact-committee-meeting-february-2027",
+    "https://cwcb.colorado.gov/https://dnrweblink.state.co.us/CWCB/0/edoc/232607/IBCC%20NLR%20Subcommittee%20Minutes%20July%202026.pdf?searchid=d90353a8-86ec-4987-a8d5-6cede40a144f"
+   ],
+   "verified_source": {
+    "requested_url": "https://cwcb.colorado.gov/colorado-river-commissioners-corner",
+    "final_url": "https://cwcb.colorado.gov/colorado-river-commissioners-corner",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:97fbe3b307cb14d1bfa6d39a939e8a11891ad10b78c48270cdb5b87efdc4b1d3",
+    "bytes": 181955,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___cwcb.colorado.gov_colorado-river-commissioners-corner.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-judicial-performance-commissions",
+   "register_name": "Judicial Performance Commissions",
+   "register_url": "https://judicialperformance.colorado.gov/about-us/state-commission-of-judicial-performance",
+   "register": {
+    "http": 200,
+    "final_url": "https://judicialperformance.colorado.gov/state-commission-of-judicial-performance",
+    "sha256": "sha256:0aed78bbd75556ad6016a9b852f11c3d9de1c3e67e94d3f913f421421ccf346f",
+    "bytes": 44771
+   },
+   "candidate_links": [
+    "https://judicialperformance.colorado.gov/current-commissioner-opportunities",
+    "https://judicialperformance.colorado.gov/new-judicial-performance-commissioner-faqs",
+    "https://judicialperformance.colorado.gov/about-us/district-commission-rosters",
+    "https://judicialperformance.colorado.gov/https://www.colorado.gov/general-notices"
+   ],
+   "verified_source": {
+    "requested_url": "https://judicialperformance.colorado.gov/current-commissioner-opportunities",
+    "final_url": "https://judicialperformance.colorado.gov/current-commissioner-opportunities",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:ff4b0a78b9efe23a452d6aac27c02adadf97691a566a2e569aa87bbbe54edaf5",
+    "bytes": 48204,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___judicialperformance.colorado.gov_current-commissioner-opportunities.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-law-enforcement-community-service-committee",
+   "register_name": "Law Enforcement Community Service Committee",
+   "register_url": "https://dlg.colorado.gov/law-enforcement-community-services-grant-program",
+   "register": {
+    "http": 200,
+    "final_url": "https://dlg.colorado.gov/law-enforcement-community-services-grant-program",
+    "sha256": "sha256:4e9cbf81f5980bf7c9b9a79b7b627396f3c50683dc9ce8c20f99b87fa6ef3048",
+    "bytes": 147893
+   },
+   "candidate_links": [
+    "https://dlg.colorado.gov/https://www.colorado.gov/general-notices"
+   ],
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-limited-geographic-naming-advisory-board",
+   "register_name": "Limited Geographic Naming Advisory Board",
+   "register_url": "https://dnr.colorado.gov/colorado-geographic-naming-advisory-board",
+   "register": {
+    "http": 200,
+    "final_url": "https://dnr.colorado.gov/colorado-geographic-naming-advisory-board",
+    "sha256": "sha256:7a3368314e89daf9b91b7f573bf7f51151083dd79cbee97abe720550dc9932e1",
+    "bytes": 87229
+   },
+   "candidate_links": [
+    "https://dnr.colorado.gov/about-us/notices",
+    "https://dnr.colorado.gov/divisions/forestry/colorado-forest-health-council",
+    "https://dnr.colorado.gov/divisions/colorado-energy-carbon-management-commission",
+    "https://dnr.colorado.gov/divisions/state-land-board",
+    "https://dnr.colorado.gov/divisions/colorado-water-conservation-board",
+    "https://dnr.colorado.gov/https://www.usgs.gov/core-science-systems/ngp/board-on-geographic-names"
+   ],
+   "verified_source": {
+    "requested_url": "https://dnr.colorado.gov/divisions/state-land-board",
+    "final_url": "https://dnr.colorado.gov/divisions/state-land-board",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:cdf5b5e27b1b6aadab9d285557d13c6ad96dc2afb565bf9d929448577bfee1c5",
+    "bytes": 44253,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___dnr.colorado.gov_divisions_state-land-board.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-colorado-commission-on-low-income-energy-assistance",
+   "register_name": "Low Income Energy Assistance, Colorado Commission on",
+   "register_url": "https://energyoffice.colorado.gov/boards-commissions/legislative-commission-on-low-income-energy-and-water-assistance",
+   "register": {
+    "http": 200,
+    "final_url": "https://energyoffice.colorado.gov/about-us/boards-commissions/legislative-commission-on-low-income-energy-and-water-assistance",
+    "sha256": "sha256:36bf43c0b5ebd4bcff23c901b514f0d82dae09cb52ac73f3d1dfbae7b3481820",
+    "bytes": 68636
+   },
+   "candidate_links": [
+    "https://energyoffice.colorado.gov/about-us/boards-commissions/community-access-enterprise",
+    "https://energyoffice.colorado.gov/cae-dashboard",
+    "https://energyoffice.colorado.gov/https://us02web.zoom.us/meeting/register/hiuwvx9IQKiEF2nmGVT1bw",
+    "https://energyoffice.colorado.gov/https://www.colorado.gov/general-notices"
+   ],
+   "verified_source": {
+    "requested_url": "https://energyoffice.colorado.gov/about-us/boards-commissions/community-access-enterprise",
+    "final_url": "https://energyoffice.colorado.gov/about-us/boards-commissions/community-access-enterprise",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:3b64394ca373ce89a458d93150c4cd53f87da732dc460a5f371ffb5b69a4442d",
+    "bytes": 72900,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___energyoffice.colorado.gov_about-us_boards-commissions_community-access-enterprise.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-medicaid-buy-in-enterprise-support-board",
+   "register_name": "Medicaid Buy-In Enterprise Support Board",
+   "register_url": "https://hcpf.colorado.gov/medicaid-buy-in-enterprise-support-board",
+   "register": {
+    "http": 200,
+    "final_url": "https://hcpf.colorado.gov/medicaid-buy-in-enterprise-support-board",
+    "sha256": "sha256:b9fc7c4e6fdd081b2da5c18f63af99a76c9505e6da6d60a4428b26fa835c2315",
+    "bytes": 32007
+   },
+   "candidate_links": [
+    "https://hcpf.colorado.gov/sites/g/files/lrnvjt4251/files/Medicaid%20Buy-in%20Enterprise%20Support%20Board%20Agenda%20-%20November%209%2C%202026.pdf",
+    "https://hcpf.colorado.gov/sites/g/files/lrnvjt4251/files/Medicaid%20Buy-in%20Enterprise%20Support%20Board%20Meeting%20-%20November%209%2C%202026.pdf",
+    "https://hcpf.colorado.gov/sites/hcpf/files/Medicaid%20Buy-in%20Enterprise%20Support%20Board%20Agenda%20-%20September%2014%2C%202026.pdf",
+    "https://hcpf.colorado.gov/sites/hcpf/files/Medicaid%20Buy-in%20Enterprise%20Support%20Board%20Meeting%20-%20September%2014%2C%202026.pdf",
+    "https://hcpf.colorado.gov/sites/g/files/lrnvjt4251/files/Medicaid%20Buy-in%20Enterprise%20Support%20Board%20Meeting%20Minutes%20-%20September%2014%2C%202026_approved.pdf",
+    "https://hcpf.colorado.gov/sites/hcpf/files/Medicaid%20Buy-in%20Enterprise%20Support%20Board%20Agenda%20-%20August%2010%2C%202026.pdf"
+   ],
+   "verified_source": {
+    "requested_url": "https://hcpf.colorado.gov/sites/g/files/lrnvjt4251/files/Medicaid%20Buy-in%20Enterprise%20Support%20Board%20Agenda%20-%20November%209%2C%202026.pdf",
+    "final_url": "https://hcpf.colorado.gov/sites/g/files/lrnvjt4251/files/Medicaid%20Buy-in%20Enterprise%20Support%20Board%20Agenda%20-%20November%209%2C%202026.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:c7d9537781703c10c6c18c6e1191b53bf23e29426a3d269cd7656a158a2d6112",
+    "bytes": 317603,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___hcpf.colorado.gov_sites_g_files_lrnvjt4251_files_Medicaid_20Buy-in_20Enterprise_20Support_20Board_20Agenda_20-_2.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-medicaid-provider-rate-review-committee",
+   "register_name": "Medicaid Provider Rate Review Committee",
+   "register_url": "https://hcpf.colorado.gov/medicaid-provider-rate-review-advisory-committee",
+   "register": {
+    "http": 200,
+    "final_url": "https://hcpf.colorado.gov/medicaid-provider-rate-review-advisory-committee",
+    "sha256": "sha256:9e447ae891de69fd3a7bc6eb2f9cb46cc6de2d15ebc739b63bcf022f4aab5201",
+    "bytes": 30811
+   },
+   "candidate_links": [
+    "https://hcpf.colorado.gov/medicaid-provider-rate-review-public-meetings",
+    "https://hcpf.colorado.gov/https://www.colorado.gov/general-notices"
+   ],
+   "verified_source": {
+    "requested_url": "https://hcpf.colorado.gov/medicaid-provider-rate-review-public-meetings",
+    "final_url": "https://hcpf.colorado.gov/rate-review-public-meetings",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:6ac665178acf9f6f25bc8dac76514e669894cbdf04a5fdbb8d1a13134dd78674",
+    "bytes": 50512,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___hcpf.colorado.gov_rate-review-public-meetings.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-mental-health-advisory-board-for-service-standards-and-regulations",
+   "register_name": "Mental Health Advisory Board for Service Standards and Regulations",
+   "register_url": "https://bha.colorado.gov/mental-health-advisory-board-for-service-standards-and-regulations",
+   "register": {
+    "http": 200,
+    "final_url": "https://bha.colorado.gov/mental-health-advisory-board-for-service-standards-and-regulations",
+    "sha256": "sha256:9f2f862b56eecd9a65e39791c2ee0f0471b4e2e0d2ef8f9ccc3b5df570491028",
+    "bytes": 76335
+   },
+   "candidate_links": [
+    "https://bha.colorado.gov/about/who-we-are/commissioner-and-structure",
+    "https://bha.colorado.gov/about/who-we-are/boards-and-commissions",
+    "https://bha.colorado.gov/about/meetings-and-events",
+    "https://bha.colorado.gov/https://www.colorado.gov/governor/boards-commissions-application",
+    "https://bha.colorado.gov/https://www.colorado.gov/general-notices"
+   ],
+   "verified_source": {
+    "requested_url": "https://bha.colorado.gov/about/who-we-are/boards-and-commissions",
+    "final_url": "https://bha.colorado.gov/about/who-we-are/boards-and-commissions",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:b241457989b80842a3a9810292c1e995c76aa8c6bb2cde5615ec5b0cac78ccec",
+    "bytes": 85503,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___bha.colorado.gov_about_who-we-are_boards-and-commissions.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-minority-business-advisory-council",
+   "register_name": "Minority Business Advisory Council",
+   "register_url": "https://oedit.colorado.gov/minority-business-office-advisory-council",
+   "register": {
+    "http": 200,
+    "final_url": "https://oedit.colorado.gov/minority-business-office-advisory-council",
+    "sha256": "sha256:4e47c86448f8134e3e78c3c8da3e45e2a4df6d20dd62f85dcc3194b74d892df7",
+    "bytes": 53353
+   },
+   "candidate_links": [
+    "https://oedit.colorado.gov/councils-boards?f%5B0%5D=councils_boards%3AMinority%20Business%20Office%20Advisory%20Council",
+    "https://oedit.colorado.gov/about/oedit-policies/privacy-notice",
+    "https://oedit.colorado.gov/https://www.colorado.gov/general-notices"
+   ],
+   "verified_source": {
+    "requested_url": "https://oedit.colorado.gov/councils-boards?f%5B0%5D=councils_boards%3AMinority%20Business%20Office%20Advisory%20Council",
+    "final_url": "https://oedit.colorado.gov/councils-boards?f%5B0%5D=councils_boards%3AMinority%20Business%20Office%20Advisory%20Council",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:712a076b818260fcd55f02b7485239f0aab7f11d608f506977f1b2285946e68c",
+    "bytes": 46382,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___oedit.colorado.gov_councils-boards_f_5B0_5D_councils_boards_3AMinority_20Business_20Office_20Advisory_20Council.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-board-of-mortgage-loan-originators",
+   "register_name": "Mortgage Loan Originators, Board of",
+   "register_url": "https://dre.colorado.gov/division-of-real-estate/about-the-division/division-boards-commission-and-programs",
+   "register": {
+    "http": 200,
+    "final_url": "https://dre.colorado.gov/division-of-real-estate/about-the-division/division-boards-commission-and-programs",
+    "sha256": "sha256:f54a83b084a676a52f07b4418b90e233144beef6c862cc3a9c65f1836ca1dd0d",
+    "bytes": 109445
+   },
+   "candidate_links": [
+    "https://dre.colorado.gov/division-of-real-estate/division-calendar-meetings-and-events",
+    "https://dre.colorado.gov/program-rules-notices-of-rule-making-hearings",
+    "https://dre.colorado.gov/hoa-board-member-education",
+    "https://dre.colorado.gov/division-boards-commission-and-programs#CREC",
+    "https://dre.colorado.gov/division-boards-commission-and-programs#borea",
+    "https://dre.colorado.gov/division-boards-commission-and-programs#mlo"
+   ],
+   "verified_source": {
+    "requested_url": "https://dre.colorado.gov/division-of-real-estate/division-calendar-meetings-and-events",
+    "final_url": "https://dre.colorado.gov/division-of-real-estate/division-calendar-meetings-and-events",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:9ffbb2e0f7db42ba96ba56bf1f79fe63c62020a4dbea775e233681fd0d99d195",
+    "bytes": 87275,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___dre.colorado.gov_division-of-real-estate_division-calendar-meetings-and-events.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-motor-vehicle-dealer-board",
+   "register_name": "Motor Vehicle Dealer Board",
+   "register_url": "https://sbg.colorado.gov/motor-vehicle-dealer-board",
+   "register": {
+    "http": 200,
+    "final_url": "https://sbg.colorado.gov/motor-vehicle-dealer-board",
+    "sha256": "sha256:8a8bc9903178321187ff655d0da9d7c970ebe04288e129a2e3820e5d540b2801",
+    "bytes": 68126
+   },
+   "candidate_links": [
+    "https://sbg.colorado.gov/motor-vehicle-dealer-board-disciplinary-actions-0",
+    "https://sbg.colorado.gov/sites/g/files/lrnvjt4696/files/documents/Agenda%2011172026_0.pdf",
+    "https://sbg.colorado.gov/sites/g/files/lrnvjt4696/files/documents/01.20.26%20board%20minutes.pdf",
+    "https://sbg.colorado.gov/sites/g/files/lrnvjt4696/files/documents/02.17.26%20board%20minutes_0.pdf",
+    "https://sbg.colorado.gov/sites/g/files/lrnvjt4696/files/documents/03.17.26%20board%20minutes.pdf",
+    "https://sbg.colorado.gov/sites/g/files/lrnvjt4696/files/documents/04.21.26%20board%20minutes.pdf"
+   ],
+   "verified_source": {
+    "requested_url": "https://sbg.colorado.gov/motor-vehicle-dealer-board-disciplinary-actions-0",
+    "final_url": "https://sbg.colorado.gov/motor-vehicle-dealer-board-disciplinary-actions",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:03f08ccea9c857bdb375beedb5b107332446c6747a688566d6f0677b3c6d1093",
+    "bytes": 61554,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___sbg.colorado.gov_motor-vehicle-dealer-board-disciplinary-actions.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-colorado-new-energy-improvement-district-board-of-directors",
+   "register_name": "New Energy Improvement District Board of Directors, Colorado",
+   "register_url": "https://neid.colorado.gov/",
+   "register": {
+    "http": 200,
+    "final_url": "https://neid.colorado.gov/",
+    "sha256": "sha256:e00cec1de5fc42581250da4d19a736b6b50622e54211c074ab03e99ec5e14893",
+    "bytes": 45304
+   },
+   "candidate_links": [
+    "https://neid.colorado.gov/news-article/notice-of-september-2026-special-meeting",
+    "https://neid.colorado.gov/news-article/notice-of-june-2026-special-meeting",
+    "https://neid.colorado.gov/news-article/notice-of-march-2026-special-meeting",
+    "https://neid.colorado.gov/https://www.colorado.gov/general-notices"
+   ],
+   "verified_source": {
+    "requested_url": "https://neid.colorado.gov/news-article/notice-of-september-2026-special-meeting",
+    "final_url": "https://neid.colorado.gov/news-article/notice-of-september-2026-special-meeting",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e071061ba4e995caad5a41056fe413983f6f2b98cbabcc5a737d7f6817b4da44",
+    "bytes": 33395,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___neid.colorado.gov_news-article_notice-of-september-2026-special-meeting.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-statewide-supplemental-online-and-blended-learning-program-review-committee",
+   "register_name": "Online and Blended Learning Program Review Committee, Statewide Supplemental",
+   "register_url": "https://www.cde.state.co.us/onlinelearning/supplementalonlinelearning",
+   "register": {
+    "http": 301,
+    "final_url": "https://www.cde.state.co.us/onlinelearning/supplementalonlinelearning",
+    "sha256": null,
+    "bytes": null
+   },
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-colorado-opportunity-scholarship-initiative-advisory-board",
+   "register_name": "Opportunity Scholarship Initiative Advisory Board, Colorado",
+   "register_url": "https://cdhe.colorado.gov/about/cosi-board",
+   "register": {
+    "http": 200,
+    "final_url": "https://cdhe.colorado.gov/cosi-board",
+    "sha256": "sha256:e56a092b456906c618dc312b7532087d7be0f4c0211cced079d580a11720b231",
+    "bytes": 99041
+   },
+   "candidate_links": [
+    "https://cdhe.colorado.gov/data-dashboards",
+    "https://cdhe.colorado.gov/strategic-plan-dashboard",
+    "https://cdhe.colorado.gov/commissioners",
+    "https://cdhe.colorado.gov/agendas-and-minutes",
+    "https://cdhe.colorado.gov/https://www.colorado.gov/general-notices"
+   ],
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-orphaned-wells-mitigation-enterprise",
+   "register_name": "Orphaned Wells Mitigation Enterprise",
+   "register_url": "https://ecmc.colorado.gov/regulation/orphan-wells-mitigation-enterprise",
+   "register": {
+    "http": 200,
+    "final_url": "https://ecmc.colorado.gov/regulation/orphan-wells-mitigation-enterprise",
+    "sha256": "sha256:929ddf1304c60fbdfa11c5d74fa3efbb889d1965a427b0449afacf3e4e8c8547",
+    "bytes": 96988
+   },
+   "candidate_links": [
+    "https://ecmc.colorado.gov/hearings",
+    "https://ecmc.colorado.gov/hearings/attend-the-upcoming-hearing",
+    "https://ecmc.colorado.gov/hearings/commission-orders",
+    "https://ecmc.colorado.gov/hearings/efiling-system",
+    "https://ecmc.colorado.gov/hearings/public-comment",
+    "https://ecmc.colorado.gov/hearings/rulemaking"
+   ],
+   "verified_source": {
+    "requested_url": "https://ecmc.colorado.gov/hearings",
+    "final_url": "https://ecmc.colorado.gov/hearings",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:6aee09ab527dca29f4c4c6e568c41dd23004565d84d1d289e46fc19eb2dafc44",
+    "bytes": 85171,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___ecmc.colorado.gov_hearings.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-petroleum-storage-tank-advisory-committee",
+   "register_name": "Petroleum Storage Tank Advisory Committee",
+   "register_url": "https://ops.colorado.gov/petroleum/fund/PSTC",
+   "register": {
+    "http": 200,
+    "final_url": "https://ops.colorado.gov/petroleum/fund/PSTC",
+    "sha256": "sha256:adec1193d5239278f0195b6f5ff721b89ffb24b43fe80bcc41311cfd5530f025",
+    "bytes": 114072
+   },
+   "candidate_links": [
+    "https://ops.colorado.gov/UDPSafetyCommission",
+    "https://ops.colorado.gov/udp-safety-commission/contact-us",
+    "https://ops.colorado.gov/udp-safety-commission/submit-a-complaint",
+    "https://ops.colorado.gov/udp-safety-commission/meeting-information",
+    "https://ops.colorado.gov/udp-safety-commission/hearing-information",
+    "https://ops.colorado.gov/udp-safety-commission/best-practices-meeting-information"
+   ],
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-prescription-drug-affordability-review-board",
+   "register_name": "Prescription Drug Affordability Review Board",
+   "register_url": "https://doi.colorado.gov/types-of-insurance/health-insurance/prescription-drug-affordability-review-board",
+   "register": {
+    "http": 200,
+    "final_url": "https://doi.colorado.gov/types-of-insurance/health-insurance/prescription-drug-affordability-review-board",
+    "sha256": "sha256:1215347741b7d3825b1a1ed15af8d2fe20fd52de8f28f684d6d7ce677faae93e",
+    "bytes": 153579
+   },
+   "candidate_links": [
+    "https://doi.colorado.gov/for-consumers/consumer-resources/consumer-insurance-council",
+    "https://doi.colorado.gov/colorado-option/public-hearings",
+    "https://doi.colorado.gov/insurance-industry/producers/agents/producer-advisory-council",
+    "https://doi.colorado.gov/statutes-regulations-bulletins/notice-of-rulemaking-hearings-proposed-regulations",
+    "https://doi.colorado.gov/sites/g/files/lrnvjt4511/files/documents/2027 PDAB &amp; PDAAC Meeting Links &amp; Recordings.pdf",
+    "https://doi.colorado.gov/sites/g/files/lrnvjt4511/files/documents/PDAAC December 3 Meeting Agenda.pdf"
+   ],
+   "verified_source": {
+    "requested_url": "https://doi.colorado.gov/statutes-regulations-bulletins/notice-of-rulemaking-hearings-proposed-regulations",
+    "final_url": "https://doi.colorado.gov/statutes-regulations-bulletins/notice-of-rulemaking-hearings-proposed-regulations",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:ff338c7e413c9db9bb15fdaeac36bc4dc6d1b13f71a3142c8dc2032cb173073c",
+    "bytes": 155955,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___doi.colorado.gov_statutes-regulations-bulletins_notice-of-rulemaking-hearings-proposed-regulations.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-private-occupational-school-board",
+   "register_name": "Private Occupational School Board",
+   "register_url": "https://cdhe.colorado.gov/about-us/division-of-private-occupational-schools",
+   "register": {
+    "http": 200,
+    "final_url": "https://cdhe.colorado.gov/division-of-private-occupational-schools",
+    "sha256": "sha256:c75449036921b868e0936551c01ec6eee45affb46253bd8f2108d8ada909be90",
+    "bytes": 102375
+   },
+   "candidate_links": [
+    "https://cdhe.colorado.gov/data-dashboards",
+    "https://cdhe.colorado.gov/strategic-plan-dashboard",
+    "https://cdhe.colorado.gov/commissioners",
+    "https://cdhe.colorado.gov/agendas-and-minutes",
+    "https://cdhe.colorado.gov/dpos-board",
+    "https://cdhe.colorado.gov/dpos-board-meeting-schedule"
+   ],
+   "verified_source": {
+    "requested_url": "https://cdhe.colorado.gov/strategic-plan-dashboard",
+    "final_url": "https://cdhe.colorado.gov/strategic-plan-dashboard",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:9dc5b2cc079d4d6cf3f821a4a4625ba4aaf97461c32ca913c93c3b5ca46ba6fd",
+    "bytes": 87651,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___cdhe.colorado.gov_strategic-plan-dashboard.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-advisory-committee-to-the-property-tax-administrator",
+   "register_name": "Property Tax Administrator, Advisory Committee to the",
+   "register_url": "https://cdola.colorado.gov/property-taxation",
+   "register": {
+    "http": 301,
+    "final_url": "https://cdola.colorado.gov/property-taxation",
+    "sha256": null,
+    "bytes": null
+   },
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-rail-industry-safety-advisory-committee",
+   "register_name": "Rail Industry Safety Advisory Committee",
+   "register_url": "https://puc.colorado.gov/puc-home/rail-transit/office-of-rail-safety-advisory-committees",
+   "register": {
+    "http": 200,
+    "final_url": "https://puc.colorado.gov/office-of-rail-safety-advisory-committees",
+    "sha256": "sha256:73bdc2892c42fd7d19cbb2c55f40e60e5323d904003deda485eaea4b3bc1e106",
+    "bytes": 64626
+   },
+   "candidate_links": [
+    "https://puc.colorado.gov/https://www.dora.state.co.us/pls/efi/EFI_Agenda_UI.This_Weeks_Agenda",
+    "https://puc.colorado.gov/https://www.youtube.com/@COPublicUtilitiesCommission/featured",
+    "https://puc.colorado.gov/https://www.colorado.gov/general-notices"
+   ],
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-board-of-real-estate-appraisers",
+   "register_name": "Real Estate Appraisers, Board of",
+   "register_url": "https://dre.colorado.gov/division-of-real-estate/about-the-division/division-boards-commission-and-programs#BOREA",
+   "register": {
+    "http": 200,
+    "final_url": "https://dre.colorado.gov/division-of-real-estate/about-the-division/division-boards-commission-and-programs#BOREA",
+    "sha256": "sha256:92733a604e31c899b92b47e04191c6485466ed1f8f008a94200eee7a3b6d46fc",
+    "bytes": 109453
+   },
+   "candidate_links": [
+    "https://dre.colorado.gov/division-of-real-estate/about-the-division/division-boards-commission-and-programs",
+    "https://dre.colorado.gov/division-of-real-estate/division-calendar-meetings-and-events",
+    "https://dre.colorado.gov/program-rules-notices-of-rule-making-hearings",
+    "https://dre.colorado.gov/hoa-board-member-education",
+    "https://dre.colorado.gov/division-boards-commission-and-programs#CREC",
+    "https://dre.colorado.gov/division-boards-commission-and-programs#borea"
+   ],
+   "verified_source": {
+    "requested_url": "https://dre.colorado.gov/division-of-real-estate/about-the-division/division-boards-commission-and-programs",
+    "final_url": "https://dre.colorado.gov/division-of-real-estate/about-the-division/division-boards-commission-and-programs",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e147ad5e9a1524c719013bc6e0671ef0c84d700e0a51c055b2dd6508e11576e8",
+    "bytes": 109445,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___dre.colorado.gov_division-of-real-estate_about-the-division_division-boards-commission-and-programs.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-regional-transportation-district-rtd-accountability-committee",
+   "register_name": "Regional Transportation District (RTD) Accountability Committee",
+   "register_url": "https://energyoffice.colorado.gov/rtd-accountability-committee",
+   "register": {
+    "http": 200,
+    "final_url": "https://energyoffice.colorado.gov/rtd-accountability-committee",
+    "sha256": "sha256:f3de015efe5266881aa705a33f7673b05c44ca01f46a401c8d2c08fd21f2827e",
+    "bytes": 67659
+   },
+   "candidate_links": [
+    "https://energyoffice.colorado.gov/about-us/boards-commissions/community-access-enterprise",
+    "https://energyoffice.colorado.gov/about-us/boards-commissions/legislative-commission-on-low-income-energy-and-water-assistance",
+    "https://energyoffice.colorado.gov/cae-dashboard",
+    "https://energyoffice.colorado.gov/https://www.colorado.gov/general-notices"
+   ],
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-securities-board",
+   "register_name": "Securities Board",
+   "register_url": "https://securities.colorado.gov/securities-board-and-public-notices",
+   "register": {
+    "http": 200,
+    "final_url": "https://securities.colorado.gov/securities-board-and-public-notices",
+    "sha256": "sha256:90dd5bb9d0a9b026045f3ff3c1f8007ed4fa353186d8f59954b8da2641aac5ff",
+    "bytes": 33198
+   },
+   "candidate_links": [
+    "https://securities.colorado.gov/sites/g/files/lrnvjt3071/files/documents/June-29%2C-2026-Meeting-Minutes.pdf",
+    "https://securities.colorado.gov/sites/g/files/lrnvjt3071/files/documents/March%202026%20Securities%20Board%20Meeting%20Minutes.pdf",
+    "https://securities.colorado.gov/sites/g/files/lrnvjt3071/files/documents/December%2018%2C%202025%20Colorado%20Securities%20Board%20Meeting%20Minutes.pdf",
+    "https://securities.colorado.gov/sites/g/files/lrnvjt3071/files/documents/September%202025%20Securities%20Board%20Meeting%20Minutes.pdf",
+    "https://securities.colorado.gov/sites/g/files/lrnvjt3071/files/documents/CO%20Securities%20Board%20Meeting%20Minutes%20June%2010%2C%202025.pdf",
+    "https://securities.colorado.gov/sites/g/files/lrnvjt3071/files/documents/Securities%20Board%20Meeting%20Minutes%20March%2025%2C%202025.pdf"
+   ],
+   "verified_source": {
+    "requested_url": "https://securities.colorado.gov/sites/g/files/lrnvjt3071/files/documents/June-29%2C-2026-Meeting-Minutes.pdf",
+    "final_url": "https://securities.colorado.gov/sites/g/files/lrnvjt3071/files/documents/June-29%2C-2026-Meeting-Minutes.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:00a25cbbf4c73fe973931e3b375d4aa2026f3aeaf730f12785bd268313039e05",
+    "bytes": 163005,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___securities.colorado.gov_sites_g_files_lrnvjt3071_files_documents_June-29_2C-2026-Meeting-Minutes.pdf.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-state-apprenticeship-council",
+   "register_name": "State Apprenticeship Council",
+   "register_url": "https://apprenticeship.colorado.gov/about/state-apprenticeship-council",
+   "register": {
+    "http": 200,
+    "final_url": "https://apprenticeship.colorado.gov/about/state-apprenticeship-council",
+    "sha256": "sha256:945a9d24bd53a8311841e0c2885f427ba9830c9d370272b7193a6103149ca454",
+    "bytes": 62141
+   },
+   "candidate_links": [
+    "https://apprenticeship.colorado.gov/cte-rap-board",
+    "https://apprenticeship.colorado.gov/https://www.colorado.gov/general-notices"
+   ],
+   "verified_source": {
+    "requested_url": "https://apprenticeship.colorado.gov/cte-rap-board",
+    "final_url": "https://apprenticeship.colorado.gov/cte-rap-board",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e50c3ae767a683fe8df33214eb1f0ff28233774998120feb97fa7c1dc76d34df",
+    "bytes": 68047,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___apprenticeship.colorado.gov_cte-rap-board.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-state-trust-lands-conservation-and-recreation-work-group",
+   "register_name": "State Trust Lands Conservation and Recreation Work Group",
+   "register_url": "https://dnr.colorado.gov/initiatives/state-trust-lands-conservation-recreation-work-group",
+   "register": {
+    "http": 200,
+    "final_url": "https://dnr.colorado.gov/initiatives/state-trust-lands-conservation-recreation-work-group",
+    "sha256": "sha256:5c80e169d4304ccad3b6ba21d8507f090603d797504fdf8f61352bca9649c781",
+    "bytes": 64252
+   },
+   "candidate_links": [
+    "https://dnr.colorado.gov/about-us/notices",
+    "https://dnr.colorado.gov/divisions/forestry/colorado-forest-health-council",
+    "https://dnr.colorado.gov/divisions/colorado-energy-carbon-management-commission",
+    "https://dnr.colorado.gov/divisions/state-land-board",
+    "https://dnr.colorado.gov/divisions/colorado-water-conservation-board",
+    "https://dnr.colorado.gov/colorado-geographic-naming-advisory-board"
+   ],
+   "verified_source": {
+    "requested_url": "https://dnr.colorado.gov/about-us/notices",
+    "final_url": "https://dnr.colorado.gov/about-us/notices",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:0b76a8920b191257b58b6ea7d60a47b69a7459e656b6ecb17e179629c4791c05",
+    "bytes": 39086,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___dnr.colorado.gov_about-us_notices.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-supplemental-opioid-crisis-recovery-funds-advisory-committee",
+   "register_name": "Supplemental Opioid Crisis Recovery Funds Advisory Committee",
+   "register_url": "https://bha.colorado.gov/blog-post/accepting-applications-opioid-crisis-recovery-funds-advisory-committee",
+   "register": {
+    "http": 200,
+    "final_url": "https://bha.colorado.gov/blog-post/accepting-applications-opioid-crisis-recovery-funds-advisory-committee",
+    "sha256": "sha256:b5cd708a1db1e03a599570f5c9bbe169fccca8af9bb2835d9670235297886c6b",
+    "bytes": 73424
+   },
+   "candidate_links": [
+    "https://bha.colorado.gov/about/who-we-are/commissioner-and-structure",
+    "https://bha.colorado.gov/about/who-we-are/boards-and-commissions",
+    "https://bha.colorado.gov/about/meetings-and-events",
+    "https://bha.colorado.gov/https://www.colorado.gov/governor/boards-commissions-application",
+    "https://bha.colorado.gov/https://www.colorado.gov/general-notices"
+   ],
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-tony-grampsas-youth-services-board",
+   "register_name": "Tony Grampsas Youth Services Board",
+   "register_url": "https://cdhs.colorado.gov/tony-grampsas-youth-services-board",
+   "register": {
+    "http": 200,
+    "final_url": "https://cdhs.colorado.gov/tony-grampsas-youth-services-board",
+    "sha256": "sha256:358b85e54c484e1f4470efd449c18d0450c8e7ea88d2dd936c0d0df8dd2924d5",
+    "bytes": 114019
+   },
+   "candidate_links": [
+    "https://cdhs.colorado.gov/boards-commissions",
+    "https://cdhs.colorado.gov/our-partners/boards-and-commissions/governor-appointed-boards-and-commissions",
+    "https://cdhs.colorado.gov/our-partners/boards-and-commissions/internal-boards-and-commissions",
+    "https://cdhs.colorado.gov/our-partners/boards-and-commissions/resources-for-members-of-cdhs-boards-and-commissions",
+    "https://cdhs.colorado.gov/our-partners/boards-and-commissions/public-meeting-calendar",
+    "https://cdhs.colorado.gov/cp-boards-and-commissions"
+   ],
+   "verified_source": {
+    "requested_url": "https://cdhs.colorado.gov/our-partners/boards-and-commissions/governor-appointed-boards-and-commissions",
+    "final_url": "https://cdhs.colorado.gov/our-partners/boards-and-commissions/governor-appointed-boards-and-commissions",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e6b7e7de963f6da9e98f7b3e570ddaeda27baf3828e6c14f987230b777fb6d61",
+    "bytes": 112973,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___cdhs.colorado.gov_our-partners_boards-and-commissions_governor-appointed-boards-and-commissions.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-colorado-tourism-office-board-of-directors",
+   "register_name": "Tourism Office Board of Directors, Colorado",
+   "register_url": "https://oedit.colorado.gov/colorado-tourism-board",
+   "register": {
+    "http": 200,
+    "final_url": "https://oedit.colorado.gov/colorado-tourism-board",
+    "sha256": "sha256:b68ae0e2a3559331dcf19ebf126ddc4ad00276c5b6c9cfcf3671cd69c03f7093",
+    "bytes": 56006
+   },
+   "candidate_links": [
+    "https://oedit.colorado.gov/councils-boards?f%5B0%5D=councils_boards%3AColorado%20Tourism%20Board",
+    "https://oedit.colorado.gov/upcoming-events?f%5B0%5D=division%3acolorado%20tourism%20office&amp;f%5B1%5D=event_type%3apublic%20meeting",
+    "https://oedit.colorado.gov/https://www.colorado.gov/general-notices"
+   ],
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-towing-task-force",
+   "register_name": "Towing Task Force",
+   "register_url": "https://puc.colorado.gov/towingtaskforce",
+   "register": {
+    "http": 200,
+    "final_url": "https://puc.colorado.gov/towingtaskforce",
+    "sha256": "sha256:c9371cddee479eec003b318d3f8200332a0b29118da45a38a7e1e0eed2af1dba",
+    "bytes": 54662
+   },
+   "candidate_links": [
+    "https://puc.colorado.gov/https://www.dora.state.co.us/pls/efi/EFI_Agenda_UI.This_Weeks_Agenda",
+    "https://puc.colorado.gov/https://www.youtube.com/@COPublicUtilitiesCommission/featured",
+    "https://puc.colorado.gov/https://www.colorado.gov/governor/boards-commissions-application",
+    "https://puc.colorado.gov/sites/g/files/lrnvjt4556/files/documents/2026-11-18%20%28Towing%20Task%20Force%20-%20Agenda%29.pdf",
+    "https://puc.colorado.gov/sites/puc/files/documents/2026-08-12%20%28Towing%20Task%20Force%20-%20Agenda%29.pdf",
+    "https://puc.colorado.gov/sites/puc/files/documents/2026-05-06%20%28Towing%20Task%20Force%20-%20Agenda%29.pdf"
+   ],
+   "verified_source": {
+    "requested_url": "https://puc.colorado.gov/sites/g/files/lrnvjt4556/files/documents/2026-11-18%20%28Towing%20Task%20Force%20-%20Agenda%29.pdf",
+    "final_url": "https://puc.colorado.gov/sites/g/files/lrnvjt4556/files/documents/2026-11-18%20%28Towing%20Task%20Force%20-%20Agenda%29.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:38b30779be2197240f861b9906f37b262e654e28b03c54fc132d3eb1094f1c1f",
+    "bytes": 243177,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___puc.colorado.gov_sites_g_files_lrnvjt4556_files_documents_2026-11-18_20_28Towing_20Task_20Force_20-_20Agenda_29..bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-underground-damage-and-prevention-safety-commission",
+   "register_name": "Underground Damage and Prevention Safety Commission",
+   "register_url": "https://ops.colorado.gov/UDPSafetyCommission",
+   "register": {
+    "http": 200,
+    "final_url": "https://ops.colorado.gov/UDPSafetyCommission",
+    "sha256": "sha256:07bf7ec54669593f034c7658283ca782b2949242d59f3a1d3cfbd7ecfcdc0f65",
+    "bytes": 92540
+   },
+   "candidate_links": [
+    "https://ops.colorado.gov/udp-safety-commission/contact-us",
+    "https://ops.colorado.gov/udp-safety-commission/submit-a-complaint",
+    "https://ops.colorado.gov/udp-safety-commission/meeting-information",
+    "https://ops.colorado.gov/udp-safety-commission/hearing-information",
+    "https://ops.colorado.gov/udp-safety-commission/best-practices-meeting-information",
+    "https://ops.colorado.gov/udp-safety-commission/safety-commission-members"
+   ],
+   "verified_source": null,
+   "state": "unresolved"
+  },
+  {
+   "board_id": "us-co-board-veterans-community-living-centers",
+   "register_name": "Veterans Community Living Centers",
+   "register_url": "https://cdhs.colorado.gov/VCLCs",
+   "register": {
+    "http": 200,
+    "final_url": "https://cdhs.colorado.gov/VCLCs",
+    "sha256": "sha256:1c017f23eaea10a7da3762e0c07fb4e84adb0e02cb72e8f9b3b718465ed89688",
+    "bytes": 138791
+   },
+   "candidate_links": [
+    "https://cdhs.colorado.gov/boards-commissions",
+    "https://cdhs.colorado.gov/our-partners/boards-and-commissions/governor-appointed-boards-and-commissions",
+    "https://cdhs.colorado.gov/our-partners/boards-and-commissions/internal-boards-and-commissions",
+    "https://cdhs.colorado.gov/our-partners/boards-and-commissions/resources-for-members-of-cdhs-boards-and-commissions",
+    "https://cdhs.colorado.gov/our-partners/boards-and-commissions/public-meeting-calendar",
+    "https://cdhs.colorado.gov/cp-boards-and-commissions"
+   ],
+   "verified_source": {
+    "requested_url": "https://cdhs.colorado.gov/boards-commissions",
+    "final_url": "https://cdhs.colorado.gov/boards-commissions",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:8174aed32bb1ed82981fee8a286736f5968beb2b0ec5ccb873c67fb02a21d036",
+    "bytes": 120257,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___cdhs.colorado.gov_boards-commissions.bin"
+   },
+   "state": "verified"
+  },
+  {
+   "board_id": "us-co-board-colorado-water-conservation-board",
+   "register_name": "Water Conservation Board, Colorado",
+   "register_url": "https://cwcb.colorado.gov/",
+   "register": {
+    "http": 200,
+    "final_url": "https://cwcb.colorado.gov/",
+    "sha256": "sha256:b837a66e61e428e9bcd0c3e18cbb3b123cc58dcac080195409c736e5f3c9b105",
+    "bytes": 185817
+   },
+   "candidate_links": [
+    "https://cwcb.colorado.gov/https://snodas.cdss.state.co.us/latest/#/dashboard",
+    "https://cwcb.colorado.gov/colorado-river-commissioners-corner",
+    "https://cwcb.colorado.gov/board-meetings",
+    "https://cwcb.colorado.gov/events/board-meeting-november-18-19-2026",
+    "https://cwcb.colorado.gov/events/board-meeting-march-18-2026",
+    "https://cwcb.colorado.gov/news-articles/colorado-water-conservation-board-invests-in-critical-water-projects-as-demand-for"
+   ],
+   "verified_source": {
+    "requested_url": "https://cwcb.colorado.gov/colorado-river-commissioners-corner",
+    "final_url": "https://cwcb.colorado.gov/colorado-river-commissioners-corner",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:e2ae7ddc1818c67e1c5fb24d42999470b7d6fe404a6de8b104d8989b836e6e5d",
+    "bytes": 181896,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___cwcb.colorado.gov_colorado-river-commissioners-corner.bin"
+   },
+   "state": "verified"
+  }
+ ]
+}

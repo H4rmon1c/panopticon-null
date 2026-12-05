@@ -1,0 +1,2059 @@
+{
+ "schema_version": "pnull-board-review-packet-v1",
+ "generated_from": {
+  "boards_directory": {
+   "path": "data/colorado-inventory/boards-directory.json",
+   "sha256": "sha256:32dfd786d1faaa77fdee8f4f43e05cde98b31728986081a00a32194166b9bda1"
+  },
+  "records_index_verification": {
+   "path": "fixtures/co-inventory/statewide/records-index-verification.json",
+   "sha256": "sha256:9fb3c13bea3fbff8e040f9eceb6a2085a4c1629fd7377d55978988073e831506"
+  },
+  "records_audit": {
+   "path": "fixtures/co-inventory/statewide/records-audit.json",
+   "sha256": "sha256:b42c15039520fb002a95c895710cd480503b6955334fa7854d2e2c3af8dc3ff6"
+  },
+  "parent_route_audit": {
+   "path": "fixtures/co-inventory/statewide/parent-route-audit.json",
+   "sha256": "sha256:ba0e1c3bffa64598b7aa0b42a225b942e64c820f69c7e2c265bef0b1c2fede2e"
+  }
+ },
+ "review_policy": {
+  "requirement": "Live retrieval requires a persistent, expiring human review bound to preserved robots bytes and a fetch receipt. A robots file, an HTTP 200, or this packet is not an approval.",
+  "who_may_attest": "The project owner/operator acting as the human reviewer; agents may prepare but must not manufacture an attestation.",
+  "commands": [
+   "pnull source review capture <source_id>",
+   "pnull source review record <source_id> --reviewer <name> --note <text> --expires <date>",
+   "pnull source review show <source_id>",
+   "pnull source review verify <source_id>"
+  ],
+  "capture_window_hours": 24,
+  "existing_release_reviews": {
+   "count": 12,
+   "expiry": "2026-12-09T22:30:23Z",
+   "sources": [
+    {
+     "config": "configs/states/co-castle-rock-archive.toml",
+     "source": "castle-rock-res2025-071-detail",
+     "host": "castlerock-co.legistar.com",
+     "path": "/LegislationDetail.aspx",
+     "url": "https://castlerock-co.legistar.com/LegislationDetail.aspx?From=RSS&GUID=A667BD32-8DA2-4183-B796-C466D44BB3B3&ID=7420429"
+    },
+    {
+     "config": "configs/states/co-castle-rock-archive.toml",
+     "source": "castle-rock-res2025-071-event-json",
+     "host": "webapi.legistar.com",
+     "path": "/v1/castlerock-co/Events/4406",
+     "url": "https://webapi.legistar.com/v1/castlerock-co/Events/4406?EventItems=1&AgendaNote=1&MinutesNote=1&EventItemAttachments=1"
+    },
+    {
+     "config": "configs/states/co-castle-rock-archive.toml",
+     "source": "castle-rock-res2025-071-matter-json",
+     "host": "webapi.legistar.com",
+     "path": "/v1/castlerock-co/Matters/10968",
+     "url": "https://webapi.legistar.com/v1/castlerock-co/Matters/10968?MatterAttachments=1&MatterSponsors=1&MatterHistory=1"
+    },
+    {
+     "config": "configs/states/co-castle-rock-archive.toml",
+     "source": "castle-rock-res2025-071-votes-json",
+     "host": "webapi.legistar.com",
+     "path": "/v1/castlerock-co/EventItems/66424/Votes",
+     "url": "https://webapi.legistar.com/v1/castlerock-co/EventItems/66424/Votes"
+    },
+    {
+     "config": "configs/states/co-commerce-archive.toml",
+     "source": "commerce-ord2755-event-json",
+     "host": "webapi.legistar.com",
+     "path": "/v1/commerce/Events/4626",
+     "url": "https://webapi.legistar.com/v1/commerce/Events/4626?EventItems=1&AgendaNote=1&MinutesNote=1&EventItemAttachments=1"
+    },
+    {
+     "config": "configs/states/co-commerce-archive.toml",
+     "source": "commerce-ord2755-minutes",
+     "host": "commerce.legistar.com",
+     "path": "/View.ashx",
+     "url": "https://commerce.legistar.com/View.ashx?GUID=C0ED2DA4-496A-4790-AA64-CB17DE0B1BBB&ID=1371690&M=M"
+    },
+    {
+     "config": "configs/states/co-commerce-archive.toml",
+     "source": "commerce-ord2755-votes-json",
+     "host": "webapi.legistar.com",
+     "path": "/v1/commerce/EventItems/70384/Votes",
+     "url": "https://webapi.legistar.com/v1/commerce/EventItems/70384/Votes"
+    },
+    {
+     "config": "configs/states/co-commerce-archive.toml",
+     "source": "commerce-ord2756-votes-json",
+     "host": "webapi.legistar.com",
+     "path": "/v1/commerce/EventItems/70385/Votes",
+     "url": "https://webapi.legistar.com/v1/commerce/EventItems/70385/Votes"
+    },
+    {
+     "config": "configs/states/co-denver-archive.toml",
+     "source": "denver-25-0413-event-json",
+     "host": "webapi.legistar.com",
+     "path": "/v1/denver/Events/9502",
+     "url": "https://webapi.legistar.com/v1/denver/Events/9502?EventItems=1&AgendaNote=1&MinutesNote=1&EventItemAttachments=1"
+    },
+    {
+     "config": "configs/states/co-denver-archive.toml",
+     "source": "denver-25-0413-matter-json",
+     "host": "webapi.legistar.com",
+     "path": "/v1/denver/Matters/27055",
+     "url": "https://webapi.legistar.com/v1/denver/Matters/27055?MatterAttachments=1&MatterHistory=1"
+    },
+    {
+     "config": "configs/states/co-denver-archive.toml",
+     "source": "denver-25-0413-minutes",
+     "host": "denver.legistar.com",
+     "path": "/View.ashx",
+     "url": "https://denver.legistar.com/View.ashx?GUID=5306BD9D-0288-4AAE-8A29-B0B319A57C19&ID=14206445&M=F"
+    },
+    {
+     "config": "configs/states/co-denver-archive.toml",
+     "source": "denver-25-0413-votes-json",
+     "host": "webapi.legistar.com",
+     "path": "/v1/denver/EventItems/187514/Votes",
+     "url": "https://webapi.legistar.com/v1/denver/EventItems/187514/Votes"
+    }
+   ],
+   "note": "The 12 release-endpoint reviews live in the private store and are not available in this checkout; their current validity cannot be verified here."
+  },
+  "existing_review_overlap_count": 0
+ },
+ "summary": {
+  "content_verified_bodies": 40,
+  "unique_sources": 36,
+  "duplicate_bindings": 4,
+  "official_government_hosts": 16,
+  "tenant_identity_requires_review": 20,
+  "http_candidate_sources": 6,
+  "shape_counts": {
+   "likely_index": 23,
+   "single_document": 2,
+   "single_record_page": 6,
+   "requires_live_shape_review": 2,
+   "event_registration": 2,
+   "non_record_page": 1
+  },
+  "policy_reviewed": 0,
+  "owner_decisions_needed": 36,
+  "existing_review_overlaps": 0
+ },
+ "sources": [
+  {
+   "source_id": "board-records-dmmlbsd-com-board-meetings",
+   "url": "http://dmmlbsd.com/board-meetings",
+   "scheme": "http",
+   "host": "dmmlbsd.com",
+   "path": "/board-meetings",
+   "official_host": false,
+   "scheme_state": "http_candidate_requires_https_check",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "title names a meeting/calendar index",
+    "19 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-major-league-stadium-district-board-of-directors",
+     "name": "Major League Stadium District Board of Directors",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=utf-8",
+    "title": "Board Meetings - Denver Metropolitan Major League Baseball Stadium District",
+    "page_sha256": "sha256:f91b8e3b7e11c21c040245f033008dde59fdbdf974f47b8c3f98ecfb76622250",
+    "meeting_link_count": 19,
+    "text_bytes": 75548,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-trustlands-state-co-us-public",
+   "url": "http://trustlands.state.co.us/public",
+   "scheme": "http",
+   "host": "trustlands.state.co.us",
+   "path": "/public",
+   "official_host": true,
+   "scheme_state": "http_candidate_requires_https_check",
+   "tenant_binding_state": "official_government_host",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "9 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-state-board-of-land-commissioners",
+     "name": "Land Commissioners, State Board of",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=utf-8",
+    "title": "Home | State Land Board",
+    "page_sha256": "sha256:004fb0b09b001741020bb897381ad465a97f1fa187fd9515ad3fd136db0a3642",
+    "meeting_link_count": 9,
+    "text_bytes": 7239,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-www-cwrpda-com-upcoming-board-meetings",
+   "url": "http://www.cwrpda.com/upcoming-board-meetings",
+   "scheme": "http",
+   "host": "www.cwrpda.com",
+   "path": "/upcoming-board-meetings",
+   "official_host": false,
+   "scheme_state": "http_candidate_requires_https_check",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "title names a meeting/calendar index",
+    "35 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-colorado-water-resources-and-power-development-authority",
+     "name": "Water Resources and Power Development Authority, Colorado",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=utf-8",
+    "title": "Upcoming Board Meetings - Colorado Water Resources and Power Development Authority",
+    "page_sha256": "sha256:13885e7ed03c6a8d57adc43b313d6e02c842f2e7b92f3b9b76a9fd76f998fc1b",
+    "meeting_link_count": 35,
+    "text_bytes": 90208,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-www-earlychildhoodcolorado-org-meetings-calendar",
+   "url": "http://www.earlychildhoodcolorado.org/meetings-calendar",
+   "scheme": "http",
+   "host": "www.earlychildhoodcolorado.org",
+   "path": "/meetings-calendar",
+   "official_host": false,
+   "scheme_state": "http_candidate_requires_https_check",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "title names a meeting/calendar index",
+    "8 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-early-childhood-leadership-commission",
+     "name": "Early Childhood Leadership Commission",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html;charset=utf-8",
+    "title": "ECLC Meetings Calendar \u2014 Early Childhood Leadership Commission",
+    "page_sha256": "sha256:a2ac5499aa9d32aa28ad2596d9b5e8d470a9a696273ced5a32acca17e18b6ea6",
+    "meeting_link_count": 8,
+    "text_bytes": 39288,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-www-goco-org-sites-default-files-2026-20goco-20meeting-20dates-1-pdf",
+   "url": "http://www.goco.org/sites/default/files/2026%20GOCO%20Meeting%20Dates.1.pdf",
+   "scheme": "http",
+   "host": "www.goco.org",
+   "path": "/sites/default/files/2026%20GOCO%20Meeting%20Dates.1.pdf",
+   "official_host": false,
+   "scheme_state": "http_candidate_requires_https_check",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "single_document",
+   "shape_reasons": [
+    "single document URL, not an index"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-great-outdoors-colorado-trust-fund-board",
+     "name": "Great Outdoors Colorado Trust Fund Board",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "application/pdf",
+    "title": null,
+    "page_sha256": "sha256:dbf30f5a663b2619310405356b41e6d2c1fb157acc803599b31dc32c7b37d777",
+    "meeting_link_count": 0,
+    "text_bytes": 9546,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-www-ucrcommission-com",
+   "url": "http://www.ucrcommission.com/",
+   "scheme": "http",
+   "host": "www.ucrcommission.com",
+   "path": "/",
+   "official_host": false,
+   "scheme_state": "http_candidate_requires_https_check",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "3 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-upper-colorado-river-commission",
+     "name": "Upper Colorado River Commission",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Upper Colorado River Commission",
+    "page_sha256": "sha256:d104cc5e869a82ae452fe45aa7a7ded0b5a28da436ce822cd86ba222504ce4d3",
+    "meeting_link_count": 3,
+    "text_bytes": 22914,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-aurariacampus-edu-auraria-board-abod-meetings",
+   "url": "https://aurariacampus.edu/auraria/board/abod-meetings/",
+   "scheme": "https",
+   "host": "aurariacampus.edu",
+   "path": "/auraria/board/abod-meetings/",
+   "official_host": false,
+   "scheme_state": "https",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "title names a meeting/calendar index",
+    "23 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-board-of-directors-of-the-auraria-higher-education-center",
+     "name": "Auraria Higher Education Center, Board of Directors of the",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Board Meetings - Auraria Campus",
+    "page_sha256": "sha256:7ca47231b4fb12e57b3173dd0183dd24538bc822fca6c0f0234c64f2a9793398",
+    "meeting_link_count": 23,
+    "text_bytes": 44326,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-ccdhhdb-colorado-gov",
+   "url": "https://ccdhhdb.colorado.gov/",
+   "scheme": "https",
+   "host": "ccdhhdb.colorado.gov",
+   "path": "/",
+   "official_host": true,
+   "scheme_state": "https",
+   "tenant_binding_state": "official_government_host",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "2 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-colorado-commission-on-the-aging",
+     "name": "Aging, Colorado Commission on the",
+     "parent_id": "us-co-state-human-services"
+    },
+    {
+     "id": "us-co-board-colorado-traumatic-brain-injury-board",
+     "name": "Brain Injury Board, Colorado Traumatic",
+     "parent_id": "us-co-state-human-services"
+    },
+    {
+     "id": "us-co-board-child-support-commission",
+     "name": "Child Support Commission",
+     "parent_id": null
+    },
+    {
+     "id": "us-co-board-communication-services-for-people-with-disabilities-enterprise",
+     "name": "Communication Services for People with Disabilities Enterprise",
+     "parent_id": "us-co-state-human-services"
+    },
+    {
+     "id": "us-co-board-state-board-of-human-services",
+     "name": "Human Services, State Board of",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "HOME - SENSE Colorado",
+    "page_sha256": "sha256:1847d8f33451d58c6f28f8cf8624bfa8bb37f0b48821ca72603022f723790b04",
+    "meeting_link_count": 2,
+    "text_bytes": 230529,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-co-ks-arkansasrivercompactadmin-org-arca-meeting-minutes",
+   "url": "https://co-ks-arkansasrivercompactadmin.org/arca-meeting-minutes/",
+   "scheme": "https",
+   "host": "co-ks-arkansasrivercompactadmin.org",
+   "path": "/arca-meeting-minutes/",
+   "official_host": false,
+   "scheme_state": "https",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "title names a meeting/calendar index",
+    "4 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-arkansas-river-compact-administration",
+     "name": "Arkansas River Compact Administration",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "ARCA Meeting Minutes \u2013 Arkansas River Compact Administration",
+    "page_sha256": "sha256:cabc181dec09a218aa8b175aa5e24fd6200e5faf6252997985db27ef93b5c2da",
+    "meeting_link_count": 4,
+    "text_bytes": 54557,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-coddc-org-events-executive-committee-meeting-21-373-943-793-453-453-76",
+   "url": "https://coddc.org/events/executive-committee-meeting-21-373-943-793-453-453-764-409-191-193-620-332-106/",
+   "scheme": "https",
+   "host": "coddc.org",
+   "path": "/events/executive-committee-meeting-21-373-943-793-453-453-764-409-191-193-620-332-106/",
+   "official_host": false,
+   "scheme_state": "https",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "single_record_page",
+   "shape_reasons": [
+    "specific event page rather than an records index"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-developmental-disabilities-council",
+     "name": "Developmental Disabilities Council",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Executive Committee Meeting \u2013 Colorado Developmental Disabilities Council",
+    "page_sha256": "sha256:303d9dbef9a7682d7e305b8f8f0014f1186def7bcec97a72e3e8ee9c07e5aa4c",
+    "meeting_link_count": 5,
+    "text_bytes": 52096,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-coloradoaccesstojustice-org-meetings",
+   "url": "https://coloradoaccesstojustice.org/meetings/",
+   "scheme": "https",
+   "host": "coloradoaccesstojustice.org",
+   "path": "/meetings/",
+   "official_host": false,
+   "scheme_state": "https",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "title names a meeting/calendar index",
+    "2 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-colorado-access-to-justice-commission",
+     "name": "Access to Justice Commission, Colorado",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "ATJC Calendar of Events & Clinics | Colorado ATJC",
+    "page_sha256": "sha256:bb18c7e76c86e494fd1023f8be129bf5aabfc67db2ce0cd4802efccdac724e96",
+    "meeting_link_count": 2,
+    "text_bytes": 31484,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-connectforhealthco-com-all-upcoming-meetings",
+   "url": "https://connectforhealthco.com/all-upcoming-meetings/",
+   "scheme": "https",
+   "host": "connectforhealthco.com",
+   "path": "/all-upcoming-meetings/",
+   "official_host": false,
+   "scheme_state": "https",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "4 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-health-benefits-exchange-board",
+     "name": "Health Benefits Exchange Board",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "All Upcoming Meetings \u2022 Connect for Health Colorado",
+    "page_sha256": "sha256:b483e7fb8c5ac095aafdd34f977e8857bf61d5fdece7d0c84ec5b6460e649358",
+    "meeting_link_count": 4,
+    "text_bytes": 86342,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-cpw-state-co-us-committees-colorado-natural-areas-council-meetings-colorado",
+   "url": "https://cpw.state.co.us/committees/colorado-natural-areas-council/meetings/colorado-natural-areas-council-meeting-2",
+   "scheme": "https",
+   "host": "cpw.state.co.us",
+   "path": "/committees/colorado-natural-areas-council/meetings/colorado-natural-areas-council-meeting-2",
+   "official_host": true,
+   "scheme_state": "https",
+   "tenant_binding_state": "official_government_host",
+   "shape": "requires_live_shape_review",
+   "shape_reasons": [
+    "page fetched but index shape was not established from stored evidence"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-colorado-natural-areas-council",
+     "name": "Natural Areas Council, Colorado",
+     "parent_id": "us-co-state-natural-resources"
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Colorado Natural Areas Council Meeting: December 3, 2026 | Colorado Parks and Wildlife",
+    "page_sha256": "sha256:92e76106d8ffdddbe0b2c4d5f1b725d6d458178228ef87efac8a52cf6aa52410",
+    "meeting_link_count": 1,
+    "text_bytes": 41968,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-leg-colorado-gov-committee-meeting-hearing-items-10343-votes-13050",
+   "url": "https://leg.colorado.gov/committee_meeting_hearing_items/10343/votes/13050",
+   "scheme": "https",
+   "host": "leg.colorado.gov",
+   "path": "/committee_meeting_hearing_items/10343/votes/13050",
+   "official_host": true,
+   "scheme_state": "https",
+   "tenant_binding_state": "official_government_host",
+   "shape": "single_record_page",
+   "shape_reasons": [
+    "specific committee hearing item, not an index"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-250-150-commission",
+     "name": "250-150 Commission",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=utf-8",
+    "title": "SB22-011 Vote Summary | Colorado General Assembly",
+    "page_sha256": "sha256:d9bf9092eb755a64480ac7c2e1f74f7fd46d4fbad839d47e32e302a095db6e0d",
+    "meeting_link_count": 0,
+    "text_bytes": 2993,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-leg-colorado-gov-committee-meeting-hearing-items-12785-votes-16461",
+   "url": "https://leg.colorado.gov/committee_meeting_hearing_items/12785/votes/16461",
+   "scheme": "https",
+   "host": "leg.colorado.gov",
+   "path": "/committee_meeting_hearing_items/12785/votes/16461",
+   "official_host": true,
+   "scheme_state": "https",
+   "tenant_binding_state": "official_government_host",
+   "shape": "single_record_page",
+   "shape_reasons": [
+    "specific committee hearing item, not an index"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-local-government-limited-gaming-impact-fund",
+     "name": "Limited Gaming Impact Fund, Local Government",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=utf-8",
+    "title": "HB21-1132 Vote Summary | Colorado General Assembly",
+    "page_sha256": "sha256:9be0abece9b6d9fe0278f620d89ede34fefd966c9430f3dc1ccd0d70ecfcb340",
+    "meeting_link_count": 0,
+    "text_bytes": 2871,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-leg-colorado-gov-committee-meeting-hearing-items-21372-votes-27850",
+   "url": "https://leg.colorado.gov/committee_meeting_hearing_items/21372/votes/27850",
+   "scheme": "https",
+   "host": "leg.colorado.gov",
+   "path": "/committee_meeting_hearing_items/21372/votes/27850",
+   "official_host": true,
+   "scheme_state": "https",
+   "tenant_binding_state": "official_government_host",
+   "shape": "single_record_page",
+   "shape_reasons": [
+    "specific committee hearing item, not an index"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-colorado-health-service-corps-advisory-council",
+     "name": "Health Service Corps Advisory Council, Colorado",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=utf-8",
+    "title": "SB17-137 Vote Summary | Colorado General Assembly",
+    "page_sha256": "sha256:d635a80df8cb238a15675d416fb948655a88277387a0edf5fe3ea1a44d48afa4",
+    "meeting_link_count": 0,
+    "text_bytes": 3029,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-leg-colorado-gov-committee-meeting-hearing-items-23422-votes-30476",
+   "url": "https://leg.colorado.gov/committee_meeting_hearing_items/23422/votes/30476",
+   "scheme": "https",
+   "host": "leg.colorado.gov",
+   "path": "/committee_meeting_hearing_items/23422/votes/30476",
+   "official_host": true,
+   "scheme_state": "https",
+   "tenant_binding_state": "official_government_host",
+   "shape": "single_record_page",
+   "shape_reasons": [
+    "specific committee hearing item, not an index"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-urban-drainage-and-flood-control-districts-board-of-directors",
+     "name": "Urban Drainage and Flood Control Districts Board of Directors",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=utf-8",
+    "title": "HB19-1284 Vote Summary | Colorado General Assembly",
+    "page_sha256": "sha256:110aeab51a0ef7803022019377723311fcff619348ccbd0f8b843f4e63e93389",
+    "meeting_link_count": 0,
+    "text_bytes": 2997,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-leg-colorado-gov-committee-meeting-hearing-items-7636-votes-8587",
+   "url": "https://leg.colorado.gov/committee_meeting_hearing_items/7636/votes/8587",
+   "scheme": "https",
+   "host": "leg.colorado.gov",
+   "path": "/committee_meeting_hearing_items/7636/votes/8587",
+   "official_host": true,
+   "scheme_state": "https",
+   "tenant_binding_state": "official_government_host",
+   "shape": "single_record_page",
+   "shape_reasons": [
+    "specific committee hearing item, not an index"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-state-veterinary-education-loan-repayment-council",
+     "name": "State Veterinary Education Loan Repayment Council",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=utf-8",
+    "title": "SB23-044 Vote Summary | Colorado General Assembly",
+    "page_sha256": "sha256:6c547af189a65829b3309960fb4e21b9d85ca3b8676dd11e58073718b69110a1",
+    "meeting_link_count": 0,
+    "text_bytes": 3015,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-raqc-org-meetings",
+   "url": "https://raqc.org/meetings/",
+   "scheme": "https",
+   "host": "raqc.org",
+   "path": "/meetings/",
+   "official_host": false,
+   "scheme_state": "https",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "7 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-regional-air-quality-council",
+     "name": "Regional Air Quality Council",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Meetings - RAQC",
+    "page_sha256": "sha256:333d1155a3c8694742163a19c8cc3ec5de65093fe680f407638947d163980481",
+    "meeting_link_count": 7,
+    "text_bytes": 112310,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-sensecolorado-gov-coehdi",
+   "url": "https://sensecolorado.gov/coehdi/",
+   "scheme": "https",
+   "host": "sensecolorado.gov",
+   "path": "/coehdi/",
+   "official_host": true,
+   "scheme_state": "https",
+   "tenant_binding_state": "official_government_host",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "4 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-colorado-commission-for-the-deaf-and-hard-of-hearing",
+     "name": "Deaf and Hard of Hearing, Colorado Commission for the",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Colorado Early Hearing Detection & Intervention (COEHDI) - SENSE Colorado",
+    "page_sha256": "sha256:1d7070908be090dd19acbbff61a578115445c8e5f629f4058580537782c22688",
+    "meeting_link_count": 4,
+    "text_bytes": 205766,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-us02web-zoom-us-j-81793509959",
+   "url": "https://us02web.zoom.us/j/81793509959",
+   "scheme": "https",
+   "host": "us02web.zoom.us",
+   "path": "/j/81793509959",
+   "official_host": true,
+   "scheme_state": "https",
+   "tenant_binding_state": "official_government_host",
+   "shape": "event_registration",
+   "shape_reasons": [
+    "third-party meeting registration link, not an official records index"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-ehealth-commission",
+     "name": "eHealth Commission",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html;charset=utf-8",
+    "title": "Launch Meeting - Zoom",
+    "page_sha256": "sha256:afa1605b5d2ce03624961c9dae5da3298549fd7d19fdb9369ee88bfdb986963d",
+    "meeting_link_count": 0,
+    "text_bytes": 8287,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-us02web-zoom-us-j-84523232008",
+   "url": "https://us02web.zoom.us/j/84523232008",
+   "scheme": "https",
+   "host": "us02web.zoom.us",
+   "path": "/j/84523232008",
+   "official_host": true,
+   "scheme_state": "https",
+   "tenant_binding_state": "official_government_host",
+   "shape": "event_registration",
+   "shape_reasons": [
+    "third-party meeting registration link, not an official records index"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-substance-abuse-trend-and-response-task-force",
+     "name": "Substance Abuse Trend and Response Task Force",
+     "parent_id": "us-co-state-law"
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html;charset=utf-8",
+    "title": "Launch Meeting - Zoom",
+    "page_sha256": "sha256:2cefab5e8b2955aa7f83df93bfd329eeb8ec094f0cc745fce3dde112f1094da7",
+    "meeting_link_count": 0,
+    "text_bytes": 8315,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-westernstateswater-org-upcoming-events",
+   "url": "https://westernstateswater.org/upcoming-events/",
+   "scheme": "https",
+   "host": "westernstateswater.org",
+   "path": "/upcoming-events/",
+   "official_host": false,
+   "scheme_state": "https",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "4 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-western-states-water-council",
+     "name": "Western States Water Council",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Upcoming Meetings | Western States Water Council",
+    "page_sha256": "sha256:58aefed175e7254bd619be2702590f755b5e092595ef60b5f0e9d714209b5db4",
+    "meeting_link_count": 4,
+    "text_bytes": 111090,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-www-cecfa-org-calendar",
+   "url": "https://www.cecfa.org/calendar/",
+   "scheme": "https",
+   "host": "www.cecfa.org",
+   "path": "/calendar/",
+   "official_host": false,
+   "scheme_state": "https",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "title names a meeting/calendar index",
+    "29 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-colorado-educational-and-cultural-facilities-authority-board-of-directors",
+     "name": "Educational and Cultural Facilities Authority Board of Directors, Colorado",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Calendar | Colorado Education and Cultural Facilities Authority",
+    "page_sha256": "sha256:342f8a8916432156b0dc20f50b1e6d4c5a400fb54d0c92e7c35268fa982078cc",
+    "meeting_link_count": 29,
+    "text_bytes": 33223,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-www-cobeef-com-recipes-collection-10009-30-minutes-or-less",
+   "url": "https://www.cobeef.com/recipes/collection/10009/30-minutes-or-less",
+   "scheme": "https",
+   "host": "www.cobeef.com",
+   "path": "/recipes/collection/10009/30-minutes-or-less",
+   "official_host": false,
+   "scheme_state": "https",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "non_record_page",
+   "shape_reasons": [
+    "URL path is not a meeting or records page"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-colorado-beef-council-authority-board-of-directors",
+     "name": "Beef Council Authority Board of Directors, Colorado",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=utf-8",
+    "title": "30 Minutes or Less",
+    "page_sha256": "sha256:1ad9b95c155e2b7c5454c2ac712d9caa493af9c95789b9a691e67f5f38f67131",
+    "meeting_link_count": 3,
+    "text_bytes": 321377,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-www-codot-gov-about-transportation-commission-meeting-agenda",
+   "url": "https://www.codot.gov/about/transportation-commission/meeting-agenda",
+   "scheme": "https",
+   "host": "www.codot.gov",
+   "path": "/about/transportation-commission/meeting-agenda",
+   "official_host": true,
+   "scheme_state": "https",
+   "tenant_binding_state": "official_government_host",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "3 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-transportation-commission",
+     "name": "Transportation Commission",
+     "parent_id": "us-co-state-transportation"
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html;charset=utf-8",
+    "title": "Commission Meeting Materials \u2014 Colorado Department of Transportation",
+    "page_sha256": "sha256:da46ff187ebcdea7d2ff2a02fabfa8f347bba6d9ec75c0a49148009d2787fc52",
+    "meeting_link_count": 3,
+    "text_bytes": 6032,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-www-codot-gov-programs-aeronautics-colorado-aeronautical-board-cab-meeting",
+   "url": "https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board/cab-meeting-minutes-1",
+   "scheme": "https",
+   "host": "www.codot.gov",
+   "path": "/programs/aeronautics/colorado-aeronautical-board/cab-meeting-minutes-1",
+   "official_host": true,
+   "scheme_state": "https",
+   "tenant_binding_state": "official_government_host",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "title names a meeting/calendar index",
+    "4 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-colorado-aeronautical-board",
+     "name": "Aeronautical Board, Colorado",
+     "parent_id": "us-co-state-transportation"
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html;charset=utf-8",
+    "title": "CAB Meeting Minutes \u2014 Colorado Department of Transportation",
+    "page_sha256": "sha256:d36e2075ba2e355aac50900a1429bd92da3f72b666b1ba43295a5265561a800f",
+    "meeting_link_count": 4,
+    "text_bytes": 6433,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-www-codot-gov-programs-ctio-board-meetings-agenda",
+   "url": "https://www.codot.gov/programs/ctio/board-meetings/agenda",
+   "scheme": "https",
+   "host": "www.codot.gov",
+   "path": "/programs/ctio/board-meetings/agenda",
+   "official_host": true,
+   "scheme_state": "https",
+   "tenant_binding_state": "official_government_host",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "5 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-board-of-directors-colorado-transportation-investment-office",
+     "name": "Colorado Transportation Investment Office, Board of Directors",
+     "parent_id": "us-co-state-transportation"
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html;charset=utf-8",
+    "title": "CTIO Board Materials \u2014 Colorado Department of Transportation",
+    "page_sha256": "sha256:ba2f0532b364724019d668edd3cb2aba83a2e3afe5a9b8fc71ce39f952fb5e35",
+    "meeting_link_count": 5,
+    "text_bytes": 6435,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-www-colorado-gov-pacific-dora-combative-sports",
+   "url": "https://www.colorado.gov/pacific/dora/Combative_Sports",
+   "scheme": "https",
+   "host": "www.colorado.gov",
+   "path": "/pacific/dora/Combative_Sports",
+   "official_host": true,
+   "scheme_state": "https",
+   "tenant_binding_state": "official_government_host",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "10 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-combative-sports-commission",
+     "name": "Combative Sports Commission",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=utf-8",
+    "title": "Colorado Combative Sports Homepage | Divisions of Professions and Occupations",
+    "page_sha256": "sha256:8a0b5af1c2cfe9c41e742807f5ca8cf1e9612d131b5c2bceb63d22df353d0753",
+    "meeting_link_count": 10,
+    "text_bytes": 10725,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-www-coloradoofficeofearlychildhood-com-oec-resources",
+   "url": "https://www.coloradoofficeofearlychildhood.com/OEC_Resources",
+   "scheme": "https",
+   "host": "www.coloradoofficeofearlychildhood.com",
+   "path": "/OEC_Resources",
+   "official_host": false,
+   "scheme_state": "https",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "requires_live_shape_review",
+   "shape_reasons": [
+    "page fetched but index shape was not established from stored evidence"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-colorado-child-abuse-prevention-trust-fund",
+     "name": "Child Abuse Prevention Trust Fund, Colorado",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html;charset=UTF-8",
+    "title": "Colorado Office of Early Childhood | Oec_resources | Resources",
+    "page_sha256": "sha256:8fbddbe0943bbb38dc1fb8f4d4eb33877b42145427a6cc3d1d785a523c3aa5c3",
+    "meeting_link_count": 0,
+    "text_bytes": 9347,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-www-cotransmissionauthority-com-meetings",
+   "url": "https://www.cotransmissionauthority.com/meetings",
+   "scheme": "https",
+   "host": "www.cotransmissionauthority.com",
+   "path": "/meetings",
+   "official_host": false,
+   "scheme_state": "https",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "title names a meeting/calendar index",
+    "3 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-electric-transmission-authority",
+     "name": "Electric Transmission Authority",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html;charset=utf-8",
+    "title": "Board Meetings \u2014 CETA",
+    "page_sha256": "sha256:1dc2dfc6ecbcb32b8a0ec4d8602e492862999fbe19d9f67a9be7ddbf8f422e5f",
+    "meeting_link_count": 3,
+    "text_bytes": 61822,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-www-instituteofcannabisresearchcolorado-org-meetings",
+   "url": "https://www.instituteofcannabisresearchcolorado.org/meetings/",
+   "scheme": "https",
+   "host": "www.instituteofcannabisresearchcolorado.org",
+   "path": "/meetings/",
+   "official_host": false,
+   "scheme_state": "https",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "76 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-institute-of-cannabis-research-governing-board",
+     "name": "Institute of Cannabis Research Governing Board",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Meetings - Institute of Cannabis Research",
+    "page_sha256": "sha256:17bd3b23fdb6fd99b2159b6a71dd93bdda35603cd8fce79e665d5ed32e0a2aba",
+    "meeting_link_count": 76,
+    "text_bytes": 28378,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-www-southernute-nsn-gov-wp-content-uploads-sites-15-2026-11-november-18-2026-draft-a",
+   "url": "https://www.southernute-nsn.gov/wp-content/uploads/sites/15/2026/11/November-18-2026-DRAFT-Agenda.doc-1.pdf",
+   "scheme": "https",
+   "host": "www.southernute-nsn.gov",
+   "path": "/wp-content/uploads/sites/15/2026/11/November-18-2026-DRAFT-Agenda.doc-1.pdf",
+   "official_host": true,
+   "scheme_state": "https",
+   "tenant_binding_state": "official_government_host",
+   "shape": "single_document",
+   "shape_reasons": [
+    "single document URL, not an index"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-southern-ute-indian-tribe-state-of-colorado-environmental-control-commission",
+     "name": "Southern Ute Indian Tribe/State of Colorado Environmental Control Commission",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "application/pdf",
+    "title": null,
+    "page_sha256": "sha256:53f6cfb531482a92c98dfc4c9580e47a9256ef7236eaf9f27155405ca7800005",
+    "meeting_link_count": 0,
+    "text_bytes": 76795,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-www-tailholtdistrict-com-board-meetings",
+   "url": "https://www.tailholtdistrict.com/board-meetings",
+   "scheme": "https",
+   "host": "www.tailholtdistrict.com",
+   "path": "/board-meetings",
+   "official_host": false,
+   "scheme_state": "https",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "title names a meeting/calendar index",
+    "14 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-metropolitan-district-homeowner-s-rights-taskforce",
+     "name": "Metropolitan District Homeowner's Rights Taskforce",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=utf-8",
+    "title": "Board Meetings - Tailholt Metropolitan District No. 1",
+    "page_sha256": "sha256:b048920b33f94905a682fefa205f4d535602ba849d64160da6b9e744bbc976ae",
+    "meeting_link_count": 14,
+    "text_bytes": 75527,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-www-westernenergyboard-org-meeting-calendar",
+   "url": "https://www.westernenergyboard.org/meeting-calendar/",
+   "scheme": "https",
+   "host": "www.westernenergyboard.org",
+   "path": "/meeting-calendar/",
+   "official_host": false,
+   "scheme_state": "https",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "title names a meeting/calendar index",
+    "23 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-western-interstate-energy-board",
+     "name": "Western Interstate Energy Board",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Calendar - Western Interstate Energy Board",
+    "page_sha256": "sha256:3ba0f2e310e158d378875cfb81103c556cf7055449194a7bc9f2e1573b05a07a",
+    "meeting_link_count": 23,
+    "text_bytes": 45126,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  },
+  {
+   "source_id": "board-records-www-wiche-edu-collaboration-leadership-academic-partnerships-annual-meetin",
+   "url": "https://www.wiche.edu/collaboration-leadership/academic-partnerships-annual-meeting/western-alliance-of-community-college-academic-leaders/",
+   "scheme": "https",
+   "host": "www.wiche.edu",
+   "path": "/collaboration-leadership/academic-partnerships-annual-meeting/western-alliance-of-community-college-academic-leaders/",
+   "official_host": false,
+   "scheme_state": "https",
+   "tenant_binding_state": "tenant_identity_requires_review",
+   "shape": "likely_index",
+   "shape_reasons": [
+    "11 meeting/agenda links observed"
+   ],
+   "body_bindings": [
+    {
+     "id": "us-co-board-western-interstate-commission-on-higher-education",
+     "name": "Western Interstate Commission on Higher Education",
+     "parent_id": null
+    }
+   ],
+   "evidence": {
+    "verification_state": "content_verified_index",
+    "http": "200",
+    "content_type": "text/html; charset=UTF-8",
+    "title": "Western Alliance of Community College Academic Leaders",
+    "page_sha256": "sha256:c65aa923d86f7dc460727a5b515a5337400a45e0d4837262488d4ce7f9e87874",
+    "meeting_link_count": 11,
+    "text_bytes": 26846,
+    "retrieved_at": "2026-12-01T23:00:00Z"
+   },
+   "existing_release_review_overlap": [],
+   "policy_reviewed": false,
+   "review_status": "owner_attestation_required",
+   "proposed_limits": {
+    "source_type": "html_or_document_index",
+    "minimum_interval_seconds": 3600,
+    "maximum_bytes": 2097152,
+    "proposed_review_months": 3,
+    "note": "Exact limits and expiry are the owner's decision; robots capture and human terms review are required first."
+   },
+   "decision_needed": "Owner/operator attests robots and site terms for this exact host/path, then runs pnull source review capture <source_id> and source review record <source_id> with reviewer, note, and expiry; record approval only after verify passes."
+  }
+ ],
+ "triage": {
+  "homepage_robots_skipped": {
+   "count": 88,
+   "ids": [
+    "us-co-board-advisory-committee-to-the-property-tax-administrator",
+    "us-co-board-and-civil-government-in-education-commission-history-culture-social-contributions",
+    "us-co-board-board-of-examiners-of-nursing-home-administrators",
+    "us-co-board-board-of-landscape-architects",
+    "us-co-board-board-of-mortgage-loan-originators",
+    "us-co-board-board-of-real-estate-appraisers",
+    "us-co-board-board-of-registered-psychotherapists",
+    "us-co-board-cherry-creek-basin-water-quality-authority",
+    "us-co-board-colorado-board-of-veterans-affairs",
+    "us-co-board-colorado-charitable-gaming-board",
+    "us-co-board-colorado-commission-on-family-medicine",
+    "us-co-board-colorado-commission-on-higher-education",
+    "us-co-board-colorado-commission-on-low-income-energy-assistance",
+    "us-co-board-colorado-creative-industries-council",
+    "us-co-board-colorado-dental-board",
+    "us-co-board-colorado-human-trafficking-council",
+    "us-co-board-colorado-medical-board",
+    "us-co-board-colorado-new-energy-improvement-district-board-of-directors",
+    "us-co-board-colorado-opportunity-scholarship-initiative-advisory-board",
+    "us-co-board-colorado-podiatry-board",
+    "us-co-board-colorado-tourism-office-board-of-directors",
+    "us-co-board-colorado-water-conservation-board",
+    "us-co-board-concurrent-enrollment-advisory-board",
+    "us-co-board-correctional-industries-advisory-committee",
+    "us-co-board-council-of-advisors-on-consumer-credit",
+    "us-co-board-cumbres-toltec-scenic-railroad-commission",
+    "us-co-board-denver-metropolitan-football-stadium-district-board-of-directors",
+    "us-co-board-economic-development-commission",
+    "us-co-board-educator-safety-task-force",
+    "us-co-board-employee-ownership-commission",
+    "us-co-board-energy-impact-assistance-state-advisory-committee",
+    "us-co-board-environmental-justice-advisory-board",
+    "us-co-board-facility-provider-fee-enterprise-support-board",
+    "us-co-board-financial-services-board",
+    "us-co-board-fire-and-police-pension-association-board-of-directors",
+    "us-co-board-fire-service-training-and-certification-advisory-board",
+    "us-co-board-forest-health-advisory-council",
+    "us-co-board-health-insurance-affordability-enterprise-board",
+    "us-co-board-interbasin-compact-committee",
+    "us-co-board-judicial-performance-commissions",
+    "us-co-board-juvenile-parole-board",
+    "us-co-board-law-enforcement-community-service-committee",
+    "us-co-board-limited-geographic-naming-advisory-board",
+    "us-co-board-medicaid-buy-in-enterprise-support-board",
+    "us-co-board-medicaid-provider-rate-review-committee",
+    "us-co-board-medical-services-board",
+    "us-co-board-mental-health-advisory-board-for-service-standards-and-regulations",
+    "us-co-board-minority-business-advisory-council",
+    "us-co-board-motor-vehicle-dealer-board",
+    "us-co-board-nurse-physician-advisory-task-force-for-colorado-health-care",
+    "us-co-board-nursing-homes-innovation-grant-board",
+    "us-co-board-orphaned-wells-mitigation-enterprise",
+    "us-co-board-passenger-tramway-safety-board",
+    "us-co-board-petroleum-storage-tank-advisory-committee",
+    "us-co-board-physical-therapy-board",
+    "us-co-board-prescription-drug-affordability-review-board",
+    "us-co-board-private-occupational-school-board",
+    "us-co-board-radiation-advisory-committee",
+    "us-co-board-rail-industry-safety-advisory-committee",
+    "us-co-board-real-estate-commission",
+    "us-co-board-regional-transportation-district-rtd-accountability-committee",
+    "us-co-board-securities-board",
+    "us-co-board-solid-and-hazardous-waste-commission",
+    "us-co-board-state-apprenticeship-council",
+    "us-co-board-state-board-of-equalization",
+    "us-co-board-state-board-of-health",
+    "us-co-board-state-board-of-licensed-professional-counselor-examiners",
+    "us-co-board-state-board-of-marriage-and-family-therapists-examiners",
+    "us-co-board-state-board-of-nursing",
+    "us-co-board-state-board-of-optometry",
+    "us-co-board-state-board-of-pharmacy",
+    "us-co-board-state-board-of-psychologist-examiners",
+    "us-co-board-state-board-of-social-work-examiners",
+    "us-co-board-state-board-of-veterinary-medicine",
+    "us-co-board-state-electrical-board",
+    "us-co-board-state-housing-board",
+    "us-co-board-state-plumbing-board",
+    "us-co-board-state-trust-lands-conservation-and-recreation-work-group",
+    "us-co-board-statewide-supplemental-online-and-blended-learning-program-review-committee",
+    "us-co-board-supplemental-opioid-crisis-recovery-funds-advisory-committee",
+    "us-co-board-tony-grampsas-youth-services-board",
+    "us-co-board-towing-task-force",
+    "us-co-board-underground-damage-and-prevention-safety-commission",
+    "us-co-board-utility-consumers-board",
+    "us-co-board-venture-capital-authority",
+    "us-co-board-veterans-community-living-centers",
+    "us-co-board-water-and-wastewater-facility-operators-certification-board",
+    "us-co-board-water-quality-control-commission"
+   ],
+   "hosts": {
+    "dpo.colorado.gov": 19,
+    "cdphe.colorado.gov": 7,
+    "oedit.colorado.gov": 6,
+    "hcpf.colorado.gov": 4,
+    "cdola.colorado.gov": 3,
+    "www.cde.state.co.us": 3,
+    "dre.colorado.gov": 3,
+    "cdhe.colorado.gov": 3,
+    "dnr.colorado.gov": 3,
+    "cdhs.colorado.gov": 3,
+    "energyoffice.colorado.gov": 2,
+    "cwcb.colorado.gov": 2,
+    "dlg.colorado.gov": 2,
+    "doi.colorado.gov": 2,
+    "bha.colorado.gov": 2,
+    "ops.colorado.gov": 2,
+    "puc.colorado.gov": 2,
+    "www.cherrycreekbasin.org": 1,
+    "vets.colorado.gov": 1,
+    "www.coloradosos.gov": 1,
+    "www.cofmr.org": 1,
+    "dcj.colorado.gov": 1,
+    "neid.colorado.gov": 1,
+    "cci.colorado.gov": 1,
+    "coag.gov": 1,
+    "cumbrestoltec.com": 1,
+    "mfsd.com": 1,
+    "oss.colorado.gov": 1,
+    "financialservices.colorado.gov": 1,
+    "www.fppaco.org": 1,
+    "dfpc.colorado.gov": 1,
+    "judicialperformance.colorado.gov": 1,
+    "sbg.colorado.gov": 1,
+    "ecmc.colorado.gov": 1,
+    "securities.colorado.gov": 1,
+    "apprenticeship.colorado.gov": 1,
+    "uca.colorado.gov": 1
+   }
+  },
+  "candidate_link_robots_blocked": {
+   "count": 25,
+   "ids": [
+    "us-co-board-988-crisis-hotline-enterprise-board-of-directors",
+    "us-co-board-air-quality-control-commission",
+    "us-co-board-air-quality-enterprise-board",
+    "us-co-board-board-of-assessment-appeals",
+    "us-co-board-building-urgent-infrastructure-and-leveraging-dollars-build-authority",
+    "us-co-board-charter-school-institute-board",
+    "us-co-board-coal-mine-board-of-examiners",
+    "us-co-board-cold-case-oversight-task-force",
+    "us-co-board-colorado-banking-board",
+    "us-co-board-colorado-coroners-standards-and-training-board",
+    "us-co-board-colorado-hiv-alliance-for-prevention-care-and-treatment",
+    "us-co-board-colorado-limited-gaming-control-commission",
+    "us-co-board-colorado-racing-commission",
+    "us-co-board-colorado-secure-savings-program-board",
+    "us-co-board-colorado-state-fair-authority-board-of-commissioners",
+    "us-co-board-colorado-statewide-longitudinal-data-system-governing-board",
+    "us-co-board-community-corrections-advisory-council",
+    "us-co-board-governor-s-commission-on-community-service",
+    "us-co-board-healthcare-affordability-and-sustainability-enterprise",
+    "us-co-board-middle-income-housing-authority",
+    "us-co-board-mined-land-reclamation-board",
+    "us-co-board-state-board-of-accountancy",
+    "us-co-board-state-board-of-addiction-counselor-examiners",
+    "us-co-board-state-board-of-chiropractic-examiners",
+    "us-co-board-state-board-of-licensure-for-architects-professional-engineers-and-professional-land-surveyors"
+   ]
+  },
+  "candidate_unreachable": {
+   "count": 14,
+   "ids": [
+    "us-co-board-colorado-commission-on-indian-affairs",
+    "us-co-board-colorado-disability-funding-committee",
+    "us-co-board-colorado-energy-and-carbon-management-commission",
+    "us-co-board-colorado-historical-records-advisory-board",
+    "us-co-board-emergency-medical-practice-advisory-council",
+    "us-co-board-independent-ethics-commission",
+    "us-co-board-juvenile-justice-and-delinquency-prevention-advisory-council",
+    "us-co-board-state-agricultural-commission",
+    "us-co-board-state-board-of-stock-inspection-commissioners",
+    "us-co-board-state-conservation-board",
+    "us-co-board-state-personnel-board",
+    "us-co-board-state-rehabilitation-advisory-council",
+    "us-co-board-state-semtac-emergency-medical-and-trauma-services-advisory-council",
+    "us-co-board-workforce-development-council"
+   ]
+  },
+  "candidate_no_index_signals": {
+   "count": 3,
+   "ids": [
+    "us-co-board-building-decarbonization-enterprise",
+    "us-co-board-chemical-demilitarization-citizens-advisory-commission",
+    "us-co-board-state-board-of-parole"
+   ]
+  },
+  "no_link_or_non_html_pages": {
+   "count": 42,
+   "ids": [
+    "us-co-board-automobile-theft-prevention-board",
+    "us-co-board-board-of-directors-front-range-passenger-rail-district",
+    "us-co-board-board-of-trustees-for-the-colorado-school-for-the-deaf-and-blind",
+    "us-co-board-broadband-deployment-board",
+    "us-co-board-child-protection-ombudsman-advisory-work-group",
+    "us-co-board-child-protection-ombudsman-board",
+    "us-co-board-collegeinvest-board-of-directors",
+    "us-co-board-colorado-agricultural-development-authority",
+    "us-co-board-colorado-health-facilities-authority-board-of-directors",
+    "us-co-board-colorado-historic-preservation-review-board",
+    "us-co-board-colorado-housing-and-finance-authority-board-of-directors",
+    "us-co-board-colorado-lottery-commission",
+    "us-co-board-colorado-scenic-and-historic-byways-commission",
+    "us-co-board-colorado-state-child-fatality-prevention-review-team",
+    "us-co-board-colorado-voter-access-modernized-elections-commission",
+    "us-co-board-colorado-wildlife-habitat-stamp-committee",
+    "us-co-board-colorado-wine-industry-development-board",
+    "us-co-board-commission-on-judicial-discipline",
+    "us-co-board-court-security-cash-fund-commission",
+    "us-co-board-electronic-recording-technology-board",
+    "us-co-board-executive-clemency-advisory-board",
+    "us-co-board-food-systems-advisory-council",
+    "us-co-board-ground-water-commission",
+    "us-co-board-higher-education-competitive-research-advisory-board-of-directors",
+    "us-co-board-identity-theft-and-financial-fraud-board",
+    "us-co-board-judicial-nominating-commissions",
+    "us-co-board-justice-assistance-grant-board",
+    "us-co-board-natural-medicine-advisory-board",
+    "us-co-board-ombudsman-behavioral-health-access-to-care",
+    "us-co-board-parks-and-wildlife-commission",
+    "us-co-board-peace-officers-standards-and-training-board",
+    "us-co-board-public-employees-retirement-benefit-plans-pera",
+    "us-co-board-public-school-capital-construction-assistance-board",
+    "us-co-board-revenue-estimating-advisory-committee",
+    "us-co-board-sales-use-tax-task-force",
+    "us-co-board-scientific-and-cultural-facilities-district-board-of-directors",
+    "us-co-board-sickle-cell-anemia-advisory-committee",
+    "us-co-board-state-historical-society",
+    "us-co-board-state-inter-agency-coordinating-council",
+    "us-co-board-statewide-independent-living-council",
+    "us-co-board-statewide-internet-portal-authority",
+    "us-co-board-stroke-advisory-board"
+   ]
+  },
+  "unlinked_bodies": {
+   "count": 23,
+   "ids": [
+    "us-co-board-911-services-enterprise",
+    "us-co-board-advisory-committee-on-governmental-accounting",
+    "us-co-board-black-historical-and-cultural-studies-advisory-committee",
+    "us-co-board-colorado-energy-research-authority",
+    "us-co-board-colorado-river-adaptive-management-work-group",
+    "us-co-board-colorado-sexual-assault-forensic-medical-evidence-review-board",
+    "us-co-board-commission-on-property-tax",
+    "us-co-board-community-rail-safety-advisory-committee",
+    "us-co-board-coordinating-council-for-the-interstate-compact-on-educational-opportunity-for-military-children",
+    "us-co-board-examiners-of-water-well-and-ground-heath-exchanger-contractors",
+    "us-co-board-forensic-services-commission-colorado-bureau-of-investigation",
+    "us-co-board-geologic-storage-stewardship-enterprise",
+    "us-co-board-governor-s-board-of-ethics",
+    "us-co-board-independent-judicial-discipline-adjudicative-board",
+    "us-co-board-independent-state-elected-official-pay-commission",
+    "us-co-board-public-guardianship-commission",
+    "us-co-board-regional-planning-roundtable-commission",
+    "us-co-board-rocky-mountain-low-level-radioactive-waste-compact",
+    "us-co-board-rural-and-frontier-hospital-capital-needs-task-force",
+    "us-co-board-school-safety-research-center-advisory-board",
+    "us-co-board-small-business-recovery-loan-program-oversight-board",
+    "us-co-board-uninsured-employer-board",
+    "us-co-board-workers-compensation-cost-containment-board"
+   ]
+  },
+  "overlap": {
+   "homepage_blocked_and_candidate_blocked": {
+    "count": 0,
+    "ids": []
+   },
+   "no_link_and_no_signal": {
+    "count": 0,
+    "ids": []
+   },
+   "note": "Measured at different stages; intersections are reported instead of summing groups as disjoint work."
+  },
+  "parent_agency_opportunities": [
+   {
+    "parent_id": "us-co-state-regulatory-agencies",
+    "parent_name": "Department of Regulatory Agencies",
+    "parent_homepage": "https://dora.colorado.gov/",
+    "affected_bodies": 25,
+    "route_state": "candidate_parent_agency_page_requires_verification"
+   },
+   {
+    "parent_id": "us-co-state-public-health-and-environment",
+    "parent_name": "Department of Public Health and Environment",
+    "parent_homepage": "https://cdphe.colorado.gov/",
+    "affected_bodies": 8,
+    "route_state": "candidate_parent_agency_page_requires_verification"
+   },
+   {
+    "parent_id": "us-co-state-natural-resources",
+    "parent_name": "Department of Natural Resources",
+    "parent_homepage": "https://dnr.colorado.gov/",
+    "affected_bodies": 7,
+    "route_state": "candidate_parent_agency_page_requires_verification"
+   },
+   {
+    "parent_id": "us-co-state-education",
+    "parent_name": "Department of Education",
+    "parent_homepage": "https://www.cde.state.co.us/",
+    "affected_bodies": 4,
+    "route_state": "candidate_parent_agency_page_requires_verification"
+   },
+   {
+    "parent_id": "us-co-state-local-affairs",
+    "parent_name": "Department of Local Affairs",
+    "parent_homepage": "https://dola.colorado.gov/",
+    "affected_bodies": 3,
+    "route_state": "candidate_parent_agency_page_requires_verification"
+   },
+   {
+    "parent_id": "us-co-state-higher-education",
+    "parent_name": "Department of Higher Education",
+    "parent_homepage": "https://cdhe.colorado.gov/",
+    "affected_bodies": 3,
+    "route_state": "candidate_parent_agency_page_requires_verification"
+   },
+   {
+    "parent_id": "us-co-state-human-services",
+    "parent_name": "Department of Human Services",
+    "parent_homepage": "https://cdhs.colorado.gov/",
+    "affected_bodies": 3,
+    "route_state": "candidate_parent_agency_page_requires_verification"
+   },
+   {
+    "parent_id": "us-co-state-law",
+    "parent_name": "Department of Law",
+    "parent_homepage": "https://coag.gov/",
+    "affected_bodies": 1,
+    "route_state": "candidate_parent_agency_page_requires_verification"
+   },
+   {
+    "parent_id": "us-co-state-public-safety",
+    "parent_name": "Department of Public Safety",
+    "parent_homepage": "https://cdps.colorado.gov/",
+    "affected_bodies": 1,
+    "route_state": "candidate_parent_agency_page_requires_verification"
+   },
+   {
+    "parent_id": "us-co-state-transportation",
+    "parent_name": "Department of Transportation",
+    "parent_homepage": "https://www.codot.gov/",
+    "affected_bodies": 1,
+    "route_state": "candidate_parent_agency_page_requires_verification"
+   }
+  ],
+  "parent_agency_route_audit": {
+   "path": "fixtures/co-inventory/statewide/parent-route-audit.json",
+   "sha256": "sha256:ba0e1c3bffa64598b7aa0b42a225b942e64c820f69c7e2c265bef0b1c2fede2e",
+   "summary": {
+    "hosts_audited": 6,
+    "robots_blocked": 6,
+    "accessible_board_meeting_pages": 0,
+    "shared_parent_calendars_verified": 0
+   },
+   "note": "Parent landing pages were audited once under robots policy; none exposed a verified shared board calendar. Robots blocks are preserved as blockers."
+  }
+ },
+ "decisions_required": [
+  "Attest review scope/terms for the exact unique sources listed above (or decline them).",
+  "Choose review expiry and minimum interval for board records indexes.",
+  "Decide whether shared-tenant sources (e.g. one host root bound to several bodies) may be reviewed once with explicit body bindings.",
+  "Decide the route for robots-blocked pages: request permission, accept non-automated manual review, or leave not established."
+ ],
+ "status": {
+  "inventory_state": "content-verified only, policy-reviewed 0",
+  "coverage_state": "not established for every body; no meeting was screened",
+  "approval_state": "none; owner attestation required"
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "pass": 2,
+ "fetched_at_utc": "2026-12-04T11:53:02.532278+00:00",
+ "entries": [
+  {
+   "lgid": "68042",
+   "name": "Ignacio Housing Authority",
+   "name_tokens": [
+    "Ignacio",
+    "Housing",
+    "Authority"
+   ],
+   "roles": {
+    "identity": {
+     "requested_url": "https://townofignacio.colorado.gov/town-departments/ignacio-housing-authority",
+     "final_url": "https://townofignacio.colorado.gov/town-departments/ignacio-housing-authority",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "text/html; charset=UTF-8",
+     "bytes": 40001,
+     "sha256": "sha256:b72640e1bc8a04f791ac50b1b3ac5d5f129d5e760f899e0f4bf30cda34b0334b",
+     "server": "nginx",
+     "date": "Fri, 04 Dec 2026 11:53:03 GMT",
+     "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___townofignacio.colorado.gov_town-departments_ignacio-housing-authority.bin",
+     "text_length": 10007,
+     "name_tokens": 3,
+     "name_token_matches": 3,
+     "matched": [
+      "Ignacio",
+      "Housing",
+      "Authority"
+     ],
+     "missing": []
+    },
+    "records": {
+     "requested_url": "https://townofignacio.colorado.gov/sites/g/files/lrnvjt3216/files/documents/09-09-2024%20IHA%20Board%20Packet.pdf",
+     "final_url": "https://townofignacio.colorado.gov/sites/g/files/lrnvjt3216/files/documents/09-09-2024%20IHA%20Board%20Packet.pdf",
+     "redirects": [],
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+     "http": 200,
+     "content_type": "application/pdf",
+     "bytes": 891415,
+     "sha256": "sha256:ee048a2c122be377373cac46d9e1255d24b42c08cf640bd5ccc63c8b2a3654e6",
+     "server": "nginx",
+     "date": "Fri, 04 Dec 2026 11:53:05 GMT",
+     "body_file": "fixtures/co-inventory/statewide/authority-b2-bodies/https___townofignacio.colorado.gov_sites_g_files_lrnvjt3216_files_documents_09-09-2024_20IHA_20Board_20Packet.pdf.bin",
+     "text_length": 3355555,
+     "name_tokens": 3,
+     "name_token_matches": 3,
+     "matched": [
+      "Ignacio",
+      "Housing",
+      "Authority"
+     ],
+     "missing": []
+    },
+    "robots": {
+     "requested_url": "https://townofignacio.colorado.gov/robots.txt",
+     "final_url": "https://townofignacio.colorado.gov/robots.txt",
+     "redirects": [],
+     "user_agent": "PanopticonNull/0.0.4 (+https://github.com/H4rmon1c/panopticon-null)",
+     "http": 403,
+     "content_type": "text/html",
+     "bytes": 919,
+     "sha256": "sha256:2ec6c67db418414d1458981c189a896def88dd113d02f9abc9b44e80eaa9f878",
+     "server": "CloudFront",
+     "date": "Fri, 04 Dec 2026 11:53:08 GMT"
+    }
+   }
+  }
+ ]
+}

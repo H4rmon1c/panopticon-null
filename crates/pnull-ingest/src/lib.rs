@@ -695,7 +695,14 @@ fn extract_pdf(
     let page_parse = parse_all_pages(&bbox_xml, width, height, rotation)?;
     let text_maps = page_parse.maps;
     let text = page_parse.lines.join("\n");
-    if !text.trim().is_empty() {
+    // A page with no native words is not a completed page. Returning Complete
+    // whenever *any* page carries text silently skips image-only pages, which
+    // is how a scanned surveillance reference can be missed in a mixed packet.
+    let native_pages_complete = text_maps.len() == pages as usize
+        && text_maps
+            .iter()
+            .all(|map| map.page_number > 0 && !map.words.is_empty());
+    if native_pages_complete {
         return Ok((
             normalize_text(&text),
             "poppler_pdftotext_bbox".to_owned(),
@@ -706,9 +713,12 @@ fn extract_pdf(
     if !enable_ocr {
         return Err((
             "scanned_pdf_ocr_disabled",
-            "PDF contains no extractable text; optional OCR was not enabled".to_owned(),
+            "PDF has pages with no native text; optional OCR was not enabled".to_owned(),
         ));
     }
+    // OCR the whole document rather than merging partial native pages. Every
+    // expected page must render and produce a nonempty map, or the screen is
+    // incomplete (never a no-match).
     ocr_pdf(
         sandbox,
         budgets,
@@ -1050,6 +1060,7 @@ fn ocr_pdf_range(
         );
         let map = parse_single_image_ocr_tsv(&tsv_content, &spec, image_dims.0, image_dims.1)
             .map_err(|e| ("ocr_geometry", e.to_string()))?;
+        require_nonempty_ocr_page(&map, page_number)?;
         let page_text = map
             .words
             .iter()
@@ -1072,6 +1083,22 @@ fn ocr_pdf_range(
             maps,
         ))
     }
+}
+
+fn require_nonempty_ocr_page(
+    map: &TextMap,
+    page_number: u32,
+) -> Result<(), (&'static str, String)> {
+    // An empty page result does not establish that the page was blank; it is an
+    // unresolved page, so the whole screen fails closed instead of being
+    // accepted on aggregate nonempty output.
+    if map.words.is_empty() {
+        return Err((
+            "ocr_empty_page",
+            format!("page {page_number} produced no OCR words"),
+        ));
+    }
+    Ok(())
 }
 
 fn image_dimensions(path: &Path) -> Result<(u32, u32), (&'static str, String)> {

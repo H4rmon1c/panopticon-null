@@ -56,7 +56,7 @@ supportable for any body.
 | Cause | Count | Notes |
 | --- | ---: | --- |
 | Website unavailable | 613 | includes unreachable, blocked, and redirect-only attempts |
-| Document failure / incomplete page or part | 28,884 (558 attempts) | **largest group**, 94.0% of screen outcomes |
+| Document failure / incomplete page or part | 28,884 (558 attempts) | **largest group**, 94.0% of document screen outcomes, 35.3% of attempts |
 | Document redirected | 1,836 (10 attempts) | all 10 attempts also carry failure counts |
 | Portal/agenda retrieved | 7 | the only positive portal evidence |
 | Queued documents reported | 0 | the public export does not expose the queue |

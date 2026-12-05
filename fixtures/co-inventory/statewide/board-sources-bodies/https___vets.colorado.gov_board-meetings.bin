@@ -1,0 +1,1423 @@
+7c2a
+<!DOCTYPE html>
+<html  lang="en" dir="ltr">
+  <head>
+    <script src="https://use.typekit.net/vvp7pty.js"></script>
+    <script>try{Typekit.load({ async: true });}catch(e){}</script>
+    <meta charset="utf-8" />
+<link rel="canonical" href="https://vets.colorado.gov/board-meetings" />
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/sites/g/files/lrnvjt3121/themes/site/ci_xy/favicon.ico" type="image/vnd.microsoft.icon" />
+
+    <title>Board Meetings | Colorado Division of Veterans Affairs</title>
+
+        
+    <link rel="stylesheet" media="all" href="/libraries/accessible-slick/slick/slick.min.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/modules/custom/ci_theme_options/css/ci_theme_style.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/misc/components/progress.module.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/misc/components/ajax-progress.module.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/align.module.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/fieldgroup.module.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/container-inline.module.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/clearfix.module.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/details.module.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/hidden.module.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/item-list.module.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/js.module.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/nowrap.module.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/position-container.module.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/reset-appearance.module.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/resize.module.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-counter.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-counters.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-general-info.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/tablesort.module.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/modules/contrib/blazy/css/blazy.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/modules/contrib/blazy/css/components/blazy.loading.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/modules/contrib/bootstrap_paragraphs/css/bootstrap-paragraphs.min.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/modules/contrib/bootstrap_paragraphs/css/bootstrap-paragraphs-colors.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/modules/contrib/bootstrap_paragraphs/css/bootstrap-paragraphs-columns.min.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/modules/contrib/bootstrap_paragraphs/css/bootstrap-paragraphs-columns-two.min.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/filter/css/filter.caption.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/media/css/filter.caption.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/core/modules/views/css/views.module.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/modules/contrib/ckeditor_accordion/css/accordion.frontend.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/modules/contrib/collapsiblock/theme/dist/collapsiblock.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/modules/contrib/google_cse/css/google_cse.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/modules/contrib/paragraphs/css/paragraphs.unpublished.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/modules/contrib/social_media_links/css/social_media_links.theme.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/modules/contrib/tb_megamenu/dist/base.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/modules/contrib/tb_megamenu/dist/styles.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt3121/themes/site/ci_xy/css/style.css?tp1g9r" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt3121/files/asset_injector/css/webform_email_handler_temp_css_fix_barry_tyler_co-f7b9202a8bd60ff489b10e84aef3d94c.css?tp1g9r" />
+
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/10201","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"gtag":{"tagId":"G-DRWX426LLC","consentMode":false,"otherIds":["G-RKFE8QT36T"],"events":[],"additionalConfigInfo":[]},"ajaxPageState":{"libraries":"eJyFUtFyozAM_CHH_px79AgjiIqNPJZIwn39CUoSrp1OXzSrXSGktUAENdL8gUm5hSTi79gN3ErEApTjFeY-Y4uKpUaT40CP2EFra9R1ExK7LsPfNezxwCmDSCbRI88M_QEr53WgnJ9p40KCR9ZgOJBNUV3HrKINanihWBvavKQnsXLlG7YTo8xZ6dQgVmgwGrjKu9flTf5QWS-J81LmX_WL3tklitCUUsZori41_Jdtsl6xYOSqxLOEr8RW8VhP80lqVPXJj5k7yBcx32keD9JcTtNlW79Rj1Y6YU_2lBFS4tZb2_BCfmg8K869s6kzVKEuc5qCyei2EPq2VMh-e383WC3cUbhgOGEvt9GNzKPtlQTDJzT0BxRbgTY9VYUxjBa-5h4-4OGKzQnBLsG-8gl2B9zJ22OUN-OXuS6dHdUVe7ev_bm8349LOBHkuHeN5s8k4Tvld7udKKjdJqXXX96Mk1Xs1kMHdpTa2dcjFJyX78T2Dmb4jfAuYY--cL9k_AfGllAW","theme":"ci_xy","theme_token":null},"ajaxTrustedUrl":{"\/search\/search":true},"ckeditorAccordion":{"accordionStyle":{"collapseAll":1,"keepRowsOpen":1,"animateAccordionOpenAndClose":1,"openTabsWithHash":0,"allowHtmlInTitles":0}},"collapsiblock":{"active_pages":false,"slide_speed":200,"cookie_lifetime":null,"switcher_enabled":null,"switcher_class":null},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click","tooltip_enabled":1,"tooltip_animation":1,"tooltip_container":"body","tooltip_delay":"0","tooltip_html":0,"tooltip_placement":"auto left","tooltip_selector":"","tooltip_trigger":"hover"},"statistics":{"data":{"nid":"10201"},"url":"\/core\/modules\/statistics\/statistics.php"},"blazy":{"loadInvisible":false,"offset":100,"saveViewportOffsetDelay":50,"validateDelay":25,"container":"","loader":true,"unblazy":false,"visibleClass":false},"blazyIo":{"disconnect":false,"rootMargin":"0px","threshold":[0,0.25,0.5,0.75,1]},"slick":{"regionLabel":"carousel","useGroupRole":true,"instructionsText":"","adaptiveHeight":false,"autoplay":false,"useAutoplayToggleButton":true,"pauseOnHover":true,"pauseOnDotsHover":false,"pauseOnFocus":true,"autoplaySpeed":3000,"arrows":true,"arrowsPlacement":"","downArrow":false,"downArrowTarget":"","downArrowOffset":0,"centerMode":false,"centerPadding":"50px","dots":false,"dotsClass":"slick-dots","draggable":true,"fade":false,"focusOnSelect":false,"infinite":true,"initialSlide":0,"lazyLoad":"ondemand","mouseWheel":false,"randomize":false,"rtl":false,"rows":1,"slidesPerRow":1,"slide":"","slidesToShow":1,"slidesToScroll":1,"speed":500,"swipe":true,"swipeToSlide":false,"edgeFriction":0.34999999999999998,"touchMove":true,"touchThreshold":5,"useCSS":true,"cssEase":"ease","cssEaseBezier":"","cssEaseOverride":"","useTransform":true,"easing":"linear","variableWidth":false,"vertical":false,"verticalSwiping":false,"waitForAnimate":true},"TBMegaMenu":{"TBElementsCounter":{"column":null},"theme":"ci_xy","74a43b1c-0bad-40f4-be71-6bcdf4e04ccd":{"arrows":"1"}},"googlePSE":{"language":"en","displayWatermark":false},"ckeditor5Premium":{"isMediaInstalled":true},"user":{"uid":0,"permissionsHash":"265096e1b2c217767e8afeffa360fc11817e33b8a9c65e45920e904657d43c71"}}</script>
+<script src="/core/misc/drupalSettingsLoader.js?v=10.6.22"></script>
+<script src="https://kit.fontawesome.com/29dcdba56a.js" defer crossorigin="anonymous"></script>
+<script src="/modules/contrib/google_tag/js/gtag.js?tp1g9r"></script>
+
+  </head>
+  <body class="acquia-cms-toolbar acquia-cms-environment-prod page-node-10201 page-node-type-landing_page path-node page-node-type-landing-page has-glyphicons">
+    <div class="site-wrapper">
+      <a href="#main-content" class="visually-hidden focusable skip-link">
+        Skip to main content
+      </a>
+      
+        <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+
+<header>
+    
+  <div class="region region-co-branding">
+    
+    <div class="container">
+        <section id="block-googletranslatev2" class="block block-block-content block-block-contentce2a82d9-2097-45f4-94d7-68d7607c4464 clearfix">
+  
+    
+
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><div class="gtranslate_control">
+  <span class="gtranslate_placeholder">Select Language</span>
+  <div class="gtranslate_wrapper" style="display: none;"></div>
+</div>
+<script>
+// Check whether GTranslate previously stored a language selection in its cookie.
+window.gtranslateLanguageSelected = document.cookie.split(';').some(function (cookie) {
+  var item = cookie.trim();
+
+  if (item.indexOf('googtrans=') !== 0) {
+    return false;
+  }
+
+  var languages = decodeURIComponent(item.substring('googtrans='.length)).split('/');
+  return !!languages[2];
+});
+
+// Configure the GTranslate widget to render inside the hidden wrapper.
+window.gtranslateSettings = {"default_language":"en","wrapper_selector":".gtranslate_wrapper"};
+</script>
+<script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
+<script>
+(function () {
+  // Reveal the real dropdown and remove the temporary loading label.
+  function showDropdown(wrapper, placeholder) {
+    wrapper.style.display = '';
+    placeholder.style.display = 'none';
+  }
+
+  // Add and select the initial "Select Language" option for new visitors.
+  function addPlaceholderOption(select) {
+    var option = select.querySelector('option[value=""]');
+
+    if (!option) {
+      option = document.createElement('option');
+      option.value = '';
+      option.textContent = 'Select Language';
+      option.disabled = true;
+      option.hidden = true;
+      select.insertBefore(option, select.firstChild);
+    }
+
+    select.value = '';
+  }
+
+  // Wait for GTranslate to create its select element before configuring it.
+  function prepareLanguageDropdown() {
+    var wrapper = document.querySelector('.gtranslate_wrapper');
+    var placeholder = document.querySelector('.gtranslate_placeholder');
+    var select = wrapper && wrapper.querySelector('select.gt_selector');
+
+    if (!select) {
+      window.setTimeout(prepareLanguageDropdown, 50);
+      return;
+    }
+
+    var checks = 0;
+
+    // Poll briefly because GTranslate can restore a saved language asynchronously.
+    function useFinalSelection() {
+      var value = select.value || '';
+      var languages = value.split('|');
+      var selectedLanguage = languages.length > 1 ? languages[1] : value;
+
+      // Show a restored non-English language as soon as GTranslate selects it.
+      if (selectedLanguage && selectedLanguage !== 'en') {
+        showDropdown(wrapper, placeholder);
+        return;
+      }
+
+      checks += 1;
+
+      if (checks < 30) {
+        window.setTimeout(useFinalSelection, 100);
+        return;
+      }
+
+      // Preserve an existing selection; otherwise show the initial placeholder.
+      if (window.gtranslateLanguageSelected) {
+        showDropdown(wrapper, placeholder);
+      }
+      else {
+        addPlaceholderOption(select);
+        showDropdown(wrapper, placeholder);
+      }
+    }
+
+    useFinalSelection();
+  }
+
+  prepareLanguageDropdown();
+})();
+</script></div>
+      
+  </section>
+
+
+    </div>
+  </div>
+
+      <div class="header">
+    <div class="row">
+      <div class="container">
+        <div class="col-sm-7">
+            <div class="region region-global-header">
+                  <a class="header__logo navbar-btn" href="/" aria-label="Colorado Division of Veterans Affairs" title="Colorado Division of Veterans Affairs" rel="home">
+        <img class="header__logo--image" src="/sites/g/files/lrnvjt3121/files/logo.svg" alt="Colorado Division of Veterans Affairs" />
+      </a>
+      
+  </div>
+
+        </div>
+        <div class="col-sm-5">
+          <div class="header__search googlesearch">
+            <div class="search-block-form google-cse block block-search block-search-form-block" data-drupal-selector="search-block-form" id="block-searchform" role="search">
+  
+    
+      <form action="/search/search" method="get" id="search-block-form" accept-charset="UTF-8">
+  <div class="form-item js-form-item form-type-search js-form-type-search form-item-keys js-form-item-keys form-no-label form-group">
+      <label for="edit-keys" class="control-label sr-only">Search</label>
+  
+  
+  <div class="input-group"><input title="Enter the terms you wish to search for." data-drupal-selector="edit-keys" class="form-search form-control" placeholder="Search" type="search" id="edit-keys" name="keys" value="" size="40" maxlength="128" data-toggle="tooltip" /><span class="input-group-btn"><button  type="submit" value="Search" class="button js-form-submit form-submit btn" >Search</button></span></div>
+
+  
+  
+  </div>
+<div class="form-actions form-group js-form-wrapper form-wrapper" data-drupal-selector="edit-actions" id="edit-actions"></div>
+
+</form>
+
+  </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+
+                                                                          <div class="top-nav-wrapper">
+          <div class="top-nav color__brand-dark-blue">
+            <div class="container">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <div class="region region-navigation">
+    <section id="block-ci-xy-mainnavigation" class="block block-tb-megamenu block-tb-megamenu-menu-blockmain clearfix">
+  
+    
+
+      <nav  class="tbm tbm-main tbm-arrows" id="74a43b1c-0bad-40f4-be71-6bcdf4e04ccd" data-breakpoint="1200" aria-label="Main">
+      <button class="tbm-button" type="button">
+      <div class="tbm-button-hamburger-menu-text">Menu</div>
+      <span class="tbm-button-container">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+    <div class="tbm-collapse ">
+    <ul  class="tbm-nav level-0 items-7" >
+                      
+  <li  class="tbm-item level-1" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/home" class="tbm-link level-1">
+                Home
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="#top" class="tbm-link level-1">
+                About
+          </a>
+                <button aria-controls="menu-item-87eea52d8d2519bb1b100594f4a03feb" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle About  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-87eea52d8d2519bb1b100594f4a03feb">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-2">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/contact-about" class="tbm-link level-2">
+                Contact Us
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://dmva.colorado.gov/" class="tbm-link level-2">
+                Department of Military and Veterans Affairs
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                              
+  <li  class="tbm-item level-1 active active-trail" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/board-meetings" class="tbm-link level-1 active-trail">
+                Board Meetings
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-1" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/grants" class="tbm-link level-1">
+                Grants
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services-and-benefits" class="tbm-link level-1">
+                Services &amp; Benefits
+          </a>
+                <button aria-controls="menu-item-a8da90197d6425596c836480411f955c" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Services &amp; Benefits  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-a8da90197d6425596c836480411f955c">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-6">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/county-veterans-service-offices" class="tbm-link level-2">
+                County Veterans Service Offices
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://dmva.colorado.gov/archives" class="tbm-link level-2">
+                Archives and Records
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://vets.colorado.gov/claims" class="tbm-link level-2">
+                Claims
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/housing" class="tbm-link level-2">
+                Property Tax Exemption
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/women-veterans-0" class="tbm-link level-2">
+                Women Veterans
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/services-benefits/restoration-of-honor-act" class="tbm-link level-2">
+                Restoration of Honor Act
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://dmva.colorado.gov/veterans-memorial-cemetery-0" class="tbm-link level-1">
+                Veterans Memorial Cemetery
+          </a>
+                <button aria-controls="menu-item-a5e6659c14fb0b7b71fd98701159e887" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Veterans Memorial Cemetery  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-a5e6659c14fb0b7b71fd98701159e887">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-1">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://dmva.colorado.gov/military-funeral-honors-stipend" class="tbm-link level-2">
+                Military Funeral Honors Stipend
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-1" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://dmva.colorado.gov/veterans/western-region-one-source" class="tbm-link level-1">
+                Western Region One Source
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+  </nav>
+
+<script>
+if (window.matchMedia("(max-width: 1200px)").matches) {
+  document.getElementById("74a43b1c-0bad-40f4-be71-6bcdf4e04ccd").classList.add('tbm--mobile');
+}
+
+
+</script>
+
+  </section>
+
+
+  </div>
+
+            </div>
+          </div>
+        </div>
+      </header>
+
+
+  		<main id="main-content" tabindex="-1" class="js-quickedit-main-content">
+  
+      
+  <div class="jumbotron">
+      <div class="region region-jumbotron">
+    <section class="views-element-container block block-views block-views-blockjumbo-sliders-block-1 clearfix" id="block-ci-xy-views-block-jumbo-sliders-block-1">
+  
+    
+
+      <div class="form-group"><div class="view--blazy view view-jumbo-sliders view-id-jumbo_sliders view-display-id-block_1 js-view-dom-id-ee899ff7ff5db31fb106a941998ff032b1b0d3cbfd5444a3725e01a78c020f96">
+  
+    
+  
+    
+    
+
+      <div class="view-content">
+      <div class="single-jumbo-image unslick slick--optionset--jumbo slick--less" data-blazy="">
+	
+
+
+
+
+
+<div
+    class="jumbo_image"
+    role="figure"
+
+    style="background-image: url(&#039;/sites/g/files/lrnvjt3121/files/styles/max_1920/public/co-dva-board-2026.png?itok=tEuz44Sg&#039;);"
+     aria-label="CO DVA Board Members 2026"     aria-describedby="slide-10216"
+>
+
+
+      <div class= "container-fluid color__black-50">
+        <div class ="jumbo_slides">
+            <div  class="jumbo-slides full clearfix">
+                <div class="container">
+                    <div class="jumbo_slide__title">
+                      <div >
+                        Colorado Board of Veterans Affairs
+                      </div>
+                    </div>
+                </div>
+                <div class="jumbo_slide__body" id="slide-10216">
+                    <div class="container">
+                        <div>
+                                <p>Left to Right: Tony Gherardini, Raymond Taylor, Jasmine Motupalli, Lacey Golonka, Rob Devall and Sheldon Smith</p>
+                                                </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+    </div>
+  
+      
+          </div>
+</div>
+
+  </section>
+
+
+  </div>
+
+  </div>
+
+
+
+            <div style="display:none;">
+        1
+      </div>
+
+              <div class="hideit">
+          
+        </div>
+      
+      <div class="row">
+                <div class="container">
+                          <nav aria-label="Breadcrumb">
+    <ol class="breadcrumb">
+              <li >
+                      <a href="/">Home</a>
+                  </li>
+              <li  class="active">
+                      <span aria-current="page">Board Meetings</span>
+                  </li>
+          </ol>
+  </nav>
+
+
+                  </div>
+                                              <div class="col-sm-12">
+                <div class="region region-header">
+      
+  <h1>
+Board Meetings
+</h1>
+
+
+  </div>
+
+            </div>
+                                  <div class="wrap">
+                                        <section class="col-sm-12">
+                                                      <div class="highlighted">  <div class="region region-highlighted">
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+  </div>
+</div>
+                                                                                                  
+              
+
+  <div class="region region-content" >
+      
+
+<div class="landing-page full clearfix">
+
+  
+    
+
+  
+  <div>
+    
+      <div>
+
+
+
+
+
+
+    
+
+
+
+  
+<!-- Color Conditionals -->
+
+       <div class="paragraph paragraph--type--bp-columns-two-uneven paragraph--view-mode--default paragraph--style--75-25" style="background-color:;">
+     <div class="paragraph__column ">
+       
+          
+                <div class="row__title">
+        <div class="field field--name-field-row-title field--type-string field--label-hidden field--item">
+          <h2>Upcoming Board Meetings</h2>
+        </div>
+    </div>
+    
+      <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__2col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2>Overview&nbsp;</h2><p><meta charset="utf-8">The Colorado Board of Veterans Affairs advocates for Colorado Veterans and recommends statute and policy changes to The Adjutant General of Colorado and to the Governor. It is comprised of seven members, all of whom are veterans who have been honorably released or separated from the armed forces. The Board holds hybrid meetings that can be joined in person or virtually. All meetings are open and Veterans and members of the public are welcome.</p><p>Meeting schedules, agendas, and minutes are posted here to keep our community connected and informed. Members of the board may be in attendance at upcoming military and veteran recognition events.&nbsp;</p></div>
+      
+                
+            </div>
+    </div>
+
+    </div><div class="paragraph--type--bp-columns__2col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><div>
+  
+  
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field--item">  <img loading="lazy" src="/sites/g/files/lrnvjt3121/files/styles/medium/public/CBVA-Logo.png?itok=GFQYrOri" width="220" height="193" alt="CBVA-Logo" class="img-responsive">
+
+
+</div>
+      
+</div>
+</div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+     </div>
+   </div>
+  
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2>Table of Contents</h2><ul><li class="ck-list-marker-font-size" style="--ck-content-list-marker-font-size:18px;" data-list-item-id="e28e9fb2a894ef95eec82ebde5919bf1d"><a href="#next-board-meeting"><span style="font-size:18px;">Next Board Meeting</span></a></li><li class="ck-list-marker-font-size" style="--ck-content-list-marker-font-size:18px;" data-list-item-id="ef3237f524e00707982bfad6b7ced2a2c"><a href="#upcoming-meetings"><span style="font-size:18px;">Upcoming Board Meetings</span></a><ul><li class="ck-list-marker-font-size" style="--ck-content-list-marker-font-size:18px;" data-list-item-id="ed903011eeac73cdd0fc70b2fc019fe0a"><a href="#rsvp"><span style="font-size:18px;">RSVP</span></a></li></ul></li><li class="ck-list-marker-font-size" style="--ck-content-list-marker-font-size:18px;" data-list-item-id="ede8a7d224b76b644bcb06d949bc642d0"><a href="#vtf"><span style="font-size:18px;">Upcoming VTF &amp; VAG Meetings</span></a></li><li class="ck-list-marker-font-size" style="--ck-content-list-marker-font-size:18px;" data-list-item-id="ec3f06ad0cbfbfdc0b79aead21fae6577"><a href="#board-members"><span style="font-size:18px;">Board Members</span></a></li><li class="ck-list-marker-font-size" style="--ck-content-list-marker-font-size:18px;" data-list-item-id="e0c8155afc6d8e7db0d89aaf21175226f"><a href="#becomeboardmember"><span style="font-size:18px;">Become a Board Member</span></a></li><li class="ck-list-marker-font-size" style="--ck-content-list-marker-font-size:18px;" data-list-item-id="eb4a88fbdf21857dd4a8fb16fb8b49e58"><a href="#bylaws"><span style="font-size:18px;">Bylaws</span></a></li><li class="ck-list-marker-font-size" style="--ck-content-list-marker-font-size:18px;" data-list-item-id="e944784f9f63c1c029f64211752658e4c"><a href="#strategic-plan"><span style="font-size:18px;">2026-2028 CBVA Strategic Plan</span></a></li><li class="ck-list-marker-font-size" style="--ck-content-list-marker-font-size:18px;" data-list-item-id="e58069fb52d6816a84ba7758bd86f5658"><a href="#documents"><span style="font-size:18px;">Documents</span></a><ul><li class="ck-list-marker-font-size" style="--ck-content-list-marke
+bff0
+r-font-size:18px;" data-list-item-id="eed0fe0372ce98fd0248c82f082a9fda4"><span style="font-size:18px;">Meeting Minutes</span></li><li class="ck-list-marker-font-size" style="--ck-content-list-marker-font-size:18px;" data-list-item-id="ea09f83e92c7aae137cf7d07ba3dcffc3"><span style="font-size:18px;">Grant Information</span></li><li class="ck-list-marker-font-size" style="--ck-content-list-marker-font-size:18px;" data-list-item-id="ed5403162622296301b2775db3f782514"><span style="font-size:18px;">Annual Report</span></li></ul></li></ul></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__2col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2><a class="ck-anchor" id="next-board-meeting"></a>Next Board Meeting</h2><p><br><span data-olk-copy-source="MessageBody">Meeting Date: January 8th, 2027&nbsp;</span><br><span data-olk-copy-source="MessageBody">Start Time: 0900</span><br><span data-olk-copy-source="MessageBody">Location: </span><a href="https://maps.app.goo.gl/nieDBuvXDvjDLTT86" target="_blank"><span data-olk-copy-source="MessageBody">1919 N Quentin St, Aurora, CO 80045</span></a><br>&nbsp;</p><div>Meeting ID: 251 381 341 060 423 0 Passcode: Zp3WV2nZ</div><p><a class="btn btn-dark-blue bg-color radius btn-lg" href="https://teams.microsoft.com/meet/2513813410604230?p=wsB3nCD47G1V05qUDo" target="_blank">Join Meeting Online</a> &nbsp; &nbsp;&nbsp; <a class="btn btn-dark-blue bg-color radius btn-lg" href>Meeting Agenda - Pending</a></p><h2><a class="ck-anchor" id="rsvp"></a>RSVP&nbsp;</h2><p><span style="font-family:'Trebuchet MS', Helvetica, sans-serif;">If accommodations are needed or if attending in person, please RSVP to </span><a href="mailto:cdvainfo@dmva.state.co.us?subject=RSVP May CBVA Meeting"><span style="font-family:'Trebuchet MS', Helvetica, sans-serif;">cdvainfo@dmva.state.co.us</span></a><span style="font-family:'Trebuchet MS', Helvetica, sans-serif;">.</span></p></div>
+      
+                
+            </div>
+    </div>
+
+    </div><div class="paragraph--type--bp-columns__2col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2><a class="ck-anchor" id="upcoming-meetings"></a>Upcoming Board Meetings</h2><p>Upcoming Meetings at 9 am (0900) unless otherwise specified.</p><ul><li data-list-item-id="e8ef82d7d8646448689f3efc3ed56cfae">20 November 2026 Virtual Meeting&nbsp;</li><li data-list-item-id="e6a0471b80eca649cf14d25d230bc2477">18 December 2026 Outreach at local Wreaths Across America events&nbsp;</li><li data-list-item-id="e5ef49d0a498d90bcb16cc2b0a7c4c153">19 December 2026 <a href="https://www.wreathsacrossamerica.org/">Wreaths Across America national events</a>&nbsp;</li><li data-list-item-id="ef2f4bec9adced66753fdb1beed7d03b6">08 January 2027 Fitzsimmons Veteran Community Living Center&nbsp;</li><li data-list-item-id="edee764c9101d6ca99d39287202587ef7">12 February 2027 Virtual 12 March TBD&nbsp;</li><li data-list-item-id="e9aa3c75fc204b3453aaf0d3a8aa1f718">13 April 2027 Pagosa Springs Veteran Coffee board meeting to follow&nbsp;</li><li data-list-item-id="e3b1ed71e0c2a10f69f2827f705da9e3d">14 May 2027 Centennial, Colorado Grant Review to follow the general meeting&nbsp;</li><li data-list-item-id="e07fe556c969a7a96476cb93539604e9c">11 June 2027 To Be Determined&nbsp;</li></ul></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2><a class="ck-anchor" id="vtf"></a>Upcoming VTF and VAG Meetings</h2><p>Pending announcement</p></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2><a class="ck-anchor" id="board-members"></a>Board Members</h2><ul><li data-list-item-id="e972609d0b81a479557d2987e30fd880a">Raymond Taylor, Chair<br><meta charset="utf-8">Navy retired (1979-1999) Naval Nuclear Power Plant Mechanical Operator and Supervisor, Radiation and Chemical Specialist. Colorado Native, raised on family ranch homesteaded in 1896 in Hinsdale County. Married with 2 children. Serving as Archuleta County Veterans Service Officer since 2011.</li><li data-list-item-id="e6af5faf327a107c80a0248d2f7ff44af">Lacey Golonka, Vice-Chair<br><meta charset="utf-8">Lacey Golonka has served over 22 years in the Army National Guard with four combat tours. She is still currently serving as a Command Sergeant Major in the Colorado Army National Guard. For the last 19 years, Lacey has worked to serve military service members and Veterans having worked as a DoD contractor for the Joint POW/MIA Accounting Command (JPAC), veteran recruiter and served as Veteran caseworker and outreach coordinator for a U.S. Senator.</li><li data-list-item-id="e05e4b91d1448c604d5a27ffe4a08c63d">Sheldon Smith, Secretary<br><meta charset="utf-8">Sheldon Smith, is a Colorado native with 28 years of military service in the U.S. Army and Colorado Army National Guard, followed by 10 years as a County Veteran Service Officer. He continues advocating for veterans through state and local initiatives.</li><li data-list-item-id="ead6eabcef1ff5ded6b2cc9f1769ad498">Jasmine Motupalli, Member<br><meta charset="utf-8">Jasmine is a U.S. Army Veteran with 13 years of experience as a Military Intelligence Officer and Army Data Scientist. She currently serves as Founder &amp; CEO of The Data Love Co. and resides in Centennial with her husband, two kids, and their dogs.</li><li data-list-item-id="efeff0e1ddedf9d1477bebdac6a2d7dd0">Tony Gherardini, Member<br>Tony served in the Colorado Army National Guard from 2004 until 2017 and is a veteran of the war in Afghanistan. He holds a Master of Public Administration from CU Denver and a Bachelor of Arts in political science from Colorado State University. Tony currently works for the University of Colorado as a Vice President and Chief Human Resources Office.&nbsp;</li><li data-list-item-id="e39acc8864e05a747f0fc557ccb83a7b7">Rob Devall, Member&nbsp;<br>Rob is a retired Air Force Chief Master Sergeant with nearly 28 years of service, including tours as Command Chief at Buckley Space Force Base and Senior Enlisted Advisor to the Commandant of Cadets at the U.S. Air Force Academy. He currently serves as Director of Military Affairs for the Aurora Chamber of Commerce, leading defense-community integration across the Greater Buckley Region.&nbsp;</li><li data-list-item-id="eeec6f23041bccc7c14b21e0c37c1f37a">Jenn Kaaoush (cow-ish)<br>Jenn is a U.S. Army veteran and former U.S. diplomat in Amman and Doha. She serves as Mayor Pro Tem for the Town of Superior, Chair of the Colorado Democratic Veterans Council, and with CU Boulder's Naval ROTC program. Jenn is the founder of Superior Veterans and is an advocate for veterans, disaster recovery, and public service.</li></ul><h2><a class="ck-anchor" id="becomeboardmember"></a>Become a Board Member</h2><p>Serve your Colorado veterans by becoming a board member. Apply at the <a href="https://governorsoffice.colorado.gov/governor/boards-commissions-application" target="_blank" data-entity-type="external">Colorado Boards and Commissions </a>website.</p><h2><a class="ck-anchor" id="bylaws"></a>Bylaws</h2><p><a href="/sites/g/files/lrnvjt3121/files/documents/Updated-CBVA_Bylaws.pdf" target="_blank">Colorado Board of Veterans Affairs, Bylaws</a></p><h2><a class="ck-anchor" id="strategic-plan"></a>2026-2028 CBVA Strategic Plan</h2><p><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Strategic%20Plan%202026-2028.pdf" target="_blank" data-entity-type="external">2026-2028 CBVA Strategic Plan</a></p></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2><a class="ck-anchor" id="documents"></a>Documents</h2><p>&nbsp;</p></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__3col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><dl class="ckeditor-accordion"><dt>Meeting Minutes</dt><dd><h2>2026</h2><ul><li data-list-item-id="e74112d452cae5a2a6e65bedaf65e2f2e"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20January%202026%20Minutes%20-%20Approved_Beth%20Maxwell.pdf" target="_blank" data-entity-type="external">January</a></li><li data-list-item-id="ea1569ca2f2d9958e6e5aaccf332e1c47"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Feb%202026%20Minutes%20-%20Approved.pdf" target="_blank" data-entity-type="external">February</a></li><li data-list-item-id="e1566c4f8f3a3fce9e505847072b24e5a"><a href="/sites/g/files/lrnvjt3121/files/documents/Colorado%20Board%20of%20Veterans%20Affairs%20%28CBVA%29%20March%202026%20Meeting.pdf" target="_blank">March</a></li><li data-list-item-id="e4f7fcc36c56d29f9fb0b3a524d0ef633"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20April%202026%20Minutes%20-%20Approved.pdf" target="_blank">April</a></li><li data-list-item-id="ea0ad0479b57854c22dcb36435d349a5b"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20May%202026-%20Approved.pdf" target="_blank">May</a></li><li data-list-item-id="e97d6123104a5037dd803c08a2dfe7205"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA-Minutes-June-2026--Approved.pdf" target="_blank">June</a></li><li data-list-item-id="e8404b60502e287f06ca23b22beb7e302">July (no meeting)</li><li data-list-item-id="e0a5b943eb6a2093e1d746798f5edec77"><a href="https://vets.colorado.gov/sites/g/files/lrnvjt3121/files/documents/CBVA-August-2026-approved.pdf" target="_blank">August&nbsp;</a></li><li data-list-item-id="efcd8106a96086f2a4735b0384fa7ddcd"><a href="https://vets.colorado.gov/sites/g/files/lrnvjt3121/files/documents/CBVA-September-2026--approved.pdf" target="_blank">September</a></li><li data-list-item-id="ee9ffb023e9adbb5b34408e4a3bd4b63f"><a href="https://vets.colorado.gov/sites/g/files/lrnvjt3121/files/documents/CBVA-October-Minutes-2026-Approved_Beth-Maxwell.pdf" target="_blank">October</a></li></ul><h2>2025</h2><ul><li data-list-item-id="e1781f67e1e7e6fc2694d18ac7f24b340"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20February%202025%20Minutes%20-%20Approved%20reviewe_Beth%20Maxwell.pdf" target="_blank">February</a></li><li data-list-item-id="e0346bbde535b96415556eaa32684da9c"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20March%202025%20Minutes%20-%20Approved_Beth%20Maxwell.pdf" target="_blank">March</a></li><li data-list-item-id="e9c222206c9a24b384f7e90f8c2cc2c57"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20April%202025%20Minutes%20Approved.pdf" target="_blank">April</a></li><li data-list-item-id="eedd42611d927e97007a07f11e0e8ea22"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20May%202025%20Minutes_Katie%20McReynolds.pdf" target="_blank">May</a></li><li data-list-item-id="ed89dd6e64a64291ea427ea8d49f5002b"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20June%202025%20Minutes%20-%20Approved.pdf" target="_blank">June</a></li><li data-list-item-id="ed0f763fd3ee2090383f2574d34240255"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20July%202025%20Minutes%20-%20Approved%20%281%29_Beth%20Maxwell.pdf" target="_blank">July</a></li><li data-list-item-id="ed405b6017f2e16be7c228bb2683e41ac"><a href="https://vets.colorado.gov/sites/g/files/lrnvjt3121/files/documents/CBVA-August-2025-Minutes---Approved.pdf" target="_blank">August</a></li><li data-list-item-id="e2112d52929c728345cc777987ef00b89"><a href="https://vets.colorado.gov/sites/g/files/lrnvjt3121/files/documents/CBVA-September-2025-Minutes---Approved.pdf" target="_blank">September</a></li><li data-list-item-id="e7307c723bf4f576c7cb6a0dfef21de0f"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20October%202025%20Minutes%20-Approved.pdf" target="_blank">October</a></li><li data-list-item-id="ef65b28c5b2593344a31eba56870430ef"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20November%202025%20Minutes%20-%20Approved.pdf" target="_blank" data-entity-type="external">November</a></li><li data-list-item-id="e68f1d637a956ccbb0418b37196226146"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20December%202025%20Minutes%20-%20Approved_Beth%20Maxwell.pdf" target="_blank" data-entity-type="external">December</a></li></ul><h2>2024</h2><ul><li data-list-item-id="e4294b20abcaa9eaca6190e0511ccd633"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20February%202024_Carissa%20Snyder_0.pdf" target="_blank">February</a></li><li data-list-item-id="e615dd471e7cbed4c687a882d7b562dee"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20March%202024_Carissa%20Snyder%201.pdf" target="_blank">March</a></li><li data-list-item-id="e3ba253fb4653d7c2b42f4549e3746e69"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20April%202024%20-%20final_Carissa%20Snyder.pdf" target="_blank">April</a></li><li data-list-item-id="ec60dfaf3207b875986f0e854168f4062"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20May%202024%20-%20final_Carissa%20Snyder.pdf" target="_blank">May</a></li><li data-list-item-id="e3fdf32530b92020210395329d4008fc2"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20June%202024_Carissa%20Snyder.pdf" target="_blank">June</a></li><li data-list-item-id="e364c3d06a5aa0357cf8c65a2a8890b41"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20June%202024%20%20-%20for%20August%20review_Beth%20Maxwell.pdf" target="_blank">June for August Review</a></li><li data-list-item-id="e257212b4366d9e5f52d3ac8240402511"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20July%202024%20%20%282%29.pdf" target="_blank">July</a></li><li data-list-item-id="e4fce3fe4eae715a29cb671b4c2a99bba"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20August%202024%20-%20approved_0.pdf" target="_blank">August</a></li><li data-list-item-id="edbf71aeb1b34a5d789d8b744cf717f1a"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20September%20Meeting%20Minutes%20-%20Approved_Beth%20Maxwell.pdf" target="_blank">September</a></li><li data-list-item-id="e2e46453c200e9ad3f9efd2f23397d0cd"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20%20October%20Minutes%20-%20Approved_Beth%20Maxwell.pdf" target="_blank">October</a></li><li data-list-item-id="e0fbff3c12a22d128349463319343a555"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20November%202024%20Minutes%20-%20Approved_Beth%20Maxwell%201.pdf" target="_blank">November</a></li><li data-list-item-id="ed793f88b12bb116f04d28a1a5913e946"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20December%202024%20Minutes%20-%20Approved_Beth%20Maxwell.pdf" target="_blank">December</a></li></ul><h2><strong>2023</strong></h2><ul><li data-list-item-id="e247f678aa98b68a1e817181431d5014d"><a href="/sites/g/files/lrnvjt3121/files/CBVA%20Minutes%20January%202023%20-%20final.docx" target="_blank">January</a></li><li data-list-item-id="e1e710e731048c7acd557570281285119"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20February%202023.pdf" target="_blank">February</a></li><li data-list-item-id="e940d26b0321473f568c7a74770f7f6dc"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20March%202023.pdf" target="_blank">March</a></li><li data-list-item-id="ef24436056234fc1b64b7c2f8779cc88a"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20April%202023.pdf" target="_blank">April</a></li><li data-list-item-id="e07140ab55b61f72ed96de1d8f97a6818"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20May%202023%20-%20final_Carissa%20Snyder.pdf" target="_blank">May</a></li><li data-list-item-id="e66dc12ed1936e9dfc75a9d5910348700"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20June%202023_Carissa%20Snyder.pdf" target="_blank">June</a></li><li data-list-item-id="eebc597341988429a1380c7035417972e"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20July%202023-final_Carissa%20Snyder.pdf" target="_blank">July</a></li><li data-list-item-id="e906081e99364c58165230ddda4d50415"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20August%202023%20final%20%28002%29.pdf" target="_blank">August</a></li><li data-list-item-id="ec6f24c91a94ed8b5243a22368138e0f8"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20September%202023-final_Carissa%20Snyder%201_0.pdf" target="_blank">September</a></li><li data-list-item-id="e7c7691b6e19ca81e8c7cfea96cb48da3"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20October%202023-final%202_Carissa%20Snyder.pdf" target="_blank">October</a></li><li data-list-item-id="e39952c3219f5fe499b62729ade7442f7"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20November%202023-final.pdf" target="_blank">November</a></li><li data-list-item-id="e254d232c3f77c18e0f6895daa9c48a7c"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%20December%202023.pdf" target="_blank">December</a></li></ul><h2><strong>Past Years</strong></h2><ul><li class="cbva-year" data-list-item-id="e0f104f33ec85c13ea05108f8f4eff2ef"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%202022.pdf" target="_blank">2022&nbsp;Meeting Minutes</a></li><li class="cbva-year" data-list-item-id="e22448d2485fd12fd4012e10f5e3f8d8b"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%202021.pdf" target="_blank">2021&nbsp;Meeting Minutes</a></li><li class="cbva-year" data-list-item-id="ea148c3b2e3f387f53b72601cf6fcb0ef"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%202020%20Minutes.pdf" target="_blank">2020 Meeting Minutes</a></li><li class="cbva-year" data-list-item-id="e1728ef6f3334ba9d4f0e06cbbbe2e3c6"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%20Minutes%202019.pdf" target="_blank">2019 Meeting Minutes</a></li><li class="cbva-year" data-list-item-id="e7ee7588c94b66dac063d52a0b656c907"><a href="/sites/g/files/lrnvjt3121/files/documents/2018.pdf" target="_blank">2018 Meeting Minutes</a></li><li class="cbva-year" data-list-item-id="e129761c60a46fea6b826a4b00a3f1131"><a href="/sites/g/files/lrnvjt3121/files/documents/2017.pdf" target="_blank">2017 Meeting Minutes</a></li><li class="cbva-year" data-list-item-id="e8205400a23ed39a9348b3115f16dbcb0"><a href="/sites/g/files/lrnvjt3121/files/documents/2016_0.pdf" target="_blank">2016 Meeting Minutes</a></li><li class="cbva-year" data-list-item-id="e5238e4427077bb87ed745e3bc1483129"><a href="/sites/g/files/lrnvjt3121/files/documents/2015-CB.pdf" target="_blank">2015 Meeting Minutes</a></li><li class="cbva-year" data-list-item-id="e90740b713db35082ce4033990443d31e"><a href="/sites/g/files/lrnvjt3121/files/documents/2014-CBVA.pdf" target="_blank">2014 Meeting Minutes</a></li></ul></dd></dl></div>
+      
+                
+            </div>
+    </div>
+
+    </div><div class="paragraph--type--bp-columns__3col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><dl class="ckeditor-accordion"><dt>Grant Information</dt><dd><ul><li data-list-item-id="eb7be82b0925578f66eb0db27d693e2bc"><p style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);box-sizing:border-box;color:rgb(0, 0, 0);font-family:&quot;Trebuchet MS&quot;, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:normal;margin:0px 0px 12px;orphans:2;padding-left:0px;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;"><a style="background-color:transparent;box-sizing:border-box;color:rgb(0, 25, 112);font-family:&quot;Trebuchet MS&quot;, sans-serif;" href="/sites/g/files/lrnvjt3121/files/documents/VAG24-25%20Grantee%20Listing%20%28002%29.pdf" target="_blank"><span style="box-sizing:border-box;font-family:&quot;Trebuchet MS&quot;;font-size:16px;" lang="en" dir="ltr"><u>FY2025 Veterans Assistance Grantee List</u></span><span class="visually-hidden" style="box-sizing:border-box;clip:rect(1px, 1px, 1px, 1px);height:1px;overflow-wrap:normal;overflow:hidden;position:absolute !important;width:1px;"><u>(opens in new window)(opens in new window)(opens in new window)</u></span></a></p></li><li data-list-item-id="e80f8d2d2348c6123470a3616fdbd42d7"><p style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);box-sizing:border-box;color:rgb(0, 0, 0);font-family:&quot;Trebuchet MS&quot;, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:normal;margin:0px 0px 12px;orphans:2;padding-left:0px;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;"><a style="background-color:transparent;box-sizing:border-box;color:rgb(0, 25, 112);font-family:&quot;Trebuchet MS&quot;, sans-serif;" href="/sites/g/files/lrnvjt3121/files/documents/2024-2025%20VAG%20GRANTEE%20HANDBOOK.pdf" target="_blank"><span style="box-sizing:border-box;font-family:&quot;Trebuchet MS&quot;;font-size:16px;" lang="en" dir="ltr"><u>FY2025 Veterans Assistance Grant Grantee Handbook</u></span><span class="visually-hidden" style="box-sizing:border-box;clip:rect(1px, 1px, 1px, 1px);height:1px;overflow-wrap:normal;overflow:hidden;position:absolute !important;width:1px;"><u>(opens in new window)(opens in new window)(opens in new window)</u></span></a></p></li><li data-list-item-id="e0efb2841e309780a2f127b7d8dfc556b"><p style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);box-sizing:border-box;color:rgb(0, 0, 0);font-family:&quot;Trebuchet MS&quot;, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:normal;margin:0px 0px 12px;orphans:2;padding-left:0px;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;"><a style="background-color:transparent;box-sizing:border-box;color:rgb(0, 25, 112);font-family:&quot;Trebuchet MS&quot;, sans-serif;" href="/sites/g/files/lrnvjt3121/files/documents/Updated-Pre-Award%20Assessment%20VAG.pdf" target="_blank"><span style="box-sizing:border-box;font-family:&quot;Trebuchet MS&quot;;font-size:16px;" lang="en" dir="ltr"><u>Veterans Assistance Grant Pre-Award Assessment</u></span><span class="visually-hidden" style="box-sizing:border-box;clip:rect(1px, 1px, 1px, 1px);height:1px;overflow-wrap:normal;overflow:hidden;position:absolute !important;width:1px;"><u>(opens in new window)(opens in new window)(opens in new window)</u></span></a></p></li><li data-list-item-id="e585b87f20d3fb9b0ac87ec145b9c9ab7"><p style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);box-sizing:border-box;color:rgb(0, 0, 0);font-family:&quot;Trebuchet MS&quot;, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:normal;margin:0px 0px 12px;orphans:2;padding-left:0px;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;"><a style="background-color:transparent;box-sizing:border-box;color:rgb(0, 25, 112);font-family:&quot;Trebuchet MS&quot;, sans-serif;" href="/sites/g/files/lrnvjt3121/files/documents/FY2026%20VAG%20Application%20Packet_Christina%20Tozzie_0.pdf" target="_blank"><span style="box-sizing:border-box;font-family:&quot;Trebuchet MS&quot;;font-size:16px;" lang="en" dir="ltr"><u>FY2026 Veterans Assistance Grant Instruction and Application Form</u></span></a></p></li><li data-list-item-id="ed154e45004d46507b97f2c398a9534bf"><p style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);box-sizing:border-box;color:rgb(0, 0, 0);font-family:&quot;Trebuchet MS&quot;, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:normal;margin:0px 0px 12px;orphans:2;padding-left:0px;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;"><a style="background-color:transparent;box-sizing:border-box;color:rgb(0, 25, 112);font-family:&quot;Trebuchet MS&quot;, sans-serif;" href="/sites/g/files/lrnvjt3121/files/documents/VTF24-25%20Grantee%20Listing%20%28002%29.pdf" target="_blank"><span style="box-sizing:border-box;font-family:&quot;Trebuchet MS&quot;;font-size:16px;" lang="en" dir="ltr"><u>FY2025 Veterans Trust Fund Grantee List</u></span><span class="visually-hidden" style="box-sizing:border-box;clip:rect(1px, 1px, 1px, 1px);height:1px;overflow-wrap:normal;overflow:hidden;position:absolute !important;width:1px;"><u>(opens in new window)(opens in new window)(opens in new window)</u></span></a></p></li><li data-list-item-id="efb56af537fbc4f4544b4c44bc0833abb"><p style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);box-sizing:border-box;color:rgb(0, 0, 0);font-family:&quot;Trebuchet MS&quot;, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:normal;margin:0px 0px 12px;orphans:2;padding-left:0px;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">FY2025 Veteran Trust Fund Grant Grantee Handbook</p></li><li data-list-item-id="e6171cb99f45b010c1fb5a671d6bbf82d"><p style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);box-sizing:border-box;color:rgb(0, 0, 0);font-family:&quot;Trebuchet MS&quot;, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:normal;margin:0px 0px 12px;orphans:2;padding-left:0px;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;"><a style="background-color:transparent;box-sizing:border-box;color:rgb(0, 25, 112);font-family:&quot;Trebuchet MS&quot;, sans-serif;" href="/sites/g/files/lrnvjt3121/files/documents/Updated-Pre-Award%20Assessment%20VAG.pdf" target="_blank"><span style="box-sizing:border-box;font-family:&quot;Trebuchet MS&quot;;font-size:16px;" lang="en" dir="ltr"><u>Veterans Trust Fund Pre-Award Assessment</u></span><span class="visually-hidden" style="box-sizing:border-box;clip:rect(1px, 1px, 1px, 1px);height:1px;overflow-wrap:normal;overflow:hidden;position:absolute !important;width:1px;"><u>(opens in new window)(opens in new window)(opens in new window)</u></span></a></p></li><li data-list-item-id="ecbfd97aad13f009d7526152a3a1044e4"><p style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);box-sizing:border-box;color:rgb(0, 0, 0);font-family:&quot;Trebuchet MS&quot;, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:normal;margin:0px 0px 12px;orphans:2;padding-left:0px;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;"><a style="background-color:transparent;box-sizing:border-box;color:rgb(0, 25, 112);font-family:&quot;Trebuchet MS&quot;, sans-serif;" href="/sites/g/files/lrnvjt3121/files/documents/FY2026%20VTF%20Grant%20Application%20Instructions_Christina%20Tozzie.pdf" target="_blank"><span style="box-sizing:border-box;font-family:&quot;Trebuchet MS&quot;;font-size:16px;" lang="en" dir="ltr"><u>FY2026 Veteran Trust Fund Grant Application Instructions</u></span><span class="visually-hidden" style="box-sizing:border-box;clip:rect(1px, 1px, 1px, 1px);height:1px;overflow-wrap:normal;overflow:hidden;position:absolute !important;width:1px;"><u>(opens in new window)(opens in new window)(opens in new window)</u></span></a></p></li><li data-list-item-id="e407c5c5a504fada3cb5bce3c9548a817"><p style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);box-sizing:border-box;color:rgb(0, 0, 0);font-family:&quot;Trebuchet MS&quot;, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:normal;margin:0px 0px 12px;orphans:2;padding-left:0px;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;"><a style="background-color:transparent;box-sizing:border-box;color:rgb(0, 25, 112);font-family:&quot;Trebuchet MS&quot;, sans-serif;" href="/sites/g/files/lrnvjt3121/files/documents/FY2026%20VTF%20Application%20Packet_2_0.pdf" target="_blank"><span style="box-sizing:border-box;font-family:&quot;Trebuchet MS&quot;;font-size:16px;" lang="en" dir="ltr"><u>FY2026 Veteran Trust Fund Grant Application Form</u></span></a></p></li><li data-list-item-id="ea2dbcbd812fc98f192551d54c10ab762"><p style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);box-sizing:border-box;color:rgb(0, 0, 0);font-family:&quot;Trebuchet MS&quot;, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:normal;margin:0px 0px 12px;orphans:2;padding-left:0px;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;"><a style="background-color:transparent;box-sizing:border-box;color:rgb(0, 25, 112);font-family:&quot;Trebuchet MS&quot;, sans-serif;outline:0px;" href="/sites/g/files/lrnvjt3121/files/documents/FY2026%20VCLC%20Application%20INSTRUCTIONS%20Rev.%2011._Christina%20Tozzie.pdf" target="_blank"><span style="box-sizing:border-box;font-family:&quot;Trebuchet MS&quot;;font-size:16px;" lang="en" dir="ltr"><u>FY2026 VCLC Application Instructions</u></span><span class="visually-hidden" style="box-sizing:border-box;clip:rect(1px, 1px, 1px, 1px);height:1px;overflow-wrap:normal;overflow:hidden;position:absolute !important;width:1px;"><u>(opens in new window)(opens in new window)(opens in new window)</u></span></a></p></li><li data-list-item-id="eebb5cdbcaf4c81e9868a30f49a65ba56"><p style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);box-sizing:border-box;color:rgb(0, 0, 0);font-family:&quot;Trebuchet MS&quot;, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:normal;margin:0px 0px 12px;orphans:2;padding-left:0px;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;"><a style="background-color:transparent;box-sizing:border-box;color:rgb(0, 25, 112);font-family:&quot;Trebuchet MS&quot;, sans-serif;" href="/sites/g/files/lrnvjt3121/files/documents/FY2026%20VCLC%20VTF%20Application%20Form_0.pdf" target="_blank"><span style="box-sizing:border-box;font-family:&quot;Trebuchet MS&quot;;font-size:16px;" lang="en" dir="ltr"><u>FY2026 VCLC Application Form</u></span></a></p></li><li data-list-item-id="ecfc32bcac25cfcdaf362a61da8dca7c2"><p style="box-sizing:border-box;margin:0px 0px 12px;padding-left:0px;"><a style="background-color:transparent;box-sizing:border-box;color:rgb(0, 25, 112);font-family:&quot;Trebuchet MS&quot;, sans-serif;" href="/sites/g/files/lrnvjt3121/files/documents/VTF%20FY2024%20Annual%20Report_Christina%20Tozzie.pdf" target="_blank"><span style="box-sizing:border-box;font-family:&quot;Trebuchet MS&quot;;font-size:16px;" lang="en" dir="ltr"><u>FY2025 Veterans Trust Fund Annual Report</u></span><span class="visually-hidden" style="box-sizing:border-box;clip:rect(1px, 1px, 1px, 1px);height:1px;overflow-wrap:normal;overflow:hidden;position:absolute !important;width:1px;"><u>(opens in new window)(opens in new window)(opens in new window)</u></span></a></p></li><li class="ck-list-marker-color" style="--ck-content-list-marker-color:rgb(0,25,112);" data-list-item-id="e662767d174a15ccf1193a1da234853ca"><p style="box-sizing:border-box;margin:0px 0px 12px;padding-left:0px;"><a style="background-color:transparent;box-sizing:border-box;color:rgb(0, 25, 112);font-family:&quot;Trebuchet MS&quot;, sans-serif;" href="/sites/g/files/lrnvjt3121/files/documents/VAG%20FY2024%20Annual%20Report_Christina%20Tozzie.pdf" target="_blank"><span style="background-color:rgb(255,255,255);color:rgb(0,25,112);"><span style="-webkit-text-stroke-width:0px;box-sizing:border-box;font-family:&quot;Trebuchet MS&quot;;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:normal;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;" lang="en" dir="ltr"><u>FY2025 Veterans Assistance Grant Annual Report</u></span></span></a></p></li></ul></dd></dl></div>
+      
+                
+            </div>
+    </div>
+
+    </div><div class="paragraph--type--bp-columns__3col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><dl class="ckeditor-accordion"><dt>Annual Reports</dt><dd><ul><li data-list-item-id="e953f0e2e95d6ddf1ec3d27b5f03369c0"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%202025%20Annual_Report%20-%20Final.pdf" target="_blank" data-entity-type="external">2025 Annual Report</a></li><li data-list-item-id="ea5ddfe682c977c365e75c64423661843"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%202024%20Annual%20Report%20-%20final%20accessable_Beth%20Maxwell.pdf" target="_blank">2024 Annual Report</a></li><li data-list-item-id="eae05fd447e70528fe51b71a1730400d4"><a href="/sites/g/files/lrnvjt3121/files/documents/CBVA%202023%20Annual%20Report_Carissa%20Snyder_0.pdf" target="_blank">2023 Annual Report</a></li><li data-list-item-id="e57ed3e53525e53803173393b353c9d79"><a href="/sites/g/files/lrnvjt3121/files/CBVA%20annual%20report%202022%20final_0.pdf" target="_blank">2022 Annual Report</a></li><li data-list-item-id="e6e7860811738d2bd73fccc1bee67bc66"><a href="/sites/g/files/lrnvjt3121/files/documents/Annual%20Report%202021.pdf" target="_blank">2021 Annual Report</a></li><li data-list-item-id="e30afa70e85b8bbd9a85cc6a0ff6530fa"><a href="/sites/g/files/lrnvjt3121/files/Annual%20Report%202020%20%28002%29.pdf" target="_blank">2020 Annual Report</a></li><li data-list-item-id="e1e0e34d30b8eb2224d49041dfc3127aa"><a href="/sites/g/files/lrnvjt3121/files/documents/BOVA%20Report%202019.pdf" target="_blank">2019 Annual Report</a></li><li data-list-item-id="ea980b733a61a3b47fddf03ed2f3a7e05"><a href="/sites/g/files/lrnvjt3121/files/documents/2018%20CBVA%20Annual%20Report%20-%20FINAL.pdf" target="_blank">2018 Annual Report</a></li><li data-list-item-id="e1128a625780c370b0a6c1d330295b7f2"><a href="/sites/g/files/lrnvjt3121/files/documents/2017%20Annual%20Report%20of%20the%20Board%20of%20Veterans%20Affairs_0.pdf" target="_blank">2017 Annual Report</a></li><li data-list-item-id="ed9fae571976b7301c298c8bffc974bf5"><a href="/sites/g/files/lrnvjt3121/files/documents/2016-Annual-Report.pdf" target="_blank">2016 Annual Report</a></li><li data-list-item-id="e675f42ad468ca7bc6a9c51fa1b15f75f"><a href="/sites/g/files/lrnvjt3121/files/documents/2015-Annual-Report.pdf" target="_blank">2015 Annual Report</a></li><li data-list-item-id="eede407582d358264573ef91ed8e5257f"><a href="/sites/g/files/lrnvjt3121/files/documents/2014-Annual-Governors-Report.pdf" target="_blank">2014 Annual Governor's Report</a></li></ul></dd></dl></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+  
+  </div>
+
+</div>
+
+
+  </div>
+
+
+                      </section>
+                            </div>
+      </div>
+    </main>
+
+<footer>
+                  <div class="footer__content-footer color__grey-sand">
+              <div class="container">
+                    <div class="region region-footer">
+    <section id="block-blockmainfooter" class="block block-block-content block-block-content8e0f4fc5-1848-4e37-892d-08efb5472307 clearfix">
+  
+    
+
+      
+      <div>
+
+
+    
+
+
+  
+
+
+<div class="paragraph paragraph--type--bp-columns card_no-border paragraph--view-mode--default paragraph--width--full">
+  <div class="paragraph__column card_no-border">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__3col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2>Contact</h2>
+
+<p>Department of Military &amp; Veterans Affairs<br>
+Division of Veteran Affairs<br>
+6848 South Revere Parkway<br>
+Centennial, CO 80112</p>
+</div>
+      
+                
+            </div>
+    </div>
+
+    </div><div class="paragraph--type--bp-columns__3col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2>Accessibility</h2>
+
+<p><a href="https://dmva.colorado.gov/accessibility" target="_blank">Accessibility Statement</a></p>
+
+<p><a href="https://dmva.colorado.gov/web-accessibility-contact-form" target="_blank">File a Web Accessibility Complaint</a></p>
+</div>
+      
+                
+            </div>
+    </div>
+
+    </div><div class="paragraph--type--bp-columns__3col">
+      
+
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic card_no-border paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                    <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2>Careers</h2><p><a href="https://www.governmentjobs.com/careers/colorado?department%5B0%5D=Department%20of%20Military%20and%20Veterans%20Affairs&amp;sort=PositionTitle%7CAscending"><span class="text">Open Positions</span></a></p></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+  
+  </section>
+
+
+  </div>
+
+                  <div style="display:none">
+                    <p>placeholder</p>
+                    </div>
+
+              </div>
+          </div>
+          
+          <div class="global__footer-color color__grey-sand">
+          <div class="footer__global-footer">
+              <div class="container">
+                  <div class="row">
+                      <div class="col-lg-9">
+                          <ul class="footer__global-footer--links">
+                              <li>&#169; 2026 State of Colorado</li>
+                              <li><a href="https://data.colorado.gov/stories/s/fjyf-bdat">Transparency Online</a></li>
+                              <li><a href="https://www.colorado.gov/general-notices">General Notices</a></li>
+                          </ul>
+                      </div>
+                      <div class="col-lg-3">
+                          <div class="footer__logo">
+                              <a class="logo--cogov" aria-label="Colorado Official State Web Portal" href="https://www.colorado.gov">Colorado Official State Web Portal</a>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </footer>
+
+
+
+  </div>
+
+    </div>
+        
+    <script src="/modules/contrib/blazy/js/polyfill/blazy.polyfill.min.js?tp1g9r"></script>
+<script src="/modules/contrib/blazy/js/polyfill/blazy.classlist.min.js?tp1g9r"></script>
+<script src="/modules/contrib/blazy/js/polyfill/blazy.promise.min.js?tp1g9r"></script>
+<script src="/modules/contrib/blazy/js/polyfill/blazy.raf.min.js?tp1g9r"></script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=3.7.1"></script>
+<script src="/core/assets/vendor/underscore/underscore-min.js?v=1.13.8"></script>
+<script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/core/misc/drupal.js?v=10.6.22"></script>
+<script src="/core/misc/drupal.init.js?v=10.6.22"></script>
+<script src="/core/misc/debounce.js?v=10.6.22"></script>
+<script src="/modules/contrib/blazy/js/dblazy.min.js?tp1g9r"></script>
+<script src="/modules/contrib/blazy/js/plugin/blazy.once.min.js?tp1g9r"></script>
+<script src="/modules/contrib/blazy/js/plugin/blazy.sanitizer.min.js?tp1g9r"></script>
+<script src="/modules/contrib/blazy/js/plugin/blazy.dom.min.js?tp1g9r"></script>
+<script src="/modules/contrib/blazy/js/base/blazy.base.min.js?tp1g9r"></script>
+<script src="/modules/contrib/blazy/js/plugin/blazy.dataset.min.js?tp1g9r"></script>
+<script src="/modules/contrib/blazy/js/plugin/blazy.viewport.min.js?tp1g9r"></script>
+<script src="/modules/contrib/blazy/js/plugin/blazy.xlazy.min.js?tp1g9r"></script>
+<script src="/modules/contrib/blazy/js/plugin/blazy.observer.min.js?tp1g9r"></script>
+<script src="/modules/contrib/blazy/js/plugin/blazy.loading.min.js?tp1g9r"></script>
+<script src="/modules/contrib/blazy/js/polyfill/blazy.webp.min.js?tp1g9r"></script>
+<script src="/modules/contrib/blazy/js/base/blazy.min.js?tp1g9r"></script>
+<script src="/modules/contrib/blazy/js/base/io/bio.min.js?tp1g9r"></script>
+<script src="/libraries/accessible-slick/slick/slick.min.js?v=1.x"></script>
+<script src="/modules/contrib/
+1146
+blazy/js/base/io/bio.media.min.js?tp1g9r"></script>
+<script src="/modules/contrib/blazy/js/base/blazy.drupal.min.js?tp1g9r"></script>
+<script src="/modules/contrib/blazy/js/blazy.load.min.js?tp1g9r"></script>
+<script src="/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0"></script>
+<script src="/themes/contrib/bootstrap/js/bootstrap-pre-init.js?tp1g9r"></script>
+<script src="/themes/contrib/bootstrap/js/drupal.bootstrap.js?tp1g9r"></script>
+<script src="/themes/contrib/bootstrap/js/attributes.js?tp1g9r"></script>
+<script src="/themes/contrib/bootstrap/js/theme.js?tp1g9r"></script>
+<script src="/themes/contrib/bootstrap/js/popover.js?tp1g9r"></script>
+<script src="/themes/contrib/bootstrap/js/tooltip.js?tp1g9r"></script>
+<script src="/modules/custom/ci_article_setup/js/article_setup.js?v=1.x"></script>
+<script src="/modules/custom/ci_theme_options/js/ci_theme_options.js?v=1.x"></script>
+<script src="/sites/g/files/lrnvjt3121/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/affix.js?tp1g9r"></script>
+<script src="/sites/g/files/lrnvjt3121/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/alert.js?tp1g9r"></script>
+<script src="/sites/g/files/lrnvjt3121/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/button.js?tp1g9r"></script>
+<script src="/sites/g/files/lrnvjt3121/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/carousel.js?tp1g9r"></script>
+<script src="/sites/g/files/lrnvjt3121/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/collapse.js?tp1g9r"></script>
+<script src="/sites/g/files/lrnvjt3121/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/dropdown.js?tp1g9r"></script>
+<script src="/sites/g/files/lrnvjt3121/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/modal.js?tp1g9r"></script>
+<script src="/sites/g/files/lrnvjt3121/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/tooltip.js?tp1g9r"></script>
+<script src="/sites/g/files/lrnvjt3121/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/popover.js?tp1g9r"></script>
+<script src="/sites/g/files/lrnvjt3121/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/scrollspy.js?tp1g9r"></script>
+<script src="/sites/g/files/lrnvjt3121/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/tab.js?tp1g9r"></script>
+<script src="/sites/g/files/lrnvjt3121/themes/site/ci_xy/bootstrap/assets/javascripts/bootstrap/transition.js?tp1g9r"></script>
+<script src="/sites/g/files/lrnvjt3121/themes/site/ci_xy/js/scripts.js?tp1g9r"></script>
+<script src="/sites/g/files/lrnvjt3121/themes/site/ci_xy/js/cke5_overrides.js?tp1g9r"></script>
+<script src="/sites/g/files/lrnvjt3121/themes/site/ci_xy/js/slick-script.js?tp1g9r"></script>
+<script src="/modules/contrib/ckeditor_accordion/js/accordion.frontend.min.js?tp1g9r"></script>
+<script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js"></script>
+<script src="/modules/contrib/collapsiblock/theme/dist/collapsiblock.js?tp1g9r" type="module"></script>
+<script src="/core/misc/form.js?v=10.6.22"></script>
+<script src="/themes/contrib/bootstrap/js/misc/form.js?tp1g9r"></script>
+<script src="/modules/contrib/google_cse/js/google_cse.js?tp1g9r"></script>
+<script src="/core/misc/progress.js?v=10.6.22"></script>
+<script src="/themes/contrib/bootstrap/js/misc/progress.js?tp1g9r"></script>
+<script src="/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0"></script>
+<script src="/core/misc/announce.js?v=10.6.22"></script>
+<script src="/core/misc/message.js?v=10.6.22"></script>
+<script src="/themes/contrib/bootstrap/js/misc/message.js?tp1g9r"></script>
+<script src="/core/misc/ajax.js?v=10.6.22"></script>
+<script src="/themes/contrib/bootstrap/js/misc/ajax.js?tp1g9r"></script>
+<script src="/modules/contrib/google_tag/js/gtag.ajax.js?tp1g9r"></script>
+<script src="/modules/contrib/slick/js/slick.load.min.js?v=10.6.22"></script>
+<script src="/core/modules/statistics/statistics.js?v=10.6.22"></script>
+<script src="/sites/g/files/lrnvjt3121/themes/site/ci_xy/js/tb-megamenu-frontend.js?v=1.x"></script>
+
+    <script type="text/javascript">
+      /*<![CDATA[*/
+      (function() {
+      var sz = document.createElement('script'); sz.type = 'text/javascript'; sz.async = true;
+      sz.src = 'https://siteimproveanalytics.com/js/siteanalyze_6340083.js';
+      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz, s);
+      })();
+      /*]]>*/
+    </script>
+  </body>
+  </html>
+
+0
+

@@ -1,0 +1,1640 @@
+7208
+<!DOCTYPE html>
+<html  lang="en" dir="ltr">
+  <head>
+        <script src="https://use.typekit.net/vvp7pty.js"></script>
+    <script>try{Typekit.load({ async: true });}catch(e){}</script>
+    <meta charset="utf-8" />
+<link rel="canonical" href="https://apprenticeship.colorado.gov/cte-rap-board" />
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/sites/g/files/lrnvjt4416/themes/site/ci_xy/favicon.ico" type="image/vnd.microsoft.icon" />
+
+    <title>CTE/RAP Advisory Board | Apprenticeship</title>
+
+        
+    <link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4416/files/css/css_dAIu2Tugc3ImMmNZgDCgKXleY9OufmfjqxezEgLCmag.css?delta=0&amp;language=en&amp;theme=ci_xy&amp;include=eJx1kVFywyAMRC-EzXH6qREg28SAGIQn9u0rJ62TaaZ_y9sd0AoUoQ6x3Mh3btaLjHdyE7cMlDEmWLCERA065QpqwxR3cNjaAf04Dc_GMXfpDStUbDirWMRecHjBf5J1QO-5hcjF-AgYcizQ74Sr2MdheB5Osy-UCbh2DYv9C87Eftg5scM0iE4Yy2z8SiFqPbiesZcap8alUwlGAdnQtoppxBvuZmaeE2lpsk-p6gs7tYxtfXcLv_Bbr5-7XmTcSt1cirJQMMI-YoKsoyHomNr1E42PdkYO0f1bh0KmOw3MmKlsn-BsTGJ-v_Bat_0g35EuyDo" />
+<link rel="stylesheet" media="all" href="/modules/contrib/bootstrap_paragraphs/css/bootstrap-paragraphs-accordion.min.css?tp1ffd" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4416/files/css/css_YZhEuWLtcxBZIXMBLEJzffQjvI_TgOJqhkWF-6CbgXA.css?delta=2&amp;language=en&amp;theme=ci_xy&amp;include=eJx1kVFywyAMRC-EzXH6qREg28SAGIQn9u0rJ62TaaZ_y9sd0AoUoQ6x3Mh3btaLjHdyE7cMlDEmWLCERA065QpqwxR3cNjaAf04Dc_GMXfpDStUbDirWMRecHjBf5J1QO-5hcjF-AgYcizQ74Sr2MdheB5Osy-UCbh2DYv9C87Eftg5scM0iE4Yy2z8SiFqPbiesZcap8alUwlGAdnQtoppxBvuZmaeE2lpsk-p6gs7tYxtfXcLv_Bbr5-7XmTcSt1cirJQMMI-YoKsoyHomNr1E42PdkYO0f1bh0KmOw3MmKlsn-BsTGJ-v_Bat_0g35EuyDo" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4416/files/css/css_kwTm72h_CY7IAKc36QZGXffeg2bN6oMtRgjA-jVn2Dw.css?delta=3&amp;language=en&amp;theme=ci_xy&amp;include=eJx1kVFywyAMRC-EzXH6qREg28SAGIQn9u0rJ62TaaZ_y9sd0AoUoQ6x3Mh3btaLjHdyE7cMlDEmWLCERA065QpqwxR3cNjaAf04Dc_GMXfpDStUbDirWMRecHjBf5J1QO-5hcjF-AgYcizQ74Sr2MdheB5Osy-UCbh2DYv9C87Eftg5scM0iE4Yy2z8SiFqPbiesZcap8alUwlGAdnQtoppxBvuZmaeE2lpsk-p6gs7tYxtfXcLv_Bbr5-7XmTcSt1cirJQMMI-YoKsoyHomNr1E42PdkYO0f1bh0KmOw3MmKlsn-BsTGJ-v_Bat_0g35EuyDo" />
+<link rel="stylesheet" media="all" href="/sites/g/files/lrnvjt4416/files/css/css_R_tmpscJKm1OiuVFUydwNRxqO-CjrTP_boR1haiK4Zk.css?delta=4&amp;language=en&amp;theme=ci_xy&amp;include=eJx1kVFywyAMRC-EzXH6qREg28SAGIQn9u0rJ62TaaZ_y9sd0AoUoQ6x3Mh3btaLjHdyE7cMlDEmWLCERA065QpqwxR3cNjaAf04Dc_GMXfpDStUbDirWMRecHjBf5J1QO-5hcjF-AgYcizQ74Sr2MdheB5Osy-UCbh2DYv9C87Eftg5scM0iE4Yy2z8SiFqPbiesZcap8alUwlGAdnQtoppxBvuZmaeE2lpsk-p6gs7tYxtfXcLv_Bbr5-7XmTcSt1cirJQMMI-YoKsoyHomNr1E42PdkYO0f1bh0KmOw3MmKlsn-BsTGJ-v_Bat_0g35EuyDo" />
+
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/10406","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"gtag":{"tagId":"G-WMLETR7S7Z","consentMode":false,"otherIds":[],"events":[],"additionalConfigInfo":[]},"ajaxPageState":{"libraries":"eJx1kt2SgyAMhV8I5XH2kokYkQqEIbE_b7-x3Vanzt7oyXcCmjMBZhQXywW9ULOeub_hMFHLDjPE5GYoY8LmBHN1arsp3t0ArT2cPDbDkxmIhKVBtR_lakO9NsrBrFTpiu1AhChJrOZwDBoEFTPvd3U7_KezduA9tTFSMT46GHMsTm4IC9tn0b2KzZQZMzqqos1sv8HWcX8cvs2-xSpvHhINkDrW0WMJf5BT9Eu3jdbiiNq64Bg1Tff5KftR_dSoCJbRTPqGGzJltAfd8zWYQBQSatxoX1LVDwi2DG05uoVOWCDYoI_vuocL3M0htbGtFVK_k34tdR1S5BlHw-QjJJd1FHA6rCZ5Rv0zO8MP1vWwAzAaGbQhQMaynsGWmwb03rB9EU7kFwtZB4E","theme":"ci_xy","theme_token":null},"ajaxTrustedUrl":{"\/search\/search":true},"ckeditorAccordion":{"accordionStyle":{"collapseAll":1,"keepRowsOpen":1,"animateAccordionOpenAndClose":1,"openTabsWithHash":1,"allowHtmlInTitles":0}},"bootstrap":{"forms_has_error_value_toggle":1,"popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click","tooltip_enabled":1,"tooltip_animation":1,"tooltip_container":"body","tooltip_delay":"0","tooltip_html":0,"tooltip_placement":"auto left","tooltip_selector":"","tooltip_trigger":"hover"},"TBMegaMenu":{"TBElementsCounter":{"column":null},"theme":"ci_xy","fbb81e52-1de0-4395-b887-356327b5d2ef":{"arrows":"1"}},"googlePSE":{"language":"en","displayWatermark":0},"user":{"uid":0,"permissionsHash":"52d8ead5b3372688ff11231d90834b06663aaa358cdb4851ec6c2b3a2cf352af"}}</script>
+<script src="/sites/g/files/lrnvjt4416/files/js/js_OVzF84mpG_AGuS0aFDdaKLvpmqeD0yD8qkoKGyF55qI.js?scope=header&amp;delta=0&amp;language=en&amp;theme=ci_xy&amp;include=eJxlkEGOwyAMRS9EwnG6RIY41A1gZDxNe_sh00katRt4_9lIX3hmbSpQrd_JVUFHhdQcylaufEc5GWVOStWcnoFA7HBt1tcBQmCZiIsJ5GDKVJyuCEuzf2F4hW2oV8zouGpfbvZTbBuP57vd0IJQ1d3HxB7S0PSZqMR_2RKFZdgKC03YVxecSFncUcoeNM7CRbFMZu43rNg4oz3x2O7RROaY0IWG9oWdLqAoGWTZpwrRxn585hFu8DDqXcYIGcuP9dDQrOhnluzef_plfgF-RqP3"></script>
+<script src="https://kit.fontawesome.com/29dcdba56a.js" defer crossorigin="anonymous"></script>
+<script src="/modules/contrib/google_tag/js/gtag.js?tp1ffd"></script>
+
+  </head>
+  <body class="path-node page-node-type-page has-glyphicons">
+    <div class="site-wrapper">
+      <a href="#main-content" class="visually-hidden focusable skip-link">
+        Skip to main content
+      </a>
+      
+        <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+
+<header>
+    
+  <div class="region region-co-branding">
+    
+    <div class="container">
+        <section id="block-googletranslatev2" class="block block-block-content block-block-contentce2a82d9-2097-45f4-94d7-68d7607c4464 clearfix">
+  
+    
+
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><div class="gtranslate_control">
+  <span class="gtranslate_placeholder">Select Language</span>
+  <div class="gtranslate_wrapper" style="display: none;"></div>
+</div>
+<script>
+// Check whether GTranslate previously stored a language selection in its cookie.
+window.gtranslateLanguageSelected = document.cookie.split(';').some(function (cookie) {
+  var item = cookie.trim();
+
+  if (item.indexOf('googtrans=') !== 0) {
+    return false;
+  }
+
+  var languages = decodeURIComponent(item.substring('googtrans='.length)).split('/');
+  return !!languages[2];
+});
+
+// Configure the GTranslate widget to render inside the hidden wrapper.
+window.gtranslateSettings = {"default_language":"en","wrapper_selector":".gtranslate_wrapper"};
+</script>
+<script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
+<script>
+(function () {
+  // Reveal the real dropdown and remove the temporary loading label.
+  function showDropdown(wrapper, placeholder) {
+    wrapper.style.display = '';
+    placeholder.style.display = 'none';
+  }
+
+  // Add and select the initial "Select Language" option for new visitors.
+  function addPlaceholderOption(select) {
+    var option = select.querySelector('option[value=""]');
+
+    if (!option) {
+      option = document.createElement('option');
+      option.value = '';
+      option.textContent = 'Select Language';
+      option.disabled = true;
+      option.hidden = true;
+      select.insertBefore(option, select.firstChild);
+    }
+
+    select.value = '';
+  }
+
+  // Wait for GTranslate to create its select element before configuring it.
+  function prepareLanguageDropdown() {
+    var wrapper = document.querySelector('.gtranslate_wrapper');
+    var placeholder = document.querySelector('.gtranslate_placeholder');
+    var select = wrapper && wrapper.querySelector('select.gt_selector');
+
+    if (!select) {
+      window.setTimeout(prepareLanguageDropdown, 50);
+      return;
+    }
+
+    var checks = 0;
+
+    // Poll briefly because GTranslate can restore a saved language asynchronously.
+    function useFinalSelection() {
+      var value = select.value || '';
+      var languages = value.split('|');
+      var selectedLanguage = languages.length > 1 ? languages[1] : value;
+
+      // Show a restored non-English language as soon as GTranslate selects it.
+      if (selectedLanguage && selectedLanguage !== 'en') {
+        showDropdown(wrapper, placeholder);
+        return;
+      }
+
+      checks += 1;
+
+      if (checks < 30) {
+        window.setTimeout(useFinalSelection, 100);
+        return;
+      }
+
+      // Preserve an existing selection; otherwise show the initial placeholder.
+      if (window.gtranslateLanguageSelected) {
+        showDropdown(wrapper, placeholder);
+      }
+      else {
+        addPlaceholderOption(select);
+        showDropdown(wrapper, placeholder);
+      }
+    }
+
+    useFinalSelection();
+  }
+
+  prepareLanguageDropdown();
+})();
+</script></div>
+      
+  </section>
+
+
+    </div>
+  </div>
+
+      <div class="header">
+    <div class="row">
+      <div class="container">
+        <div class="col-sm-7">
+            <div class="region region-global-header">
+                  <a class="header__logo navbar-btn" href="/" aria-label="Apprenticeship" title="Apprenticeship" rel="home">
+        <img class="header__logo--image" src="/sites/g/files/lrnvjt4416/files/co_cdle_div_et_apprent_rgb.svg" alt="Apprenticeship" />
+      </a>
+      
+  </div>
+
+        </div>
+        <div class="col-sm-5">
+          <div class="header__search googlesearch">
+            <div id="block-searchform" role="search" class="block block-search block-search-form-block">
+  
+    
+      <div class="search-block-form form-group"><form class="search-block-form google-cse" data-drupal-selector="search-block-form" action="/search/search" method="get" id="search-block-form" accept-charset="UTF-8">
+  <div class="form-item js-form-item form-type-search js-form-type-search form-item-keys js-form-item-keys form-no-label form-group">
+      <label for="edit-keys" class="control-label sr-only">Search</label>
+  
+  
+  <div class="input-group"><input title="Enter the terms you wish to search for." data-drupal-selector="edit-keys" class="form-search form-control" placeholder="Search" type="search" id="edit-keys" name="keys" value="" size="40" maxlength="128" data-toggle="tooltip" /><span class="input-group-btn"><button  type="submit" value="Search" class="button js-form-submit form-submit btn" >Search</button></span></div>
+
+  
+  
+  </div>
+<div class="form-actions form-group js-form-wrapper form-wrapper" data-drupal-selector="edit-actions" id="edit-actions"></div>
+
+</form>
+</div>
+
+  </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+                                                                          <div class="top-nav-wrapper">
+          <div class="top-nav color__brand-dark-blue">
+            <div class="container">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <div class="region region-navigation">
+    <section id="block-ci-xy-mainnavigation" class="block block-tb-megamenu block-tb-megamenu-menu-blockmain clearfix">
+  
+    
+
+      <nav  class="tbm tbm-main tbm-arrows" id="fbb81e52-1de0-4395-b887-356327b5d2ef" data-breakpoint="1200" aria-label="Main">
+      <button class="tbm-button" type="button">
+      <div class="tbm-button-hamburger-menu-text">Menu</div>
+      <span class="tbm-button-container">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+    <div class="tbm-collapse ">
+    <ul  class="tbm-nav level-0 items-8" >
+                      
+  <li  class="tbm-item level-1" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/home" class="tbm-link level-1">
+                Home
+          </a>
+            </div>
+    
+</li>
+
+                                
+  <li  class="tbm-item level-1 tbm-item--has-dropdown active active-trail" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about-apprenticeship-colorado" class="tbm-link level-1 active-trail">
+                About
+          </a>
+                <button aria-controls="menu-item-fb484e4baee1511a2da8593355c47612" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle About  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-fb484e4baee1511a2da8593355c47612">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-3">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://apprenticeship.colorado.gov/contacts" class="tbm-link level-2">
+                Apprenticeship Colorado Team
+          </a>
+            </div>
+    
+</li>
+
+                                
+  <li  class="tbm-item level-2 tbm-item--has-flyout active active-trail" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about/state-apprenticeship-council" class="tbm-link level-2 active-trail">
+                State Apprenticeship Council
+          </a>
+                <button aria-controls="menu-item-7db6e2ef5bd21780bc08294ddd7e2e16" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle State Apprenticeship Council  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child" id="menu-item-7db6e2ef5bd21780bc08294ddd7e2e16">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-1">
+                              
+  <li  class="tbm-item level-3 active active-trail" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/cte-rap-board" class="tbm-link level-3 active-trail">
+                CTE/RAP Advisory Board
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/about/apprenticeship-legislation-policy" class="tbm-link level-2">
+                Apprenticeship Legislation &amp; Policy
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/apprenticeship-for-career-seekers" class="tbm-link level-1">
+                Career Seekers
+          </a>
+                <button aria-controls="menu-item-9ddf85735cc7f42036ee078a1bea1381" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Career Seekers  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-9ddf85735cc7f42036ee078a1bea1381">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-2">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/career-seekers/apprenticeship-for-students-youth" class="tbm-link level-2">
+                Students &amp; Youth
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/career-seekers/apprenticeship-for-parents-families" class="tbm-link level-2">
+                Parents &amp; Families
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/apprenticeship-for-employers" class="tbm-link level-1">
+                Employers
+          </a>
+                <button aria-controls="menu-item-e75fbf84f6e3889fcbd4fab47fc92543" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Employers  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-e75fbf84f6e3889fcbd4fab47fc92543">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-2">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/employers/start-an-apprenticeship-program" class="tbm-link level-2">
+                Start an Apprenticeship Program
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/employers/certified-contractor-list" class="tbm-link level-2">
+                Certified Contractor List
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/partners" class="tbm-link level-1">
+                Partners
+          </a>
+                <button aria-controls="menu-item-757ba1eb016bc87ed08d2bff2485bfd6" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Partners  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-757ba1eb016bc87ed08d2bff2485bfd6">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-6">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/partners/qualified-apprenticeship-intermediaries" class="tbm-link level-2">
+                Qualified Apprenticeship Intermediaries
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/partners/workforce-partners" class="tbm-link level-2">
+                Workforce Partners
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/partners/apprenticeship-for-school-districts" class="tbm-link level-2">
+                Apprenticeship for School Districts
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/partners/pre-apprenticeships" class="tbm-link level-2">
+                Pre-Apprenticeship
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/partners/future-ready-apprenticeship-center" class="tbm-link level-2">
+                Future Ready Apprenticeship Center
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/apprenticeship-sponsors" class="tbm-link level-1">
+                Sponsors
+          </a>
+                <button aria-controls="menu-item-164099d5958efbc59ed8f5b462f65cf6" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Sponsors  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-164099d5958efbc59ed8f5b462f65cf6">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-3">
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/sponsors/manage-your-apprenticeship-program" class="tbm-link level-2">
+                Manage Your Program
+          </a>
+                <button aria-controls="menu-item-75300069199ca7cd454a4b330fb32e54" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Manage Your Program  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-75300069199ca7cd454a4b330fb32e54">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-2">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/sponsors/standards-revisions" class="tbm-link level-3">
+                Revision to Standards
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/sponsors/manage-your-program/prepare-for-your-review" class="tbm-link level-3">
+                Prepare for Your Review
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/sponsors/expand-your-program" class="tbm-link level-2">
+                Expand Your Program
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/eeo-in-apprenticeship" class="tbm-link level-2">
+                Equal Employment Opportunity in Apprenticeship
+          </a>
+                <button aria-controls="menu-item-b690092cef8e6d4f050ee651920a610e" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Equal Employment Opportunity in Apprenticeship  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-b690092cef8e6d4f050ee651920a610e">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-1">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/sponsors/AAPs" class="tbm-link level-3">
+                Affirmative Action Plans
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                        
+  <li  class="tbm-item level-1 tbm-item--has-dropdown" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/apprenticeship-resources" class="tbm-link level-1">
+                Resources
+          </a>
+                <button aria-controls="menu-item-26094c31b44cd8da9bde2c7d0e09ccfb" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Resources  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-26094c31b44cd8da9bde2c7d0e09ccfb">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-1 items-9">
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/resources/colorado-registered-apprenticeship-program-directory" class="tbm-link level-2">
+                Apprenticeship Directory
+          </a>
+            </div>
+    
+</li>
+
+                        
+  <li  class="tbm-item level-2 tbm-item--has-flyout" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/resources/apprenticeship-funding-opportunities" class="tbm-link level-2">
+                Apprenticeship Funding Opportunities
+          </a>
+                <button aria-controls="menu-item-6e6179a61220136764c9f1662626272c" aria-expanded="false" class="tbm-submenu-toggle  always-show color__brand-dark-blue"> <span class="visually-hidden">Toggle Apprenticeship Funding Opportunities  submenu</span></button>
+          </div>
+    <div  class="tbm-submenu tbm-item-child tbm-has-width" style="width: 290px;" id="menu-item-6e6179a61220136764c9f1662626272c">
+      <div class="color__brand-dark-blue">
+  <div  class="tbm-row">
+          <div  class="tbm-column span12">
+  <div class="tbm-column-inner">
+               <ul  class="tbm-subnav level-2 items-1">
+                      
+  <li  class="tbm-item level-3" aria-level="3">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/tax-credit" class="tbm-link level-3">
+                Apprenticeship Tax Credits
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/resources/apprenticeship-events" class="tbm-link level-2">
+                Apprenticeship Events
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/data" class="tbm-link level-2">
+                Apprenticeship Data
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/training-and-resources" class="tbm-link level-2">
+                Apprenticeship Training &amp; Resources
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/resources/inflation-reduction-act" class="tbm-link level-2">
+                Inflation Reduction Act
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="/resources/apprenticeship-videos" class="tbm-link level-2">
+                Apprenticeship Videos
+          </a>
+            </div>
+    
+</li>
+
+                      
+  <li  class="tbm-item level-2" aria-level="2">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://apprentices
+a02
+hip.colorado.gov/apprenticeship-blog-whats-your-apprenticeship-why" class="tbm-link level-2">
+                Apprenticeship Blog
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+</div>
+
+      </div>
+</div>
+  </div>
+
+</li>
+
+                      
+  <li  class="tbm-item level-1" aria-level="1">
+      <div class="tbm-link-container color__brand-dark-blue">
+            <a href="https://cdle.colorado.gov/" class="tbm-link level-1">
+                CDLE
+          </a>
+            </div>
+    
+</li>
+
+  </ul>
+
+      </div>
+  </nav>
+
+<script>
+if (window.matchMedia("(max-width: 1200px)").matches) {
+  document.getElementById("fbb81e52-1de0-4395-b887-356327b5d2ef").classList.add('tbm--mobile');
+}
+
+
+</script>
+
+  </section>
+
+
+  </div>
+
+            </div>
+          </div>
+        </div>
+      </header>
+
+
+<div style="display:none;">
+  1
+</div>
+
+  <div class="hideit">
+    
+  </div>
+
+  <div id="xyBackground">
+
+    <main tabindex="-1" class="main-container container js-quickedit-main-content">
+
+      
+
+
+
+      <div class="row">
+                              <nav aria-label="Breadcrumb">
+    <ol class="breadcrumb">
+              <li >
+                      <a href="/">Home</a>
+                  </li>
+              <li >
+                      <a href="/about-apprenticeship-colorado">About</a>
+                  </li>
+              <li >
+                      <a href="/about/state-apprenticeship-council">State Apprenticeship Council</a>
+                  </li>
+              <li  class="active">
+                      <span aria-current="page">CTE/RAP Advisory Board</span>
+                  </li>
+          </ol>
+  </nav>
+
+
+                <div id="main-content"></div>
+
+                                    <div class="col-sm-12">
+                      <div class="region region-header">
+      
+  <h1>
+CTE/RAP Advisory Board
+</h1>
+
+
+  </div>
+
+                </div>
+                                      <div class="wrap">
+                                          <aside class="col-sm-3" role="complementary">
+                    <div class="region sidebar-nav region-sidebar-first">
+    <section id="block-menureferenceleft" class="block block-ctools-block block-entity-fieldnodefield-menu-reference-left clearfix">
+  
+    
+
+      
+            <div class="field field--name-field-menu-reference-left field--type-entity-reference field--label-hidden field--item">
+            <nav aria-label="Apprenticeship">
+        <ul class="menu menu--apprenticeship nav">
+                      <li class="first"
+        >
+                             
+85f3
+           <a href="/home" data-drupal-link-system-path="node/9999">Home</a>
+              </li>
+                      <li class="expanded dropdown active active-trail"
+                  aria-expanded=
+                      "true"
+                  >
+                                                                    <a href="/about-apprenticeship-colorado" class="dropdown-toggle active-trail" data-toggle="dropdown" data-drupal-link-system-path="node/10076">About Apprenticeship Colorado</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first"
+        >
+                                        <a href="https://apprenticeship.colorado.gov/contacts">Apprenticeship Colorado Team</a>
+              </li>
+                      <li class="expanded dropdown active active-trail"
+                  aria-expanded=
+                      "true"
+                  >
+                                        <a href="/about/state-apprenticeship-council" class="active-trail" data-drupal-link-system-path="node/10086">State Apprenticeship Council</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="active active-trail first last"
+        >
+                                        <a href="/cte-rap-board" class="active-trail is-active" data-drupal-link-system-path="node/10406" aria-current="page">CTE/RAP Advisory Board</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li class="last"
+        >
+                                        <a href="/about/apprenticeship-legislation-policy" data-drupal-link-system-path="node/10081">Apprenticeship Legislation &amp; Policy</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li class="expanded dropdown"
+                  aria-expanded=
+                      "true"
+                  >
+                                                                    <a href="/apprenticeship-for-career-seekers" class="dropdown-toggle" data-toggle="dropdown" data-drupal-link-system-path="node/10026">Apprenticeship For Career Seekers</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first"
+        >
+                                        <a href="/career-seekers/apprenticeship-for-students-youth" data-drupal-link-system-path="node/10331">Students &amp; Youth</a>
+              </li>
+                      <li class="last"
+        >
+                                        <a href="/career-seekers/apprenticeship-for-parents-families" data-drupal-link-system-path="node/10326">Parents &amp; Families</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li class="expanded dropdown"
+                  aria-expanded=
+                      "true"
+                  >
+                                                                    <a href="/apprenticeship-for-employers" class="dropdown-toggle" data-toggle="dropdown" data-drupal-link-system-path="node/10046">Apprenticeship for Employers</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first"
+        >
+                                        <a href="/employers/start-an-apprenticeship-program" data-drupal-link-system-path="node/10056">Start a Program</a>
+              </li>
+                      <li class="last"
+        >
+                                        <a href="/employers/certified-contractor-list" data-drupal-link-system-path="node/10286">Certified Contractor List</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li class="expanded dropdown"
+                  aria-expanded=
+                      "true"
+                  >
+                                                                    <a href="/partners" class="dropdown-toggle" data-toggle="dropdown" data-drupal-link-system-path="node/10011">Apprenticeship Partners</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first"
+        >
+                                        <a href="/partners/workforce-partners" data-drupal-link-system-path="node/10071">Workforce Partners</a>
+              </li>
+                      <li
+        >
+                                        <a href="/partners/qualified-apprenticeship-intermediaries" data-drupal-link-system-path="node/10266">Qualified Apprenticeship Intermediaries</a>
+              </li>
+                      <li
+        >
+                                        <a href="/partners/apprenticeship-for-school-districts" data-drupal-link-system-path="node/10356">Apprenticeship for School Districts</a>
+              </li>
+                      <li
+        >
+                                        <a href="/partners/pre-apprenticeships" data-drupal-link-system-path="node/10366">Pre-Apprenticeship</a>
+              </li>
+                      <li class="last"
+        >
+                                        <a href="/partners/future-ready-apprenticeship-center" data-drupal-link-system-path="node/10456">Future Ready Apprenticeship Center</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li class="expanded dropdown"
+                  aria-expanded=
+                      "true"
+                  >
+                                                                    <a href="/apprenticeship-sponsors" class="dropdown-toggle" data-toggle="dropdown" data-drupal-link-system-path="node/10201">Apprenticeship Sponsors</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="expanded dropdown first"
+                  aria-expanded=
+                      "true"
+                  >
+                                        <a href="/sponsors/manage-your-apprenticeship-program" data-drupal-link-system-path="node/10061">Manage Your Program</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first"
+        >
+                                        <a href="/sponsors/manage-your-program/prepare-for-your-review" data-drupal-link-system-path="node/10301">Prepare for Your Review</a>
+              </li>
+                      <li class="last"
+        >
+                                        <a href="/sponsors/standards-revisions" data-drupal-link-system-path="node/10346">Revision to Standards</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li
+        >
+                                        <a href="/sponsors/expand-your-program" data-drupal-link-system-path="node/10226">Expand Your Program</a>
+              </li>
+                      <li class="expanded dropdown last"
+                  aria-expanded=
+                      "true"
+                  >
+                                        <a href="/eeo-in-apprenticeship" data-drupal-link-system-path="node/10091">Equal Employment Opportunity in Apprenticeship</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first last"
+        >
+                                        <a href="/sponsors/AAPs" data-drupal-link-system-path="node/10336">Affirmative Action Plans</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+                      <li class="expanded dropdown last"
+                  aria-expanded=
+                      "true"
+                  >
+                                                                    <a href="/apprenticeship-resources" class="dropdown-toggle" data-toggle="dropdown" data-drupal-link-system-path="node/10206">Apprenticeship Resources</a>
+                              <div>
+        <ul class="dropdown-menu">
+                      <li class="first"
+        >
+                                        <a href="/resources/colorado-registered-apprenticeship-program-directory" data-drupal-link-system-path="node/10006">Colorado Apprenticeship Resource Directory</a>
+              </li>
+                      <li
+        >
+                                        <a href="/resources/apprenticeship-funding-opportunities" data-drupal-link-system-path="node/10051">Apprenticeship Funding Opportunities</a>
+              </li>
+                      <li
+        >
+                                        <a href="/resources/apprenticeship-events" data-drupal-link-system-path="node/10036">Apprenticeship Events</a>
+              </li>
+                      <li
+        >
+                                        <a href="/data" data-drupal-link-system-path="node/10251">Apprenticeship Data</a>
+              </li>
+                      <li
+        >
+                                        <a href="/training-and-resources" data-drupal-link-system-path="node/10016">Apprenticeship Training &amp; Resources</a>
+              </li>
+                      <li
+        >
+                                        <a href="/resources/inflation-reduction-act" data-drupal-link-system-path="node/10291">Inflation Reduction Act</a>
+              </li>
+                      <li class="last"
+        >
+                                        <a href="/resources/apprenticeship-videos" data-drupal-link-system-path="node/10396">Apprenticeship Videos</a>
+              </li>
+        </ul>
+          </div>
+      
+              </li>
+        </ul>
+          </nav>
+      
+</div>
+      
+  </section>
+
+
+  </div>
+
+                </aside>
+                                                              <section class="col-sm-9">
+                                                              <div class="highlighted">  <div class="region region-highlighted">
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+  </div>
+</div>
+                                                                                                                        
+                                                                          
+
+  <div class="region region-content" >
+      
+<div class="page full clearfix">
+
+  
+    
+
+  
+  <div>
+    
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+
+<div class="paragraph paragraph--type--bp-image paragraph--view-mode--default paragraph--id--6511">
+  <div class="paragraph__column">
+                      
+            <div class="field field--name-bp-image-field field--type-image field--label-hidden field--item">  <img loading="lazy" src="/sites/g/files/lrnvjt4416/files/2025-12/Colorado%20Landscape%2011.jpg" width="5552" height="1667" alt="Mesa landscape during sunset" class="img-responsive" />
+
+</div>
+      
+      </div>
+</div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+    
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><p><a href="https://leg.colorado.gov/bills/sb24-104" target="_blank">SB 24-104 Career &amp; Technical Education &amp; Apprenticeships</a> requires the State Apprenticeship Agency (SAA) and <a href="https://cteincolorado.org/" target="_blank">Colorado Career and Technical Education</a> (Colorado CTE) to align the secondary career and technical education (CTE) system and the Registered Apprenticeship system related to infrastructure, advanced manufacturing, education, or health care. The SAA and Colorado CTE will work together to meet the following goals:</p><ul><li data-list-item-id="e840b9d48b8e837f73963d70aaa74e6f5">Build stronger connections between secondary CTE programs and Registered Apprenticeship (RAP) opportunities</li><li data-list-item-id="e5b630f231891e8506be693cb3748f56e">Improve access to RAP pathways for high school students</li><li data-list-item-id="e84902144e639b9ec8bba73d07c9b8c1c">Bring together education, employers, and state resources to grow Registered Apprenticeship pathways across Colorado&nbsp;</li></ul><p>The CTE/RAP Advisory Board was created by the <a href="/about/state-apprenticeship-council" data-entity-type="node" data-entity-uuid="ba1c0adb-6baf-4208-849f-eff57eee0b39" data-entity-substitution="canonical" title="State Apprenticeship Council">State Apprenticeship Council</a> (SAC) to give a direct voice to employers as this work is implemented. The Advisory Board will develop occupation-specific CTE-to-RAP frameworks and tools to help shape secondary CTE programs that connect to RAPs. Once a framework is approved by the CTE/RAP Advisory Board and the SAC, it will become part of the CTE advisory board structure.</p></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+    
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2>CTE/RAP Statewide Framework &amp; Implementation Guides</h2><p><meta charset="utf-8"></p><p dir="ltr">The Occupation-Specific CTE/RAP Alignment Framework, developed in partnership with the Colorado CTE/RAP Advisory Board, is intended to create clear pathways from high school Career and Technical Education (CTE) programs into Registered Apprenticeship Programs (RAPs), reducing duplication of training and strengthening local talent pipelines. It establishes statewide guidance for aligning high school CTE programs with RAPs in a specific occupation. The framework creates a consistent foundation while allowing local education providers, Registered Apprenticeship Program (RAP) sponsors, and employer partners the flexibility to grow partnerships that meet regional workforce needs.</p><ul><li dir="ltr" aria-level="1" data-list-item-id="ec323899bc19b7739c083ab536527af0f"><a href="https://drive.google.com/file/d/1lXCC7XetG3l2eUedXt7Fz0RfmbMxF5_K/view?usp=drive_link" target="_blank">CTE/RAP Statewide Framework &amp; Implementation Guides</a> (Full Version) (PDF)</li><li dir="ltr" aria-level="1" data-list-item-id="e05b6d61290772f48d382242ace2697f1"><a href="https://drive.google.com/file/d/1h0oRA8fb9C4hZV5t6XIdAH6UD3ew8PhH/view?usp=sharing" target="_blank">CTE/RAP Statewide Electrical Framework</a> (PDF)</li></ul><p dir="ltr">Local Implementation Guides show how one Career and Technical Education (CTE) program and one Registered Apprenticeship Program (RAP) partner put that framework into practice.</p><ul><li dir="ltr" aria-level="1" data-list-item-id="ea7bafa9f371bacd1c047483cf70a9743"><a href="https://drive.google.com/file/d/1rAPWZJQ8BlS62-NVCL5aH6wDD3jAcMXQ/view?usp=drive_link" target="_blank">CTE Partners Implementation Guide</a> (PDF)</li><li dir="ltr" aria-level="1" data-list-item-id="e8e925e0eea89639887f46a7f071e091f"><a href="https://drive.google.com/file/d/1fjYpzYmCEk7YhY33FDZ45DhfKivHQqP6/view?usp=sharing" target="_blank">RAP Partners Implementation Guide</a> (PDF)</li><li dir="ltr" aria-level="1" data-list-item-id="e9f6e4a31090a66b7324be62e2a1be6cc"><a href="https://drive.google.com/file/d/1m11LAuaDOmoVmkK3_cBJaheWcL0L69AN/view?usp=sharing" target="_blank">CTE/RAP Implementation Checklist</a> (PDF)</li></ul></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+    
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2 dir="ltr">CTE/RAP Advisory Board Members</h2><p>Advisory Board members consist of both secondary CTE stakeholders and apprenticeship stakeholders with expertise in their industry. The board will have several cohorts, each focusing on one industry at a time.&nbsp;</p><dl class="ckeditor-accordion"><dt>CTE/RAP Advisory Board Members (Cohort 1)</dt><dd><p>The advisory board’s first cohort will focus on CTE and RAP alignment <strong>for the building and construction trades</strong>.</p><ul><li data-list-item-id="e936df79f6809e4939f1218748b68dbbb">Alex Dickey, Colorado Community College System</li><li data-list-item-id="e6eef8944bc16475be9f5200a0b6d8dfa">Ben Gerig, Colorado Succeeds</li><li data-list-item-id="efa6a5ea2c2e4e4695c3a21f8e10384b6">Bryan Cook, Colorado Contractors Association</li><li data-list-item-id="e5ab3b3a4f91c7d33f3bb76a08c6a0ff4">Cori Gerlitz, Construction Industry Training Council of Colorado (CITC)</li><li data-list-item-id="ed8916015f5fbde01ca3f3a185c6e00e5">Dan Hendricks, DJEATC/WCJATC</li><li data-list-item-id="ece948d07afeed8dc4683f1f1c8f56f77">David Scott, Encore Electric, Inc.</li><li data-list-item-id="ec65b554b1e9040e562793e6388d4f2d7">Jason Wardrip, Colorado Building &amp; Construction Trades Council</li><li data-list-item-id="ee65e6350a182a115ecabccab74d4ab76">Jessica Mathis, Apprenticeship Colorado, Colorado Department of Labor &amp; Employment</li><li data-list-item-id="e827669e65f3571f8fef894f254ca768b">Jeff Barratt, Associated General Contractors Colorado</li><li data-list-item-id="e9e0aeae4fe7ce31f382434944f69f928">Jordan Karlberg, Greeley-Evans School District 6</li><li data-list-item-id="ecced7ed3a1dcd3ac7c96b360471f8cb3">Lexi Dyle, Independent Plumbing Solutions, Inc.</li><li data-list-item-id="ea8832c5a08f91d0249e09446cdd7bb96">Mike Shallenberger, Legacy Campus - Douglas County School District</li><li data-list-item-id="e5dd346591eba03cab9049e3351c1fa09">Missy White, School District 27J</li><li data-list-item-id="e1c8cfd1aa91814627d247fd1f2af6202">Paul Lingo, Independent Electrical Contractors Rocky Mountain (IECRM)</li><li data-list-item-id="e2b8692a7d838f04cceb51976e559012f">Steph Klein, CareerWise</li><li data-list-item-id="ea753416a0a415fe23dc348e96c8f0d4b">Travis Amonson, EPIC Campus - Littleton Public Schools</li></ul></dd></dl></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__1col">
+      
+
+
+    
+    
+    
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><h2>CTE/RAP Advisory Board Meetings</h2><p>Apprenticeship Colorado values ensuring accessibility for all those who participate in our activities and events. If you are in need of accommodations please email <a href="mailto:apprenticeship@state.co.us?subject=Accommodations%20Request%20for%20SAC%20Meeting">apprenticeship@state.co.us</a> with your request at least 5 business days before the date of the event.</p></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class= "paragraph--bp-accordion-container accordion-wrapper container">
+  
+    <div class="paragraph paragraph--type--bp-accordion paragraph--view-mode--default" id="accordion-6591">
+    <div class="paragraph__column">
+      
+      <div class="card panel panel-default">
+                                                                                                                                                                                                                                                                                                                                                                                    <h2 class="card-header panel-heading color__brand-dark-blue" id="heading-accordion-6591-1">
+              <div class="panel-title">
+
+                <button class=" accordion-button button collapsed " data-toggle="collapse" data-parent="accordion-6591" href="#collapse-accordion-6591-1" aria-controls="collapse-accordion-6591-1">
+                                    <span class="accordion-toggle"></span>
+                  Upcoming CTE/RAP Advisory Board Meetings
+                </button>
+              </div>
+            </h2>
+            <div id="collapse-accordion-6591-1" class="card-block panel-collapse collapse" role="region" aria-labelledby="heading-accordion-6591-1">
+                                                                                                                                                            
+
+
+    
+    
+
+    
+    
+    <div class="paragraph paragraph--type--section-body paragraph--view-mode--default">
+                <div class="paragraph__column">          
+            
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><ul><li data-list-item-id="e2cc867d8c6eb68449846f14253fd7730">TBD</li></ul></div>
+      
+        </div>
+            </div>  
+
+                          </div>
+                                                                                                        <h2 class="card-header panel-heading color__brand-dark-blue" id="heading-accordion-6591-2">
+              <div class="panel-title">
+
+                <button class=" accordion-button button collapsed " data-toggle="collapse" data-parent="accordion-6591" href="#collapse-accordion-6591-2" aria-controls="collapse-accordion-6591-2">
+                                    <span class="accordion-toggle"></span>
+                  Past CTE/RAP Advisory Board Meetings
+                </button>
+              </div>
+            </h2>
+            <div id="collapse-accordion-6591-2" class="card-block panel-collapse collapse" role="region" aria-labelledby="heading-accordion-6591-2">
+                                                                                                                                                            
+
+
+    
+    
+
+    
+    
+    <div class="paragraph paragraph--type--section-body paragraph--view-mode--default">
+                <div class="paragraph__column">          
+            
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><p>2026 Meetings</p><ul><li data-list-item-id="e3bb05d52dd79cfa32abaeedc73260f53">January 22, 2026: <a href="https://drive.google.com/file/d/1s00nqcpvWHtKi5s9uvQysrt1mhL_kkqn/view?usp=sharing" target="_blank" data-entity-type="external">Meeting Agenda</a></li><li data-list-item-id="ec5094006eae4f1f4161d2fa5da1b8edd">March 2, 2026: <a href="https://drive.google.com/file/d/1OQqvUeFs11uAWZB8CWQ2kuXEp0R27Ysr/view?usp=sharing" target="_blank" data-entity-type="external">Meeting Agenda</a></li><li data-list-item-id="ed649eb682feccd8691093c87c00987f7">Apr 14, 2026: <a href="https://drive.google.com/file/d/1FGAal-jvBpOEGSx2b152yw-czk0fkMlM/view?usp=sharing" target="_blank" data-entity-type="external">Meeting Agenda</a></li><li data-list-item-id="ea6d9c63da74ae6df7237156291ff6ae7">Jun 9, 2026: <a href="https://drive.google.com/file/d/1i03XV9LmHcLKJmfLWRhFsyno_lnUcUJc/view?usp=sharing" target="_blank">Meeting Agenda</a></li><li data-list-item-id="ec74c021af1aae53a95af5ce4ee3ee67d">Aug 11, 2026: <a href="https://drive.google.com/file/d/1k61TMEGsrtz7Y8VRuR-hmtkyPwBBoNzb/view?usp=sharing" target="_blank">Meeting Agenda</a></li></ul></div>
+      
+        </div>
+            </div>  
+
+                          </div>
+                                                            </div>
+    </div>
+  </div>
+</div>
+</div>
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__2col">
+      
+
+
+
+
+
+
+    
+        
+    
+   
+    
+
+
+    
+    
+    
+    
+    
+
+    <div class="icon-card-top"> <div class="paragraph__card paragraph paragraph--type--card-icon paragraph--view-mode--default color__brand-dark-blue">
+        <div class="paragraph__column">
+            <div class="paragraph__title">
+                <h3><h3>
+            </div>
+            
+                                     <a class="paragraph__card--icon-link" href="/about/apprenticeship-legislation-policy">
+                                                               <div class="paragraph__card--icon">
+                    <i class="fa fa-solid fa-book"></i>
+                </div>
+                                <div class="paragraph__card--icon-text">
+                    
+            <div class="field field--name-field-text field--type-string field--label-hidden field--item">Learn more about Apprenticeship Legislation &amp; Policy</div>
+      
+                </div>
+            </a>
+                  </div>
+    </div>
+</div>
+
+    </div><div class="paragraph--type--bp-columns__2col">
+      
+
+
+
+
+
+
+    
+        
+    
+   
+    
+
+
+    
+    
+    
+    
+    
+
+    <div class="icon-card-top"> <div class="paragraph__card paragraph paragraph--type--card-icon paragraph--view-mode--default color__brand-dark-blue">
+        <div class="paragraph__column">
+            <div class="paragraph__title">
+                <h3><h3>
+            </div>
+            
+                                     <a class="paragraph__card--icon-link" href="/partners/apprenticeship-for-school-districts">
+                                                               <div class="paragraph__card--icon">
+                    <i class="fa fa-solid fa-school"></i>
+                </div>
+                                <div class="paragraph__card--icon-text">
+                    
+            <div class="field field--name-field-text field--type-string field--label-hidden field--item">Learn more about Apprenticeship for School Districts</div>
+      
+                </div>
+            </a>
+                  </div>
+    </div>
+</div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+  
+  </div>
+
+</div>
+
+
+  </div>
+
+                          </section>
+                                  </div>
+      </div>
+    </main>
+  </div>
+<footer>
+                  <div class="footer__content-footer color__grey-sand">
+              <div class="container">
+                    <div class="region region-footer">
+    <section id="block-blockmainfooter" class="block block-block-content block-block-content8e0f4fc5-1848-4e37-892d-08efb5472307 clearfix">
+  
+    
+
+      
+      <div>
+
+
+
+
+
+
+
+
+<div class="paragraph paragraph--type--bp-columns paragraph--view-mode--default">
+  <div class="paragraph__column ">
+    <div class="paragraph__column--container-wrapper">
+  <div class="container"><div class="paragraph--type--bp-columns__3col">
+      
+
+
+    
+    
+    
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><p><span style="font-size:20px;"><strong>Contact Us</strong></span></p><p>Colorado Department of Labor and Employment<br>Apprenticeship Colorado</p><p>707 17th Street, Suite 150<br>Denver, CO &nbsp;80202<br>Phone: (720) 204-8608</p></div>
+      
+                
+            </div>
+    </div>
+
+    </div><div class="paragraph--type--bp-columns__3col">
+      
+
+
+    
+    
+    
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><p><span style="font-size:20px;"><strong>Inquiries</strong></span></p><p><a href="mailto:apprenticeship@state.co.us" target="_blank"><span class="text">Connect with Apprenticeship Colorado</span></a></p><p><a href="https://public.govdelivery.com/accounts/CODLE/subscriber/new?qsp=CODLE_OFW" target="_blank"><span class="text">Subscribe to Our Newsletters</span></a></p><p><a href="https://forms.gle/Y1jiypJCs7Z4TiYe6" target="_blank"><span class="text">Apprenticeship Events &amp; Inquiries Form</span></a></p><p><a href="https://docs.google.com/forms/d/e/1FAIpQLScT1VadIsH441naZ9OFM1WU-gAqEcOUYFGe8ZIRKWWGj5i7bg/viewform" target="_blank" data-entity-type="external"><span class="text">Apprenticeship Colorado Data Requests</span></a></p><p><a href="https://forms.gle/BmqwsVUzwoSn6rSM8" target="_blank"><span class="text">File a Complaint with Apprenticeship Colorado</span></a></p></div>
+      
+                
+            </div>
+    </div>
+
+    </div><div class="paragraph--type--bp-columns__3col">
+      
+
+
+    
+    
+    
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+        <div class="paragraph__card paragraph paragraph--type--card-basic paragraph--view-mode--default">
+            <div class="paragraph__column">
+                <div class="paragraph__title title_color   ">
+                                                            <h3 class="mt-0 mb-0">
+                        
+                    </h3>
+                </div>
+                
+            <div class="field field--name-field-card-body field--type-text-long field--label-hidden field--item"><p><span style="font-size:20px;"><strong>Quick Links</strong></span></p><p><a href="http://cdle.colorado.gov/accessibility-ada-accommodations" target="_blank">Accessibility Statement</a><br><a href="https://cdle.colorado.gov/careers-at-cdle" target="_blank" title="Careers at CDLE">Careers at CDLE</a><br><a href="https://cdle.colorado.gov/equal-opportunity" title="Equal Opportunity" target="_blank">Equal Opportunity</a></p></div>
+      
+                
+            </div>
+    </div>
+
+    </div></div>
+</div>
+  </div>
+</div>
+
+</div>
+  
+  </section>
+
+
+  </div>
+
+                  <div style="display:none">
+                    <p>placeholder</p>
+                    </div>
+
+              </div>
+          </div>
+          
+          <div class="global__footer-color color__grey-sand">
+          <div class="footer__global-footer">
+              <div class="container">
+                  <div class="row">
+                      <div class="col-lg-9">
+                          <ul class="footer__global-footer--links">
+                              <li>&#169; 2026 State of Colorado</li>
+                              <li><a href="https://data.colorado.gov/stories/s/fjyf-bdat">Transparency Online</a></li>
+                              <li><a href="https://www.colorado.gov/general-notices">General Notices</a></li>
+                          </ul>
+                      </div>
+                      <div class="col-lg-3">
+                          <div class="footer__logo">
+                              <a class="logo--cogov" aria-label="Colorado Official State Web Portal" href="https://www.colorado.gov">Colorado Official State Web Portal</a>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </footer>
+
+
+
+  </div>
+
+    </div>
+        <div id="disable_messages-debug-div" style="display:none;">
+      <pre></pre>
+    </div>
+    <script src="/sites/g/files/lrnvjt4416/themes/site/ci_xy/js/jquery-3.7.1.min.js?v=3.7.1"></script>
+<script src="
+7af
+/sites/g/files/lrnvjt4416/files/js/js_wT05pErf4JCruEgTNY6B1RmW7y5v9yqjhvSwHZVmi6s.js?scope=footer&amp;delta=1&amp;language=en&amp;theme=ci_xy&amp;include=eJxlkEGOwyAMRS9EwnG6RIY41A1gZDxNe_sh00katRt4_9lIX3hmbSpQrd_JVUFHhdQcylaufEc5GWVOStWcnoFA7HBt1tcBQmCZiIsJ5GDKVJyuCEuzf2F4hW2oV8zouGpfbvZTbBuP57vd0IJQ1d3HxB7S0PSZqMR_2RKFZdgKC03YVxecSFncUcoeNM7CRbFMZu43rNg4oz3x2O7RROaY0IWG9oWdLqAoGWTZpwrRxn585hFu8DDqXcYIGcuP9dDQrOhnluzef_plfgF-RqP3"></script>
+<script src="/modules/contrib/bootstrap_paragraphs/js/bootstrap-paragraphs-accordion.js?tp1ffd"></script>
+<script src="/sites/g/files/lrnvjt4416/files/js/js_n89zu0n-iygz-RbMqru3CotOI16LkjNt1tTVjor6oVs.js?scope=footer&amp;delta=3&amp;language=en&amp;theme=ci_xy&amp;include=eJxlkEGOwyAMRS9EwnG6RIY41A1gZDxNe_sh00katRt4_9lIX3hmbSpQrd_JVUFHhdQcylaufEc5GWVOStWcnoFA7HBt1tcBQmCZiIsJ5GDKVJyuCEuzf2F4hW2oV8zouGpfbvZTbBuP57vd0IJQ1d3HxB7S0PSZqMR_2RKFZdgKC03YVxecSFncUcoeNM7CRbFMZu43rNg4oz3x2O7RROaY0IWG9oWdLqAoGWTZpwrRxn585hFu8DDqXcYIGcuP9dDQrOhnluzef_plfgF-RqP3"></script>
+<script src="/modules/contrib/ckeditor_accordion/js/accordion.frontend.min.js?tp1ffd"></script>
+<script src="/sites/g/files/lrnvjt4416/files/js/js_coEowZRRqwKSw0X3hNhhQTJmyb8iyCwyk4Dfi6E1LUU.js?scope=footer&amp;delta=5&amp;language=en&amp;theme=ci_xy&amp;include=eJxlkEGOwyAMRS9EwnG6RIY41A1gZDxNe_sh00katRt4_9lIX3hmbSpQrd_JVUFHhdQcylaufEc5GWVOStWcnoFA7HBt1tcBQmCZiIsJ5GDKVJyuCEuzf2F4hW2oV8zouGpfbvZTbBuP57vd0IJQ1d3HxB7S0PSZqMR_2RKFZdgKC03YVxecSFncUcoeNM7CRbFMZu43rNg4oz3x2O7RROaY0IWG9oWdLqAoGWTZpwrRxn585hFu8DDqXcYIGcuP9dDQrOhnluzef_plfgF-RqP3"></script>
+
+    <script type="text/javascript">
+      /*<![CDATA[*/
+      (function() {
+      var sz = document.createElement('script'); sz.type = 'text/javascript'; sz.async = true;
+      sz.src = 'https://siteimproveanalytics.com/js/siteanalyze_6340083.js';
+      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz, s);
+      })();
+      /*]]>*/
+    </script>
+  </body>
+  </html>
+
+0
+
