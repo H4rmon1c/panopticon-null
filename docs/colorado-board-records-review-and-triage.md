@@ -156,3 +156,17 @@ The register pages remain robots-blocked; these are the official same-host
 board/meeting pages. Evidence:
 `fixtures/co-inventory/statewide/robots-blocked-cdphe-sources.json` +
 `board-sources-bodies/`.
+
+## 10. Addendum (2026-12-04) — dpo family (robots-blocked DORA licensing boards)
+
+**All 19** dpo-hosted boards now have independent official sources:
+
+- 17 exact-name + NPATCH: named in the official SOS CCR numerical agency list
+  (Code of Colorado Regulations, Department of Regulatory Agencies —
+  sos.state.co.us/CCR) or the official DORA divisions/programs/boards listing.
+- 1 documented name variant: "Board of Registered Psychotherapists" (register)
+  vs "State Board of Unlicensed Psychotherapists" (SOS list; C.R.S. 12-125).
+
+The dpo register pages remain robots-blocked; these are separate official
+records. Evidence: `fixtures/co-inventory/statewide/robots-blocked-dpo-sources.json`
++ `board-sources-bodies/` (SOS CCR list, DORA listing).

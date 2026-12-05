@@ -89,6 +89,11 @@
    "bytes": 9594,
    "sha256": "sha256:a31b84ba75cadd3e5d322b6f4e285aa62430d51f1e533257d5dc557b77aabcf7"
   },
+  "robots_blocked_dpo_sources": {
+   "path": "fixtures/co-inventory/statewide/robots-blocked-dpo-sources.json",
+   "bytes": 38047,
+   "sha256": "sha256:30d8c96f6bb94499bd8509734d3c79bbe55bdd898df49743bbbb53665920af0f"
+  },
   "public_snapshot": {
    "path": "web/panopticon-terminal/public/public-snapshot.json",
    "bytes": 315500,
@@ -275,6 +280,12 @@
     "unlinked_bodies": 23
    }
   },
+  "robots_blocked_dpo_family": {
+   "in_batch": 19,
+   "with_independent_official_source": 19,
+   "name_variants_documented": 1,
+   "unresolved": 0
+  },
   "robots_blocked_cdphe_family": {
    "in_batch": 7,
    "with_independent_official_source": 7,
@@ -326,6 +337,7 @@
   "88 board pages and 25 candidate links are robots-blocked; of the 23 previously unlinked board bodies, 22 now have independent official sources (19 exact-name, 3 documented name variants); 1 remains unresolved (Colorado River Adaptive Management Work Group)",
   "robots-blocked oedit family worked 2026-12-04: 4 of 6 boards (Economic Development Commission, Venture Capital Authority, Creative Industries Council, Employee Ownership Commission) have independent official sources; Tourism Board and Minority Business Advisory Council remain unresolved (CID-encoded minutes / legacy leg host unreachable)",
   "robots-blocked cdphe family closed 2026-12-04: 7 of 7 boards (State Board of Health, WQCC, SHWC, WWFOCB, Radiation Advisory Committee, Nursing Homes Innovation Grant Board, Environmental Justice Advisory Board) have accessible official CDPHE pages",
+  "robots-blocked dpo family closed 2026-12-04: 19 of 19 DORA licensing boards named in the official SOS CCR numerical agency list (17 exact-name, NPATCH via the official DORA boards listing) or documented name variant (Board of Registered / State Board of Unlicensed Psychotherapists)",
   "0 of 11 motion sidecars is a released atlas decision",
   "private capture store, OCR sandbox, and bwrap are absent in this checkout; no live collection or OCR repair was run",
   "two C.R.S. PDFs were hashed but not committed (size); section extracts are committed",

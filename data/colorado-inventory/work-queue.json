@@ -1,6 +1,6 @@
 {
  "schema_version": "pnull-work-queue-v1",
- "updated_at": "2026-12-05T02:40:00Z",
+ "updated_at": "2026-12-05T03:50:00Z",
  "batches": [
   {
    "id": "baseline-reproduction",
@@ -181,6 +181,18 @@
    "held": 0,
    "unresolved": 0,
    "notes": "cdphe family closed: 7 of 7 robots-blocked boards have accessible official CDPHE pages (State Board of Health meetings page with current agenda, WQCC meetings, SHWC meeting-information, WWFOCB meeting-information, Radiation Advisory Committee /hm/radregs, Nursing Homes Innovation Grant Board health-facilities page, Environmental Justice Advisory Board /ej/advisory-board). All HTTP 200, full register-name match, preserved bytes + SHA-256. Evidence: fixtures/co-inventory/statewide/robots-blocked-cdphe-sources.json."
+  },
+  {
+   "id": "robots-blocked-dpo-sources",
+   "status": "complete",
+   "register": "board-records-review-packet.json (homepage_robots_skipped, dpo.colorado.gov rows) + official SOS CCR list and DORA listing",
+   "bodies_added": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "unresolved": 0,
+   "notes": "dpo family closed: 19 of 19 DORA licensing boards named in the official SOS CCR numerical agency list (17 exact-name) or the official DORA divisions/programs/boards listing (NPATCH); 1 documented name variant (Board of Registered Psychotherapists / State Board of Unlicensed Psychotherapists, C.R.S. 12-125). Evidence: fixtures/co-inventory/statewide/robots-blocked-dpo-sources.json."
   }
  ],
  "next_batch": {

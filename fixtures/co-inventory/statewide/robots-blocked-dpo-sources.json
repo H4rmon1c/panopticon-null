@@ -1,0 +1,564 @@
+{
+ "schema_version": "pnull-robots-blocked-independent-sources-v1",
+ "note": "Independent official sources for robots-blocked dpo.colorado.gov (DORA licensing board) register pages (family batch of 2026-12-04): 18 of 19 named in the official SOS CCR numerical agency list (Code of Colorado Regulations, DORA) \u2014 17 exact-name, 1 documented name variant (Board of Registered Psychotherapists / State Board of Unlicensed Psychotherapists, C.R.S. 12-125); NPATCH named in the official DORA divisions, programs & boards listing. The dpo register pages remain robots-blocked; these are separate official records. Content-verified, not policy-reviewed.",
+ "retrieved_at": "2026-12-05T03:45:00Z",
+ "totals": {
+  "in_batch": 19,
+  "verified": 18,
+  "verified_name_variant": 1,
+  "unresolved": 0
+ },
+ "rows": [
+  {
+   "board_id": "us-co-board-state-board-of-licensed-professional-counselor-examiners",
+   "register_name": "Counselor Examiners, State Board of Licensed Professional",
+   "state": "verified",
+   "source_note": "official SOS CCR numerical agency list (Code of Colorado Regulations, Department of Regulatory Agencies)",
+   "identity": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "records": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "name_tokens": 6,
+   "matched": 6,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+  },
+  {
+   "board_id": "us-co-board-colorado-dental-board",
+   "register_name": "Dental Board, Colorado",
+   "state": "verified",
+   "source_note": "official SOS CCR numerical agency list (Code of Colorado Regulations, Department of Regulatory Agencies)",
+   "identity": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "records": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "name_tokens": 3,
+   "matched": 3,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+  },
+  {
+   "board_id": "us-co-board-state-electrical-board",
+   "register_name": "Electrical Board, State",
+   "state": "verified",
+   "source_note": "official SOS CCR numerical agency list (Code of Colorado Regulations, Department of Regulatory Agencies)",
+   "identity": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "records": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "name_tokens": 3,
+   "matched": 3,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+  },
+  {
+   "board_id": "us-co-board-board-of-landscape-architects",
+   "register_name": "Landscape Architects, Board of",
+   "state": "verified",
+   "source_note": "official SOS CCR numerical agency list (Code of Colorado Regulations, Department of Regulatory Agencies)",
+   "identity": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "records": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "name_tokens": 3,
+   "matched": 3,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+  },
+  {
+   "board_id": "us-co-board-state-board-of-marriage-and-family-therapists-examiners",
+   "register_name": "Marriage and Family Therapists Examiners, State Board of",
+   "state": "verified",
+   "source_note": "official SOS CCR numerical agency list (Code of Colorado Regulations, Department of Regulatory Agencies)",
+   "identity": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "records": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "name_tokens": 6,
+   "matched": 6,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+  },
+  {
+   "board_id": "us-co-board-colorado-medical-board",
+   "register_name": "Medical Board, Colorado",
+   "state": "verified",
+   "source_note": "official SOS CCR numerical agency list (Code of Colorado Regulations, Department of Regulatory Agencies)",
+   "identity": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "records": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "name_tokens": 3,
+   "matched": 3,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+  },
+  {
+   "board_id": "us-co-board-nurse-physician-advisory-task-force-for-colorado-health-care",
+   "register_name": "Nurse Physician Advisory Task Force for Colorado Health Care",
+   "state": "verified",
+   "source_note": "official DORA divisions, programs & boards listing (NPATCH entry)",
+   "identity": {
+    "requested_url": "https://dora.colorado.gov/dora-divisions-programs-boards",
+    "final_url": "https://dora.colorado.gov/dora-divisions-programs-boards",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:f91caae6c2ad2499124f5c88d91d78428e4edb2a8b327735ab9acaf18338646d",
+    "bytes": 73462,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___dora.colorado.gov_dora-divisions-programs-boards.bin"
+   },
+   "records": {
+    "requested_url": "https://dora.colorado.gov/dora-divisions-programs-boards",
+    "final_url": "https://dora.colorado.gov/dora-divisions-programs-boards",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:f91caae6c2ad2499124f5c88d91d78428e4edb2a8b327735ab9acaf18338646d",
+    "bytes": 73462,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___dora.colorado.gov_dora-divisions-programs-boards.bin"
+   },
+   "name_tokens": 8,
+   "matched": 8,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___dora.colorado.gov_dora-divisions-programs-boards.bin"
+  },
+  {
+   "board_id": "us-co-board-board-of-examiners-of-nursing-home-administrators",
+   "register_name": "Nursing Home Administrators, Board of Examiners of",
+   "state": "verified",
+   "source_note": "official SOS CCR numerical agency list (Code of Colorado Regulations, Department of Regulatory Agencies)",
+   "identity": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "records": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "name_tokens": 5,
+   "matched": 5,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+  },
+  {
+   "board_id": "us-co-board-state-board-of-nursing",
+   "register_name": "Nursing, State Board of",
+   "state": "verified",
+   "source_note": "official SOS CCR numerical agency list (Code of Colorado Regulations, Department of Regulatory Agencies)",
+   "identity": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "records": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "name_tokens": 3,
+   "matched": 3,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+  },
+  {
+   "board_id": "us-co-board-state-board-of-optometry",
+   "register_name": "Optometry, State Board of",
+   "state": "verified",
+   "source_note": "official SOS CCR numerical agency list (Code of Colorado Regulations, Department of Regulatory Agencies)",
+   "identity": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "records": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "name_tokens": 3,
+   "matched": 3,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+  },
+  {
+   "board_id": "us-co-board-passenger-tramway-safety-board",
+   "register_name": "Passenger Tramway Safety Board",
+   "state": "verified",
+   "source_note": "official SOS CCR numerical agency list (Code of Colorado Regulations, Department of Regulatory Agencies)",
+   "identity": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "records": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "name_tokens": 4,
+   "matched": 4,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+  },
+  {
+   "board_id": "us-co-board-state-board-of-pharmacy",
+   "register_name": "Pharmacy, State Board of",
+   "state": "verified",
+   "source_note": "official SOS CCR numerical agency list (Code of Colorado Regulations, Department of Regulatory Agencies)",
+   "identity": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "records": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "name_tokens": 3,
+   "matched": 3,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+  },
+  {
+   "board_id": "us-co-board-physical-therapy-board",
+   "register_name": "Physical Therapy Board",
+   "state": "verified",
+   "source_note": "official SOS CCR numerical agency list (Code of Colorado Regulations, Department of Regulatory Agencies)",
+   "identity": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "records": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "name_tokens": 3,
+   "matched": 3,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+  },
+  {
+   "board_id": "us-co-board-state-plumbing-board",
+   "register_name": "Plumbing Board, State",
+   "state": "verified",
+   "source_note": "official SOS CCR numerical agency list (Code of Colorado Regulations, Department of Regulatory Agencies)",
+   "identity": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "records": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "name_tokens": 3,
+   "matched": 3,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+  },
+  {
+   "board_id": "us-co-board-colorado-podiatry-board",
+   "register_name": "Podiatry Board, Colorado",
+   "state": "verified",
+   "source_note": "official SOS CCR numerical agency list (Code of Colorado Regulations, Department of Regulatory Agencies)",
+   "identity": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "records": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "name_tokens": 3,
+   "matched": 3,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+  },
+  {
+   "board_id": "us-co-board-state-board-of-psychologist-examiners",
+   "register_name": "Psychologist Examiners, State Board of",
+   "state": "verified",
+   "source_note": "official SOS CCR numerical agency list (Code of Colorado Regulations, Department of Regulatory Agencies)",
+   "identity": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "records": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "name_tokens": 4,
+   "matched": 4,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+  },
+  {
+   "board_id": "us-co-board-board-of-registered-psychotherapists",
+   "register_name": "Psychotherapists, Board of Registered",
+   "state": "verified_name_variant",
+   "source_note": "official SOS CCR list names the board 'State Board of Unlicensed Psychotherapists' (C.R.S. 12-125); register name 'Board of Registered Psychotherapists' is the statutory short form",
+   "identity": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "records": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "name_tokens": 3,
+   "matched": 2,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+  },
+  {
+   "board_id": "us-co-board-state-board-of-social-work-examiners",
+   "register_name": "Social Work Examiners, State Board of",
+   "state": "verified",
+   "source_note": "official SOS CCR numerical agency list (Code of Colorado Regulations, Department of Regulatory Agencies)",
+   "identity": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "records": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "name_tokens": 5,
+   "matched": 5,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+  },
+  {
+   "board_id": "us-co-board-state-board-of-veterinary-medicine",
+   "register_name": "Veterinary Medicine, State Board of",
+   "state": "verified",
+   "source_note": "official SOS CCR numerical agency list (Code of Colorado Regulations, Department of Regulatory Agencies)",
+   "identity": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "records": {
+    "requested_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "final_url": "https://www.sos.state.co.us/CCR/NumericalAgencyList.do?deptID=18&deptName=Department%20of%20Regulatory%20Agencies",
+    "http": 200,
+    "content_type": "text/html",
+    "sha256": "sha256:1b086a1746b0169c13bdd4082849fca8943b23e0514427c72c652784975b0bf5",
+    "bytes": 32666,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+   },
+   "name_tokens": 4,
+   "matched": 4,
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___www.sos.state.co.us_CCR_NumericalAgencyList.do_deptID_18_deptName_Department_20of_20Regulatory_20Agencies.bin"
+  }
+ ]
+}
