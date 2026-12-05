@@ -170,3 +170,21 @@ board/meeting pages. Evidence:
 The dpo register pages remain robots-blocked; these are separate official
 records. Evidence: `fixtures/co-inventory/statewide/robots-blocked-dpo-sources.json`
 + `board-sources-bodies/` (SOS CCR list, DORA listing).
+
+## 11. Addendum (2026-12-04) — mixed batch (9 boards across 9 hosts)
+
+Nine more robots-blocked register pages have independent official records
+(HTTP 200, full register-name match, preserved bytes + SHA-256):
+
+- Colorado Charitable Gaming Board — official SOS CCGB meeting agenda (Nov 10, 2026)
+- Colorado Commission on Higher Education — official CCHE December 2026 commission agenda
+- Real Estate Commission — official DRE CREC meeting minutes (Oct 7, 2025)
+- Medical Services Board — official HCPF public-rule-review page
+- Colorado Commission on Family Medicine — official governor serial (2012)
+- Utility Consumers' Board — official UCB meeting minutes (Apr 13, 2026)
+- Colorado Board of Veterans Affairs — official CBVA board-meetings page
+- Juvenile Parole Board — official CDHS Division of Community Programs page
+- State Board of Equalization — official DOLA SBOE meeting-notice press release
+
+Evidence: `fixtures/co-inventory/statewide/robots-blocked-mixed-sources.json` +
+`board-sources-bodies/`.

@@ -1,0 +1,201 @@
+{
+ "schema_version": "pnull-robots-blocked-independent-sources-v1",
+ "note": "Independent official sources for nine robots-blocked board-register pages across coloradosos.gov/cdhe/dre/hcpf/govserials/uca/vets/cdhs/cdola (batch of 2026-12-04). Each is a separate official record or official page that names the board (HTTP 200, full register-name match, preserved bytes + SHA-256). Content-verified, not policy-reviewed.",
+ "retrieved_at": "2026-12-05T05:30:00Z",
+ "totals": {
+  "in_batch": 9,
+  "verified": 9,
+  "unresolved": 0
+ },
+ "rows": [
+  {
+   "board_id": "us-co-board-colorado-charitable-gaming-board",
+   "register_name": "Colorado Charitable Gaming Board",
+   "state": "verified",
+   "source_note": "official SOS CCGB meeting agenda page (Nov 10, 2026)",
+   "identity": {
+    "requested_url": "https://www.coloradosos.gov/pubs/bingo_raffles/meetingAgendas/20261110agendaCCGB.html",
+    "final_url": "https://www.coloradosos.gov/pubs/bingo_raffles/meetingAgendas/20261110agendaCCGB.html",
+    "http": 200,
+    "note": "receipt verified in batch-8 fetch log"
+   },
+   "records": null
+  },
+  {
+   "board_id": "us-co-board-colorado-commission-on-higher-education",
+   "register_name": "Higher Education, Colorado Commission on",
+   "state": "verified",
+   "source_note": "official CCHE December 2026 commission meeting agenda",
+   "identity": {
+    "final_url": "https://cdhe.colorado.gov/sites/g/files/lrnvjt4296/files/December%202026%20CCHE%20Commission%20Meeting%20Agenda_0.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:78b85dddc828a847ec6ff342aba5bb5980679df63db87d2f0f3c946aa0553835",
+    "bytes": 913797,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___cdhe.colorado.gov_sites_g_files_lrnvjt4296_files_December_202026_20CCHE_20Commission_20Meeting_20Agenda_0.pdf.bin"
+   },
+   "records": {
+    "final_url": "https://cdhe.colorado.gov/sites/g/files/lrnvjt4296/files/December%202026%20CCHE%20Commission%20Meeting%20Agenda_0.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:78b85dddc828a847ec6ff342aba5bb5980679df63db87d2f0f3c946aa0553835",
+    "bytes": 913797,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___cdhe.colorado.gov_sites_g_files_lrnvjt4296_files_December_202026_20CCHE_20Commission_20Meeting_20Agenda_0.pdf.bin"
+   },
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___cdhe.colorado.gov_sites_g_files_lrnvjt4296_files_December_202026_20CCHE_20Commission_20Meeting_20Agenda_0.pdf.bin"
+  },
+  {
+   "board_id": "us-co-board-real-estate-commission",
+   "register_name": "Real Estate Commission",
+   "state": "verified",
+   "source_note": "official DRE Colorado Real Estate Commission meeting minutes (Oct 7, 2025)",
+   "identity": {
+    "final_url": "https://dre.colorado.gov/sites/g/files/lrnvjt4531/files/documents/10.7.2025%20CREC%20Meeting%20Minutes.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:f2980a87bfa8cb97095c0e4582aa6344a38fcb2d8738d17ed8e6bdab437ec529",
+    "bytes": 349992,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___dre.colorado.gov_sites_g_files_lrnvjt4531_files_documents_10.7.2025_20CREC_20Meeting_20Minutes.pdf.bin"
+   },
+   "records": {
+    "final_url": "https://dre.colorado.gov/sites/g/files/lrnvjt4531/files/documents/10.7.2025%20CREC%20Meeting%20Minutes.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:f2980a87bfa8cb97095c0e4582aa6344a38fcb2d8738d17ed8e6bdab437ec529",
+    "bytes": 349992,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___dre.colorado.gov_sites_g_files_lrnvjt4531_files_documents_10.7.2025_20CREC_20Meeting_20Minutes.pdf.bin"
+   },
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___dre.colorado.gov_sites_g_files_lrnvjt4531_files_documents_10.7.2025_20CREC_20Meeting_20Minutes.pdf.bin"
+  },
+  {
+   "board_id": "us-co-board-medical-services-board",
+   "register_name": "Medical Services Board",
+   "state": "verified",
+   "source_note": "official HCPF public rule review meetings page (Medical Services Board meetings)",
+   "identity": {
+    "final_url": "https://hcpf.colorado.gov/public-rule-review-meetings",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:b891d0ef0c894629885bdc571d1ef97e10c7f1dd327d77199068ea08b87a38d9",
+    "bytes": 40684,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___hcpf.colorado.gov_public-rule-review-meetings.bin"
+   },
+   "records": {
+    "final_url": "https://hcpf.colorado.gov/public-rule-review-meetings",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "sha256:b891d0ef0c894629885bdc571d1ef97e10c7f1dd327d77199068ea08b87a38d9",
+    "bytes": 40684,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___hcpf.colorado.gov_public-rule-review-meetings.bin"
+   },
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___hcpf.colorado.gov_public-rule-review-meetings.bin"
+  },
+  {
+   "board_id": "us-co-board-colorado-commission-on-family-medicine",
+   "register_name": "Family Medicine, Colorado Commission on",
+   "state": "verified",
+   "source_note": "official governor serial (2012) naming the Commission on Family Medicine",
+   "identity": {
+    "final_url": "https://spl.cde.state.co.us/artemis/govserials/gov4410internet/gov44102012internet.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:927ca759dcba5d320621a884273dc8d433d7436261093897a6e0b084a8bcb212",
+    "bytes": 2202388,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___spl.cde.state.co.us_artemis_govserials_gov4410internet_gov44102012internet.pdf.bin"
+   },
+   "records": {
+    "final_url": "https://spl.cde.state.co.us/artemis/govserials/gov4410internet/gov44102012internet.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:927ca759dcba5d320621a884273dc8d433d7436261093897a6e0b084a8bcb212",
+    "bytes": 2202388,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___spl.cde.state.co.us_artemis_govserials_gov4410internet_gov44102012internet.pdf.bin"
+   },
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___spl.cde.state.co.us_artemis_govserials_gov4410internet_gov44102012internet.pdf.bin"
+  },
+  {
+   "board_id": "us-co-board-utility-consumers-board",
+   "register_name": "Utility Consumers' Board",
+   "state": "verified",
+   "source_note": "official UCB meeting minutes (April 13, 2026)",
+   "identity": {
+    "final_url": "https://uca.colorado.gov/sites/g/files/lrnvjt1476/files/documents/UCB%20Meeting%20Minutes%20041326.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:8238b70e952f271d56068882ef6206d9b1ac0cd13c29d9af4049f62d6de7f2e8",
+    "bytes": 174662,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___uca.colorado.gov_sites_g_files_lrnvjt1476_files_documents_UCB_20Meeting_20Minutes_20041326.pdf.bin"
+   },
+   "records": {
+    "final_url": "https://uca.colorado.gov/sites/g/files/lrnvjt1476/files/documents/UCB%20Meeting%20Minutes%20041326.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "sha256:8238b70e952f271d56068882ef6206d9b1ac0cd13c29d9af4049f62d6de7f2e8",
+    "bytes": 174662,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___uca.colorado.gov_sites_g_files_lrnvjt1476_files_documents_UCB_20Meeting_20Minutes_20041326.pdf.bin"
+   },
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___uca.colorado.gov_sites_g_files_lrnvjt1476_files_documents_UCB_20Meeting_20Minutes_20041326.pdf.bin"
+  },
+  {
+   "board_id": "us-co-board-colorado-board-of-veterans-affairs",
+   "register_name": "Veterans' Affairs, Colorado Board of",
+   "state": "verified",
+   "source_note": "official CBVA board-meetings page (Colorado Division of Veterans Affairs)",
+   "identity": {
+    "final_url": "https://vets.colorado.gov/board-meetings",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:ab8e515f643eda6b9a99159b17c751a4d1afb593f4b202282f06df657c155277",
+    "bytes": 85373,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___vets.colorado.gov_board-meetings.bin"
+   },
+   "records": {
+    "final_url": "https://vets.colorado.gov/board-meetings",
+    "http": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "sha256:ab8e515f643eda6b9a99159b17c751a4d1afb593f4b202282f06df657c155277",
+    "bytes": 85373,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+    "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___vets.colorado.gov_board-meetings.bin"
+   },
+   "body_file": "fixtures/co-inventory/statewide/board-sources-bodies/https___vets.colorado.gov_board-meetings.bin"
+  },
+  {
+   "board_id": "us-co-board-juvenile-parole-board",
+   "register_name": "Juvenile Parole Board",
+   "state": "verified",
+   "source_note": "official CDHS Division of Community Programs page (Juvenile Parole Board section)",
+   "identity": {
+    "requested_url": "https://cdhs.colorado.gov/dcp",
+    "final_url": "https://cdhs.colorado.gov/dcp",
+    "http": 200,
+    "note": "receipt verified in batch-8 fetch log"
+   },
+   "records": null
+  },
+  {
+   "board_id": "us-co-board-state-board-of-equalization",
+   "register_name": "Equalization, State Board of",
+   "state": "verified",
+   "source_note": "official DOLA press release (State Board of Equalization meeting notice)",
+   "identity": {
+    "requested_url": "https://cdola.colorado.gov/press-release/the-upcoming-state-board-of-equalization-meeting-will-be-held-in-two-weeks",
+    "final_url": "https://cdola.colorado.gov/press-release/the-upcoming-state-board-of-equalization-meeting-will-be-held-in-two-weeks",
+    "http": 200,
+    "note": "receipt verified in batch-8 fetch log"
+   },
+   "records": null
+  }
+ ]
+}

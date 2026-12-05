@@ -1,6 +1,6 @@
 {
  "schema_version": "pnull-work-queue-v1",
- "updated_at": "2026-12-05T03:50:00Z",
+ "updated_at": "2026-12-05T05:35:00Z",
  "batches": [
   {
    "id": "baseline-reproduction",
@@ -193,6 +193,18 @@
    "held": 0,
    "unresolved": 0,
    "notes": "dpo family closed: 19 of 19 DORA licensing boards named in the official SOS CCR numerical agency list (17 exact-name) or the official DORA divisions/programs/boards listing (NPATCH); 1 documented name variant (Board of Registered Psychotherapists / State Board of Unlicensed Psychotherapists, C.R.S. 12-125). Evidence: fixtures/co-inventory/statewide/robots-blocked-dpo-sources.json."
+  },
+  {
+   "id": "robots-blocked-mixed-sources",
+   "status": "complete",
+   "register": "board-records-review-packet.json (homepage_robots_skipped, 9 hosts) + official records",
+   "bodies_added": 0,
+   "documents_screened": 0,
+   "lookback_intervals": 0,
+   "decisions_promoted": 0,
+   "held": 0,
+   "unresolved": 0,
+   "notes": "mixed batch closed: 9 of 9 boards have independent official records (Charitable Gaming SOS agenda, CCHSE December 2026 agenda, Real Estate DRE minutes, Medical Services HCPF rule-review page, Family Medicine governor serial, Utility Consumers UCB minutes, Veterans Affairs board-meetings page, Juvenile Parole CDHS DCP page, State Board of Equalization DOLA press release). Evidence: fixtures/co-inventory/statewide/robots-blocked-mixed-sources.json."
   }
  ],
  "next_batch": {
