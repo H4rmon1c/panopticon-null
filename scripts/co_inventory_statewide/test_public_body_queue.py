@@ -45,7 +45,8 @@ class Tests(unittest.TestCase):
         for body in missing:
             self.assertEqual(body["website_state"], "missing_in_inventories")
             self.assertIn(body["queue_state"], {"website_missing", "identity_or_status_unresolved",
-                                               "official_records_endpoint_known", "automated_collection_started"})
+                                               "official_records_endpoint_known", "automated_collection_started",
+                                               "automated_policy_allowed_index_pending", "blocked_source_access"})
         shared = [body for body in self.report["bodies"] if body["shared_host"]]
         self.assertEqual(len(shared), self.report["totals"]["shared_host_bodies"])
         self.assertGreater(len(shared), 100)

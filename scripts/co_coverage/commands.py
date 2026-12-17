@@ -277,7 +277,7 @@ def _store_officials(conn: sqlite3.Connection, decision_entries: list[dict[str, 
 
 
 def _retire_old(conn: sqlite3.Connection, body_id: str, url: str) -> None:
-    conn.execute("UPDATE decisions SET current=0, updated_at=? WHERE body_id=? AND document_url=?",
+    conn.execute("UPDATE decisions SET current=0, published=0, updated_at=? WHERE body_id=? AND document_url=?",
                  (utcnow(), body_id, url))
     conn.execute("UPDATE mentions SET current=0, updated_at=? WHERE body_id=? AND document_url=?",
                  (utcnow(), body_id, url))
@@ -702,7 +702,7 @@ def export_dataset(conn: sqlite3.Connection, target_months: int = 24) -> dict[st
 
     body_views: list[dict[str, Any]] = []
     totals = {
-        "bodies": 0, "sources": len(sources), "policy_checks_allowed": 0,
+        "bodies": 0, "source_views": len(body_views), "sources": len(sources), "policy_checks_allowed": 0,
         "body_months_checked": 0, "body_months_with_indexed_meeting": 0,
         "body_months_with_screened_documents": 0, "complete_24_month_lookbacks": 0,
         "meetings": len(meetings), "documents_discovered": len(docs),
@@ -784,7 +784,6 @@ def export_dataset(conn: sqlite3.Connection, target_months: int = 24) -> dict[st
             "lookback_note": "Index and document coverage is partial unless complete_months is 24 and a separate index-completeness proof exists; no body currently has such a proof.",
         }
         body_views.append(view)
-        totals["bodies"] += 1
         totals["policy_checks_allowed"] += int(allowed)
         totals["body_months_checked"] += len(metric_months)
         totals["body_months_with_indexed_meeting"] += view["months_with_indexed_meeting"]
@@ -801,6 +800,8 @@ def export_dataset(conn: sqlite3.Connection, target_months: int = 24) -> dict[st
         totals["named_votes_consent_block"] += consent_votes
         totals["aggregate_outcomes"] += aggregate
         totals["named_votes_not_established"] += no_votes
+    totals["bodies"] = len({view["body_id"] for view in body_views})
+    totals["source_views"] = len(body_views)
     totals["decisions_evidence_backed"] = sum(1 for d in decisions if d["current"] and d["published"])
     totals["decisions_current"] = sum(1 for d in decisions if d["current"])
     totals["decisions_superseded"] = sum(1 for d in decisions if not d["current"])
@@ -812,7 +813,9 @@ def export_dataset(conn: sqlite3.Connection, target_months: int = 24) -> dict[st
     attempts = list(conn.execute("SELECT state,count(*) AS n FROM discovery_attempts GROUP BY state"))
     attempt_states = {row["state"]: row["n"] for row in attempts}
     totals["bodies_with_discovery_attempt"] = sum(attempt_states.values())
-    totals["discovery_sources_created"] = attempt_states.get("source_created", 0)
+    totals["discovery_sources_created"] = sum(
+        1 for source in sources if json.loads(source["config_json"]).get("discovered")
+    )
     totals["discovery_no_meeting_index"] = attempt_states.get("no_meeting_index", 0)
     totals["discovery_identity_unconfirmed"] = attempt_states.get("identity_unconfirmed", 0)
     totals["discovery_blocked"] = attempt_states.get("blocked", 0)

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — Unattended Colorado coverage
+
+Adds a resumable, source-bound automated coverage pipeline in `scripts/co_coverage/` and `scripts/co_inventory_statewide/collect_meeting_month.py`: official HTML/CivicPlus/WordPress-media adapters, bounded same-site discovery, content-addressed raw bytes and receipts, PDF/DOCX/HTML extraction with optional OCR, conservative decision and vote screening, privacy withholding, measured body-month coverage, and idempotent publication. Adds a 4,481-body public-body work queue, the `automated.html` atlas view, `/api/v1/automated-coverage.json`, clearly labelled automated feed items, and a Node validator. The Rust CLI gains `source review auto` with an explicit `reviewer_kind` (`human`, `automated`, or legacy unspecified); automated checks never certify human review. Site-policy permissions and the existing five human-reviewed cases remain distinct. 13 Python tests, 15 affected Node tests and 6 focused Rust tests cover the new path.
+
 All notable changes to Panopticon Null are documented here. This project adheres to semantic versioning.
 
 ## 0.0.4c — "Snapshot Row Persistence" (Phase 1: Make Main Trustworthy)

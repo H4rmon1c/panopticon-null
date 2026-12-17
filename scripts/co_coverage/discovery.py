@@ -159,6 +159,8 @@ def discover(conn: sqlite3.Connection, root: Path, fetcher: Fetcher, queue_path:
             counts["blocked"] += 1
             continue
         host = _host(home)
+        parsed_home = urlsplit(home)
+        home = urlunsplit(("https", host, parsed_home.path or "/", parsed_home.query, ""))
         if not host or "." not in host:
             _attempt(conn, body, "blocked", detail="website host is invalid")
             counts["blocked"] += 1

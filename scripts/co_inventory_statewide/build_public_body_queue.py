@@ -297,8 +297,18 @@ def build(coverage: dict | None = None) -> dict:
     def queue_state(body):
         if body["status"] != "active":
             return "identity_or_status_unresolved", 5, "verify body identity/status before collection"
-        if body.get("automated"):
-            return "automated_collection_started", 1, "continue 24-month collection and screening"
+        automated = body.get("automated")
+        if automated:
+            sources = automated.get("sources", [])
+            allowed = any((source.get("policy") or {}).get("decision") == "allowed" for source in sources)
+            blocked_only = bool(sources) and all((source.get("policy") or {}).get("decision") == "blocked" for source in sources)
+            indexed = any(source.get("index_checked") for source in sources)
+            if allowed and indexed:
+                return "automated_collection_started", 1, "continue 24-month collection and screening"
+            if allowed:
+                return "automated_policy_allowed_index_pending", 2, "read and reconcile the official meeting index"
+            if blocked_only:
+                return "blocked_source_access", 2, "find an alternative official source; do not bypass the blocked host"
         if body.get("official_records_index"):
             return "official_records_endpoint_known", 2, "run a document-first adapter on the official records endpoint"
         if body.get("website"):

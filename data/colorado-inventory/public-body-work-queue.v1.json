@@ -1,6 +1,6 @@
 {
   "schema_version": "pnull-public-body-work-queue-v1",
-  "generated_at": "2026-12-16T23:47:56.665983Z",
+  "generated_at": "2026-12-17T00:08:10.374468Z",
   "inputs": [
     {
       "path": "data/colorado-inventory/atlas-coverage.v1.json",
@@ -71,10 +71,11 @@
       "status_unresolved": 1
     },
     "by_queue_state": {
-      "automated_collection_started": 16,
+      "automated_collection_started": 33,
+      "blocked_source_access": 7,
       "identity_or_status_unresolved": 10,
-      "official_records_endpoint_known": 82,
-      "official_site_known": 1770,
+      "official_records_endpoint_known": 65,
+      "official_site_known": 1763,
       "website_missing": 2603
     },
     "by_register": {
@@ -89,22 +90,39 @@
     "shared_host_bodies": 228,
     "identity_or_status_unresolved": 10,
     "bodies_with_verified_released_decisions": 4,
-    "bodies_with_automated_collection": 16,
+    "bodies_with_automated_collection": 40,
     "bodies_with_complete_24_month_lookback": 0,
     "automated_decisions_published": 0
   },
   "next_batch": [
-    "us-co-county-08005",
-    "us-co-county-08035",
-    "us-co-place-0812415",
-    "us-co-place-0816495",
+    "us-co-board-arkansas-river-compact-administration",
+    "us-co-board-board-of-directors-colorado-transportation-investment-office",
+    "us-co-board-board-of-directors-of-the-auraria-higher-education-center",
+    "us-co-board-colorado-access-to-justice-commission",
+    "us-co-board-colorado-aeronautical-board",
+    "us-co-board-colorado-commission-for-the-deaf-and-hard-of-hearing",
+    "us-co-board-colorado-educational-and-cultural-facilities-authority-board-of-directors",
+    "us-co-board-electric-transmission-authority",
+    "us-co-board-health-benefits-exchange-board",
+    "us-co-board-institute-of-cannabis-research-governing-board",
+    "us-co-board-metropolitan-district-homeowner-s-rights-taskforce",
+    "us-co-board-regional-air-quality-council",
+    "us-co-board-transportation-commission",
+    "us-co-board-western-interstate-commission-on-higher-education",
+    "us-co-board-western-interstate-energy-board",
+    "us-co-board-western-states-water-council",
+    "us-co-place-0804110",
+    "us-co-place-0808675",
+    "us-co-place-0810105",
+    "us-co-place-0810600",
+    "us-co-place-0812635",
+    "us-co-place-0813845",
     "us-co-place-0819795",
-    "us-co-place-0820000",
-    "us-co-place-0845255",
     "us-co-place-0851250",
     "us-co-place-0867005",
     "us-co-place-0870360",
     "us-co-place-0870635",
+    "us-co-school-0802220",
     "us-co-school-0803180",
     "us-co-school-0803390",
     "us-co-school-0805190",
@@ -114,10 +132,7 @@
     "us-co-board-988-crisis-hotline-enterprise-board-of-directors",
     "us-co-board-air-quality-control-commission",
     "us-co-board-air-quality-enterprise-board",
-    "us-co-board-arkansas-river-compact-administration",
     "us-co-board-board-of-assessment-appeals",
-    "us-co-board-board-of-directors-colorado-transportation-investment-office",
-    "us-co-board-board-of-directors-of-the-auraria-higher-education-center",
     "us-co-board-building-decarbonization-enterprise",
     "us-co-board-building-urgent-infrastructure-and-leveraging-dollars-build-authority",
     "us-co-board-charter-school-institute-board",
@@ -125,17 +140,13 @@
     "us-co-board-child-support-commission",
     "us-co-board-coal-mine-board-of-examiners",
     "us-co-board-cold-case-oversight-task-force",
-    "us-co-board-colorado-access-to-justice-commission",
-    "us-co-board-colorado-aeronautical-board",
     "us-co-board-colorado-banking-board",
     "us-co-board-colorado-beef-council-authority-board-of-directors",
     "us-co-board-colorado-child-abuse-prevention-trust-fund",
-    "us-co-board-colorado-commission-for-the-deaf-and-hard-of-hearing",
     "us-co-board-colorado-commission-on-indian-affairs",
     "us-co-board-colorado-commission-on-the-aging",
     "us-co-board-colorado-coroners-standards-and-training-board",
     "us-co-board-colorado-disability-funding-committee",
-    "us-co-board-colorado-educational-and-cultural-facilities-authority-board-of-directors",
     "us-co-board-colorado-energy-and-carbon-management-commission",
     "us-co-board-colorado-health-service-corps-advisory-council",
     "us-co-board-colorado-historical-records-advisory-board",
@@ -154,21 +165,16 @@
     "us-co-board-developmental-disabilities-council",
     "us-co-board-early-childhood-leadership-commission",
     "us-co-board-ehealth-commission",
-    "us-co-board-electric-transmission-authority",
     "us-co-board-emergency-medical-practice-advisory-council",
     "us-co-board-governor-s-commission-on-community-service",
     "us-co-board-great-outdoors-colorado-trust-fund-board",
-    "us-co-board-health-benefits-exchange-board",
     "us-co-board-healthcare-affordability-and-sustainability-enterprise",
     "us-co-board-independent-ethics-commission",
-    "us-co-board-institute-of-cannabis-research-governing-board",
     "us-co-board-juvenile-justice-and-delinquency-prevention-advisory-council",
     "us-co-board-local-government-limited-gaming-impact-fund",
     "us-co-board-major-league-stadium-district-board-of-directors",
-    "us-co-board-metropolitan-district-homeowner-s-rights-taskforce",
     "us-co-board-middle-income-housing-authority",
     "us-co-board-mined-land-reclamation-board",
-    "us-co-board-regional-air-quality-council",
     "us-co-board-southern-ute-indian-tribe-state-of-colorado-environmental-control-commission",
     "us-co-board-state-agricultural-commission",
     "us-co-board-state-board-of-accountancy",
@@ -185,34 +191,1119 @@
     "us-co-board-state-semtac-emergency-medical-and-trauma-services-advisory-council",
     "us-co-board-state-veterinary-education-loan-repayment-council",
     "us-co-board-substance-abuse-trend-and-response-task-force",
-    "us-co-board-transportation-commission",
     "us-co-board-upper-colorado-river-commission",
     "us-co-board-urban-drainage-and-flood-control-districts-board-of-directors",
-    "us-co-board-western-interstate-commission-on-higher-education",
-    "us-co-board-western-interstate-energy-board",
-    "us-co-board-western-states-water-council",
     "us-co-board-workforce-development-council",
-    "dola-district-01006",
-    "dola-district-01007"
+    "us-co-county-08005"
   ],
   "bodies": [
     {
-      "id": "us-co-county-08005",
-      "name": "Arapahoe County",
-      "kind": "county",
+      "id": "us-co-board-arkansas-river-compact-administration",
+      "name": "Arkansas River Compact Administration",
+      "kind": null,
+      "class": "board_or_commission",
+      "parent_id": null,
+      "status": "active",
+      "website": "https://co-ks-arkansasrivercompactadmin.org/",
+      "website_state": "official_site_lead",
+      "official_records_index": "https://co-ks-arkansasrivercompactadmin.org/arca-meeting-minutes/",
+      "records_endpoint_state": "index_candidate",
+      "aliases": [],
+      "registers": [
+        {
+          "register": "governor_boards_and_commissions",
+          "source_id": "governor_boards_directory",
+          "source_locator": "Governor's Boards and Commissions Directory: Arkansas River Compact Administration"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "board-records-co-ks-arkansasrivercompactadmin-org-arca-meeting-minutes",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-16T23:49:46.521853Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-board-board-of-directors-colorado-transportation-investment-office",
+      "name": "Colorado Transportation Investment Office, Board of Directors",
+      "kind": null,
+      "class": "board_or_commission",
+      "parent_id": "us-co-state-transportation",
+      "status": "active",
+      "website": "https://www.codot.gov/programs/ctio/board-meetings",
+      "website_state": "official_site_lead",
+      "official_records_index": "https://www.codot.gov/programs/ctio/board-meetings/agenda",
+      "records_endpoint_state": "index_candidate",
+      "aliases": [],
+      "registers": [
+        {
+          "register": "governor_boards_and_commissions",
+          "source_id": "governor_boards_directory",
+          "source_locator": "Governor's Boards and Commissions Directory: Colorado Transportation Investment Office, Board of Directors"
+        }
+      ],
+      "identity_flags": [
+        {
+          "kind": "shared_host",
+          "value": "codot.gov",
+          "basis": "more than one body uses this host; tenant attribution is required"
+        }
+      ],
+      "shared_host": true,
+      "shared_host_count": 5,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "board-records-www-codot-gov-programs-ctio-board-meetings-agenda",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-16T23:49:21.354434Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-board-board-of-directors-of-the-auraria-higher-education-center",
+      "name": "Auraria Higher Education Center, Board of Directors of the",
+      "kind": null,
+      "class": "board_or_commission",
+      "parent_id": null,
+      "status": "active",
+      "website": "https://www.ahec.edu/auraria/board",
+      "website_state": "official_site_lead",
+      "official_records_index": "https://aurariacampus.edu/auraria/board/abod-meetings/",
+      "records_endpoint_state": "index_candidate",
+      "aliases": [],
+      "registers": [
+        {
+          "register": "governor_boards_and_commissions",
+          "source_id": "governor_boards_directory",
+          "source_locator": "Governor's Boards and Commissions Directory: Auraria Higher Education Center, Board of Directors of the"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "board-records-aurariacampus-edu-auraria-board-abod-meetings",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-16T23:49:29.757923Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 7,
+            "months_with_screened_documents": 7,
+            "meetings_in_target": 7,
+            "documents_discovered": 7,
+            "documents_screened": 7,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-board-colorado-access-to-justice-commission",
+      "name": "Access to Justice Commission, Colorado",
+      "kind": null,
+      "class": "board_or_commission",
+      "parent_id": null,
+      "status": "active",
+      "website": "https://www.coloradoaccesstojustice.org/",
+      "website_state": "official_site_lead",
+      "official_records_index": "https://coloradoaccesstojustice.org/meetings/",
+      "records_endpoint_state": "index_candidate",
+      "aliases": [],
+      "registers": [
+        {
+          "register": "governor_boards_and_commissions",
+          "source_id": "governor_boards_directory",
+          "source_locator": "Governor's Boards and Commissions Directory: Access to Justice Commission, Colorado"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "board-records-coloradoaccesstojustice-org-meetings",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-16T23:49:50.465812Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-board-colorado-aeronautical-board",
+      "name": "Aeronautical Board, Colorado",
+      "kind": null,
+      "class": "board_or_commission",
+      "parent_id": "us-co-state-transportation",
+      "status": "active",
+      "website": "https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board",
+      "website_state": "official_site_lead",
+      "official_records_index": "https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board/cab-meeting-minutes-1",
+      "records_endpoint_state": "index_candidate",
+      "aliases": [],
+      "registers": [
+        {
+          "register": "governor_boards_and_commissions",
+          "source_id": "governor_boards_directory",
+          "source_locator": "Governor's Boards and Commissions Directory: Aeronautical Board, Colorado"
+        }
+      ],
+      "identity_flags": [
+        {
+          "kind": "shared_host",
+          "value": "codot.gov",
+          "basis": "more than one body uses this host; tenant attribution is required"
+        }
+      ],
+      "shared_host": true,
+      "shared_host_count": 5,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "board-records-www-codot-gov-programs-aeronautics-colorado-aeronautical-board-cab-meeting",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-16T23:49:14.663419Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-board-colorado-commission-for-the-deaf-and-hard-of-hearing",
+      "name": "Deaf and Hard of Hearing, Colorado Commission for the",
+      "kind": null,
+      "class": "board_or_commission",
+      "parent_id": null,
+      "status": "active",
+      "website": "https://ccdhhdb.colorado.gov/",
+      "website_state": "official_site_lead",
+      "official_records_index": "https://sensecolorado.gov/coehdi/",
+      "records_endpoint_state": "index_candidate",
+      "aliases": [],
+      "registers": [
+        {
+          "register": "governor_boards_and_commissions",
+          "source_id": "governor_boards_directory",
+          "source_locator": "Governor's Boards and Commissions Directory: Deaf and Hard of Hearing, Colorado Commission for the"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "board-records-sensecolorado-gov-coehdi",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-16T23:49:11.047564Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-board-colorado-educational-and-cultural-facilities-authority-board-of-directors",
+      "name": "Educational and Cultural Facilities Authority Board of Directors, Colorado",
+      "kind": null,
+      "class": "board_or_commission",
+      "parent_id": null,
+      "status": "active",
+      "website": "http://www.cecfa.org/",
+      "website_state": "official_site_lead",
+      "official_records_index": "https://www.cecfa.org/calendar/",
+      "records_endpoint_state": "index_candidate",
+      "aliases": [],
+      "registers": [
+        {
+          "register": "governor_boards_and_commissions",
+          "source_id": "governor_boards_directory",
+          "source_locator": "Governor's Boards and Commissions Directory: Educational and Cultural Facilities Authority Board of Directors, Colorado"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "board-records-www-cecfa-org-calendar",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-16T23:50:14.648349Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-board-electric-transmission-authority",
+      "name": "Electric Transmission Authority",
+      "kind": null,
+      "class": "board_or_commission",
+      "parent_id": null,
+      "status": "active",
+      "website": "https://www.cotransmissionauthority.com/",
+      "website_state": "official_site_lead",
+      "official_records_index": "https://www.cotransmissionauthority.com/meetings",
+      "records_endpoint_state": "index_candidate",
+      "aliases": [],
+      "registers": [
+        {
+          "register": "governor_boards_and_commissions",
+          "source_id": "governor_boards_directory",
+          "source_locator": "Governor's Boards and Commissions Directory: Electric Transmission Authority"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "board-records-www-cotransmissionauthority-com-meetings",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-16T23:50:17.226662Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-board-health-benefits-exchange-board",
+      "name": "Health Benefits Exchange Board",
+      "kind": null,
+      "class": "board_or_commission",
+      "parent_id": null,
+      "status": "active",
+      "website": "https://connectforhealthco.com/",
+      "website_state": "official_site_lead",
+      "official_records_index": "https://connectforhealthco.com/all-upcoming-meetings/",
+      "records_endpoint_state": "index_candidate",
+      "aliases": [],
+      "registers": [
+        {
+          "register": "governor_boards_and_commissions",
+          "source_id": "governor_boards_directory",
+          "source_locator": "Governor's Boards and Commissions Directory: Health Benefits Exchange Board"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "board-records-connectforhealthco-com-all-upcoming-meetings",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-16T23:49:58.304935Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-board-institute-of-cannabis-research-governing-board",
+      "name": "Institute of Cannabis Research Governing Board",
+      "kind": null,
+      "class": "board_or_commission",
+      "parent_id": null,
+      "status": "active",
+      "website": "https://www.instituteofcannabisresearchcolorado.org/",
+      "website_state": "official_site_lead",
+      "official_records_index": "https://www.instituteofcannabisresearchcolorado.org/meetings/",
+      "records_endpoint_state": "index_candidate",
+      "aliases": [],
+      "registers": [
+        {
+          "register": "governor_boards_and_commissions",
+          "source_id": "governor_boards_directory",
+          "source_locator": "Governor's Boards and Commissions Directory: Institute of Cannabis Research Governing Board"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "board-records-www-instituteofcannabisresearchcolorado-org-meetings",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-16T23:50:22.154444Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 21,
+            "months_with_screened_documents": 20,
+            "meetings_in_target": 21,
+            "documents_discovered": 21,
+            "documents_screened": 20,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-board-metropolitan-district-homeowner-s-rights-taskforce",
+      "name": "Metropolitan District Homeowner's Rights Taskforce",
+      "kind": null,
+      "class": "board_or_commission",
+      "parent_id": null,
+      "status": "active",
+      "website": "https://www.tailholtdistrict.com/metropolitan-district-homeowners-rights-task-force",
+      "website_state": "official_site_lead",
+      "official_records_index": "https://www.tailholtdistrict.com/board-meetings",
+      "records_endpoint_state": "index_candidate",
+      "aliases": [],
+      "registers": [
+        {
+          "register": "governor_boards_and_commissions",
+          "source_id": "governor_boards_directory",
+          "source_locator": "Governor's Boards and Commissions Directory: Metropolitan District Homeowner's Rights Taskforce"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "board-records-www-tailholtdistrict-com-board-meetings",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-16T23:52:28.366775Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-board-regional-air-quality-council",
+      "name": "Regional Air Quality Council",
+      "kind": null,
+      "class": "board_or_commission",
+      "parent_id": null,
+      "status": "active",
+      "website": "https://raqc.org/",
+      "website_state": "official_site_lead",
+      "official_records_index": "https://raqc.org/meetings/",
+      "records_endpoint_state": "index_candidate",
+      "aliases": [],
+      "registers": [
+        {
+          "register": "governor_boards_and_commissions",
+          "source_id": "governor_boards_directory",
+          "source_locator": "Governor's Boards and Commissions Directory: Regional Air Quality Council"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "board-records-raqc-org-meetings",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-16T23:50:02.909467Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-board-transportation-commission",
+      "name": "Transportation Commission",
+      "kind": null,
+      "class": "board_or_commission",
+      "parent_id": "us-co-state-transportation",
+      "status": "active",
+      "website": "https://www.codot.gov/about/transportation-commission",
+      "website_state": "official_site_lead",
+      "official_records_index": "https://www.codot.gov/about/transportation-commission/meeting-agenda",
+      "records_endpoint_state": "index_candidate",
+      "aliases": [],
+      "registers": [
+        {
+          "register": "governor_boards_and_commissions",
+          "source_id": "governor_boards_directory",
+          "source_locator": "Governor's Boards and Commissions Directory: Transportation Commission"
+        }
+      ],
+      "identity_flags": [
+        {
+          "kind": "shared_host",
+          "value": "codot.gov",
+          "basis": "more than one body uses this host; tenant attribution is required"
+        }
+      ],
+      "shared_host": true,
+      "shared_host_count": 5,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "board-records-www-codot-gov-about-transportation-commission-meeting-agenda",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-16T23:49:12.727743Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-board-western-interstate-commission-on-higher-education",
+      "name": "Western Interstate Commission on Higher Education",
+      "kind": null,
+      "class": "board_or_commission",
+      "parent_id": null,
+      "status": "active",
+      "website": "http://www.wiche.edu/",
+      "website_state": "official_site_lead",
+      "official_records_index": "https://www.wiche.edu/collaboration-leadership/academic-partnerships-annual-meeting/western-alliance-of-community-college-academic-leaders/",
+      "records_endpoint_state": "index_candidate",
+      "aliases": [],
+      "registers": [
+        {
+          "register": "governor_boards_and_commissions",
+          "source_id": "governor_boards_directory",
+          "source_locator": "Governor's Boards and Commissions Directory: Western Interstate Commission on Higher Education"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "board-records-www-wiche-edu-collaboration-leadership-academic-partnerships-annual-meetin",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-16T23:52:35.919224Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-board-western-interstate-energy-board",
+      "name": "Western Interstate Energy Board",
+      "kind": null,
+      "class": "board_or_commission",
+      "parent_id": null,
+      "status": "active",
+      "website": "http://westernenergyboard.org/",
+      "website_state": "official_site_lead",
+      "official_records_index": "https://www.westernenergyboard.org/meeting-calendar/",
+      "records_endpoint_state": "index_candidate",
+      "aliases": [],
+      "registers": [
+        {
+          "register": "governor_boards_and_commissions",
+          "source_id": "governor_boards_directory",
+          "source_locator": "Governor's Boards and Commissions Directory: Western Interstate Energy Board"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "board-records-www-westernenergyboard-org-meeting-calendar",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-16T23:52:31.854257Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-board-western-states-water-council",
+      "name": "Western States Water Council",
+      "kind": null,
+      "class": "board_or_commission",
+      "parent_id": null,
+      "status": "active",
+      "website": "https://westernstateswater.org/",
+      "website_state": "official_site_lead",
+      "official_records_index": "https://westernstateswater.org/upcoming-events/",
+      "records_endpoint_state": "index_candidate",
+      "aliases": [],
+      "registers": [
+        {
+          "register": "governor_boards_and_commissions",
+          "source_id": "governor_boards_directory",
+          "source_locator": "Governor's Boards and Commissions Directory: Western States Water Council"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "board-records-westernstateswater-org-upcoming-events",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-16T23:50:10.924842Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-place-0804110",
+      "name": "Avon town",
+      "kind": "municipality",
       "class": null,
       "parent_id": null,
       "status": "active",
-      "website": null,
-      "website_state": "missing_in_inventories",
+      "website": "http://www.avon.org/",
+      "website_state": "official_site_lead",
       "official_records_index": null,
       "records_endpoint_state": null,
       "aliases": [],
       "registers": [
         {
           "register": "colorado_geography_roster",
-          "source_id": "census_counties",
-          "source_locator": "GEOID 08005"
+          "source_id": "census_places",
+          "source_locator": "GEOID 0804110; LSAD 43"
         }
       ],
       "identity_flags": [],
@@ -223,29 +1314,29 @@
       "verified": {
         "published_decisions": 0,
         "direct_vote_rows": 0,
-        "preliminary_references": 8,
+        "preliminary_references": 0,
         "body_state": "records_not_indexed"
       },
       "automated": {
         "sources": [
           {
-            "source_id": "legistar-api-arapahoe",
+            "source_id": "co-auto-b8e421851bdcff9486589d6c",
             "policy": {
-              "actor": null,
+              "actor": "automated-source-policy-v1",
               "actor_kind": "automated",
-              "checked_at": null,
-              "decision": "not_checked",
+              "checked_at": "2026-12-17T00:00:54.938770Z",
+              "decision": "allowed",
               "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
             },
-            "index_checked": false,
-            "months_assessed": 0,
-            "months_with_indexed_meeting": 0,
-            "months_with_screened_documents": 0,
-            "meetings_in_target": 0,
-            "documents_discovered": 0,
-            "documents_screened": 0,
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 1,
+            "months_with_screened_documents": 1,
+            "meetings_in_target": 1,
+            "documents_discovered": 2,
+            "documents_screened": 1,
             "documents_partial": 0,
-            "documents_failed": 0,
+            "documents_failed": 1,
             "decisions_published": 0,
             "named_votes_direct": 0,
             "named_votes_consent_block": 0,
@@ -256,31 +1347,31 @@
         "decisions_published": 0,
         "named_votes_direct": 0,
         "named_votes_consent_block": 0,
-        "months_checked": 0,
+        "months_checked": 24,
         "complete_24_month_lookback": false,
-        "generated_at": "2026-12-16T23:47:56.106558Z"
+        "generated_at": "2026-12-17T00:08:09.646244Z"
       },
       "queue_state": "automated_collection_started",
       "priority": 1,
       "next_action": "continue 24-month collection and screening"
     },
     {
-      "id": "us-co-county-08035",
-      "name": "Douglas County",
-      "kind": "county",
+      "id": "us-co-place-0808675",
+      "name": "Brighton city",
+      "kind": "municipality",
       "class": null,
       "parent_id": null,
       "status": "active",
-      "website": null,
-      "website_state": "missing_in_inventories",
+      "website": "http://www.brightonco.gov/",
+      "website_state": "official_site_lead",
       "official_records_index": null,
       "records_endpoint_state": null,
       "aliases": [],
       "registers": [
         {
           "register": "colorado_geography_roster",
-          "source_id": "census_counties",
-          "source_locator": "GEOID 08035"
+          "source_id": "census_places",
+          "source_locator": "GEOID 0808675; LSAD 25"
         }
       ],
       "identity_flags": [],
@@ -291,29 +1382,29 @@
       "verified": {
         "published_decisions": 0,
         "direct_vote_rows": 0,
-        "preliminary_references": 11,
+        "preliminary_references": 7,
         "body_state": "records_not_indexed"
       },
       "automated": {
         "sources": [
           {
-            "source_id": "legistar-api-douglascounty",
+            "source_id": "co-auto-d83eba22af591c844126d0f3",
             "policy": {
-              "actor": null,
+              "actor": "automated-source-policy-v1",
               "actor_kind": "automated",
-              "checked_at": null,
-              "decision": "not_checked",
+              "checked_at": "2026-12-17T00:01:01.069272Z",
+              "decision": "allowed",
               "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
             },
-            "index_checked": false,
-            "months_assessed": 0,
-            "months_with_indexed_meeting": 0,
-            "months_with_screened_documents": 0,
-            "meetings_in_target": 0,
-            "documents_discovered": 0,
-            "documents_screened": 0,
-            "documents_partial": 0,
-            "documents_failed": 0,
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 12,
+            "months_with_screened_documents": 3,
+            "meetings_in_target": 99,
+            "documents_discovered": 131,
+            "documents_screened": 19,
+            "documents_partial": 1,
+            "documents_failed": 8,
             "decisions_published": 0,
             "named_votes_direct": 0,
             "named_votes_consent_block": 0,
@@ -324,22 +1415,22 @@
         "decisions_published": 0,
         "named_votes_direct": 0,
         "named_votes_consent_block": 0,
-        "months_checked": 0,
+        "months_checked": 24,
         "complete_24_month_lookback": false,
-        "generated_at": "2026-12-16T23:47:56.106558Z"
+        "generated_at": "2026-12-17T00:08:09.646244Z"
       },
       "queue_state": "automated_collection_started",
       "priority": 1,
       "next_action": "continue 24-month collection and screening"
     },
     {
-      "id": "us-co-place-0812415",
-      "name": "Castle Rock town",
+      "id": "us-co-place-0810105",
+      "name": "Buena Vista town",
       "kind": "municipality",
       "class": null,
       "parent_id": null,
       "status": "active",
-      "website": "http://www.crgov.com",
+      "website": "http://www.buenavistaco.gov/",
       "website_state": "official_site_lead",
       "official_records_index": null,
       "records_endpoint_state": null,
@@ -348,7 +1439,7 @@
         {
           "register": "colorado_geography_roster",
           "source_id": "census_places",
-          "source_locator": "GEOID 0812415; LSAD 43"
+          "source_locator": "GEOID 0810105; LSAD 43"
         }
       ],
       "identity_flags": [],
@@ -357,31 +1448,31 @@
       "inactive_basis": null,
       "notes": [],
       "verified": {
-        "published_decisions": 1,
-        "direct_vote_rows": 7,
-        "preliminary_references": 5,
-        "body_state": "published_records"
+        "published_decisions": 0,
+        "direct_vote_rows": 0,
+        "preliminary_references": 7,
+        "body_state": "records_not_indexed"
       },
       "automated": {
         "sources": [
           {
-            "source_id": "legistar-api-castlerock-co",
+            "source_id": "co-auto-45569d09e49228115ee6dce9",
             "policy": {
-              "actor": null,
+              "actor": "automated-source-policy-v1",
               "actor_kind": "automated",
-              "checked_at": null,
-              "decision": "not_checked",
+              "checked_at": "2026-12-17T00:03:38.937060Z",
+              "decision": "allowed",
               "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
             },
-            "index_checked": false,
-            "months_assessed": 0,
-            "months_with_indexed_meeting": 0,
-            "months_with_screened_documents": 0,
-            "meetings_in_target": 0,
-            "documents_discovered": 0,
-            "documents_screened": 0,
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 11,
+            "months_with_screened_documents": 2,
+            "meetings_in_target": 92,
+            "documents_discovered": 161,
+            "documents_screened": 19,
             "documents_partial": 0,
-            "documents_failed": 0,
+            "documents_failed": 8,
             "decisions_published": 0,
             "named_votes_direct": 0,
             "named_votes_consent_block": 0,
@@ -392,22 +1483,22 @@
         "decisions_published": 0,
         "named_votes_direct": 0,
         "named_votes_consent_block": 0,
-        "months_checked": 0,
+        "months_checked": 24,
         "complete_24_month_lookback": false,
-        "generated_at": "2026-12-16T23:47:56.106558Z"
+        "generated_at": "2026-12-17T00:08:09.646244Z"
       },
       "queue_state": "automated_collection_started",
       "priority": 1,
       "next_action": "continue 24-month collection and screening"
     },
     {
-      "id": "us-co-place-0816495",
-      "name": "Commerce City city",
+      "id": "us-co-place-0810600",
+      "name": "Burlington city",
       "kind": "municipality",
       "class": null,
       "parent_id": null,
       "status": "active",
-      "website": "http://www.c3gov.com/",
+      "website": "http://www.burlingtoncolo.com/",
       "website_state": "official_site_lead",
       "official_records_index": null,
       "records_endpoint_state": null,
@@ -416,7 +1507,7 @@
         {
           "register": "colorado_geography_roster",
           "source_id": "census_places",
-          "source_locator": "GEOID 0816495; LSAD 25"
+          "source_locator": "GEOID 0810600; LSAD 25"
         }
       ],
       "identity_flags": [],
@@ -425,28 +1516,96 @@
       "inactive_basis": null,
       "notes": [],
       "verified": {
-        "published_decisions": 2,
-        "direct_vote_rows": 18,
-        "preliminary_references": 12,
-        "body_state": "published_records"
+        "published_decisions": 0,
+        "direct_vote_rows": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
       },
       "automated": {
         "sources": [
           {
-            "source_id": "legistar-api-commerce",
+            "source_id": "co-auto-87f5f11e3a70d934b4766b56",
             "policy": {
-              "actor": null,
+              "actor": "automated-source-policy-v1",
               "actor_kind": "automated",
-              "checked_at": null,
-              "decision": "not_checked",
+              "checked_at": "2026-12-17T00:05:50.044432Z",
+              "decision": "allowed",
               "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
             },
-            "index_checked": false,
-            "months_assessed": 0,
-            "months_with_indexed_meeting": 0,
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 11,
+            "months_with_screened_documents": 1,
+            "meetings_in_target": 23,
+            "documents_discovered": 23,
+            "documents_screened": 1,
+            "documents_partial": 0,
+            "documents_failed": 3,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-place-0812635",
+      "name": "Cedaredge town",
+      "kind": "municipality",
+      "class": null,
+      "parent_id": null,
+      "status": "active",
+      "website": "http://www.cedaredgecolorado.com/",
+      "website_state": "official_site_lead",
+      "official_records_index": null,
+      "records_endpoint_state": null,
+      "aliases": [],
+      "registers": [
+        {
+          "register": "colorado_geography_roster",
+          "source_id": "census_places",
+          "source_locator": "GEOID 0812635; LSAD 43"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "direct_vote_rows": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "co-auto-09ab69c6befc08e01aba7ec9",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-17T00:00:50.265583Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 12,
             "months_with_screened_documents": 0,
-            "meetings_in_target": 0,
-            "documents_discovered": 0,
+            "meetings_in_target": 58,
+            "documents_discovered": 100,
             "documents_screened": 0,
             "documents_partial": 0,
             "documents_failed": 0,
@@ -460,9 +1619,77 @@
         "decisions_published": 0,
         "named_votes_direct": 0,
         "named_votes_consent_block": 0,
-        "months_checked": 0,
+        "months_checked": 24,
         "complete_24_month_lookback": false,
-        "generated_at": "2026-12-16T23:47:56.106558Z"
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-place-0813845",
+      "name": "Cherry Hills Village city",
+      "kind": "municipality",
+      "class": null,
+      "parent_id": null,
+      "status": "active",
+      "website": "http://www.cherryhillsvillage.com/",
+      "website_state": "official_site_lead",
+      "official_records_index": null,
+      "records_endpoint_state": null,
+      "aliases": [],
+      "registers": [
+        {
+          "register": "colorado_geography_roster",
+          "source_id": "census_places",
+          "source_locator": "GEOID 0813845; LSAD 25"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "direct_vote_rows": 0,
+        "preliminary_references": 6,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "co-auto-f9d93518e7592de3f1d6b4ab",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-17T00:01:14.695381Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 2,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 2,
+            "documents_discovered": 2,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
       },
       "queue_state": "automated_collection_started",
       "priority": 1,
@@ -530,143 +1757,7 @@
         "named_votes_consent_block": 0,
         "months_checked": 24,
         "complete_24_month_lookback": false,
-        "generated_at": "2026-12-16T23:47:56.106558Z"
-      },
-      "queue_state": "automated_collection_started",
-      "priority": 1,
-      "next_action": "continue 24-month collection and screening"
-    },
-    {
-      "id": "us-co-place-0820000",
-      "name": "Denver city",
-      "kind": "municipality",
-      "class": null,
-      "parent_id": null,
-      "status": "active",
-      "website": null,
-      "website_state": "missing_in_inventories",
-      "official_records_index": null,
-      "records_endpoint_state": null,
-      "aliases": [],
-      "registers": [
-        {
-          "register": "colorado_geography_roster",
-          "source_id": "census_places",
-          "source_locator": "GEOID 0820000; LSAD 25"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 1,
-        "direct_vote_rows": 13,
-        "preliminary_references": 18,
-        "body_state": "published_records"
-      },
-      "automated": {
-        "sources": [
-          {
-            "source_id": "legistar-api-denver",
-            "policy": {
-              "actor": null,
-              "actor_kind": "automated",
-              "checked_at": null,
-              "decision": "not_checked",
-              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
-            },
-            "index_checked": false,
-            "months_assessed": 0,
-            "months_with_indexed_meeting": 0,
-            "months_with_screened_documents": 0,
-            "meetings_in_target": 0,
-            "documents_discovered": 0,
-            "documents_screened": 0,
-            "documents_partial": 0,
-            "documents_failed": 0,
-            "decisions_published": 0,
-            "named_votes_direct": 0,
-            "named_votes_consent_block": 0,
-            "complete_months": 0,
-            "lookback_complete": false
-          }
-        ],
-        "decisions_published": 0,
-        "named_votes_direct": 0,
-        "named_votes_consent_block": 0,
-        "months_checked": 0,
-        "complete_24_month_lookback": false,
-        "generated_at": "2026-12-16T23:47:56.106558Z"
-      },
-      "queue_state": "automated_collection_started",
-      "priority": 1,
-      "next_action": "continue 24-month collection and screening"
-    },
-    {
-      "id": "us-co-place-0845255",
-      "name": "Littleton city",
-      "kind": "municipality",
-      "class": null,
-      "parent_id": null,
-      "status": "active",
-      "website": "http://www.littletonco.gov/",
-      "website_state": "official_site_lead",
-      "official_records_index": null,
-      "records_endpoint_state": null,
-      "aliases": [],
-      "registers": [
-        {
-          "register": "colorado_geography_roster",
-          "source_id": "census_places",
-          "source_locator": "GEOID 0845255; LSAD 25"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "direct_vote_rows": 0,
-        "preliminary_references": 3,
-        "body_state": "records_not_indexed"
-      },
-      "automated": {
-        "sources": [
-          {
-            "source_id": "legistar-api-littletongov",
-            "policy": {
-              "actor": null,
-              "actor_kind": "automated",
-              "checked_at": null,
-              "decision": "not_checked",
-              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
-            },
-            "index_checked": false,
-            "months_assessed": 0,
-            "months_with_indexed_meeting": 0,
-            "months_with_screened_documents": 0,
-            "meetings_in_target": 0,
-            "documents_discovered": 0,
-            "documents_screened": 0,
-            "documents_partial": 0,
-            "documents_failed": 0,
-            "decisions_published": 0,
-            "named_votes_direct": 0,
-            "named_votes_consent_block": 0,
-            "complete_months": 0,
-            "lookback_complete": false
-          }
-        ],
-        "decisions_published": 0,
-        "named_votes_direct": 0,
-        "named_votes_consent_block": 0,
-        "months_checked": 0,
-        "complete_24_month_lookback": false,
-        "generated_at": "2026-12-16T23:47:56.106558Z"
+        "generated_at": "2026-12-17T00:08:09.646244Z"
       },
       "queue_state": "automated_collection_started",
       "priority": 1,
@@ -707,34 +1798,34 @@
           {
             "source_id": "co-place-0851250-board-index",
             "policy": {
-              "actor": null,
+              "actor": "automated-source-policy-v1",
               "actor_kind": "automated",
-              "checked_at": null,
-              "decision": "not_checked",
+              "checked_at": "2026-12-16T23:48:42.011900Z",
+              "decision": "allowed",
               "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
             },
-            "index_checked": false,
-            "months_assessed": 0,
-            "months_with_indexed_meeting": 0,
-            "months_with_screened_documents": 0,
-            "meetings_in_target": 0,
-            "documents_discovered": 0,
-            "documents_screened": 0,
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 23,
+            "months_with_screened_documents": 23,
+            "meetings_in_target": 61,
+            "documents_discovered": 91,
+            "documents_screened": 91,
             "documents_partial": 0,
             "documents_failed": 0,
             "decisions_published": 0,
             "named_votes_direct": 0,
             "named_votes_consent_block": 0,
-            "complete_months": 0,
+            "complete_months": 7,
             "lookback_complete": false
           }
         ],
         "decisions_published": 0,
         "named_votes_direct": 0,
         "named_votes_consent_block": 0,
-        "months_checked": 0,
+        "months_checked": 24,
         "complete_24_month_lookback": false,
-        "generated_at": "2026-12-16T23:47:56.106558Z"
+        "generated_at": "2026-12-17T00:08:09.646244Z"
       },
       "queue_state": "automated_collection_started",
       "priority": 1,
@@ -775,14 +1866,14 @@
           {
             "source_id": "co-place-0867005-board-index",
             "policy": {
-              "actor": null,
+              "actor": "automated-source-policy-v1",
               "actor_kind": "automated",
-              "checked_at": null,
-              "decision": "not_checked",
+              "checked_at": "2026-12-16T23:57:06.370837Z",
+              "decision": "allowed",
               "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
             },
-            "index_checked": false,
-            "months_assessed": 0,
+            "index_checked": true,
+            "months_assessed": 24,
             "months_with_indexed_meeting": 0,
             "months_with_screened_documents": 0,
             "meetings_in_target": 0,
@@ -800,9 +1891,9 @@
         "decisions_published": 0,
         "named_votes_direct": 0,
         "named_votes_consent_block": 0,
-        "months_checked": 0,
+        "months_checked": 24,
         "complete_24_month_lookback": false,
-        "generated_at": "2026-12-16T23:47:56.106558Z"
+        "generated_at": "2026-12-17T00:08:09.646244Z"
       },
       "queue_state": "automated_collection_started",
       "priority": 1,
@@ -850,27 +1941,27 @@
               "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
             },
             "index_checked": true,
-            "months_assessed": 0,
-            "months_with_indexed_meeting": 0,
-            "months_with_screened_documents": 0,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 12,
+            "months_with_screened_documents": 12,
             "meetings_in_target": 24,
             "documents_discovered": 28,
-            "documents_screened": 19,
+            "documents_screened": 23,
             "documents_partial": 0,
-            "documents_failed": 3,
+            "documents_failed": 5,
             "decisions_published": 0,
             "named_votes_direct": 0,
             "named_votes_consent_block": 0,
-            "complete_months": 0,
+            "complete_months": 1,
             "lookback_complete": false
           }
         ],
         "decisions_published": 0,
         "named_votes_direct": 0,
         "named_votes_consent_block": 0,
-        "months_checked": 0,
+        "months_checked": 24,
         "complete_24_month_lookback": false,
-        "generated_at": "2026-12-16T23:47:56.106558Z"
+        "generated_at": "2026-12-17T00:08:09.646244Z"
       },
       "queue_state": "automated_collection_started",
       "priority": 1,
@@ -911,18 +2002,86 @@
           {
             "source_id": "co-place-0870635-board-index",
             "policy": {
-              "actor": null,
+              "actor": "automated-source-policy-v1",
               "actor_kind": "automated",
-              "checked_at": null,
-              "decision": "not_checked",
+              "checked_at": "2026-12-16T23:54:14.295280Z",
+              "decision": "allowed",
               "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
             },
-            "index_checked": false,
-            "months_assessed": 0,
-            "months_with_indexed_meeting": 0,
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 11,
+            "months_with_screened_documents": 7,
+            "meetings_in_target": 15,
+            "documents_discovered": 15,
+            "documents_screened": 9,
+            "documents_partial": 0,
+            "documents_failed": 6,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 2,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "automated_collection_started",
+      "priority": 1,
+      "next_action": "continue 24-month collection and screening"
+    },
+    {
+      "id": "us-co-school-0802220",
+      "name": "Arickaree School District R-2",
+      "kind": "school_district",
+      "class": null,
+      "parent_id": null,
+      "status": "active",
+      "website": "https://www.arickaree.org/",
+      "website_state": "official_site_lead",
+      "official_records_index": null,
+      "records_endpoint_state": null,
+      "aliases": [],
+      "registers": [
+        {
+          "register": "colorado_geography_roster",
+          "source_id": "census_schools",
+          "source_locator": "GEOID 0802220"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "direct_vote_rows": 0,
+        "preliminary_references": 0,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "co-auto-15e72ef57ac2f7bb77d11368",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-17T00:05:00.854450Z",
+              "decision": "allowed",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 17,
             "months_with_screened_documents": 0,
-            "meetings_in_target": 0,
-            "documents_discovered": 0,
+            "meetings_in_target": 20,
+            "documents_discovered": 31,
             "documents_screened": 0,
             "documents_partial": 0,
             "documents_failed": 0,
@@ -936,9 +2095,9 @@
         "decisions_published": 0,
         "named_votes_direct": 0,
         "named_votes_consent_block": 0,
-        "months_checked": 0,
+        "months_checked": 24,
         "complete_24_month_lookback": false,
-        "generated_at": "2026-12-16T23:47:56.106558Z"
+        "generated_at": "2026-12-17T00:08:09.646244Z"
       },
       "queue_state": "automated_collection_started",
       "priority": 1,
@@ -979,34 +2138,34 @@
           {
             "source_id": "co-school-0803180-board-index",
             "policy": {
-              "actor": null,
+              "actor": "automated-source-policy-v1",
               "actor_kind": "automated",
-              "checked_at": null,
-              "decision": "not_checked",
+              "checked_at": "2026-12-16T23:49:44.844413Z",
+              "decision": "allowed",
               "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
             },
-            "index_checked": false,
-            "months_assessed": 0,
-            "months_with_indexed_meeting": 0,
-            "months_with_screened_documents": 0,
-            "meetings_in_target": 0,
-            "documents_discovered": 0,
-            "documents_screened": 0,
-            "documents_partial": 0,
-            "documents_failed": 0,
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 15,
+            "months_with_screened_documents": 14,
+            "meetings_in_target": 20,
+            "documents_discovered": 46,
+            "documents_screened": 24,
+            "documents_partial": 9,
+            "documents_failed": 13,
             "decisions_published": 0,
             "named_votes_direct": 0,
             "named_votes_consent_block": 0,
-            "complete_months": 0,
+            "complete_months": 3,
             "lookback_complete": false
           }
         ],
         "decisions_published": 0,
         "named_votes_direct": 0,
         "named_votes_consent_block": 0,
-        "months_checked": 0,
+        "months_checked": 24,
         "complete_24_month_lookback": false,
-        "generated_at": "2026-12-16T23:47:56.106558Z"
+        "generated_at": "2026-12-17T00:08:09.646244Z"
       },
       "queue_state": "automated_collection_started",
       "priority": 1,
@@ -1074,7 +2233,7 @@
         "named_votes_consent_block": 0,
         "months_checked": 24,
         "complete_24_month_lookback": false,
-        "generated_at": "2026-12-16T23:47:56.106558Z"
+        "generated_at": "2026-12-17T00:08:09.646244Z"
       },
       "queue_state": "automated_collection_started",
       "priority": 1,
@@ -1124,16 +2283,16 @@
             "index_checked": true,
             "months_assessed": 24,
             "months_with_indexed_meeting": 16,
-            "months_with_screened_documents": 1,
+            "months_with_screened_documents": 16,
             "meetings_in_target": 34,
             "documents_discovered": 67,
-            "documents_screened": 33,
-            "documents_partial": 10,
-            "documents_failed": 4,
+            "documents_screened": 46,
+            "documents_partial": 15,
+            "documents_failed": 6,
             "decisions_published": 0,
             "named_votes_direct": 0,
             "named_votes_consent_block": 0,
-            "complete_months": 0,
+            "complete_months": 1,
             "lookback_complete": false
           }
         ],
@@ -1142,7 +2301,7 @@
         "named_votes_consent_block": 0,
         "months_checked": 24,
         "complete_24_month_lookback": false,
-        "generated_at": "2026-12-16T23:47:56.106558Z"
+        "generated_at": "2026-12-17T00:08:09.646244Z"
       },
       "queue_state": "automated_collection_started",
       "priority": 1,
@@ -1183,21 +2342,21 @@
           {
             "source_id": "co-school-0805370-board-index",
             "policy": {
-              "actor": null,
+              "actor": "automated-source-policy-v1",
               "actor_kind": "automated",
-              "checked_at": null,
-              "decision": "not_checked",
+              "checked_at": "2026-12-16T23:56:12.083173Z",
+              "decision": "allowed",
               "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
             },
-            "index_checked": false,
-            "months_assessed": 0,
-            "months_with_indexed_meeting": 0,
-            "months_with_screened_documents": 0,
-            "meetings_in_target": 0,
-            "documents_discovered": 0,
-            "documents_screened": 0,
-            "documents_partial": 0,
-            "documents_failed": 0,
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 22,
+            "months_with_screened_documents": 7,
+            "meetings_in_target": 74,
+            "documents_discovered": 174,
+            "documents_screened": 36,
+            "documents_partial": 12,
+            "documents_failed": 1,
             "decisions_published": 0,
             "named_votes_direct": 0,
             "named_votes_consent_block": 0,
@@ -1208,9 +2367,9 @@
         "decisions_published": 0,
         "named_votes_direct": 0,
         "named_votes_consent_block": 0,
-        "months_checked": 0,
+        "months_checked": 24,
         "complete_24_month_lookback": false,
-        "generated_at": "2026-12-16T23:47:56.106558Z"
+        "generated_at": "2026-12-17T00:08:09.646244Z"
       },
       "queue_state": "automated_collection_started",
       "priority": 1,
@@ -1251,21 +2410,21 @@
           {
             "source_id": "co-school-0806600-board-index",
             "policy": {
-              "actor": null,
+              "actor": "automated-source-policy-v1",
               "actor_kind": "automated",
-              "checked_at": null,
-              "decision": "not_checked",
+              "checked_at": "2026-12-17T00:02:31.884204Z",
+              "decision": "allowed",
               "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
             },
-            "index_checked": false,
-            "months_assessed": 0,
-            "months_with_indexed_meeting": 0,
-            "months_with_screened_documents": 0,
-            "meetings_in_target": 0,
-            "documents_discovered": 0,
-            "documents_screened": 0,
+            "index_checked": true,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 10,
+            "months_with_screened_documents": 9,
+            "meetings_in_target": 15,
+            "documents_discovered": 16,
+            "documents_screened": 14,
             "documents_partial": 0,
-            "documents_failed": 0,
+            "documents_failed": 2,
             "decisions_published": 0,
             "named_votes_direct": 0,
             "named_votes_consent_block": 0,
@@ -1276,9 +2435,9 @@
         "decisions_published": 0,
         "named_votes_direct": 0,
         "named_votes_consent_block": 0,
-        "months_checked": 0,
+        "months_checked": 24,
         "complete_24_month_lookback": false,
-        "generated_at": "2026-12-16T23:47:56.106558Z"
+        "generated_at": "2026-12-17T00:08:09.646244Z"
       },
       "queue_state": "automated_collection_started",
       "priority": 1,
@@ -1445,40 +2604,6 @@
       "next_action": "run a document-first adapter on the official records endpoint"
     },
     {
-      "id": "us-co-board-arkansas-river-compact-administration",
-      "name": "Arkansas River Compact Administration",
-      "kind": null,
-      "class": "board_or_commission",
-      "parent_id": null,
-      "status": "active",
-      "website": "https://co-ks-arkansasrivercompactadmin.org/",
-      "website_state": "official_site_lead",
-      "official_records_index": "https://co-ks-arkansasrivercompactadmin.org/arca-meeting-minutes/",
-      "records_endpoint_state": "index_candidate",
-      "aliases": [],
-      "registers": [
-        {
-          "register": "governor_boards_and_commissions",
-          "source_id": "governor_boards_directory",
-          "source_locator": "Governor's Boards and Commissions Directory: Arkansas River Compact Administration"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_records_endpoint_known",
-      "priority": 2,
-      "next_action": "run a document-first adapter on the official records endpoint"
-    },
-    {
       "id": "us-co-board-board-of-assessment-appeals",
       "name": "Assessment Appeals, Board of",
       "kind": null,
@@ -1506,80 +2631,6 @@
       ],
       "shared_host": true,
       "shared_host_count": 4,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_records_endpoint_known",
-      "priority": 2,
-      "next_action": "run a document-first adapter on the official records endpoint"
-    },
-    {
-      "id": "us-co-board-board-of-directors-colorado-transportation-investment-office",
-      "name": "Colorado Transportation Investment Office, Board of Directors",
-      "kind": null,
-      "class": "board_or_commission",
-      "parent_id": "us-co-state-transportation",
-      "status": "active",
-      "website": "https://www.codot.gov/programs/ctio/board-meetings",
-      "website_state": "official_site_lead",
-      "official_records_index": "https://www.codot.gov/programs/ctio/board-meetings/agenda",
-      "records_endpoint_state": "index_candidate",
-      "aliases": [],
-      "registers": [
-        {
-          "register": "governor_boards_and_commissions",
-          "source_id": "governor_boards_directory",
-          "source_locator": "Governor's Boards and Commissions Directory: Colorado Transportation Investment Office, Board of Directors"
-        }
-      ],
-      "identity_flags": [
-        {
-          "kind": "shared_host",
-          "value": "codot.gov",
-          "basis": "more than one body uses this host; tenant attribution is required"
-        }
-      ],
-      "shared_host": true,
-      "shared_host_count": 5,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_records_endpoint_known",
-      "priority": 2,
-      "next_action": "run a document-first adapter on the official records endpoint"
-    },
-    {
-      "id": "us-co-board-board-of-directors-of-the-auraria-higher-education-center",
-      "name": "Auraria Higher Education Center, Board of Directors of the",
-      "kind": null,
-      "class": "board_or_commission",
-      "parent_id": null,
-      "status": "active",
-      "website": "https://www.ahec.edu/auraria/board",
-      "website_state": "official_site_lead",
-      "official_records_index": "https://aurariacampus.edu/auraria/board/abod-meetings/",
-      "records_endpoint_state": "index_candidate",
-      "aliases": [],
-      "registers": [
-        {
-          "register": "governor_boards_and_commissions",
-          "source_id": "governor_boards_directory",
-          "source_locator": "Governor's Boards and Commissions Directory: Auraria Higher Education Center, Board of Directors of the"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
       "inactive_basis": null,
       "notes": [],
       "verified": {
@@ -1843,80 +2894,6 @@
       "next_action": "run a document-first adapter on the official records endpoint"
     },
     {
-      "id": "us-co-board-colorado-access-to-justice-commission",
-      "name": "Access to Justice Commission, Colorado",
-      "kind": null,
-      "class": "board_or_commission",
-      "parent_id": null,
-      "status": "active",
-      "website": "https://www.coloradoaccesstojustice.org/",
-      "website_state": "official_site_lead",
-      "official_records_index": "https://coloradoaccesstojustice.org/meetings/",
-      "records_endpoint_state": "index_candidate",
-      "aliases": [],
-      "registers": [
-        {
-          "register": "governor_boards_and_commissions",
-          "source_id": "governor_boards_directory",
-          "source_locator": "Governor's Boards and Commissions Directory: Access to Justice Commission, Colorado"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_records_endpoint_known",
-      "priority": 2,
-      "next_action": "run a document-first adapter on the official records endpoint"
-    },
-    {
-      "id": "us-co-board-colorado-aeronautical-board",
-      "name": "Aeronautical Board, Colorado",
-      "kind": null,
-      "class": "board_or_commission",
-      "parent_id": "us-co-state-transportation",
-      "status": "active",
-      "website": "https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board",
-      "website_state": "official_site_lead",
-      "official_records_index": "https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board/cab-meeting-minutes-1",
-      "records_endpoint_state": "index_candidate",
-      "aliases": [],
-      "registers": [
-        {
-          "register": "governor_boards_and_commissions",
-          "source_id": "governor_boards_directory",
-          "source_locator": "Governor's Boards and Commissions Directory: Aeronautical Board, Colorado"
-        }
-      ],
-      "identity_flags": [
-        {
-          "kind": "shared_host",
-          "value": "codot.gov",
-          "basis": "more than one body uses this host; tenant attribution is required"
-        }
-      ],
-      "shared_host": true,
-      "shared_host_count": 5,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_records_endpoint_known",
-      "priority": 2,
-      "next_action": "run a document-first adapter on the official records endpoint"
-    },
-    {
       "id": "us-co-board-colorado-banking-board",
       "name": "Banking Board, Colorado",
       "kind": null,
@@ -2001,40 +2978,6 @@
           "register": "governor_boards_and_commissions",
           "source_id": "governor_boards_directory",
           "source_locator": "Governor's Boards and Commissions Directory: Child Abuse Prevention Trust Fund, Colorado"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_records_endpoint_known",
-      "priority": 2,
-      "next_action": "run a document-first adapter on the official records endpoint"
-    },
-    {
-      "id": "us-co-board-colorado-commission-for-the-deaf-and-hard-of-hearing",
-      "name": "Deaf and Hard of Hearing, Colorado Commission for the",
-      "kind": null,
-      "class": "board_or_commission",
-      "parent_id": null,
-      "status": "active",
-      "website": "https://ccdhhdb.colorado.gov/",
-      "website_state": "official_site_lead",
-      "official_records_index": "https://sensecolorado.gov/coehdi/",
-      "records_endpoint_state": "index_candidate",
-      "aliases": [],
-      "registers": [
-        {
-          "register": "governor_boards_and_commissions",
-          "source_id": "governor_boards_directory",
-          "source_locator": "Governor's Boards and Commissions Directory: Deaf and Hard of Hearing, Colorado Commission for the"
         }
       ],
       "identity_flags": [],
@@ -2182,40 +3125,6 @@
       "identity_flags": [],
       "shared_host": false,
       "shared_host_count": 29,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_records_endpoint_known",
-      "priority": 2,
-      "next_action": "run a document-first adapter on the official records endpoint"
-    },
-    {
-      "id": "us-co-board-colorado-educational-and-cultural-facilities-authority-board-of-directors",
-      "name": "Educational and Cultural Facilities Authority Board of Directors, Colorado",
-      "kind": null,
-      "class": "board_or_commission",
-      "parent_id": null,
-      "status": "active",
-      "website": "http://www.cecfa.org/",
-      "website_state": "official_site_lead",
-      "official_records_index": "https://www.cecfa.org/calendar/",
-      "records_endpoint_state": "index_candidate",
-      "aliases": [],
-      "registers": [
-        {
-          "register": "governor_boards_and_commissions",
-          "source_id": "governor_boards_directory",
-          "source_locator": "Governor's Boards and Commissions Directory: Educational and Cultural Facilities Authority Board of Directors, Colorado"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
       "inactive_basis": null,
       "notes": [],
       "verified": {
@@ -2695,10 +3604,43 @@
         "preliminary_references": 0,
         "body_state": "records_not_indexed"
       },
-      "automated": null,
-      "queue_state": "official_records_endpoint_known",
+      "automated": {
+        "sources": [
+          {
+            "source_id": "board-records-www-colorado-gov-pacific-dora-combative-sports",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-16T23:49:22.866163Z",
+              "decision": "blocked",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": false,
+            "months_assessed": 24,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 24,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "blocked_source_access",
       "priority": 2,
-      "next_action": "run a document-first adapter on the official records endpoint"
+      "next_action": "find an alternative official source; do not bypass the blocked host"
     },
     {
       "id": "us-co-board-communication-services-for-people-with-disabilities-enterprise",
@@ -2883,40 +3825,6 @@
       "next_action": "run a document-first adapter on the official records endpoint"
     },
     {
-      "id": "us-co-board-electric-transmission-authority",
-      "name": "Electric Transmission Authority",
-      "kind": null,
-      "class": "board_or_commission",
-      "parent_id": null,
-      "status": "active",
-      "website": "https://www.cotransmissionauthority.com/",
-      "website_state": "official_site_lead",
-      "official_records_index": "https://www.cotransmissionauthority.com/meetings",
-      "records_endpoint_state": "index_candidate",
-      "aliases": [],
-      "registers": [
-        {
-          "register": "governor_boards_and_commissions",
-          "source_id": "governor_boards_directory",
-          "source_locator": "Governor's Boards and Commissions Directory: Electric Transmission Authority"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_records_endpoint_known",
-      "priority": 2,
-      "next_action": "run a document-first adapter on the official records endpoint"
-    },
-    {
       "id": "us-co-board-emergency-medical-practice-advisory-council",
       "name": "Emergency Medical Practice Advisory Council",
       "kind": null,
@@ -3019,40 +3927,6 @@
       "next_action": "run a document-first adapter on the official records endpoint"
     },
     {
-      "id": "us-co-board-health-benefits-exchange-board",
-      "name": "Health Benefits Exchange Board",
-      "kind": null,
-      "class": "board_or_commission",
-      "parent_id": null,
-      "status": "active",
-      "website": "https://connectforhealthco.com/",
-      "website_state": "official_site_lead",
-      "official_records_index": "https://connectforhealthco.com/all-upcoming-meetings/",
-      "records_endpoint_state": "index_candidate",
-      "aliases": [],
-      "registers": [
-        {
-          "register": "governor_boards_and_commissions",
-          "source_id": "governor_boards_directory",
-          "source_locator": "Governor's Boards and Commissions Directory: Health Benefits Exchange Board"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_records_endpoint_known",
-      "priority": 2,
-      "next_action": "run a document-first adapter on the official records endpoint"
-    },
-    {
       "id": "us-co-board-healthcare-affordability-and-sustainability-enterprise",
       "name": "Healthcare Affordability and Sustainability Enterprise",
       "kind": null,
@@ -3108,40 +3982,6 @@
       "identity_flags": [],
       "shared_host": false,
       "shared_host_count": 29,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_records_endpoint_known",
-      "priority": 2,
-      "next_action": "run a document-first adapter on the official records endpoint"
-    },
-    {
-      "id": "us-co-board-institute-of-cannabis-research-governing-board",
-      "name": "Institute of Cannabis Research Governing Board",
-      "kind": null,
-      "class": "board_or_commission",
-      "parent_id": null,
-      "status": "active",
-      "website": "https://www.instituteofcannabisresearchcolorado.org/",
-      "website_state": "official_site_lead",
-      "official_records_index": "https://www.instituteofcannabisresearchcolorado.org/meetings/",
-      "records_endpoint_state": "index_candidate",
-      "aliases": [],
-      "registers": [
-        {
-          "register": "governor_boards_and_commissions",
-          "source_id": "governor_boards_directory",
-          "source_locator": "Governor's Boards and Commissions Directory: Institute of Cannabis Research Governing Board"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
       "inactive_basis": null,
       "notes": [],
       "verified": {
@@ -3263,40 +4103,6 @@
       "next_action": "run a document-first adapter on the official records endpoint"
     },
     {
-      "id": "us-co-board-metropolitan-district-homeowner-s-rights-taskforce",
-      "name": "Metropolitan District Homeowner's Rights Taskforce",
-      "kind": null,
-      "class": "board_or_commission",
-      "parent_id": null,
-      "status": "active",
-      "website": "https://www.tailholtdistrict.com/metropolitan-district-homeowners-rights-task-force",
-      "website_state": "official_site_lead",
-      "official_records_index": "https://www.tailholtdistrict.com/board-meetings",
-      "records_endpoint_state": "index_candidate",
-      "aliases": [],
-      "registers": [
-        {
-          "register": "governor_boards_and_commissions",
-          "source_id": "governor_boards_directory",
-          "source_locator": "Governor's Boards and Commissions Directory: Metropolitan District Homeowner's Rights Taskforce"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_records_endpoint_known",
-      "priority": 2,
-      "next_action": "run a document-first adapter on the official records endpoint"
-    },
-    {
       "id": "us-co-board-middle-income-housing-authority",
       "name": "Middle Income Housing Authority",
       "kind": null,
@@ -3352,40 +4158,6 @@
       "identity_flags": [],
       "shared_host": false,
       "shared_host_count": 29,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_records_endpoint_known",
-      "priority": 2,
-      "next_action": "run a document-first adapter on the official records endpoint"
-    },
-    {
-      "id": "us-co-board-regional-air-quality-council",
-      "name": "Regional Air Quality Council",
-      "kind": null,
-      "class": "board_or_commission",
-      "parent_id": null,
-      "status": "active",
-      "website": "https://raqc.org/",
-      "website_state": "official_site_lead",
-      "official_records_index": "https://raqc.org/meetings/",
-      "records_endpoint_state": "index_candidate",
-      "aliases": [],
-      "registers": [
-        {
-          "register": "governor_boards_and_commissions",
-          "source_id": "governor_boards_directory",
-          "source_locator": "Governor's Boards and Commissions Directory: Regional Air Quality Council"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
       "inactive_basis": null,
       "notes": [],
       "verified": {
@@ -3985,46 +4757,6 @@
       "next_action": "run a document-first adapter on the official records endpoint"
     },
     {
-      "id": "us-co-board-transportation-commission",
-      "name": "Transportation Commission",
-      "kind": null,
-      "class": "board_or_commission",
-      "parent_id": "us-co-state-transportation",
-      "status": "active",
-      "website": "https://www.codot.gov/about/transportation-commission",
-      "website_state": "official_site_lead",
-      "official_records_index": "https://www.codot.gov/about/transportation-commission/meeting-agenda",
-      "records_endpoint_state": "index_candidate",
-      "aliases": [],
-      "registers": [
-        {
-          "register": "governor_boards_and_commissions",
-          "source_id": "governor_boards_directory",
-          "source_locator": "Governor's Boards and Commissions Directory: Transportation Commission"
-        }
-      ],
-      "identity_flags": [
-        {
-          "kind": "shared_host",
-          "value": "codot.gov",
-          "basis": "more than one body uses this host; tenant attribution is required"
-        }
-      ],
-      "shared_host": true,
-      "shared_host_count": 5,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_records_endpoint_known",
-      "priority": 2,
-      "next_action": "run a document-first adapter on the official records endpoint"
-    },
-    {
       "id": "us-co-board-upper-colorado-river-commission",
       "name": "Upper Colorado River Commission",
       "kind": null,
@@ -4099,108 +4831,6 @@
       "next_action": "run a document-first adapter on the official records endpoint"
     },
     {
-      "id": "us-co-board-western-interstate-commission-on-higher-education",
-      "name": "Western Interstate Commission on Higher Education",
-      "kind": null,
-      "class": "board_or_commission",
-      "parent_id": null,
-      "status": "active",
-      "website": "http://www.wiche.edu/",
-      "website_state": "official_site_lead",
-      "official_records_index": "https://www.wiche.edu/collaboration-leadership/academic-partnerships-annual-meeting/western-alliance-of-community-college-academic-leaders/",
-      "records_endpoint_state": "index_candidate",
-      "aliases": [],
-      "registers": [
-        {
-          "register": "governor_boards_and_commissions",
-          "source_id": "governor_boards_directory",
-          "source_locator": "Governor's Boards and Commissions Directory: Western Interstate Commission on Higher Education"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_records_endpoint_known",
-      "priority": 2,
-      "next_action": "run a document-first adapter on the official records endpoint"
-    },
-    {
-      "id": "us-co-board-western-interstate-energy-board",
-      "name": "Western Interstate Energy Board",
-      "kind": null,
-      "class": "board_or_commission",
-      "parent_id": null,
-      "status": "active",
-      "website": "http://westernenergyboard.org/",
-      "website_state": "official_site_lead",
-      "official_records_index": "https://www.westernenergyboard.org/meeting-calendar/",
-      "records_endpoint_state": "index_candidate",
-      "aliases": [],
-      "registers": [
-        {
-          "register": "governor_boards_and_commissions",
-          "source_id": "governor_boards_directory",
-          "source_locator": "Governor's Boards and Commissions Directory: Western Interstate Energy Board"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_records_endpoint_known",
-      "priority": 2,
-      "next_action": "run a document-first adapter on the official records endpoint"
-    },
-    {
-      "id": "us-co-board-western-states-water-council",
-      "name": "Western States Water Council",
-      "kind": null,
-      "class": "board_or_commission",
-      "parent_id": null,
-      "status": "active",
-      "website": "https://westernstateswater.org/",
-      "website_state": "official_site_lead",
-      "official_records_index": "https://westernstateswater.org/upcoming-events/",
-      "records_endpoint_state": "index_candidate",
-      "aliases": [],
-      "registers": [
-        {
-          "register": "governor_boards_and_commissions",
-          "source_id": "governor_boards_directory",
-          "source_locator": "Governor's Boards and Commissions Directory: Western States Water Council"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_records_endpoint_known",
-      "priority": 2,
-      "next_action": "run a document-first adapter on the official records endpoint"
-    },
-    {
       "id": "us-co-board-workforce-development-council",
       "name": "Workforce Development Council",
       "kind": null,
@@ -4233,6 +4863,414 @@
       "queue_state": "official_records_endpoint_known",
       "priority": 2,
       "next_action": "run a document-first adapter on the official records endpoint"
+    },
+    {
+      "id": "us-co-county-08005",
+      "name": "Arapahoe County",
+      "kind": "county",
+      "class": null,
+      "parent_id": null,
+      "status": "active",
+      "website": null,
+      "website_state": "missing_in_inventories",
+      "official_records_index": null,
+      "records_endpoint_state": null,
+      "aliases": [],
+      "registers": [
+        {
+          "register": "colorado_geography_roster",
+          "source_id": "census_counties",
+          "source_locator": "GEOID 08005"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "direct_vote_rows": 0,
+        "preliminary_references": 8,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "legistar-api-arapahoe",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-17T00:01:21.132665Z",
+              "decision": "blocked",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": false,
+            "months_assessed": 0,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 0,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "blocked_source_access",
+      "priority": 2,
+      "next_action": "find an alternative official source; do not bypass the blocked host"
+    },
+    {
+      "id": "us-co-county-08035",
+      "name": "Douglas County",
+      "kind": "county",
+      "class": null,
+      "parent_id": null,
+      "status": "active",
+      "website": null,
+      "website_state": "missing_in_inventories",
+      "official_records_index": null,
+      "records_endpoint_state": null,
+      "aliases": [],
+      "registers": [
+        {
+          "register": "colorado_geography_roster",
+          "source_id": "census_counties",
+          "source_locator": "GEOID 08035"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "direct_vote_rows": 0,
+        "preliminary_references": 11,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "legistar-api-douglascounty",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-17T00:01:23.086647Z",
+              "decision": "blocked",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": false,
+            "months_assessed": 0,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 0,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "blocked_source_access",
+      "priority": 2,
+      "next_action": "find an alternative official source; do not bypass the blocked host"
+    },
+    {
+      "id": "us-co-place-0812415",
+      "name": "Castle Rock town",
+      "kind": "municipality",
+      "class": null,
+      "parent_id": null,
+      "status": "active",
+      "website": "http://www.crgov.com",
+      "website_state": "official_site_lead",
+      "official_records_index": null,
+      "records_endpoint_state": null,
+      "aliases": [],
+      "registers": [
+        {
+          "register": "colorado_geography_roster",
+          "source_id": "census_places",
+          "source_locator": "GEOID 0812415; LSAD 43"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 1,
+        "direct_vote_rows": 7,
+        "preliminary_references": 5,
+        "body_state": "published_records"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "legistar-api-castlerock-co",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-17T00:01:21.501269Z",
+              "decision": "blocked",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": false,
+            "months_assessed": 0,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 0,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "blocked_source_access",
+      "priority": 2,
+      "next_action": "find an alternative official source; do not bypass the blocked host"
+    },
+    {
+      "id": "us-co-place-0816495",
+      "name": "Commerce City city",
+      "kind": "municipality",
+      "class": null,
+      "parent_id": null,
+      "status": "active",
+      "website": "http://www.c3gov.com/",
+      "website_state": "official_site_lead",
+      "official_records_index": null,
+      "records_endpoint_state": null,
+      "aliases": [],
+      "registers": [
+        {
+          "register": "colorado_geography_roster",
+          "source_id": "census_places",
+          "source_locator": "GEOID 0816495; LSAD 25"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 2,
+        "direct_vote_rows": 18,
+        "preliminary_references": 12,
+        "body_state": "published_records"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "legistar-api-commerce",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-17T00:01:21.978387Z",
+              "decision": "blocked",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": false,
+            "months_assessed": 0,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 0,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "blocked_source_access",
+      "priority": 2,
+      "next_action": "find an alternative official source; do not bypass the blocked host"
+    },
+    {
+      "id": "us-co-place-0820000",
+      "name": "Denver city",
+      "kind": "municipality",
+      "class": null,
+      "parent_id": null,
+      "status": "active",
+      "website": null,
+      "website_state": "missing_in_inventories",
+      "official_records_index": null,
+      "records_endpoint_state": null,
+      "aliases": [],
+      "registers": [
+        {
+          "register": "colorado_geography_roster",
+          "source_id": "census_places",
+          "source_locator": "GEOID 0820000; LSAD 25"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 1,
+        "direct_vote_rows": 13,
+        "preliminary_references": 18,
+        "body_state": "published_records"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "legistar-api-denver",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-17T00:01:22.523054Z",
+              "decision": "blocked",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": false,
+            "months_assessed": 0,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 0,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "blocked_source_access",
+      "priority": 2,
+      "next_action": "find an alternative official source; do not bypass the blocked host"
+    },
+    {
+      "id": "us-co-place-0845255",
+      "name": "Littleton city",
+      "kind": "municipality",
+      "class": null,
+      "parent_id": null,
+      "status": "active",
+      "website": "http://www.littletonco.gov/",
+      "website_state": "official_site_lead",
+      "official_records_index": null,
+      "records_endpoint_state": null,
+      "aliases": [],
+      "registers": [
+        {
+          "register": "colorado_geography_roster",
+          "source_id": "census_places",
+          "source_locator": "GEOID 0845255; LSAD 25"
+        }
+      ],
+      "identity_flags": [],
+      "shared_host": false,
+      "shared_host_count": 1,
+      "inactive_basis": null,
+      "notes": [],
+      "verified": {
+        "published_decisions": 0,
+        "direct_vote_rows": 0,
+        "preliminary_references": 3,
+        "body_state": "records_not_indexed"
+      },
+      "automated": {
+        "sources": [
+          {
+            "source_id": "legistar-api-littletongov",
+            "policy": {
+              "actor": "automated-source-policy-v1",
+              "actor_kind": "automated",
+              "checked_at": "2026-12-17T00:01:23.504386Z",
+              "decision": "blocked",
+              "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+            },
+            "index_checked": false,
+            "months_assessed": 0,
+            "months_with_indexed_meeting": 0,
+            "months_with_screened_documents": 0,
+            "meetings_in_target": 0,
+            "documents_discovered": 0,
+            "documents_screened": 0,
+            "documents_partial": 0,
+            "documents_failed": 0,
+            "decisions_published": 0,
+            "named_votes_direct": 0,
+            "named_votes_consent_block": 0,
+            "complete_months": 0,
+            "lookback_complete": false
+          }
+        ],
+        "decisions_published": 0,
+        "named_votes_direct": 0,
+        "named_votes_consent_block": 0,
+        "months_checked": 0,
+        "complete_24_month_lookback": false,
+        "generated_at": "2026-12-17T00:08:09.646244Z"
+      },
+      "queue_state": "blocked_source_access",
+      "priority": 2,
+      "next_action": "find an alternative official source; do not bypass the blocked host"
     },
     {
       "id": "dola-district-01006",
@@ -52336,41 +53374,6 @@
       "next_action": "discover the official meeting index and bind the body to it"
     },
     {
-      "id": "us-co-place-0804110",
-      "name": "Avon town",
-      "kind": "municipality",
-      "class": null,
-      "parent_id": null,
-      "status": "active",
-      "website": "http://www.avon.org/",
-      "website_state": "official_site_lead",
-      "official_records_index": null,
-      "records_endpoint_state": null,
-      "aliases": [],
-      "registers": [
-        {
-          "register": "colorado_geography_roster",
-          "source_id": "census_places",
-          "source_locator": "GEOID 0804110; LSAD 43"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "direct_vote_rows": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_site_known",
-      "priority": 3,
-      "next_action": "discover the official meeting index and bind the body to it"
-    },
-    {
       "id": "us-co-place-0804935",
       "name": "Basalt town",
       "kind": "municipality",
@@ -52756,41 +53759,6 @@
       "next_action": "discover the official meeting index and bind the body to it"
     },
     {
-      "id": "us-co-place-0808675",
-      "name": "Brighton city",
-      "kind": "municipality",
-      "class": null,
-      "parent_id": null,
-      "status": "active",
-      "website": "http://www.brightonco.gov/",
-      "website_state": "official_site_lead",
-      "official_records_index": null,
-      "records_endpoint_state": null,
-      "aliases": [],
-      "registers": [
-        {
-          "register": "colorado_geography_roster",
-          "source_id": "census_places",
-          "source_locator": "GEOID 0808675; LSAD 25"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "direct_vote_rows": 0,
-        "preliminary_references": 7,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_site_known",
-      "priority": 3,
-      "next_action": "discover the official meeting index and bind the body to it"
-    },
-    {
       "id": "us-co-place-0809115",
       "name": "Brookside town",
       "kind": "municipality",
@@ -52888,76 +53856,6 @@
         "published_decisions": 0,
         "direct_vote_rows": 0,
         "preliminary_references": 3,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_site_known",
-      "priority": 3,
-      "next_action": "discover the official meeting index and bind the body to it"
-    },
-    {
-      "id": "us-co-place-0810105",
-      "name": "Buena Vista town",
-      "kind": "municipality",
-      "class": null,
-      "parent_id": null,
-      "status": "active",
-      "website": "http://www.buenavistaco.gov/",
-      "website_state": "official_site_lead",
-      "official_records_index": null,
-      "records_endpoint_state": null,
-      "aliases": [],
-      "registers": [
-        {
-          "register": "colorado_geography_roster",
-          "source_id": "census_places",
-          "source_locator": "GEOID 0810105; LSAD 43"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "direct_vote_rows": 0,
-        "preliminary_references": 7,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_site_known",
-      "priority": 3,
-      "next_action": "discover the official meeting index and bind the body to it"
-    },
-    {
-      "id": "us-co-place-0810600",
-      "name": "Burlington city",
-      "kind": "municipality",
-      "class": null,
-      "parent_id": null,
-      "status": "active",
-      "website": "http://www.burlingtoncolo.com/",
-      "website_state": "official_site_lead",
-      "official_records_index": null,
-      "records_endpoint_state": null,
-      "aliases": [],
-      "registers": [
-        {
-          "register": "colorado_geography_roster",
-          "source_id": "census_places",
-          "source_locator": "GEOID 0810600; LSAD 25"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "direct_vote_rows": 0,
-        "preliminary_references": 0,
         "body_state": "records_not_indexed"
       },
       "automated": null,
@@ -53087,41 +53985,6 @@
           "register": "colorado_geography_roster",
           "source_id": "census_places",
           "source_locator": "GEOID 0812387; LSAD 25"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "direct_vote_rows": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_site_known",
-      "priority": 3,
-      "next_action": "discover the official meeting index and bind the body to it"
-    },
-    {
-      "id": "us-co-place-0812635",
-      "name": "Cedaredge town",
-      "kind": "municipality",
-      "class": null,
-      "parent_id": null,
-      "status": "active",
-      "website": "http://www.cedaredgecolorado.com/",
-      "website_state": "official_site_lead",
-      "official_records_index": null,
-      "records_endpoint_state": null,
-      "aliases": [],
-      "registers": [
-        {
-          "register": "colorado_geography_roster",
-          "source_id": "census_places",
-          "source_locator": "GEOID 0812635; LSAD 43"
         }
       ],
       "identity_flags": [],
@@ -53279,41 +54142,6 @@
         "published_decisions": 0,
         "direct_vote_rows": 0,
         "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_site_known",
-      "priority": 3,
-      "next_action": "discover the official meeting index and bind the body to it"
-    },
-    {
-      "id": "us-co-place-0813845",
-      "name": "Cherry Hills Village city",
-      "kind": "municipality",
-      "class": null,
-      "parent_id": null,
-      "status": "active",
-      "website": "http://www.cherryhillsvillage.com/",
-      "website_state": "official_site_lead",
-      "official_records_index": null,
-      "records_endpoint_state": null,
-      "aliases": [],
-      "registers": [
-        {
-          "register": "colorado_geography_roster",
-          "source_id": "census_places",
-          "source_locator": "GEOID 0813845; LSAD 25"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "direct_vote_rows": 0,
-        "preliminary_references": 6,
         "body_state": "records_not_indexed"
       },
       "automated": null,
@@ -60800,41 +61628,6 @@
           "register": "colorado_geography_roster",
           "source_id": "census_schools",
           "source_locator": "GEOID 0802190"
-        }
-      ],
-      "identity_flags": [],
-      "shared_host": false,
-      "shared_host_count": 1,
-      "inactive_basis": null,
-      "notes": [],
-      "verified": {
-        "published_decisions": 0,
-        "direct_vote_rows": 0,
-        "preliminary_references": 0,
-        "body_state": "records_not_indexed"
-      },
-      "automated": null,
-      "queue_state": "official_site_known",
-      "priority": 3,
-      "next_action": "discover the official meeting index and bind the body to it"
-    },
-    {
-      "id": "us-co-school-0802220",
-      "name": "Arickaree School District R-2",
-      "kind": "school_district",
-      "class": null,
-      "parent_id": null,
-      "status": "active",
-      "website": "https://www.arickaree.org/",
-      "website_state": "official_site_lead",
-      "official_records_index": null,
-      "records_endpoint_state": null,
-      "aliases": [],
-      "registers": [
-        {
-          "register": "colorado_geography_roster",
-          "source_id": "census_schools",
-          "source_locator": "GEOID 0802220"
         }
       ],
       "identity_flags": [],

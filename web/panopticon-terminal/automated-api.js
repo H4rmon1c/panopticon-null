@@ -33,7 +33,9 @@ export function validateAutomatedReport(report) {
     throw new Error('Invalid automated coverage report');
   }
   if (!report.counts || !Object.values(report.counts).every(nonnegative) ||
-      report.counts.bodies !== report.bodies.length || report.counts.decisions_evidence_backed !== report.decisions.length ||
+      report.counts.bodies !== new Set(report.bodies.map((body) => body.body_id)).size ||
+      report.counts.source_views !== report.bodies.length ||
+      report.counts.decisions_evidence_backed !== report.decisions.length ||
       report.counts.mentions !== report.mentions.length || report.target_window.months !== 24 ||
       report.policy.actor !== 'automated-source-policy-v1' || !Array.isArray(report.policy.limitations)) {
     throw new Error('Automated coverage counts are inconsistent');

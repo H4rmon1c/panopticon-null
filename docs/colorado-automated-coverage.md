@@ -9,6 +9,10 @@ Date: 2026-12-16. This pipeline exists to remove the per-source human review gat
 .venv/bin/python scripts/co_inventory_statewide/collect_meeting_month.py \
   --data-dir /private/panopticon-coverage bootstrap
 
+# Bounded official-website discovery from the public-body queue
+.venv/bin/python scripts/co_inventory_statewide/collect_meeting_month.py \
+  --data-dir /private/panopticon-coverage discover --kinds municipality --limit 60
+
 # Continue a bounded, resumable batch; raw bytes/receipts stay private
 PNUL_OCR_IMAGE=panopticon-ocr:local .venv/bin/python \
   scripts/co_inventory_statewide/collect_meeting_month.py \
@@ -29,7 +33,7 @@ PNUL_OCR_IMAGE=panopticon-ocr:local .venv/bin/python \
   --data-dir /private/panopticon-coverage backup --output /backup/coverage
 ```
 
-`--month YYYY-MM` limits one invocation to a meeting month. `--source` limits to configured source ids. A batch may end with documents still pending; rerun it, because the SQLite queue is the checkpoint. `status` prints a compact summary. `reprocess` retries extraction on preserved bytes without refetching. The collector never stops a whole run when one document fails.
+`--month YYYY-MM` limits one invocation to a meeting month. `--source` limits to configured or discovered source ids. A batch may end with documents still pending; rerun it, because the SQLite queue is the checkpoint. Discovered sources are stored in the same private `sources` table and are included automatically in later `collect` batches; no edit to the checked-in matrix is required. `status` prints a compact summary. `reprocess` retries extraction on preserved bytes without refetching. The collector never stops a whole run when one document fails.
 
 The native extractor uses `pypdf` for text PDFs, Python for DOCX/HTML, and optional Poppler/Tesseract OCR when installed. If native tools are absent, `PNUL_OCR_IMAGE` may name a local container image with those tools. OCR runs with `--network=none`, a read-only root, bounded tmpfs, memory and pids limits. Without either option image-only pages stay `ocr_required` and are never counted as no-match. The current pipeline does not execute document JavaScript or follow links from documents.
 
@@ -42,6 +46,8 @@ The native extractor uses `pypdf` for text PDFs, Python for DOCX/HTML, and optio
 - 17 single-body official board indexes onboarded from the content-verified, single-body entries in the 2026-12-02 lookback shortlist.
 
 Shared-tenant indexes, http-only calendar leads, blocked pages, and calendar-only school pages were not converted into attributed single-body sources. They remain explicit queue gaps.
+
+Discovery (`discover`) reads the public-body queue, selects bodies with an inventory-bound official site and no allowed meeting source, and probes that homepage. It may follow one redirect only when the destination is HTTPS on the same site or a `.gov`/`.us`/`.edu` domain, robots permits it, and the page still contains the body's distinctive name tokens. It follows at most four same-site links whose labels or paths indicate meetings/agendas/minutes/governing bodies, plus the homepage itself, and creates a source only when a live page yields dated meeting documents in the target window. CivicPlus-style extensionless document links (`/DocumentCenter/View/…`, `/AgendaCenter/ViewFile/…`) are recognized; content type is still verified when fetched. Each body's outcome is stored in `discovery_attempts` (`source_created`, `no_meeting_index`, `identity_unconfirmed`, `blocked`, or `failed`) and is a queue fact, not a coverage claim. Rotation uses the oldest attempt so a bounded batch does not repeatedly hit the same first entries.
 
 Before any source is used, `automated_policy_check` records:
 
@@ -122,6 +128,20 @@ The atlas page `automated.html` renders those records with the label `AUTOMATED 
 - `scripts/test-colorado-automated-coverage.py` covers adapters, source-policy authority, direct/consent/aggregate/failed votes, privacy withholding, exact locators, idempotence, and publication exclusion of withheld records. `scripts/co_inventory_statewide/test_public_body_queue.py` covers queue merging, missing websites, shared hosts, inactive/duplicate flags, and separation of verified vs automated decisions.
 - `cargo test -p pnull-cli automatic_review` exercises the Rust automated policy and manual-review precedence. The full CLI suite requires Bubblewrap for the pre-existing offline demo test; that environment dependency is not caused by this pipeline.
 
+## Measured checkpoint — 2026-12-16
+
+The private queue was frozen after a rescreen of every preserved extraction by the final rules. The public snapshot (`web/panopticon-terminal/public/automated-coverage.v1.json`) and `data/colorado-inventory/automated-coverage.v1.json` are the source of these counts:
+
+- **40 official source views covering 40 unique public bodies** have an automated source record. **33** passed the automated source-policy check; **7** are explicitly blocked (the six Legistar API clients that returned HTTP 403 to the declared user agent and one board page that redirected outside its HTTPS host scope).
+- **792 body-months checked** (33 allowed sources × the 24-month window). **249** body-months contain at least one indexed meeting; **168** contain at least one screened document. **0** complete 24-month lookbacks are claimed because no source has an index-completeness proof and many months have gaps.
+- **642 meetings**, **1,044 documents discovered**, **479 captured**, **438 fully text-screened**, **37 partially extracted**, and **54 failed** or needing OCR/other extraction. All captured bytes/receipts remain private.
+- **27 context mentions** (not decisions). **0 current automated decisions** and **0 named automated vote positions** are published. One initial false positive (a health-center MOU mentioning security cameras in an incidental clause) was retired: it is preserved as superseded/withdrawn in the private store, is not published, and is a regression test. No human-reviewed decision was altered.
+- The separate verified release still has **5 decisions, 4 public bodies, and 47 direct vote rows**. It is not merged into the automated counts above.
+- **109 bodies had a bounded discovery attempt**: 27 produced no meeting index with direct in-window documents, 24 were blocked, 52 failed on redirect/network/identity checks, and 6 attempts record `source_created`; **7** discovered sources exist in the source table. The seven discovered archives are Avon, Brighton, Buena Vista, Burlington, Cedaredge, Cherry Hills Village, and Arickaree School District R-2.
+- The durable queue now contains **4,481 public-body IDs**. Of those, **2,616** still lack a website in the available inventories, **65** have an official records endpoint known, **1,763** have an official site lead, **10** have unresolved identity/status, and **7** have blocked-source access. **33** are in `automated_collection_started`, and **0** are claimed as fully covered.
+
+The absence of a current automated decision is a measured result of these processed documents, not a statewide no-surveillance finding. The queue still has thousands of bodies to search and many held/unindexed sources.
+
 ## Known limits at this checkpoint
 
-Initial configured sources are a small, high-confidence slice of the 4,481-body queue. Website discovery for the thousands of bodies with a known site but no meeting index is still a queue action, not an accomplished result. The automatic HTML adapter handles direct HTML-linked PDFs/DOCX and WordPress media APIs; Legistar/CivicPlus/BoardBook need hosted-platform adapters or accessible official mirrors. As of this checkpoint the Legistar API host blocks the declared automated user agent, many board pages contain no direct meeting documents, and scanned documents require OCR. Portraits are not sourced for the automated records. These are real gaps, not no-match findings.
+The checked-in matrix plus discovered sources is still a small slice of the 4,481-body queue; most websites remain untried or have no accessible meeting index. The discovery loop is bounded and records bodies it could not index, but the queue is not exhausted. The automatic HTML adapter handles direct HTML-linked documents, CivicPlus extensionless document endpoints, and WordPress media APIs; recursive detail pages, BoardBook, and many vendor portals are not yet supported. The Legistar API host blocks the declared automated user agent, many board pages contain no direct meeting documents, and scanned documents require OCR when the native or optional container toolchain is available. Portraits are not sourced for the automated records. These are real gaps, not no-match findings.

@@ -13,7 +13,7 @@ import threading
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
-from urllib.parse import urlsplit
+from urllib.parse import urljoin, urlsplit
 
 from public_http import USER_AGENT, BudgetExhausted, get
 from vendor.protego import Protego
@@ -91,18 +91,41 @@ class Fetcher:
         robots_url = f"https://{host}/robots.txt"
         if not host or any(c.isspace() or c in "/\\" for c in host):
             raise PolicyBlocked("robots host is invalid")
-        rows = get(robots_url, {host}, maximum=1_048_576, redirects=2,
-                   interval=self.interval, budget=self.budget)
-        self.stats["robots_requests"] += len(rows)
-        meta, body = rows[-1]
-        receipts = [row[0] for row in rows]
-        status = int(meta["status"])
-        for receipt in receipts:
-            self._record_artifact(body if receipt is rows[-1][0] else b"", receipt)
-        # The final response body is preserved above; intermediate redirect
-        # receipts share this response chain and are retained in the receipt JSON.
+        current = robots_url
+        current_host = host
+        receipts: list[dict[str, Any]] = []
+        meta: dict[str, Any] | None = None
+        body = b""
+        status = 0
+        for _hop in range(3):
+            rows = get(current, {current_host}, maximum=1_048_576, redirects=0,
+                       interval=self.interval, stop_at_redirect=True, budget=self.budget)
+            self.stats["robots_requests"] += len(rows)
+            meta, body = rows[-1]
+            receipts.extend(row[0] for row in rows)
+            status = int(meta["status"])
+            if status not in (301, 302, 303, 307, 308):
+                break
+            target = urljoin(current, meta.get("redirect_target") or "")
+            try:
+                parsed = urlsplit(target)
+                target_host = parsed.hostname.lower() if parsed.hostname else ""
+            except (ValueError, AttributeError):
+                raise PolicyBlocked(f"robots.txt on {host} redirected to an invalid URL") from None
+            same_site = host.removeprefix("www.") == target_host.removeprefix("www.")
+            if (parsed.scheme != "https" or not same_site or parsed.port not in (None, 443)
+                    or parsed.username or parsed.password or parsed.query or parsed.fragment
+                    or not parsed.path.lower().endswith("/robots.txt")):
+                raise PolicyBlocked(
+                    f"robots.txt on {host} redirected outside its same-site HTTPS robots path"
+                )
+            current, current_host = target, target_host
+        else:
+            raise PolicyBlocked(f"robots.txt on {host} exceeded the redirect limit")
+        assert meta is not None
+        self._record_artifact(body, dict(meta))
         if status == 404:
-            result = RobotsResult(host, robots_url, status, body, None, receipts, meta["url"])
+            result = RobotsResult(host, current, status, body, None, receipts, meta["url"])
         elif status == 200:
             content_type = (meta.get("content_type") or "").lower()
             if "html" in content_type or re.match(rb"\s*<(?:!doctype\s+html|html)\b", body, re.I):
@@ -111,7 +134,7 @@ class Fetcher:
                 rules = Protego.parse(body.decode("utf-8"))
             except (UnicodeDecodeError, ValueError) as error:
                 raise PolicyBlocked(f"robots.txt on {host} could not be parsed") from error
-            result = RobotsResult(host, robots_url, status, body, rules, receipts, meta["url"])
+            result = RobotsResult(host, current, status, body, rules, receipts, meta["url"])
         elif status in (401, 403):
             raise PolicyBlocked(f"robots.txt on {host} refused access (HTTP {status})")
         else:
