@@ -375,7 +375,11 @@ pub struct OutputArtifact {
     pub digest: String,
 }
 
-/// A persistent, expiring human review of a source's robots and terms.
+/// A persistent, expiring source-review record.
+///
+/// Older records predate authority classification and deserialize as
+/// `legacy_unspecified`. New manual records carry `human`; unattended policy
+/// checks carry `automated` and never impersonate a person.
 #[derive(Clone, Debug, Deserialize, Eq, PartialEq, Serialize)]
 pub struct SourceReview {
     pub id: String,
@@ -388,6 +392,8 @@ pub struct SourceReview {
     pub robots_provenance: Option<String>,
     pub terms_urls: Vec<String>,
     pub terms_snapshot_digests: Vec<String>,
+    #[serde(default = "legacy_reviewer_kind")]
+    pub reviewer_kind: String,
     pub reviewer: String,
     pub note: String,
     pub reviewed_at: String,
@@ -395,6 +401,10 @@ pub struct SourceReview {
     pub minimum_interval_seconds: u64,
     pub restrictions: Vec<String>,
     pub supersedes: Option<String>,
+}
+
+fn legacy_reviewer_kind() -> String {
+    "legacy_unspecified".to_owned()
 }
 
 impl SourceReview {

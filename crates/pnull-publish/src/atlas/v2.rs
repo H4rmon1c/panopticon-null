@@ -2348,6 +2348,7 @@ mod tests {
                         terms_urls: vec![],
                         terms_snapshot_digests: vec![],
                         reviewer: "Ada Editor".to_owned(),
+                        reviewer_kind: "human".to_owned(),
                         note: "test policy".to_owned(),
                         reviewed_at: "2026-11-10T11:00:00Z".to_owned(),
                         expires_at: "2099-01-01T00:00:00Z".to_owned(),

@@ -800,6 +800,7 @@ mod tests {
             terms_urls: Vec::new(),
             terms_snapshot_digests: Vec::new(),
             reviewer: "tester".to_owned(),
+            reviewer_kind: "human".to_owned(),
             note: "test".to_owned(),
             reviewed_at: "2026-08-01T00:00:00Z".to_owned(),
             expires_at: expires.to_owned(),

@@ -147,6 +147,16 @@ while IFS= read -r asset || [[ -n "$asset" ]]; do
     cp -- "$source_path" "$stage/$asset"
 done < "$asset_manifest"
 mkdir -p -- "$stage/public"
+coverage_dir="${PNUL_COVERAGE_DIR:-}"
+if [[ -n "$coverage_dir" ]]; then
+    [[ "$coverage_dir" == /* && -d "$coverage_dir" && ! -L "$coverage_dir" &&
+       -f "$coverage_dir/coverage.sqlite3" && ! -L "$coverage_dir/coverage.sqlite3" ]] || {
+        echo "coverage state must be a real private directory and database" >&2; exit 1;
+    }
+    case "$(realpath -e -- "$coverage_dir")/" in "$private_root/"*) ;; *) echo "coverage state must be inside PNUL_DATA_DIR" >&2; exit 1 ;; esac
+    python3 "$PNUL_REPO_DIR/scripts/co_inventory_statewide/collect_meeting_month.py" --data-dir "$coverage_dir" \
+        export --output "$stage/public/automated-coverage.v1.json"
+fi
 research_dir="$PNUL_DATA_DIR/research"
 if [[ -e "$research_dir/research.sqlite3" || -L "$research_dir/research.sqlite3" ]]; then
     [[ -d "$research_dir" && ! -L "$research_dir" && -f "$research_dir/research.sqlite3" && ! -L "$research_dir/research.sqlite3" ]] || {
@@ -240,6 +250,9 @@ PNUL_VALIDATE_RELEASE=1 "$node_bin" --test "$stage/scripts/test-client.mjs"
 "$node_bin" "$stage/scripts/build-alert-api.mjs" "$stage" "$PNUL_SITE_URL" "${prior_api_args[@]}"
 "$node_bin" "$PNUL_REPO_DIR/web/panopticon-terminal/scripts/build-coverage-api.mjs" "$stage"
 cp -- "$stage/public/research-signals.json" "$stage/api/v1/research.json"
+if [[ -f "$stage/public/automated-coverage.v1.json" ]]; then
+    cp -- "$stage/public/automated-coverage.v1.json" "$stage/api/v1/automated-coverage.json"
+fi
 
 # Operator scripts are needed for staging validation, not for browsers.
 rm -- "$stage/scripts/build-alert-api.mjs" "$stage/scripts/build-decision-pages.mjs" "$stage/scripts/filter-portraits.mjs" "$stage/scripts/validate.mjs" "$stage/scripts/validate-embedded-portrait.mjs" "$stage/scripts/test-client.mjs"

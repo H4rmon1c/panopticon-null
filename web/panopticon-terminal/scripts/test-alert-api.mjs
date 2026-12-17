@@ -206,3 +206,37 @@ test("retained withdrawal alerts keep a noindex correction page in later release
     assert.doesNotMatch(page, /private-review|private reviewer/);
   } finally { await rm(dir, { recursive: true, force: true }); }
 });
+
+test("automated feed items stay labelled and never enter released alert records", () => {
+  const automated = {
+    schema_version: "pnull-automated-coverage-v1", state: "automated_checks_passed_not_human_reviewed",
+    generated_at: firstTime,
+    decisions: [{
+      id: "decision-" + "a".repeat(24), state: "current", review_state: "automated_checks_passed_not_human_reviewed",
+      body_id: "us-co-place-0816495", body_name: "Commerce City", title: "Approved: Flock Safety",
+      action: "approved", outcome: "approved", vote_scope: "item",
+      evidence: { source_url: "https://example.gov/minutes.pdf", sha256: "b".repeat(64), locator: "page 3 line 32" },
+      gaps: ["approval recorded; payment, execution, and deployment are not established"],
+    }],
+  };
+  const { api, feed } = buildAlertApi(clone(), origin, { now: firstTime, automated });
+  assert.equal(api.records.length, original.entities.filter((item) => item.type === "DECISION").length);
+  assert.equal(api.automated_coverage_url, `${origin}/api/v1/automated-coverage.json`);
+  const item = feed.items.find((entry) => entry._panopticon?.kind === "automated_decision");
+  assert.ok(item);
+  assert.equal(item._panopticon.human_reviewed, false);
+  assert.equal(item._panopticon.record_kind, "automated_checks_passed_not_human_reviewed");
+  assert.match(item.content_text, /no human reviewer/i);
+  assert.doesNotMatch(item.content_text, /verified/i);
+  assert.equal(api.records.some((record) => record.case_id === automated.decisions[0].id), false);
+  for (const change of [
+    (value) => { value.schema_version = "wrong"; },
+    (value) => { value.state = "released"; },
+    (value) => { value.decisions[0].review_state = "human_reviewed"; },
+    (value) => { value.decisions[0].evidence.source_url = "http://example.gov/minutes.pdf"; },
+    (value) => { value.decisions[0].id = "decision-duplicate"; value.decisions.push({ ...value.decisions[0] }); },
+  ]) {
+    const changed = structuredClone(automated); change(changed);
+    assert.throws(() => buildAlertApi(clone(), origin, { now: firstTime, automated: changed }));
+  }
+});

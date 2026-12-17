@@ -32,6 +32,7 @@ use time::format_description::well_known::Rfc3339;
 
 mod approval_cmd;
 mod archive;
+mod automatic_review;
 mod case_proposal;
 mod procurement_cmd;
 mod refresh;
@@ -438,6 +439,13 @@ enum SourceReviewCommand {
         note: String,
         #[arg(long)]
         expires: String,
+    },
+    /// Capture current robots.txt and record an automated policy check.
+    Auto {
+        source_id: String,
+        /// Review expiry (YYYY-MM-DD or RFC 3339). Defaults to seven days.
+        #[arg(long)]
+        expires: Option<String>,
     },
     Show {
         source_id: String,
@@ -1156,6 +1164,56 @@ fn source_config_digest(source: &SourceConfig) -> String {
 }
 
 #[allow(clippy::too_many_lines)]
+fn capture_robots_for_source(
+    store: &Store,
+    source_id: &str,
+    source: &SourceConfig,
+) -> Result<(String, u16, usize, usize)> {
+    // Robots snapshot capture uses the provenance-aware fetch path.
+    let timestamp = OffsetDateTime::now_utc().format(&Rfc3339)?;
+    let robots_url = format!("https://{}/robots.txt", reviewed_host(source));
+    let reviewed_hosts = vec![reviewed_host(source).clone()];
+    let max_bytes = source.maximum_bytes.min(1_048_576);
+    let result = provenance_fetch_robots_detailed(
+        &FetchConfig {
+            reviewed_hosts,
+            reviewed_paths: None,
+            max_bytes,
+        },
+        &SystemResolver,
+        &ReqwestTransport::new(max_bytes)?,
+        &FetchRequest {
+            source_id: Some(source_id.to_owned()),
+            requested_url: robots_url.clone(),
+            retrieved_at: timestamp,
+            prior: None,
+        },
+    );
+    let result = match result {
+        Ok(result) => result,
+        Err(failure) => {
+            for observation in &failure.observations {
+                store.insert_fetch_observation(observation)?;
+            }
+            return Err(failure.error.into());
+        }
+    };
+    for observation in &result.observations {
+        store.insert_fetch_observation(observation)?;
+    }
+    let observations = result.observations.len();
+    let body = result
+        .body
+        .ok_or_else(|| anyhow!("robots capture returned no body"))?;
+    let status = result
+        .observations
+        .last()
+        .map_or(0, |item| item.status_code);
+    let snapshot_digest = sha256_hex(&body);
+    store.persist_content(&snapshot_digest, &body)?;
+    Ok((robots_url, status, observations, body.len()))
+}
+
 fn source_review_command(
     data_dir: &Path,
     config: &StateConfig,
@@ -1169,62 +1227,47 @@ fn source_review_command(
                 .iter()
                 .find(|source| source.id == source_id)
                 .ok_or_else(|| anyhow!("unknown source: {source_id}"))?;
-            // Robots snapshot capture uses the provenance-aware fetch path.
-            let timestamp = OffsetDateTime::now_utc().format(&Rfc3339)?;
-            let robots_url = format!("https://{}/robots.txt", reviewed_host(source));
-            let reviewed_hosts = vec![reviewed_host(source).clone()];
-            let max_bytes = source.maximum_bytes.min(1_048_576);
-            let result = provenance_fetch_robots_detailed(
-                &FetchConfig {
-                    reviewed_hosts,
-                    reviewed_paths: None,
-                    max_bytes,
-                },
-                &SystemResolver,
-                &ReqwestTransport::new(max_bytes)?,
-                &FetchRequest {
-                    source_id: Some(source_id.clone()),
-                    requested_url: robots_url.clone(),
-                    retrieved_at: timestamp,
-                    prior: None,
-                },
-            );
-            let result = match result {
-                Ok(result) => result,
-                Err(failure) => {
-                    for observation in &failure.observations {
-                        store.insert_fetch_observation(observation)?;
-                    }
-                    return Err(failure.error.into());
-                }
-            };
-            for observation in &result.observations {
-                store.insert_fetch_observation(observation)?;
-            }
-            let body = result
-                .body
-                .ok_or_else(|| anyhow!("robots capture returned no body"))?;
-            let status = result
-                .observations
-                .last()
-                .map_or(0, |item| item.status_code);
-            let snapshot_digest = sha256_hex(&body);
+            let (robots_url, status, observations, bytes) =
+                capture_robots_for_source(&store, &source_id, source)?;
             println!(
-                "captured robots response from {} (HTTP {}, {}, {} observations, {} bytes)",
-                robots_url,
-                status,
-                snapshot_digest,
-                result.observations.len(),
-                body.len()
+                "captured robots response from {robots_url} (HTTP {status}, {observations} observations, {bytes} bytes)"
             );
-            store.persist_content(&snapshot_digest, &body)?;
             if status == 404 {
                 println!(
-                    "robots.txt was absent; HTTP 404 is not permission to retrieve the source. Review terms and document the 404 in your note."
+                    "robots.txt was absent; HTTP 404 is not permission to retrieve the source. Record the absence in a human note or automated policy check."
                 );
             }
             println!(
-                "snapshot preserved locally; run `source review record` to record the human review"
+                "snapshot preserved locally; run `source review auto` for an automated policy check or `source review record` for a human review"
+            );
+            Ok(())
+        }
+        SourceReviewCommand::Auto { source_id, expires } => {
+            let source = config
+                .sources
+                .iter()
+                .find(|source| source.id == source_id)
+                .ok_or_else(|| anyhow!("unknown source: {source_id}"))?;
+            automatic_review::precheck(source)?;
+            let (robots_url, status, observations, bytes) =
+                capture_robots_for_source(&store, &source_id, source)?;
+            println!(
+                "captured robots response from {robots_url} (HTTP {status}, {observations} observations, {bytes} bytes)"
+            );
+            if status == 404 {
+                println!(
+                    "robots.txt was absent; the automated policy records that limitation rather than inventing human permission."
+                );
+            }
+            let (review, inserted) =
+                automatic_review::record_automatic_review(&store, source, expires.as_deref())?;
+            println!(
+                "{} automated source review {} for {} (expires {}, authority {})",
+                if inserted { "recorded" } else { "duplicate" },
+                review.id,
+                source_id,
+                review.expires_at,
+                review.reviewer_kind
             );
             Ok(())
         }
@@ -1268,6 +1311,7 @@ fn source_review_command(
                 terms_urls: Vec::new(),
                 terms_snapshot_digests: Vec::new(),
                 reviewer,
+                reviewer_kind: "human".to_owned(),
                 note,
                 reviewed_at,
                 expires_at: expires,
@@ -1291,6 +1335,7 @@ fn source_review_command(
                 .current_source_review(&source_id)?
                 .ok_or_else(|| anyhow!("no source review recorded for {source_id}"))?;
             println!("source review {}", review.id);
+            println!("  authority: {}", review.reviewer_kind);
             println!("  reviewer: {}", review.reviewer);
             println!("  note: {}", review.note);
             println!(
@@ -2855,6 +2900,7 @@ fn seed_demo_reviews(store: &Store) -> Result<()> {
         terms_urls: Vec::new(),
         terms_snapshot_digests: Vec::new(),
         reviewer: "demo-operator".to_owned(),
+        reviewer_kind: "human".to_owned(),
         note: "Demonstration source review for the offline v0.0.2 demo.".to_owned(),
         reviewed_at: "2026-08-16T00:00:00Z".to_owned(),
         expires_at: "2027-08-16T00:00:00Z".to_owned(),
@@ -3225,6 +3271,99 @@ mod tests {
     }
 
     #[test]
+    fn automatic_review_records_its_authority_and_passes_the_existing_verifier() {
+        let root = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let config = load_config(&root.join(DEFAULT_CONFIG_PATH)).expect("config");
+        let source_id = "colorado-springs-contract-awards";
+        let source = config
+            .sources
+            .iter()
+            .find(|source| source.id == source_id)
+            .expect("configured source");
+        let robots_url = "https://coloradosprings.gov/robots.txt";
+        let directory = tempdir().expect("temporary directory");
+        let store = Store::open(directory.path()).expect("store");
+        let captured_at = OffsetDateTime::now_utc().format(&Rfc3339).expect("time");
+        let (digest, provenance) = record_fake_robots_capture(
+            &store,
+            source_id,
+            robots_url,
+            200,
+            b"User-agent: *\nAllow: /\n",
+            &captured_at,
+        );
+        let (review, inserted) = automatic_review::record_automatic_review(&store, source, None)
+            .expect("automatic review");
+        assert!(inserted);
+        assert_eq!(review.reviewer_kind, "automated");
+        assert_eq!(review.reviewer, "automated-source-policy-v1");
+        assert_eq!(review.robots_snapshot_digest, digest);
+        assert_eq!(
+            review.robots_provenance.as_deref(),
+            Some(provenance.as_str())
+        );
+        assert!(review.note.contains("No human terms review was performed"));
+        verify_source_review(&store, &config, source_id).expect("automatic review verifies");
+        let current = store
+            .current_source_review(source_id)
+            .expect("review query")
+            .expect("review");
+        assert_eq!(current.reviewer_kind, "automated");
+        assert_eq!(current.reviewer, "automated-source-policy-v1");
+        // A second automatic call without a fresh robots capture must fail
+        // closed rather than silently reusing the prior capture.
+        let error = automatic_review::record_automatic_review(&store, source, None)
+            .expect_err("a fresh robots capture is required");
+        assert!(error.to_string().contains("capture and preserve"));
+        assert_eq!(
+            store
+                .current_source_review(source_id)
+                .expect("review query")
+                .expect("review")
+                .id,
+            review.id
+        );
+    }
+
+    #[test]
+    fn automatic_review_keeps_human_reviews_current_until_expiry() {
+        let root = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let config = load_config(&root.join(DEFAULT_CONFIG_PATH)).expect("config");
+        let source_id = "colorado-springs-contract-awards";
+        let source = config
+            .sources
+            .iter()
+            .find(|source| source.id == source_id)
+            .expect("configured source");
+        let robots_url = "https://coloradosprings.gov/robots.txt";
+        let directory = tempdir().expect("temporary directory");
+        let store = Store::open(directory.path()).expect("store");
+        let captured_at = OffsetDateTime::now_utc().format(&Rfc3339).expect("time");
+        record_fake_robots_capture(
+            &store,
+            source_id,
+            robots_url,
+            200,
+            b"User-agent: *\nAllow: /\n",
+            &captured_at,
+        );
+        source_review_command(
+            directory.path(),
+            &config,
+            SourceReviewCommand::Record {
+                source_id: source_id.to_owned(),
+                reviewer: "Ada Editor".to_owned(),
+                note: "Read the current terms and robots directives.".to_owned(),
+                expires: "2099-01-01".to_owned(),
+            },
+        )
+        .expect("manual review");
+        let error = automatic_review::record_automatic_review(&store, source, None)
+            .expect_err("human review must remain authoritative");
+        assert!(error.to_string().contains("current human source review"));
+    }
+
+    #[test]
     fn robots_404_needs_explicit_note_and_stale_capture_cannot_be_reviewed() {
         let root = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
         let config = load_config(&root.join(DEFAULT_CONFIG_PATH)).expect("config");
@@ -3381,6 +3520,7 @@ mod tests {
             terms_urls: Vec::new(),
             terms_snapshot_digests: Vec::new(),
             reviewer: "operator".to_owned(),
+            reviewer_kind: "human".to_owned(),
             note: "checked official terms".to_owned(),
             reviewed_at: captured_at,
             expires_at: "2099-01-01".to_owned(),
@@ -3414,6 +3554,7 @@ mod tests {
             terms_urls: Vec::new(),
             terms_snapshot_digests: Vec::new(),
             reviewer: "legacy".to_owned(),
+            reviewer_kind: "human".to_owned(),
             note: "old artifact".to_owned(),
             reviewed_at: "2026-11-09T00:00:00Z".to_owned(),
             expires_at: "2099-01-01".to_owned(),

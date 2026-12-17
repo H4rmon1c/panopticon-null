@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#071019">
+  <title>Automated Colorado record checks // PANOPTICON.FAIL</title>
+  <link rel="stylesheet" href="./research.css">
+  <link rel="stylesheet" href="./automated.css">
+</head>
+<body>
+  <main class="page">
+    <a class="back" href="./">← RETURN TO THE ATLAS</a>
+    <p class="eyebrow">COLORADO // AUTOMATED EVIDENCE CHECKS</p>
+    <h1>What the machine<br>could establish.</h1>
+    <p class="intro">These records passed automated source, evidence-location, and privacy checks. No human reviewer approved or attested to them. A listed action is limited to the recorded passage; execution, payment, deployment, and individual votes are shown only when the source establishes them.</p>
+    <p class="coverage" id="automated-summary" role="status">Loading automated records…</p>
+    <p class="scope" id="automated-notice"></p>
+    <label for="automated-search">SEARCH BODIES, PEOPLE, VENDORS, OR RECORDED ACTIONS</label>
+    <input id="automated-search" type="search" placeholder="Try Del Norte, Flock, or "failed motion"…" autocomplete="off">
+    <p class="count" id="automated-count" aria-live="polite"></p>
+    <section id="automated-results" class="results" aria-label="Automated decisions"></section>
+    <section class="automated-section" aria-labelledby="coverage-heading">
+      <h2 id="coverage-heading">Measured coverage</h2>
+      <p class="meta">Body-months are counted only after the official index was read. A month with no indexed meeting is a gap, not proof that no meeting occurred. A document can contain unexamined images, and OCR can miss text.</p>
+      <div id="automated-coverage" class="table-wrap"></div>
+    </section>
+    <section class="automated-section" aria-labelledby="mentions-heading">
+      <h2 id="mentions-heading">Context mentions</h2>
+      <p class="meta">Mentions are useful leads only. They are not decisions, approvals, or votes.</p>
+      <div id="automated-mentions"></div>
+    </section>
+    <p class="footer">Records are produced by the unattended coverage collector. Source bytes, receipts, and the resumable queue remain private. The live source may have changed since capture; the SHA-256 digest identifies the captured source. <a class="source" href="./research.html">Browse broader preliminary research leads ↗</a></p>
+  </main>
+  <script type="module" src="./automated.js"></script>
+</body>
+</html>

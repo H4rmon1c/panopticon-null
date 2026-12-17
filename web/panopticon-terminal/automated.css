@@ -1,0 +1,20 @@
+.automated-section { margin-top: 42px; border-top: 1px solid #29444b; padding-top: 18px; }
+.automated-section h2 { font-size: 20px; margin: 0 0 8px; }
+.automated-decision { display: grid; gap: 6px; }
+.automated-decision blockquote { margin: 8px 0; padding: 10px 12px; border-left: 2px solid #d9a44f; background: #0d2028; color: #dce7e8; font-size: 12px; line-height: 1.55; overflow-wrap: anywhere; }
+.automated-decision .context { margin: 6px 0; padding-left: 14px; }
+.automated-decision .context li { margin: 5px 0; }
+.automated-decision h3 { margin: 16px 0 4px; font-size: 12px; color: #e5eded; }
+.automated-vote { display: grid; grid-template-columns: minmax(120px, 1fr) auto; gap: 8px; padding: 5px 0; border-bottom: 1px solid #1c3238; font-size: 12px; }
+.automated-vote:last-child { border-bottom: 0; }
+.table-wrap { overflow-x: auto; }
+.automated-table { border-collapse: collapse; width: 100%; font-size: 11px; }
+.automated-table th, .automated-table td { text-align: left; vertical-align: top; padding: 7px 9px; border-bottom: 1px solid #203941; }
+.automated-table th { color: #9fbbc2; font-weight: 600; }
+.automated-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.automated-table a { color: #70deec; }
+.automated-chip { display: inline-block; margin: 2px 4px 2px 0; padding: 2px 6px; border: 1px solid #36545b; color: #b8d0d6; font-size: 10px; }
+.automated-gaps { padding-left: 18px; color: #d8b67a; }
+.automated-mention { border-top: 1px solid #1e363e; padding: 10px 0; font-size: 11px; line-height: 1.5; }
+.automated-mention:first-child { border-top: 0; }
+@media (max-width: 700px) { .automated-table { min-width: 720px; } }

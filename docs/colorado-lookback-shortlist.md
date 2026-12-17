@@ -1,5 +1,7 @@
 # First measured lookback — tractable-source shortlist and blockers
 
+> **Automated successor (2026-12-16):** the blockers below record the state at 2026-12-02. The repository now uses an unattended, source-bound coverage pipeline (`scripts/co_inventory_statewide/collect_meeting_month.py`) with automated source-policy checks; no owner attestation is required. The historical shortlist is retained as a lead map, not as the current permission or coverage status. See `docs/colorado-automated-coverage.md`.
+
 > **Update (2026-12-04):** the shortlist now includes all six enumerated school
 > archives: Dolores RE-4a (45), Steamboat RE-2 (27, unbound tenant), Lake County R-1
 > (35), Cripple Creek-Victor RE-1 (32), St Vrain Valley RE 1J (58), Big Sandy 100J

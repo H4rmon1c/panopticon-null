@@ -1,0 +1,2089 @@
+{
+  "bodies": [
+    {
+      "aggregate_outcomes": 0,
+      "body_id": "us-co-place-0819795",
+      "body_kind": "municipality",
+      "body_name": "Del Norte town",
+      "complete_24_month_lookback": false,
+      "complete_months": 10,
+      "decisions_published": 0,
+      "decisions_superseded": 0,
+      "decisions_withheld_privacy": 0,
+      "documents_captured": 77,
+      "documents_discovered": 77,
+      "documents_failed": 0,
+      "documents_partial": 0,
+      "documents_screened": 77,
+      "gaps": [
+        "2025-03-04 Workshop: minutes not indexed",
+        "2025-07-16 Workshop: minutes not indexed",
+        "2025-10-15 Special: minutes not indexed",
+        "2025-10-27 Workshop: minutes not indexed",
+        "2025-11-17 Special: minutes not indexed",
+        "2025-12-01 Workshop: minutes not indexed",
+        "2025-12-10 Meeting: minutes not indexed",
+        "2025-12-11 Public Hearing: agenda not indexed",
+        "2025-12-11 Workshop: minutes not indexed",
+        "2026-01-14 Workshop: minutes not indexed",
+        "2026-01-22 Workshop: minutes not indexed",
+        "2026-01-28 Workshop: minutes not indexed",
+        "2026-03-25 Workshop: minutes not indexed",
+        "2026-05-15 Workshop: minutes not indexed",
+        "2026-06-29 Workshop: minutes not indexed",
+        "2026-07-29 Workshop: minutes not indexed",
+        "2026-08-12 Meeting: minutes not indexed",
+        "2026-09-09 Public Hearing: minutes not indexed",
+        "2026-09-14 Workshop: minutes not indexed",
+        "2026-09-22 Special: minutes not indexed",
+        "2026-10-06 Workshop: minutes not indexed",
+        "2026-10-14 Public Hearing: minutes not indexed",
+        "2026-10-23 Emergency: minutes not indexed",
+        "2026-11-05 Public Hearing: minutes not indexed"
+      ],
+      "index_checked": true,
+      "lookback_note": "Index and document coverage is partial unless complete_months is 24 and a separate index-completeness proof exists; no body currently has such a proof.",
+      "meetings_enumerated": 44,
+      "meetings_in_target": 44,
+      "months": [
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2024-12",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2025-01",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2025-02",
+          "packets": 0
+        },
+        {
+          "agendas": 2,
+          "documents_captured": 4,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 4,
+          "gaps": [
+            "2025-03-04 Workshop: minutes not indexed"
+          ],
+          "meetings": 2,
+          "minutes": 1,
+          "month": "2025-03",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2025-04",
+          "packets": 0
+        },
+        {
+          "agendas": 2,
+          "documents_captured": 5,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 5,
+          "gaps": [],
+          "meetings": 2,
+          "minutes": 2,
+          "month": "2025-05",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2025-06",
+          "packets": 0
+        },
+        {
+          "agendas": 2,
+          "documents_captured": 4,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 4,
+          "gaps": [
+            "2025-07-16 Workshop: minutes not indexed"
+          ],
+          "meetings": 2,
+          "minutes": 1,
+          "month": "2025-07",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2025-08",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2025-09",
+          "packets": 0
+        },
+        {
+          "agendas": 3,
+          "documents_captured": 4,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 4,
+          "gaps": [
+            "2025-10-15 Special: minutes not indexed",
+            "2025-10-27 Workshop: minutes not indexed"
+          ],
+          "meetings": 3,
+          "minutes": 1,
+          "month": "2025-10",
+          "packets": 0
+        },
+        {
+          "agendas": 2,
+          "documents_captured": 4,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 4,
+          "gaps": [
+            "2025-11-17 Special: minutes not indexed"
+          ],
+          "meetings": 2,
+          "minutes": 1,
+          "month": "2025-11",
+          "packets": 0
+        },
+        {
+          "agendas": 3,
+          "documents_captured": 5,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 5,
+          "gaps": [
+            "2025-12-01 Workshop: minutes not indexed",
+            "2025-12-10 Meeting: minutes not indexed",
+            "2025-12-11 Public Hearing: agenda not indexed",
+            "2025-12-11 Workshop: minutes not indexed"
+          ],
+          "meetings": 4,
+          "minutes": 1,
+          "month": "2025-12",
+          "packets": 0
+        },
+        {
+          "agendas": 4,
+          "documents_captured": 7,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 7,
+          "gaps": [
+            "2026-01-14 Workshop: minutes not indexed",
+            "2026-01-22 Workshop: minutes not indexed",
+            "2026-01-28 Workshop: minutes not indexed"
+          ],
+          "meetings": 4,
+          "minutes": 1,
+          "month": "2026-01",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2026-02",
+          "packets": 0
+        },
+        {
+          "agendas": 2,
+          "documents_captured": 4,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 4,
+          "gaps": [
+            "2026-03-25 Workshop: minutes not indexed"
+          ],
+          "meetings": 2,
+          "minutes": 1,
+          "month": "2026-03",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 3,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 3,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2026-04",
+          "packets": 0
+        },
+        {
+          "agendas": 2,
+          "documents_captured": 3,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 3,
+          "gaps": [
+            "2026-05-15 Workshop: minutes not indexed"
+          ],
+          "meetings": 2,
+          "minutes": 1,
+          "month": "2026-05",
+          "packets": 0
+        },
+        {
+          "agendas": 2,
+          "documents_captured": 3,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 3,
+          "gaps": [
+            "2026-06-29 Workshop: minutes not indexed"
+          ],
+          "meetings": 2,
+          "minutes": 1,
+          "month": "2026-06",
+          "packets": 0
+        },
+        {
+          "agendas": 2,
+          "documents_captured": 4,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 4,
+          "gaps": [
+            "2026-07-29 Workshop: minutes not indexed"
+          ],
+          "meetings": 2,
+          "minutes": 1,
+          "month": "2026-07",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 1,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 1,
+          "gaps": [
+            "2026-08-12 Meeting: minutes not indexed"
+          ],
+          "meetings": 1,
+          "minutes": 0,
+          "month": "2026-08",
+          "packets": 0
+        },
+        {
+          "agendas": 3,
+          "documents_captured": 4,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 4,
+          "gaps": [
+            "2026-09-09 Public Hearing: minutes not indexed",
+            "2026-09-14 Workshop: minutes not indexed",
+            "2026-09-22 Special: minutes not indexed"
+          ],
+          "meetings": 3,
+          "minutes": 0,
+          "month": "2026-09",
+          "packets": 0
+        },
+        {
+          "agendas": 3,
+          "documents_captured": 4,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 4,
+          "gaps": [
+            "2026-10-06 Workshop: minutes not indexed",
+            "2026-10-14 Public Hearing: minutes not indexed",
+            "2026-10-23 Emergency: minutes not indexed"
+          ],
+          "meetings": 3,
+          "minutes": 0,
+          "month": "2026-10",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [
+            "2026-11-05 Public Hearing: minutes not indexed"
+          ],
+          "meetings": 1,
+          "minutes": 0,
+          "month": "2026-11",
+          "packets": 0
+        }
+      ],
+      "months_assessed": 24,
+      "months_with_indexed_meeting": 24,
+      "months_with_screened_documents": 24,
+      "named_votes_consent_block": 0,
+      "named_votes_direct": 0,
+      "official_pages": [
+        "https://www.delnortecolorado.com/minutes-agendas/"
+      ],
+      "policy": {
+        "actor": "automated-source-policy-v1",
+        "actor_kind": "automated",
+        "checked_at": "2026-12-16T23:42:46.075737Z",
+        "decision": "allowed",
+        "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+      },
+      "portraits_not_established": 0,
+      "portraits_sourced": 0,
+      "source_adapter": "html_index",
+      "source_id": "co-place-0819795-board-index",
+      "target_window": {
+        "end": "2026-12-01",
+        "months": 24,
+        "start": "2024-12-01"
+      },
+      "votes_not_established": 0
+    },
+    {
+      "aggregate_outcomes": 0,
+      "body_id": "us-co-place-0851250",
+      "body_kind": "municipality",
+      "body_name": "Moffat town",
+      "complete_24_month_lookback": false,
+      "complete_months": 0,
+      "decisions_published": 0,
+      "decisions_superseded": 0,
+      "decisions_withheld_privacy": 0,
+      "documents_captured": 0,
+      "documents_discovered": 0,
+      "documents_failed": 0,
+      "documents_partial": 0,
+      "documents_screened": 0,
+      "gaps": [],
+      "index_checked": false,
+      "lookback_note": "Index and document coverage is partial unless complete_months is 24 and a separate index-completeness proof exists; no body currently has such a proof.",
+      "meetings_enumerated": 0,
+      "meetings_in_target": 0,
+      "months": [],
+      "months_assessed": 0,
+      "months_with_indexed_meeting": 0,
+      "months_with_screened_documents": 0,
+      "named_votes_consent_block": 0,
+      "named_votes_direct": 0,
+      "official_pages": [
+        "https://www.townofmoffatco.gov/documents"
+      ],
+      "policy": {
+        "actor": null,
+        "actor_kind": "automated",
+        "checked_at": null,
+        "decision": "not_checked",
+        "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+      },
+      "portraits_not_established": 0,
+      "portraits_sourced": 0,
+      "source_adapter": "html_index",
+      "source_id": "co-place-0851250-board-index",
+      "target_window": {
+        "end": "2026-12-01",
+        "months": 24,
+        "start": "2024-12-01"
+      },
+      "votes_not_established": 0
+    },
+    {
+      "aggregate_outcomes": 0,
+      "body_id": "us-co-place-0867005",
+      "body_kind": "municipality",
+      "body_name": "Saguache town",
+      "complete_24_month_lookback": false,
+      "complete_months": 0,
+      "decisions_published": 0,
+      "decisions_superseded": 0,
+      "decisions_withheld_privacy": 0,
+      "documents_captured": 0,
+      "documents_discovered": 0,
+      "documents_failed": 0,
+      "documents_partial": 0,
+      "documents_screened": 0,
+      "gaps": [],
+      "index_checked": false,
+      "lookback_note": "Index and document coverage is partial unless complete_months is 24 and a separate index-completeness proof exists; no body currently has such a proof.",
+      "meetings_enumerated": 0,
+      "meetings_in_target": 0,
+      "months": [],
+      "months_assessed": 0,
+      "months_with_indexed_meeting": 0,
+      "months_with_screened_documents": 0,
+      "named_votes_consent_block": 0,
+      "named_votes_direct": 0,
+      "official_pages": [
+        "https://www.townofsaguache.org/documents"
+      ],
+      "policy": {
+        "actor": null,
+        "actor_kind": "automated",
+        "checked_at": null,
+        "decision": "not_checked",
+        "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+      },
+      "portraits_not_established": 0,
+      "portraits_sourced": 0,
+      "source_adapter": "html_index",
+      "source_id": "co-place-0867005-board-index",
+      "target_window": {
+        "end": "2026-12-01",
+        "months": 24,
+        "start": "2024-12-01"
+      },
+      "votes_not_established": 0
+    },
+    {
+      "aggregate_outcomes": 0,
+      "body_id": "us-co-place-0870360",
+      "body_kind": "municipality",
+      "body_name": "Silver Plume town",
+      "complete_24_month_lookback": false,
+      "complete_months": 0,
+      "decisions_published": 0,
+      "decisions_superseded": 0,
+      "decisions_withheld_privacy": 0,
+      "documents_captured": 19,
+      "documents_discovered": 28,
+      "documents_failed": 3,
+      "documents_partial": 0,
+      "documents_screened": 19,
+      "gaps": [],
+      "index_checked": true,
+      "lookback_note": "Index and document coverage is partial unless complete_months is 24 and a separate index-completeness proof exists; no body currently has such a proof.",
+      "meetings_enumerated": 24,
+      "meetings_in_target": 24,
+      "months": [],
+      "months_assessed": 0,
+      "months_with_indexed_meeting": 0,
+      "months_with_screened_documents": 0,
+      "named_votes_consent_block": 0,
+      "named_votes_direct": 0,
+      "official_pages": [
+        "https://silverplumetown.com/agendas-and-minutes/"
+      ],
+      "policy": {
+        "actor": "automated-source-policy-v1",
+        "actor_kind": "automated",
+        "checked_at": "2026-12-16T23:45:52.817226Z",
+        "decision": "allowed",
+        "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+      },
+      "portraits_not_established": 0,
+      "portraits_sourced": 0,
+      "source_adapter": "html_index",
+      "source_id": "co-place-0870360-board-index",
+      "target_window": {
+        "end": "2026-12-01",
+        "months": 24,
+        "start": "2024-12-01"
+      },
+      "votes_not_established": 0
+    },
+    {
+      "aggregate_outcomes": 0,
+      "body_id": "us-co-place-0870635",
+      "body_kind": "municipality",
+      "body_name": "Simla town",
+      "complete_24_month_lookback": false,
+      "complete_months": 0,
+      "decisions_published": 0,
+      "decisions_superseded": 0,
+      "decisions_withheld_privacy": 0,
+      "documents_captured": 0,
+      "documents_discovered": 0,
+      "documents_failed": 0,
+      "documents_partial": 0,
+      "documents_screened": 0,
+      "gaps": [],
+      "index_checked": false,
+      "lookback_note": "Index and document coverage is partial unless complete_months is 24 and a separate index-completeness proof exists; no body currently has such a proof.",
+      "meetings_enumerated": 0,
+      "meetings_in_target": 0,
+      "months": [],
+      "months_assessed": 0,
+      "months_with_indexed_meeting": 0,
+      "months_with_screened_documents": 0,
+      "named_votes_consent_block": 0,
+      "named_votes_direct": 0,
+      "official_pages": [
+        "https://townofsimla.com/documents"
+      ],
+      "policy": {
+        "actor": null,
+        "actor_kind": "automated",
+        "checked_at": null,
+        "decision": "not_checked",
+        "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+      },
+      "portraits_not_established": 0,
+      "portraits_sourced": 0,
+      "source_adapter": "html_index",
+      "source_id": "co-place-0870635-board-index",
+      "target_window": {
+        "end": "2026-12-01",
+        "months": 24,
+        "start": "2024-12-01"
+      },
+      "votes_not_established": 0
+    },
+    {
+      "aggregate_outcomes": 0,
+      "body_id": "us-co-school-0803180",
+      "body_kind": "school_district",
+      "body_name": "Cripple Creek-Victor School District RE-1",
+      "complete_24_month_lookback": false,
+      "complete_months": 0,
+      "decisions_published": 0,
+      "decisions_superseded": 0,
+      "decisions_withheld_privacy": 0,
+      "documents_captured": 0,
+      "documents_discovered": 0,
+      "documents_failed": 0,
+      "documents_partial": 0,
+      "documents_screened": 0,
+      "gaps": [],
+      "index_checked": false,
+      "lookback_note": "Index and document coverage is partial unless complete_months is 24 and a separate index-completeness proof exists; no body currently has such a proof.",
+      "meetings_enumerated": 0,
+      "meetings_in_target": 0,
+      "months": [],
+      "months_assessed": 0,
+      "months_with_indexed_meeting": 0,
+      "months_with_screened_documents": 0,
+      "named_votes_consent_block": 0,
+      "named_votes_direct": 0,
+      "official_pages": [
+        "https://ccvschools.com/school-board-agendas/"
+      ],
+      "policy": {
+        "actor": null,
+        "actor_kind": "automated",
+        "checked_at": null,
+        "decision": "not_checked",
+        "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+      },
+      "portraits_not_established": 0,
+      "portraits_sourced": 0,
+      "source_adapter": "wordpress_media",
+      "source_id": "co-school-0803180-board-index",
+      "target_window": {
+        "end": "2026-12-01",
+        "months": 24,
+        "start": "2024-12-01"
+      },
+      "votes_not_established": 0
+    },
+    {
+      "aggregate_outcomes": 0,
+      "body_id": "us-co-school-0803390",
+      "body_kind": "school_district",
+      "body_name": "Dolores School District RE-4A",
+      "complete_24_month_lookback": false,
+      "complete_months": 11,
+      "decisions_published": 0,
+      "decisions_superseded": 0,
+      "decisions_withheld_privacy": 0,
+      "documents_captured": 51,
+      "documents_discovered": 52,
+      "documents_failed": 1,
+      "documents_partial": 0,
+      "documents_screened": 51,
+      "gaps": [
+        "2025-02-08 Regular: agenda not indexed",
+        "2025-03-10 Regular: minutes not indexed",
+        "2025-05-12 Regular: minutes not indexed",
+        "2025-05-27 Workshop: minutes not indexed",
+        "2025-06-16 Regular: minutes not indexed",
+        "2025-06-23 Special: minutes not indexed",
+        "2025-08-11 Regular: minutes not indexed",
+        "2025-09-03 Special: minutes not indexed",
+        "2025-09-08 Regular: minutes not indexed",
+        "2025-09-22 Workshop: minutes not indexed",
+        "2026-01-26 Workshop: agenda not indexed",
+        "2026-05-21 Special: minutes not indexed",
+        "2026-06-25 Special: minutes not indexed",
+        "2026-08-10 Regular: agenda not indexed",
+        "2026-10-07 Special: minutes not indexed",
+        "no meeting indexed in this month; absence of a meeting is not established"
+      ],
+      "index_checked": true,
+      "lookback_note": "Index and document coverage is partial unless complete_months is 24 and a separate index-completeness proof exists; no body currently has such a proof.",
+      "meetings_enumerated": 32,
+      "meetings_in_target": 32,
+      "months": [
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2024-12",
+          "packets": 0
+        },
+        {
+          "agendas": 2,
+          "documents_captured": 4,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 4,
+          "gaps": [],
+          "meetings": 2,
+          "minutes": 2,
+          "month": "2025-01",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": false,
+          "documents_failed": 1,
+          "documents_screened": 2,
+          "gaps": [
+            "2025-02-08 Regular: agenda not indexed"
+          ],
+          "meetings": 2,
+          "minutes": 2,
+          "month": "2025-02",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 1,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 1,
+          "gaps": [
+            "2025-03-10 Regular: minutes not indexed"
+          ],
+          "meetings": 1,
+          "minutes": 0,
+          "month": "2025-03",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2025-04",
+          "packets": 0
+        },
+        {
+          "agendas": 2,
+          "documents_captured": 2,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [
+            "2025-05-12 Regular: minutes not indexed",
+            "2025-05-27 Workshop: minutes not indexed"
+          ],
+          "meetings": 2,
+          "minutes": 0,
+          "month": "2025-05",
+          "packets": 0
+        },
+        {
+          "agendas": 2,
+          "documents_captured": 3,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 3,
+          "gaps": [
+            "2025-06-16 Regular: minutes not indexed",
+            "2025-06-23 Special: minutes not indexed"
+          ],
+          "meetings": 2,
+          "minutes": 0,
+          "month": "2025-06",
+          "packets": 0
+        },
+        {
+          "agendas": 0,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "no meeting indexed in this month; absence of a meeting is not established"
+          ],
+          "meetings": 0,
+          "minutes": 0,
+          "month": "2025-07",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [
+            "2025-08-11 Regular: minutes not indexed"
+          ],
+          "meetings": 1,
+          "minutes": 0,
+          "month": "2025-08",
+          "packets": 0
+        },
+        {
+          "agendas": 3,
+          "documents_captured": 3,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 3,
+          "gaps": [
+            "2025-09-03 Special: minutes not indexed",
+            "2025-09-08 Regular: minutes not indexed",
+            "2025-09-22 Workshop: minutes not indexed"
+          ],
+          "meetings": 3,
+          "minutes": 0,
+          "month": "2025-09",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 3,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 3,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2025-10",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2025-11",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2025-12",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 3,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 3,
+          "gaps": [
+            "2026-01-26 Workshop: agenda not indexed"
+          ],
+          "meetings": 2,
+          "minutes": 2,
+          "month": "2026-01",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2026-02",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2026-03",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2026-04",
+          "packets": 0
+        },
+        {
+          "agendas": 2,
+          "documents_captured": 3,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 3,
+          "gaps": [
+            "2026-05-21 Special: minutes not indexed"
+          ],
+          "meetings": 2,
+          "minutes": 1,
+          "month": "2026-05",
+          "packets": 0
+        },
+        {
+          "agendas": 2,
+          "documents_captured": 3,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 3,
+          "gaps": [
+            "2026-06-25 Special: minutes not indexed"
+          ],
+          "meetings": 2,
+          "minutes": 1,
+          "month": "2026-06",
+          "packets": 0
+        },
+        {
+          "agendas": 0,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "no meeting indexed in this month; absence of a meeting is not established"
+          ],
+          "meetings": 0,
+          "minutes": 0,
+          "month": "2026-07",
+          "packets": 0
+        },
+        {
+          "agendas": 0,
+          "documents_captured": 1,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 1,
+          "gaps": [
+            "2026-08-10 Regular: agenda not indexed"
+          ],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2026-08",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2026-09",
+          "packets": 0
+        },
+        {
+          "agendas": 2,
+          "documents_captured": 3,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 3,
+          "gaps": [
+            "2026-10-07 Special: minutes not indexed"
+          ],
+          "meetings": 2,
+          "minutes": 1,
+          "month": "2026-10",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 2,
+          "documents_complete": true,
+          "documents_failed": 0,
+          "documents_screened": 2,
+          "gaps": [],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2026-11",
+          "packets": 0
+        }
+      ],
+      "months_assessed": 24,
+      "months_with_indexed_meeting": 22,
+      "months_with_screened_documents": 22,
+      "named_votes_consent_block": 0,
+      "named_votes_direct": 0,
+      "official_pages": [
+        "https://doloresschools.org/school-board/",
+        "https://doloresschools.org/board-agenda-minutes/"
+      ],
+      "policy": {
+        "actor": "automated-source-policy-v1",
+        "actor_kind": "automated",
+        "checked_at": "2026-12-16T23:35:35.187277Z",
+        "decision": "allowed",
+        "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+      },
+      "portraits_not_established": 0,
+      "portraits_sourced": 0,
+      "source_adapter": "html_index",
+      "source_id": "co-school-0803390-board-index",
+      "target_window": {
+        "end": "2026-12-01",
+        "months": 24,
+        "start": "2024-12-01"
+      },
+      "votes_not_established": 0
+    },
+    {
+      "aggregate_outcomes": 0,
+      "body_id": "us-co-school-0805190",
+      "body_kind": "school_district",
+      "body_name": "Lake County School District R-1",
+      "complete_24_month_lookback": false,
+      "complete_months": 0,
+      "decisions_published": 0,
+      "decisions_superseded": 0,
+      "decisions_withheld_privacy": 0,
+      "documents_captured": 44,
+      "documents_discovered": 67,
+      "documents_failed": 4,
+      "documents_partial": 10,
+      "documents_screened": 33,
+      "gaps": [
+        "2025-07-21 Special: agenda not indexed",
+        "2025-08-11 Regular: agenda not indexed",
+        "2025-08-25 Special: agenda not indexed",
+        "2025-09-08 Regular: agenda not indexed",
+        "2025-09-22 Special: agenda not indexed",
+        "2025-10-13 Regular: agenda not indexed",
+        "2025-10-27 Special: agenda not indexed",
+        "2025-11-10 Regular: no agenda or minutes indexed",
+        "2025-11-10 Special: no agenda or minutes indexed",
+        "2025-12-15 Special: agenda not indexed",
+        "2026-01-12 Regular: agenda not indexed",
+        "2026-01-26 Special: agenda not indexed",
+        "2026-02-09 Regular: agenda not indexed",
+        "2026-02-23 Meeting: minutes not indexed",
+        "2026-03-23 Special: minutes not indexed",
+        "2026-04-13 Regular: minutes not indexed",
+        "2026-04-25 Meeting: no agenda or minutes indexed",
+        "2026-04-27 Meeting: minutes not indexed",
+        "2026-09-14 Regular: minutes not indexed",
+        "2026-09-28 Special: minutes not indexed",
+        "2026-10-12 Regular: minutes not indexed",
+        "2026-10-15 Special: minutes not indexed",
+        "2026-10-26 Special: minutes not indexed",
+        "2026-11-09 Regular: minutes not indexed",
+        "2026-11-10 Regular: agenda not indexed",
+        "2026-11-10 Special: agenda not indexed",
+        "2026-11-16 Special: minutes not indexed",
+        "2026-11-23 Special: minutes not indexed",
+        "2026-11-30 Special: minutes not indexed",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/04/25-26-benefits-packet-lcsd-compressed.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/April-13-2026-Regular-Meeting-Agenda.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/April-13-2026-Regular-Meeting-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/April-27-2026-Work-Session-Agenda.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/April-27-2026-Work-Session-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Aug.-11-2025-Regular-Meeting-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Aug.-11-2025-Rgular-Meeting-Minutes-signed.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Aug.-25-2025-Special-Meeting-Minutes-signed-1.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/August-25-2025-Special-Meeting-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Dec.-15-2025-Special-Meeting-Minutes-signed.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Dec.-15-2025-Special-Meeting-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Feb.-23-2026-Work-Session-Agenda.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Feb.-23-2026-Work-Session-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Feb.-9-2026-Regular-Meeting-Minutes-signed.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Feb.-9-2026-Regular-Meeting-Packet-1.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Jan.-12-2026-Regular-Meeting-Minutes-signed.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Jan.-12-2026-Regular-Meeting-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Jan.-26-2026-Special-Meeting-Minutes-signed.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Jan.-26-2026-Special-Meeting-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/July-21-2025-Special-Meeting-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/June-22-2026-Special-Meeting-Agenda.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/June-22-2026-Special-Meeting-Minutes-signed.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/June-22-2026-Special-Meeting-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/June-8-2026-Regular-Meeting-Agenda.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/June-8-2026-Regular-Meeting-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/June-8-2026-regular-Meeting-Minutes-signed.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/March-23-2026-Special-Meeting-Agenda.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/March-23-2026-Special-Meeting-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-11-2026-Regular-Meeting-Agenda.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-11-2026-Regular-Meeting-Minutes-signed.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-11-2026-Regular-Meeting-Packet-1.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-26-2026-Special-Meeting-Agenda-1.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-26-2026-Special-Meeting-Minutes-signed.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-26-2026-Special-Meeting-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Nov.-10-2025-Regular-Meeting-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Nov.-10-2025-Special-Meeting-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Nov.-10-2026-Regular-Meeting-minutes-signed-1.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Nov.-10-2026-Special-Meeting-minutes-signed.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Oct.-13-2025-Regular-Meeting-Minutes-signed.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Oct.-13-2025-Regular-Meeting-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Oct.-27-2025-Special-Meeting-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Oct.-27-2025-Special-Meeting-minutes-signed.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Sept.-22-2025-Special-Meeting-Minutes-signed.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Sept.-22-2025-Special-Meeting-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Sept.-8-2025-Regular-Meeting-Minutes-signed.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Sept.-8-2025-Regular-Meeting-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/07/Aug.-10-2026-Regular-Meeting-Agenda.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/07/Aug.-10-2026-Regular-Meeting-Packet.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/07/Aug.-10-2026-Regular-Meeting-minutes-signed.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/09/Oct.-12-2026-Regular-Meeting-Agenda.pdf",
+        "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/09/Oct.-12-2026-Regular-Meeting-Packet.pdf"
+      ],
+      "index_checked": true,
+      "lookback_note": "Index and document coverage is partial unless complete_months is 24 and a separate index-completeness proof exists; no body currently has such a proof.",
+      "meetings_enumerated": 34,
+      "meetings_in_target": 34,
+      "months": [
+        {
+          "agendas": 0,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "no meeting indexed in this month; absence of a meeting is not established"
+          ],
+          "meetings": 0,
+          "minutes": 0,
+          "month": "2024-12",
+          "packets": 0
+        },
+        {
+          "agendas": 0,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "no meeting indexed in this month; absence of a meeting is not established"
+          ],
+          "meetings": 0,
+          "minutes": 0,
+          "month": "2025-01",
+          "packets": 0
+        },
+        {
+          "agendas": 0,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "no meeting indexed in this month; absence of a meeting is not established"
+          ],
+          "meetings": 0,
+          "minutes": 0,
+          "month": "2025-02",
+          "packets": 0
+        },
+        {
+          "agendas": 0,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "no meeting indexed in this month; absence of a meeting is not established"
+          ],
+          "meetings": 0,
+          "minutes": 0,
+          "month": "2025-03",
+          "packets": 0
+        },
+        {
+          "agendas": 0,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "no meeting indexed in this month; absence of a meeting is not established"
+          ],
+          "meetings": 0,
+          "minutes": 0,
+          "month": "2025-04",
+          "packets": 0
+        },
+        {
+          "agendas": 0,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "no meeting indexed in this month; absence of a meeting is not established"
+          ],
+          "meetings": 0,
+          "minutes": 0,
+          "month": "2025-05",
+          "packets": 0
+        },
+        {
+          "agendas": 0,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "no meeting indexed in this month; absence of a meeting is not established"
+          ],
+          "meetings": 0,
+          "minutes": 0,
+          "month": "2025-06",
+          "packets": 0
+        },
+        {
+          "agendas": 0,
+          "documents_captured": 1,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 1,
+          "gaps": [
+            "2025-07-21 Special: agenda not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/July-21-2025-Special-Meeting-Packet.pdf"
+          ],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2025-07",
+          "packets": 1
+        },
+        {
+          "agendas": 0,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "2025-08-11 Regular: agenda not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Aug.-11-2025-Regular-Meeting-Packet.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Aug.-11-2025-Rgular-Meeting-Minutes-signed.pdf",
+            "2025-08-25 Special: agenda not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Aug.-25-2025-Special-Meeting-Minutes-signed-1.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/August-25-2025-Special-Meeting-Packet.pdf"
+          ],
+          "meetings": 2,
+          "minutes": 2,
+          "month": "2025-08",
+          "packets": 2
+        },
+        {
+          "agendas": 0,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "2025-09-08 Regular: agenda not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Sept.-8-2025-Regular-Meeting-Minutes-signed.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Sept.-8-2025-Regular-Meeting-Packet.pdf",
+            "2025-09-22 Special: agenda not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Sept.-22-2025-Special-Meeting-Minutes-signed.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Sept.-22-2025-Special-Meeting-Packet.pdf"
+          ],
+          "meetings": 2,
+          "minutes": 2,
+          "month": "2025-09",
+          "packets": 2
+        },
+        {
+          "agendas": 0,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "2025-10-13 Regular: agenda not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Oct.-13-2025-Regular-Meeting-Minutes-signed.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Oct.-13-2025-Regular-Meeting-Packet.pdf",
+            "2025-10-27 Special: agenda not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Oct.-27-2025-Special-Meeting-Packet.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Oct.-27-2025-Special-Meeting-minutes-signed.pdf"
+          ],
+          "meetings": 2,
+          "minutes": 2,
+          "month": "2025-10",
+          "packets": 2
+        },
+        {
+          "agendas": 0,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "2025-11-10 Regular: no agenda or minutes indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Nov.-10-2025-Regular-Meeting-Packet.pdf",
+            "2025-11-10 Special: no agenda or minutes indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Nov.-10-2025-Special-Meeting-Packet.pdf"
+          ],
+          "meetings": 2,
+          "minutes": 0,
+          "month": "2025-11",
+          "packets": 2
+        },
+        {
+          "agendas": 0,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "2025-12-15 Special: agenda not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Dec.-15-2025-Special-Meeting-Minutes-signed.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Dec.-15-2025-Special-Meeting-Packet.pdf"
+          ],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2025-12",
+          "packets": 1
+        },
+        {
+          "agendas": 0,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "2026-01-12 Regular: agenda not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Jan.-12-2026-Regular-Meeting-Minutes-signed.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Jan.-12-2026-Regular-Meeting-Packet.pdf",
+            "2026-01-26 Special: agenda not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Jan.-26-2026-Special-Meeting-Minutes-signed.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Jan.-26-2026-Special-Meeting-Packet.pdf"
+          ],
+          "meetings": 2,
+          "minutes": 2,
+          "month": "2026-01",
+          "packets": 2
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "2026-02-09 Regular: agenda not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Feb.-9-2026-Regular-Meeting-Minutes-signed.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Feb.-9-2026-Regular-Meeting-Packet-1.pdf",
+            "2026-02-23 Meeting: minutes not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Feb.-23-2026-Work-Session-Agenda.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Feb.-23-2026-Work-Session-Packet.pdf"
+          ],
+          "meetings": 2,
+          "minutes": 1,
+          "month": "2026-02",
+          "packets": 2
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "2026-03-23 Special: minutes not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/March-23-2026-Special-Meeting-Agenda.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/March-23-2026-Special-Meeting-Packet.pdf"
+          ],
+          "meetings": 1,
+          "minutes": 0,
+          "month": "2026-03",
+          "packets": 1
+        },
+        {
+          "agendas": 2,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "2026-04-13 Regular: minutes not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/April-13-2026-Regular-Meeting-Agenda.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/April-13-2026-Regular-Meeting-Packet.pdf",
+            "2026-04-25 Meeting: no agenda or minutes indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/04/25-26-benefits-packet-lcsd-compressed.pdf",
+            "2026-04-27 Meeting: minutes not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/April-27-2026-Work-Session-Agenda.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/April-27-2026-Work-Session-Packet.pdf"
+          ],
+          "meetings": 3,
+          "minutes": 0,
+          "month": "2026-04",
+          "packets": 3
+        },
+        {
+          "agendas": 2,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-11-2026-Regular-Meeting-Agenda.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-11-2026-Regular-Meeting-Minutes-signed.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-11-2026-Regular-Meeting-Packet-1.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-26-2026-Special-Meeting-Agenda-1.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-26-2026-Special-Meeting-Minutes-signed.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/May-26-2026-Special-Meeting-Packet.pdf"
+          ],
+          "meetings": 2,
+          "minutes": 2,
+          "month": "2026-05",
+          "packets": 2
+        },
+        {
+          "agendas": 2,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/June-8-2026-Regular-Meeting-Agenda.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/June-8-2026-Regular-Meeting-Packet.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/June-8-2026-regular-Meeting-Minutes-signed.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/June-22-2026-Special-Meeting-Agenda.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/June-22-2026-Special-Meeting-Minutes-signed.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/June-22-2026-Special-Meeting-Packet.pdf"
+          ],
+          "meetings": 2,
+          "minutes": 2,
+          "month": "2026-06",
+          "packets": 2
+        },
+        {
+          "agendas": 0,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "no meeting indexed in this month; absence of a meeting is not established"
+          ],
+          "meetings": 0,
+          "minutes": 0,
+          "month": "2026-07",
+          "packets": 0
+        },
+        {
+          "agendas": 1,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/07/Aug.-10-2026-Regular-Meeting-Agenda.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/07/Aug.-10-2026-Regular-Meeting-Packet.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/07/Aug.-10-2026-Regular-Meeting-minutes-signed.pdf"
+          ],
+          "meetings": 1,
+          "minutes": 1,
+          "month": "2026-08",
+          "packets": 1
+        },
+        {
+          "agendas": 2,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "2026-09-14 Regular: minutes not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/09/Sept.-14-2026-Regular-Meeting-Agenda.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/09/Sept.-14-2026-Regular-Meeting-Packet.pdf",
+            "2026-09-28 Special: minutes not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/09/Sept.-28-2026-Special-Meeting-Agenda.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/09/Sept.-28-2026-Special-Meeting-Packet.pdf"
+          ],
+          "meetings": 2,
+          "minutes": 0,
+          "month": "2026-09",
+          "packets": 2
+        },
+        {
+          "agendas": 3,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "2026-10-12 Regular: minutes not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/09/Oct.-12-2026-Regular-Meeting-Agenda.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/09/Oct.-12-2026-Regular-Meeting-Packet.pdf",
+            "2026-10-15 Special: minutes not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/10/Oct.-15-2026-Special-Meeting-Agenda.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/10/Oct.-15-2026-Special-Meeting-Packet.pdf",
+            "2026-10-26 Special: minutes not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/10/Oct.-26-2026-Special-Meeting-Agenda.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/10/Oct.-26-2026-Special-Meeting-Packet.pdf"
+          ],
+          "meetings": 3,
+          "minutes": 0,
+          "month": "2026-10",
+          "packets": 3
+        },
+        {
+          "agendas": 4,
+          "documents_captured": 0,
+          "documents_complete": false,
+          "documents_failed": 0,
+          "documents_screened": 0,
+          "gaps": [
+            "2026-11-09 Regular: minutes not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/10/Nov.-9-2026-Regular-Meeting-Agenda.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/10/Nov.-9-2026-Regular-Meeting-Packet.pdf",
+            "2026-11-10 Regular: agenda not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Nov.-10-2026-Regular-Meeting-minutes-signed-1.pdf",
+            "2026-11-10 Special: agenda not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/05/Nov.-10-2026-Special-Meeting-minutes-signed.pdf",
+            "2026-11-16 Special: minutes not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/11/Nov.-16-2026-Special-Meeting-Agenda.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/11/Nov.-16-2026-Special-Meeting-Packet.pdf",
+            "2026-11-23 Special: minutes not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/10/Nov.-23-2026-Special-Meeting-Agenda.pdf",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/10/Nov.-23-2026-Special-Meeting-Packet.pdf",
+            "2026-11-30 Special: minutes not indexed",
+            "document not yet captured: https://www.lakecountyschools.net/wp-content/uploads/2026/11/Nov.-30-2026-Special-Meeting-Agenda.pdf"
+          ],
+          "meetings": 6,
+          "minutes": 2,
+          "month": "2026-11",
+          "packets": 3
+        }
+      ],
+      "months_assessed": 24,
+      "months_with_indexed_meeting": 16,
+      "months_with_screened_documents": 1,
+      "named_votes_consent_block": 0,
+      "named_votes_direct": 0,
+      "official_pages": [
+        "https://www.lakecountyschools.net/meetings-and-minutes/"
+      ],
+      "policy": {
+        "actor": "automated-source-policy-v1",
+        "actor_kind": "automated",
+        "checked_at": "2026-12-16T23:39:06.919770Z",
+        "decision": "allowed",
+        "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+      },
+      "portraits_not_established": 0,
+      "portraits_sourced": 0,
+      "source_adapter": "wordpress_media",
+      "source_id": "co-school-0805190-board-index",
+      "target_window": {
+        "end": "2026-12-01",
+        "months": 24,
+        "start": "2024-12-01"
+      },
+      "votes_not_established": 0
+    },
+    {
+      "aggregate_outcomes": 0,
+      "body_id": "us-co-school-0805370",
+      "body_kind": "school_district",
+      "body_name": "St. Vrain Valley School District RE 1J",
+      "complete_24_month_lookback": false,
+      "complete_months": 0,
+      "decisions_published": 0,
+      "decisions_superseded": 0,
+      "decisions_withheld_privacy": 0,
+      "documents_captured": 0,
+      "documents_discovered": 0,
+      "documents_failed": 0,
+      "documents_partial": 0,
+      "documents_screened": 0,
+      "gaps": [],
+      "index_checked": false,
+      "lookback_note": "Index and document coverage is partial unless complete_months is 24 and a separate index-completeness proof exists; no body currently has such a proof.",
+      "meetings_enumerated": 0,
+      "meetings_in_target": 0,
+      "months": [],
+      "months_assessed": 0,
+      "months_with_indexed_meeting": 0,
+      "months_with_screened_documents": 0,
+      "named_votes_consent_block": 0,
+      "named_votes_direct": 0,
+      "official_pages": [
+        "https://www.svvsd.org/board-of-education/"
+      ],
+      "policy": {
+        "actor": null,
+        "actor_kind": "automated",
+        "checked_at": null,
+        "decision": "not_checked",
+        "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+      },
+      "portraits_not_established": 0,
+      "portraits_sourced": 0,
+      "source_adapter": "wordpress_media",
+      "source_id": "co-school-0805370-board-index",
+      "target_window": {
+        "end": "2026-12-01",
+        "months": 24,
+        "start": "2024-12-01"
+      },
+      "votes_not_established": 0
+    },
+    {
+      "aggregate_outcomes": 0,
+      "body_id": "us-co-school-0806600",
+      "body_kind": "school_district",
+      "body_name": "Big Sandy School District 100J",
+      "complete_24_month_lookback": false,
+      "complete_months": 0,
+      "decisions_published": 0,
+      "decisions_superseded": 0,
+      "decisions_withheld_privacy": 0,
+      "documents_captured": 0,
+      "documents_discovered": 0,
+      "documents_failed": 0,
+      "documents_partial": 0,
+      "documents_screened": 0,
+      "gaps": [],
+      "index_checked": false,
+      "lookback_note": "Index and document coverage is partial unless complete_months is 24 and a separate index-completeness proof exists; no body currently has such a proof.",
+      "meetings_enumerated": 0,
+      "meetings_in_target": 0,
+      "months": [],
+      "months_assessed": 0,
+      "months_with_indexed_meeting": 0,
+      "months_with_screened_documents": 0,
+      "named_votes_consent_block": 0,
+      "named_votes_direct": 0,
+      "official_pages": [
+        "https://bigsandy100j.com/board-of-education/"
+      ],
+      "policy": {
+        "actor": null,
+        "actor_kind": "automated",
+        "checked_at": null,
+        "decision": "not_checked",
+        "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+      },
+      "portraits_not_established": 0,
+      "portraits_sourced": 0,
+      "source_adapter": "wordpress_media",
+      "source_id": "co-school-0806600-board-index",
+      "target_window": {
+        "end": "2026-12-01",
+        "months": 24,
+        "start": "2024-12-01"
+      },
+      "votes_not_established": 0
+    },
+    {
+      "aggregate_outcomes": 0,
+      "body_id": "us-co-county-08005",
+      "body_kind": "county",
+      "body_name": "Arapahoe County",
+      "complete_24_month_lookback": false,
+      "complete_months": 0,
+      "decisions_published": 0,
+      "decisions_superseded": 0,
+      "decisions_withheld_privacy": 0,
+      "documents_captured": 0,
+      "documents_discovered": 0,
+      "documents_failed": 0,
+      "documents_partial": 0,
+      "documents_screened": 0,
+      "gaps": [],
+      "index_checked": false,
+      "lookback_note": "Index and document coverage is partial unless complete_months is 24 and a separate index-completeness proof exists; no body currently has such a proof.",
+      "meetings_enumerated": 0,
+      "meetings_in_target": 0,
+      "months": [],
+      "months_assessed": 0,
+      "months_with_indexed_meeting": 0,
+      "months_with_screened_documents": 0,
+      "named_votes_consent_block": 0,
+      "named_votes_direct": 0,
+      "official_pages": [
+        "https://webapi.legistar.com/v1/arapahoe/"
+      ],
+      "policy": {
+        "actor": null,
+        "actor_kind": "automated",
+        "checked_at": null,
+        "decision": "not_checked",
+        "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+      },
+      "portraits_not_established": 0,
+      "portraits_sourced": 0,
+      "source_adapter": "legistar_api",
+      "source_id": "legistar-api-arapahoe",
+      "target_window": {
+        "end": "2026-12-01",
+        "months": 24,
+        "start": "2024-12-01"
+      },
+      "votes_not_established": 0
+    },
+    {
+      "aggregate_outcomes": 0,
+      "body_id": "us-co-place-0812415",
+      "body_kind": "municipality",
+      "body_name": "Castle Rock",
+      "complete_24_month_lookback": false,
+      "complete_months": 0,
+      "decisions_published": 0,
+      "decisions_superseded": 0,
+      "decisions_withheld_privacy": 0,
+      "documents_captured": 0,
+      "documents_discovered": 0,
+      "documents_failed": 0,
+      "documents_partial": 0,
+      "documents_screened": 0,
+      "gaps": [],
+      "index_checked": false,
+      "lookback_note": "Index and document coverage is partial unless complete_months is 24 and a separate index-completeness proof exists; no body currently has such a proof.",
+      "meetings_enumerated": 0,
+      "meetings_in_target": 0,
+      "months": [],
+      "months_assessed": 0,
+      "months_with_indexed_meeting": 0,
+      "months_with_screened_documents": 0,
+      "named_votes_consent_block": 0,
+      "named_votes_direct": 0,
+      "official_pages": [
+        "https://webapi.legistar.com/v1/castlerock-co/"
+      ],
+      "policy": {
+        "actor": null,
+        "actor_kind": "automated",
+        "checked_at": null,
+        "decision": "not_checked",
+        "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+      },
+      "portraits_not_established": 0,
+      "portraits_sourced": 0,
+      "source_adapter": "legistar_api",
+      "source_id": "legistar-api-castlerock-co",
+      "target_window": {
+        "end": "2026-12-01",
+        "months": 24,
+        "start": "2024-12-01"
+      },
+      "votes_not_established": 0
+    },
+    {
+      "aggregate_outcomes": 0,
+      "body_id": "us-co-place-0816495",
+      "body_kind": "municipality",
+      "body_name": "Commerce City",
+      "complete_24_month_lookback": false,
+      "complete_months": 0,
+      "decisions_published": 0,
+      "decisions_superseded": 0,
+      "decisions_withheld_privacy": 0,
+      "documents_captured": 0,
+      "documents_discovered": 0,
+      "documents_failed": 0,
+      "documents_partial": 0,
+      "documents_screened": 0,
+      "gaps": [],
+      "index_checked": false,
+      "lookback_note": "Index and document coverage is partial unless complete_months is 24 and a separate index-completeness proof exists; no body currently has such a proof.",
+      "meetings_enumerated": 0,
+      "meetings_in_target": 0,
+      "months": [],
+      "months_assessed": 0,
+      "months_with_indexed_meeting": 0,
+      "months_with_screened_documents": 0,
+      "named_votes_consent_block": 0,
+      "named_votes_direct": 0,
+      "official_pages": [
+        "https://webapi.legistar.com/v1/commerce/"
+      ],
+      "policy": {
+        "actor": null,
+        "actor_kind": "automated",
+        "checked_at": null,
+        "decision": "not_checked",
+        "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+      },
+      "portraits_not_established": 0,
+      "portraits_sourced": 0,
+      "source_adapter": "legistar_api",
+      "source_id": "legistar-api-commerce",
+      "target_window": {
+        "end": "2026-12-01",
+        "months": 24,
+        "start": "2024-12-01"
+      },
+      "votes_not_established": 0
+    },
+    {
+      "aggregate_outcomes": 0,
+      "body_id": "us-co-place-0820000",
+      "body_kind": "municipality",
+      "body_name": "Denver",
+      "complete_24_month_lookback": false,
+      "complete_months": 0,
+      "decisions_published": 0,
+      "decisions_superseded": 0,
+      "decisions_withheld_privacy": 0,
+      "documents_captured": 0,
+      "documents_discovered": 0,
+      "documents_failed": 0,
+      "documents_partial": 0,
+      "documents_screened": 0,
+      "gaps": [],
+      "index_checked": false,
+      "lookback_note": "Index and document coverage is partial unless complete_months is 24 and a separate index-completeness proof exists; no body currently has such a proof.",
+      "meetings_enumerated": 0,
+      "meetings_in_target": 0,
+      "months": [],
+      "months_assessed": 0,
+      "months_with_indexed_meeting": 0,
+      "months_with_screened_documents": 0,
+      "named_votes_consent_block": 0,
+      "named_votes_direct": 0,
+      "official_pages": [
+        "https://webapi.legistar.com/v1/denver/"
+      ],
+      "policy": {
+        "actor": null,
+        "actor_kind": "automated",
+        "checked_at": null,
+        "decision": "not_checked",
+        "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+      },
+      "portraits_not_established": 0,
+      "portraits_sourced": 0,
+      "source_adapter": "legistar_api",
+      "source_id": "legistar-api-denver",
+      "target_window": {
+        "end": "2026-12-01",
+        "months": 24,
+        "start": "2024-12-01"
+      },
+      "votes_not_established": 0
+    },
+    {
+      "aggregate_outcomes": 0,
+      "body_id": "us-co-county-08035",
+      "body_kind": "county",
+      "body_name": "Douglas County",
+      "complete_24_month_lookback": false,
+      "complete_months": 0,
+      "decisions_published": 0,
+      "decisions_superseded": 0,
+      "decisions_withheld_privacy": 0,
+      "documents_captured": 0,
+      "documents_discovered": 0,
+      "documents_failed": 0,
+      "documents_partial": 0,
+      "documents_screened": 0,
+      "gaps": [],
+      "index_checked": false,
+      "lookback_note": "Index and document coverage is partial unless complete_months is 24 and a separate index-completeness proof exists; no body currently has such a proof.",
+      "meetings_enumerated": 0,
+      "meetings_in_target": 0,
+      "months": [],
+      "months_assessed": 0,
+      "months_with_indexed_meeting": 0,
+      "months_with_screened_documents": 0,
+      "named_votes_consent_block": 0,
+      "named_votes_direct": 0,
+      "official_pages": [
+        "https://webapi.legistar.com/v1/douglascounty/"
+      ],
+      "policy": {
+        "actor": null,
+        "actor_kind": "automated",
+        "checked_at": null,
+        "decision": "not_checked",
+        "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+      },
+      "portraits_not_established": 0,
+      "portraits_sourced": 0,
+      "source_adapter": "legistar_api",
+      "source_id": "legistar-api-douglascounty",
+      "target_window": {
+        "end": "2026-12-01",
+        "months": 24,
+        "start": "2024-12-01"
+      },
+      "votes_not_established": 0
+    },
+    {
+      "aggregate_outcomes": 0,
+      "body_id": "us-co-place-0845255",
+      "body_kind": "municipality",
+      "body_name": "Littleton",
+      "complete_24_month_lookback": false,
+      "complete_months": 0,
+      "decisions_published": 0,
+      "decisions_superseded": 0,
+      "decisions_withheld_privacy": 0,
+      "documents_captured": 0,
+      "documents_discovered": 0,
+      "documents_failed": 0,
+      "documents_partial": 0,
+      "documents_screened": 0,
+      "gaps": [],
+      "index_checked": false,
+      "lookback_note": "Index and document coverage is partial unless complete_months is 24 and a separate index-completeness proof exists; no body currently has such a proof.",
+      "meetings_enumerated": 0,
+      "meetings_in_target": 0,
+      "months": [],
+      "months_assessed": 0,
+      "months_with_indexed_meeting": 0,
+      "months_with_screened_documents": 0,
+      "named_votes_consent_block": 0,
+      "named_votes_direct": 0,
+      "official_pages": [
+        "https://webapi.legistar.com/v1/littletongov/"
+      ],
+      "policy": {
+        "actor": null,
+        "actor_kind": "automated",
+        "checked_at": null,
+        "decision": "not_checked",
+        "note": "Automated technical and privacy policy checks; no human reviewer was created or implied."
+      },
+      "portraits_not_established": 0,
+      "portraits_sourced": 0,
+      "source_adapter": "legistar_api",
+      "source_id": "legistar-api-littletongov",
+      "target_window": {
+        "end": "2026-12-01",
+        "months": 24,
+        "start": "2024-12-01"
+      },
+      "votes_not_established": 0
+    }
+  ],
+  "counts": {
+    "aggregate_outcomes": 0,
+    "bodies": 16,
+    "body_months_checked": 72,
+    "body_months_with_indexed_meeting": 62,
+    "body_months_with_screened_documents": 47,
+    "complete_24_month_lookbacks": 0,
+    "decisions_current": 0,
+    "decisions_evidence_backed": 0,
+    "decisions_superseded": 0,
+    "decisions_withheld_privacy": 0,
+    "documents_captured": 191,
+    "documents_discovered": 224,
+    "documents_failed": 8,
+    "documents_partial": 10,
+    "documents_screened": 180,
+    "documents_unscreened": 1,
+    "meetings": 134,
+    "mentions": 6,
+    "named_votes_consent_block": 0,
+    "named_votes_direct": 0,
+    "named_votes_not_established": 0,
+    "policy_checks_allowed": 4,
+    "portraits_not_established": 0,
+    "portraits_sourced": 0,
+    "sources": 16
+  },
+  "decisions": [],
+  "generated_at": "2026-12-16T23:47:56.106558Z",
+  "mentions": [
+    {
+      "body_id": "us-co-place-0819795",
+      "document_sha256": "9fedd470c03c68bc0f8209d85f0b83f619370477857378d563c613c081b54613",
+      "document_url": "https://www.delnortecolorado.com/wp-content/uploads/2026/03/Public-Hearing-January-14-2026-Minutes-Sursy-Del-Norte-LLC_-002ACC.pdf",
+      "evidence": {
+        "locator": "page 1 line 45 to page 2 line 17",
+        "quote": "Town Administrator Martinez, that she did have a conversation with Police Chief Frank Archuleta concerning the diagram that was submitted. Her diagram shows in the canteen area, under the proposed hotel restaurant license, this room will include a self-service sale of sealed canned alcohol generated for on-premises consumption by registered guests only. This area is unstaffed, which imposes a problem, who is checking ID, it only states that it will be monitored by continuous video surveillance, and compliance signage will be posted outlining age restrictions and liquor code regulations. Chief Archuleta gave his input on the video- all the video surveillance in the world is not going to card a kid. What I am saying is that if it happens, but if it does happen, like I could just foresee a kid being in there and us having to respond because the kid got into the alcohol there, we are coming with an ambulance and then parents are doing things like parents do, they don't always stick around. I know that this is a violation of the law, you cannot have a self- service alcohol vending machine. Chief also mentioned that he is not only trying to do this to protect the town, but also, he didn’t want her to have any issues with her liquor license. This is a big concern for me also, honestly, to worry about having an underage individual having access. No amount of surveillance work in the world would sit there and tell the kid, don't do that, but even here no one 18 years of age is allowed in a bar. If cited, you could be charged with contributing to delinquency of minor. She could be putting herself at a huge risk. He also stated that he had nothing against making money for this town and would like to see the money kept local, but in the same aspect, I have an obligation as the Chief of Police to the people in this community, including your visitors that come to the motel, is their safety. He asked Lauren if she was willing to take on that liability, but the overall approval to make the decisions is the Town Board. Chief’s final comment was that this was a huge liability."
+      },
+      "id": "mention-5e0314fa8bac5ca3592f7a4f",
+      "review_state": "automated_checks_passed_not_human_reviewed",
+      "signals": [
+        "Surveillance"
+      ],
+      "state": "context_mention_not_decision"
+    },
+    {
+      "body_id": "us-co-place-0819795",
+      "document_sha256": "9fedd470c03c68bc0f8209d85f0b83f619370477857378d563c613c081b54613",
+      "document_url": "https://www.delnortecolorado.com/wp-content/uploads/2026/03/Public-Hearing-January-14-2026-Minutes-Sursy-Del-Norte-LLC_-002ACC.pdf",
+      "evidence": {
+        "locator": "page 1 line 47 to page 2 line 20",
+        "quote": "this room will include a self-service sale of sealed canned alcohol generated for on-premises consumption by registered guests only. This area is unstaffed, which imposes a problem, who is checking ID, it only states that it will be monitored by continuous video surveillance, and compliance signage will be posted outlining age restrictions and liquor code regulations. Chief Archuleta gave his input on the video- all the video surveillance in the world is not going to card a kid. What I am saying is that if it happens, but if it does happen, like I could just foresee a kid being in there and us having to respond because the kid got into the alcohol there, we are coming with an ambulance and then parents are doing things like parents do, they don't always stick around. I know that this is a violation of the law, you cannot have a self- service alcohol vending machine. Chief also mentioned that he is not only trying to do this to protect the town, but also, he didn’t want her to have any issues with her liquor license. This is a big concern for me also, honestly, to worry about having an underage individual having access. No amount of surveillance work in the world would sit there and tell the kid, don't do that, but even here no one 18 years of age is allowed in a bar. If cited, you could be charged with contributing to delinquency of minor. She could be putting herself at a huge risk. He also stated that he had nothing against making money for this town and would like to see the money kept local, but in the same aspect, I have an obligation as the Chief of Police to the people in this community, including your visitors that come to the motel, is their safety. He asked Lauren if she was willing to take on that liability, but the overall approval to make the decisions is the Town Board. Chief’s final comment was that this was a huge liability. Hearing Officer asked for testimony for applicant Lauren Coleman Testimony:"
+      },
+      "id": "mention-407052d58e71139d6f8fcdff",
+      "review_state": "automated_checks_passed_not_human_reviewed",
+      "signals": [
+        "Surveillance"
+      ],
+      "state": "context_mention_not_decision"
+    },
+    {
+      "body_id": "us-co-place-0819795",
+      "document_sha256": "9fedd470c03c68bc0f8209d85f0b83f619370477857378d563c613c081b54613",
+      "document_url": "https://www.delnortecolorado.com/wp-content/uploads/2026/03/Public-Hearing-January-14-2026-Minutes-Sursy-Del-Norte-LLC_-002ACC.pdf",
+      "evidence": {
+        "locator": "page 2 line 7 to page 2 line 26",
+        "quote": "respond because the kid got into the alcohol there, we are coming with an ambulance and then parents are doing things like parents do, they don't always stick around. I know that this is a violation of the law, you cannot have a self- service alcohol vending machine. Chief also mentioned that he is not only trying to do this to protect the town, but also, he didn’t want her to have any issues with her liquor license. This is a big concern for me also, honestly, to worry about having an underage individual having access. No amount of surveillance work in the world would sit there and tell the kid, don't do that, but even here no one 18 years of age is allowed in a bar. If cited, you could be charged with contributing to delinquency of minor. She could be putting herself at a huge risk. He also stated that he had nothing against making money for this town and would like to see the money kept local, but in the same aspect, I have an obligation as the Chief of Police to the people in this community, including your visitors that come to the motel, is their safety. He asked Lauren if she was willing to take on that liability, but the overall approval to make the decisions is the Town Board. Chief’s final comment was that this was a huge liability. Hearing Officer asked for testimony for applicant Lauren Coleman Testimony: Lauren Elizabeth Coleman, owner of Mellow Moon Lodge, Rodeo Mercantile, and the Lunar Lounge, owns all it’s one property. She stated that she has no staff there ever past 8 p.m. She doesn’t keep staff full-time there because we would go out of business if she tried to staff our front desk around the clock. She stated that when someone does book a room, they book through our booking software, which is cloud beds. She is looking into an option that would force people when booking a room to upload a form of ID. So, a photo like copy that I have there, they would have to upload is a form of ID when they're booking to prove that they're 25 and up. She stated that her"
+      },
+      "id": "mention-980d04077df62b3080feb834",
+      "review_state": "automated_checks_passed_not_human_reviewed",
+      "signals": [
+        "Surveillance"
+      ],
+      "state": "context_mention_not_decision"
+    },
+    {
+      "body_id": "us-co-place-0819795",
+      "document_sha256": "b9a213de0992115487bdbc0b9078d3a1da6d32dffb0ffd083c81482f17f8352c",
+      "document_url": "https://www.delnortecolorado.com/wp-content/uploads/2026/09/September-9-2026-Town-Board-Meeting-AgendaACC.pdf",
+      "evidence": {
+        "locator": "page 2 line 8 to page 2 line 30",
+        "quote": "3. Town Hall A. Discussion on Nuisance Violations and Civil Abatement Process B. September 23, 2026, work session conflict with CML District Meeting 4. Town Board A. Discussion on temporary moratorium on Flock Safety cameras 5. Town Attorney J. CORRESPONDENCE CALENDAR OF EVENTS-MORE THAN TWO BOARD MEMBERS MAYBE ATTENDING 1. Town Interviews for Public Art District and Planning Commission- September 14, 2026, 6pm 2. Del Norte Planning Commission- September 15, 2026, 5 pm 3. Neighborhood Watch Meeting- September 16, 2026, RG Annex 6pm 4. Town Board Work Session – September 23, 2026, at 6pm (possible change in date) 5. CML District 8 – Fall District Meeting- Monte Vista, CO September 23, 2026, 5:00 p.m. 5. Del Norte Chamber of Commerce Monthly meeting . K. ADJOURNMENT OF MEETING No public comment will be taken on zoom, if you wish to make a public comment, please make accommodation to be in-person to attend the Town Board Meeting Have a Great Day"
+      },
+      "id": "mention-77c3cb2695647679bcd7d5ac",
+      "review_state": "automated_checks_passed_not_human_reviewed",
+      "signals": [
+        "Flock Safety"
+      ],
+      "state": "context_mention_not_decision"
+    },
+    {
+      "body_id": "us-co-place-0819795",
+      "document_sha256": "d74c474f19131d9ff74d0e299007da0740548a2e1eeff6eaf9e5c01b436f461b",
+      "document_url": "https://www.delnortecolorado.com/wp-content/uploads/2026/10/October-14-2026-Town-Board-Meeting-Agenda-ACC.pdf",
+      "evidence": {
+        "locator": "page 2 line 7 to page 2 line 28",
+        "quote": "3. Resolution No 11-2026, Amending Section IV of Appendix 2-B (Procedures and Rules of Order) of Del Norte Municipal Code to Adopt Bob Rules of Order as the Procedural Rules of the Town Board 4. Resolution No 12-2026- Adopting the Police Department Manual as a Stand-alone Policy 5. Resolution No 13-2026 Moratorium on the use of “Flock” Camera J. STAFF REPORTS 1. Police 2. Public Works 3. Town Hall A. November 11, 2026, Holiday- Veterans Day- Keep or rescheduled Town Board Meeting B. Update on Veterans Banner Honor Project 4. Town Board A. Del Norte Cemetery listed on the State of Colorado Historic properties 5. Other Town Commission reports A. Del Norte Public Arts Commission- Appointments and Terms of office 6. Town Attorney J. CORRESPONDENCE CALENDAR OF EVENTS-MORE THAN TWO BOARD MEMBERS MAYBE ATTENDING 1. Del Norte Planning Commission- October 20, 2026, 5 pm 2. Neighborhood Watch Meeting- October 21, 2026, RG Annex 6pm"
+      },
+      "id": "mention-08b5c5c91967a4f1b1596580",
+      "review_state": "automated_checks_passed_not_human_reviewed",
+      "signals": [
+        "Flock"
+      ],
+      "state": "context_mention_not_decision"
+    },
+    {
+      "body_id": "us-co-place-0870360",
+      "document_sha256": "426c7789f65ac9c253cda8d8328fc7d5977c3cabbfb7801feea49b89e9a3dac7",
+      "document_url": "https://silverplumetown.com/wp-content/uploads/2026/08/2.9.2026-Minutes.pdf",
+      "evidence": {
+        "locator": "page 4 line 3 to page 4 line 21",
+        "quote": "placing a camera aimed at a decomposing log and monitoring the changes the log goes through. The Town Clerk does not know the specifics such as when the project will begin, how many kiddos or what ages will be involved, or where exactly this camera will be placed, but she wanted to gauge the Boards interest in supporting this project, as the Board has made it clear that they would like to restrict the amount of cameras and surveillance on Town land as much as reasonably possible. The Board is accepting of participating in this project and does not feel concerned that this would violate anyone’s privacy. The Town Clerk will update Ryan Redfield and will also update the Board with more information once available. IX. Updates: a. Road and Bridge Committee: N/A b. Budget Committee: N/A c. Personnel Management Committee: N/A d. Cemetery Committee: N/A e. Short Term Rental Committee: N/A f. Silver Plume Mountain Park Commission: N/A g. Miscellaneous Updates: N/A X. Adjournment: At 7:39pm M. Gitlin motioned to adjourn the meeting of the Board of Trustees, T. Frey seconded the motion, motion passes with all in favor."
+      },
+      "id": "mention-9e88e4b0018c0753c48778e9",
+      "review_state": "automated_checks_passed_not_human_reviewed",
+      "signals": [
+        "Surveillance"
+      ],
+      "state": "context_mention_not_decision"
+    }
+  ],
+  "method": {
+    "correction_rule": "A changed source capture retires prior automated extracts (state superseded_or_withdrawn) without deleting them; no human correction is implied.",
+    "decisions_rule": "A passage must contain a surveillance-technology signal and recorded action wording; agenda titles alone are not decisions.",
+    "privacy_rule": "Passages containing email, phone, SSN, date of birth, or street-address data are withheld from public copy while remaining in private evidence.",
+    "vote_rule": "Only named roll-call or recorded position labels are individual votes. Aggregate wording and consent-block votes never become an individual item vote."
+  },
+  "notice": "Automated extraction from official public records. No human reviewer, attestation, or source approval is created or implied. A decision is shown only when the recorded passage supplies a surveillance technology and a recorded action. Meeting minutes may be preliminary or later approved; a recorded approval does not establish payment, contract execution, or deployment.",
+  "policy": {
+    "actor": "automated-source-policy-v1",
+    "limitations": [
+      "robots.txt absence is recorded as a limitation, not as permission from a person",
+      "terms were not attested by a human reviewer",
+      "image-only PDF pages require OCR and are counted as unscreened"
+    ],
+    "summary": "Check official HTTPS host and robots policy, fetch public pages without authentication, preserve bytes and receipts, run conservative text and privacy checks. No human approval is required for each record.",
+    "version": "automated-source-policy-v1"
+  },
+  "portraits": [],
+  "schema_version": "pnull-automated-coverage-v1",
+  "state": "automated_checks_passed_not_human_reviewed",
+  "target_window": {
+    "basis": "24-month meeting window ending at the December 1, 2026 coverage date",
+    "end": "2026-12-01",
+    "months": 24,
+    "start": "2024-12-01"
+  }
+}

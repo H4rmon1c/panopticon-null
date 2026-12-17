@@ -51,6 +51,8 @@ jobs:
       - name: Test preliminary research provenance and public API
         run: |
           python3 scripts/test-colorado-research.py
+          python3 scripts/test-colorado-automated-coverage.py
+          python3 scripts/co_inventory_statewide/test_public_body_queue.py
           python3 scripts/test-private-html-meeting-screen.py
           python3 scripts/test-private-civicclerk-discovery.py
           python3 scripts/test-private-civicclerk-pdf-screen.py
@@ -85,6 +87,7 @@ jobs:
           python3 scripts/test-colorado-shared-followup.py
           python3 scripts/test-colorado-eff-private-leads.py
           node --test web/panopticon-terminal/scripts/test-research-api.mjs
+          node --test web/panopticon-terminal/scripts/test-automated-coverage-api.mjs
           node --test web/panopticon-terminal/scripts/test-atlas-usability.mjs
           node --test web/panopticon-terminal/scripts/test-decision-cards.mjs
           node --test web/panopticon-terminal/scripts/test-garden-motion.mjs

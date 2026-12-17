@@ -1,0 +1,493 @@
+{
+  "schema_version": "pnull-meeting-coverage-sources-v1",
+  "generated_at": "2026-12-16T00:00:00Z",
+  "basis": "Initial automated source matrix plus single-body, officially-hosted board indexes from the 2026-12-02 content-verified shortlist. Shared-tenant, http-only, calendar-only and blocked entries were not converted into attributed single-body sources. Every source is rechecked under the automated policy.",
+  "target_window": {
+    "start": "2024-12-01",
+    "end": "2026-12-01",
+    "months": 24
+  },
+  "sources": [
+    {
+      "source_id": "co-school-0803390-board-index",
+      "body_id": "us-co-school-0803390",
+      "name": "Dolores School District RE-4A",
+      "kind": "school_district",
+      "adapter": "html_index",
+      "pages": [
+        "https://doloresschools.org/school-board/",
+        "https://doloresschools.org/board-agenda-minutes/"
+      ],
+      "doc_prefixes": [
+        "https://doloresschools.org/wp-content/uploads/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152
+    },
+    {
+      "source_id": "co-school-0805190-board-index",
+      "body_id": "us-co-school-0805190",
+      "name": "Lake County School District R-1",
+      "kind": "school_district",
+      "adapter": "wordpress_media",
+      "pages": [
+        "https://www.lakecountyschools.net/meetings-and-minutes/"
+      ],
+      "doc_prefixes": [
+        "https://www.lakecountyschools.net/wp-content/uploads/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "media_api_url": "https://www.lakecountyschools.net/wp-json/wp/v2/media"
+    },
+    {
+      "source_id": "co-school-0803180-board-index",
+      "body_id": "us-co-school-0803180",
+      "name": "Cripple Creek-Victor School District RE-1",
+      "kind": "school_district",
+      "adapter": "wordpress_media",
+      "pages": [
+        "https://ccvschools.com/school-board-agendas/"
+      ],
+      "doc_prefixes": [
+        "https://ccvschools.com/wp-content/uploads/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "media_api_url": "https://ccvschools.com/wp-json/wp/v2/media"
+    },
+    {
+      "source_id": "co-school-0805370-board-index",
+      "body_id": "us-co-school-0805370",
+      "name": "St. Vrain Valley School District RE 1J",
+      "kind": "school_district",
+      "adapter": "wordpress_media",
+      "pages": [
+        "https://www.svvsd.org/board-of-education/"
+      ],
+      "doc_prefixes": [
+        "https://www.svvsd.org/wp-content/uploads/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "media_api_url": "https://www.svvsd.org/wp-json/wp/v2/media"
+    },
+    {
+      "source_id": "co-school-0806600-board-index",
+      "body_id": "us-co-school-0806600",
+      "name": "Big Sandy School District 100J",
+      "kind": "school_district",
+      "adapter": "wordpress_media",
+      "pages": [
+        "https://bigsandy100j.com/board-of-education/"
+      ],
+      "doc_prefixes": [
+        "https://bigsandy100j.com/wp-content/uploads/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "media_api_url": "https://bigsandy100j.com/wp-json/wp/v2/media"
+    },
+    {
+      "source_id": "co-place-0819795-board-index",
+      "body_id": "us-co-place-0819795",
+      "name": "Del Norte town",
+      "kind": "municipality",
+      "adapter": "html_index",
+      "pages": [
+        "https://www.delnortecolorado.com/minutes-agendas/"
+      ],
+      "doc_prefixes": [
+        "https://www.delnortecolorado.com/wp-content/uploads/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152
+    },
+    {
+      "source_id": "co-place-0870360-board-index",
+      "body_id": "us-co-place-0870360",
+      "name": "Silver Plume town",
+      "kind": "municipality",
+      "adapter": "html_index",
+      "pages": [
+        "https://silverplumetown.com/agendas-and-minutes/"
+      ],
+      "doc_prefixes": [
+        "https://silverplumetown.com/wp-content/uploads/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152
+    },
+    {
+      "source_id": "co-place-0851250-board-index",
+      "body_id": "us-co-place-0851250",
+      "name": "Moffat town",
+      "kind": "municipality",
+      "adapter": "html_index",
+      "pages": [
+        "https://www.townofmoffatco.gov/documents"
+      ],
+      "doc_prefixes": [
+        "https://www.townofmoffatco.gov/uploads/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152
+    },
+    {
+      "source_id": "co-place-0870635-board-index",
+      "body_id": "us-co-place-0870635",
+      "name": "Simla town",
+      "kind": "municipality",
+      "adapter": "html_index",
+      "pages": [
+        "https://townofsimla.com/documents"
+      ],
+      "doc_prefixes": [
+        "https://townofsimla.com/uploads/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152
+    },
+    {
+      "source_id": "co-place-0867005-board-index",
+      "body_id": "us-co-place-0867005",
+      "name": "Saguache town",
+      "kind": "municipality",
+      "adapter": "html_index",
+      "pages": [
+        "https://www.townofsaguache.org/documents"
+      ],
+      "doc_prefixes": [
+        "https://www.townofsaguache.org/uploads/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152
+    },
+    {
+      "source_id": "board-records-sensecolorado-gov-coehdi",
+      "body_id": "us-co-board-colorado-commission-for-the-deaf-and-hard-of-hearing",
+      "name": "Deaf and Hard of Hearing, Colorado Commission for the",
+      "kind": "board_or_commission",
+      "adapter": "html_index",
+      "pages": [
+        "https://sensecolorado.gov/coehdi/"
+      ],
+      "doc_prefixes": [
+        "https://sensecolorado.gov/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "basis": "Onboarded automatically from the existing content-verified, single-body board index shortlist; source policy is checked fresh before retrieval."
+    },
+    {
+      "source_id": "board-records-www-codot-gov-about-transportation-commission-meeting-agenda",
+      "body_id": "us-co-board-transportation-commission",
+      "name": "Transportation Commission",
+      "kind": "board_or_commission",
+      "adapter": "html_index",
+      "pages": [
+        "https://www.codot.gov/about/transportation-commission/meeting-agenda"
+      ],
+      "doc_prefixes": [
+        "https://www.codot.gov/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "basis": "Onboarded automatically from the existing content-verified, single-body board index shortlist; source policy is checked fresh before retrieval."
+    },
+    {
+      "source_id": "board-records-www-codot-gov-programs-aeronautics-colorado-aeronautical-board-cab-meeting",
+      "body_id": "us-co-board-colorado-aeronautical-board",
+      "name": "Aeronautical Board, Colorado",
+      "kind": "board_or_commission",
+      "adapter": "html_index",
+      "pages": [
+        "https://www.codot.gov/programs/aeronautics/colorado-aeronautical-board/cab-meeting-minutes-1"
+      ],
+      "doc_prefixes": [
+        "https://www.codot.gov/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "basis": "Onboarded automatically from the existing content-verified, single-body board index shortlist; source policy is checked fresh before retrieval."
+    },
+    {
+      "source_id": "board-records-www-codot-gov-programs-ctio-board-meetings-agenda",
+      "body_id": "us-co-board-board-of-directors-colorado-transportation-investment-office",
+      "name": "Colorado Transportation Investment Office, Board of Directors",
+      "kind": "board_or_commission",
+      "adapter": "html_index",
+      "pages": [
+        "https://www.codot.gov/programs/ctio/board-meetings/agenda"
+      ],
+      "doc_prefixes": [
+        "https://www.codot.gov/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "basis": "Onboarded automatically from the existing content-verified, single-body board index shortlist; source policy is checked fresh before retrieval."
+    },
+    {
+      "source_id": "board-records-www-colorado-gov-pacific-dora-combative-sports",
+      "body_id": "us-co-board-combative-sports-commission",
+      "name": "Combative Sports Commission",
+      "kind": "board_or_commission",
+      "adapter": "html_index",
+      "pages": [
+        "https://www.colorado.gov/pacific/dora/Combative_Sports"
+      ],
+      "doc_prefixes": [
+        "https://www.colorado.gov/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "basis": "Onboarded automatically from the existing content-verified, single-body board index shortlist; source policy is checked fresh before retrieval."
+    },
+    {
+      "source_id": "board-records-aurariacampus-edu-auraria-board-abod-meetings",
+      "body_id": "us-co-board-board-of-directors-of-the-auraria-higher-education-center",
+      "name": "Auraria Higher Education Center, Board of Directors of the",
+      "kind": "board_or_commission",
+      "adapter": "html_index",
+      "pages": [
+        "https://aurariacampus.edu/auraria/board/abod-meetings/"
+      ],
+      "doc_prefixes": [
+        "https://aurariacampus.edu/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "basis": "Onboarded automatically from the existing content-verified, single-body board index shortlist; source policy is checked fresh before retrieval."
+    },
+    {
+      "source_id": "board-records-co-ks-arkansasrivercompactadmin-org-arca-meeting-minutes",
+      "body_id": "us-co-board-arkansas-river-compact-administration",
+      "name": "Arkansas River Compact Administration",
+      "kind": "board_or_commission",
+      "adapter": "html_index",
+      "pages": [
+        "https://co-ks-arkansasrivercompactadmin.org/arca-meeting-minutes/"
+      ],
+      "doc_prefixes": [
+        "https://co-ks-arkansasrivercompactadmin.org/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "basis": "Onboarded automatically from the existing content-verified, single-body board index shortlist; source policy is checked fresh before retrieval."
+    },
+    {
+      "source_id": "board-records-coloradoaccesstojustice-org-meetings",
+      "body_id": "us-co-board-colorado-access-to-justice-commission",
+      "name": "Access to Justice Commission, Colorado",
+      "kind": "board_or_commission",
+      "adapter": "html_index",
+      "pages": [
+        "https://coloradoaccesstojustice.org/meetings/"
+      ],
+      "doc_prefixes": [
+        "https://coloradoaccesstojustice.org/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "basis": "Onboarded automatically from the existing content-verified, single-body board index shortlist; source policy is checked fresh before retrieval."
+    },
+    {
+      "source_id": "board-records-connectforhealthco-com-all-upcoming-meetings",
+      "body_id": "us-co-board-health-benefits-exchange-board",
+      "name": "Health Benefits Exchange Board",
+      "kind": "board_or_commission",
+      "adapter": "html_index",
+      "pages": [
+        "https://connectforhealthco.com/all-upcoming-meetings/"
+      ],
+      "doc_prefixes": [
+        "https://connectforhealthco.com/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "basis": "Onboarded automatically from the existing content-verified, single-body board index shortlist; source policy is checked fresh before retrieval."
+    },
+    {
+      "source_id": "board-records-raqc-org-meetings",
+      "body_id": "us-co-board-regional-air-quality-council",
+      "name": "Regional Air Quality Council",
+      "kind": "board_or_commission",
+      "adapter": "html_index",
+      "pages": [
+        "https://raqc.org/meetings/"
+      ],
+      "doc_prefixes": [
+        "https://raqc.org/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "basis": "Onboarded automatically from the existing content-verified, single-body board index shortlist; source policy is checked fresh before retrieval."
+    },
+    {
+      "source_id": "board-records-westernstateswater-org-upcoming-events",
+      "body_id": "us-co-board-western-states-water-council",
+      "name": "Western States Water Council",
+      "kind": "board_or_commission",
+      "adapter": "html_index",
+      "pages": [
+        "https://westernstateswater.org/upcoming-events/"
+      ],
+      "doc_prefixes": [
+        "https://westernstateswater.org/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "basis": "Onboarded automatically from the existing content-verified, single-body board index shortlist; source policy is checked fresh before retrieval."
+    },
+    {
+      "source_id": "board-records-www-cecfa-org-calendar",
+      "body_id": "us-co-board-colorado-educational-and-cultural-facilities-authority-board-of-directors",
+      "name": "Educational and Cultural Facilities Authority Board of Directors, Colorado",
+      "kind": "board_or_commission",
+      "adapter": "html_index",
+      "pages": [
+        "https://www.cecfa.org/calendar/"
+      ],
+      "doc_prefixes": [
+        "https://www.cecfa.org/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "basis": "Onboarded automatically from the existing content-verified, single-body board index shortlist; source policy is checked fresh before retrieval."
+    },
+    {
+      "source_id": "board-records-www-cotransmissionauthority-com-meetings",
+      "body_id": "us-co-board-electric-transmission-authority",
+      "name": "Electric Transmission Authority",
+      "kind": "board_or_commission",
+      "adapter": "html_index",
+      "pages": [
+        "https://www.cotransmissionauthority.com/meetings"
+      ],
+      "doc_prefixes": [
+        "https://www.cotransmissionauthority.com/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "basis": "Onboarded automatically from the existing content-verified, single-body board index shortlist; source policy is checked fresh before retrieval."
+    },
+    {
+      "source_id": "board-records-www-instituteofcannabisresearchcolorado-org-meetings",
+      "body_id": "us-co-board-institute-of-cannabis-research-governing-board",
+      "name": "Institute of Cannabis Research Governing Board",
+      "kind": "board_or_commission",
+      "adapter": "html_index",
+      "pages": [
+        "https://www.instituteofcannabisresearchcolorado.org/meetings/"
+      ],
+      "doc_prefixes": [
+        "https://www.instituteofcannabisresearchcolorado.org/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "basis": "Onboarded automatically from the existing content-verified, single-body board index shortlist; source policy is checked fresh before retrieval."
+    },
+    {
+      "source_id": "board-records-www-tailholtdistrict-com-board-meetings",
+      "body_id": "us-co-board-metropolitan-district-homeowner-s-rights-taskforce",
+      "name": "Metropolitan District Homeowner's Rights Taskforce",
+      "kind": "board_or_commission",
+      "adapter": "html_index",
+      "pages": [
+        "https://www.tailholtdistrict.com/board-meetings"
+      ],
+      "doc_prefixes": [
+        "https://www.tailholtdistrict.com/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "basis": "Onboarded automatically from the existing content-verified, single-body board index shortlist; source policy is checked fresh before retrieval."
+    },
+    {
+      "source_id": "board-records-www-westernenergyboard-org-meeting-calendar",
+      "body_id": "us-co-board-western-interstate-energy-board",
+      "name": "Western Interstate Energy Board",
+      "kind": "board_or_commission",
+      "adapter": "html_index",
+      "pages": [
+        "https://www.westernenergyboard.org/meeting-calendar/"
+      ],
+      "doc_prefixes": [
+        "https://www.westernenergyboard.org/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "basis": "Onboarded automatically from the existing content-verified, single-body board index shortlist; source policy is checked fresh before retrieval."
+    },
+    {
+      "source_id": "board-records-www-wiche-edu-collaboration-leadership-academic-partnerships-annual-meetin",
+      "body_id": "us-co-board-western-interstate-commission-on-higher-education",
+      "name": "Western Interstate Commission on Higher Education",
+      "kind": "board_or_commission",
+      "adapter": "html_index",
+      "pages": [
+        "https://www.wiche.edu/collaboration-leadership/academic-partnerships-annual-meeting/western-alliance-of-community-college-academic-leaders/"
+      ],
+      "doc_prefixes": [
+        "https://www.wiche.edu/"
+      ],
+      "target_start": "2024-12-01",
+      "target_end": "2026-12-01",
+      "maximum_bytes": 20971520,
+      "maximum_index_bytes": 2097152,
+      "basis": "Onboarded automatically from the existing content-verified, single-body board index shortlist; source policy is checked fresh before retrieval."
+    }
+  ]
+}

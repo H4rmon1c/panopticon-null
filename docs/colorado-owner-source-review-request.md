@@ -102,3 +102,7 @@ bindings) remains the smallest unlock; alternatively, one `cdhs.colorado.gov`
 tenant review now covers **three** of the five boards, with the other two on
 leg.colorado.gov and sensecolorado.gov. Both routes are fully specified in the
 evidence file; either may be recorded with `pnull source review record`.
+
+## Addendum (2026-12-16) — automated path supersedes per-source owner review
+
+The per-source human review described above is no longer required for unattended coverage. The repository now has an automated source policy (`source review auto` in the Rust CLI and `automated-source-policy-v1` in the Python collector) that records technical eligibility, robots responses, request bounds, and public HTTPS access while recording its authority as `automated` rather than a person. The automated coverage pipeline uses this path for official public sources and labels resulting records `automated_checks_passed_not_human_reviewed`. The historical observations and owner-review request above remain for the record, but no owner action is needed to start the automated collection matrix.

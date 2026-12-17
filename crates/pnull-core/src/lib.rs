@@ -1775,6 +1775,7 @@ mod tests {
                 terms_urls: Vec::new(),
                 terms_snapshot_digests: Vec::new(),
                 reviewer: "operator".to_owned(),
+                reviewer_kind: "human".to_owned(),
                 note: "demo".to_owned(),
                 reviewed_at: "2026-08-16T00:00:00Z".to_owned(),
                 expires_at: "2026-08-17T00:00:00Z".to_owned(),

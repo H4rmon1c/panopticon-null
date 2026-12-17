@@ -121,7 +121,46 @@ function priorRecords(previous, origin, now) {
   return result;
 }
 
-export function buildAlertApi(snapshot, siteUrl, { previous = null, now = new Date().toISOString() } = {}) {
+const automatedSchema = "pnull-automated-coverage-v1";
+const automatedReview = "automated_checks_passed_not_human_reviewed";
+function automatedFeedItems(automated, origin, now) {
+  if (automated === null || automated === undefined) return [];
+  if (automated?.schema_version !== automatedSchema || automated?.state !== automatedReview ||
+      !Array.isArray(automated.decisions) || automated.decisions.length > 5000) throw new Error("Invalid automated coverage report");
+  const items = [];
+  const seen = new Set();
+  for (const decision of automated.decisions) {
+    if (!decision || decision.state !== "current" || decision.review_state !== automatedReview) throw new Error("Invalid automated review state");
+    const id = decision.id;
+    if (typeof id !== "string" || !/^[a-z][a-z0-9-]{0,60}-[a-f0-9]{24}$/.test(id) || seen.has(id)) throw new Error("Invalid automated decision id");
+    seen.add(id);
+    const bodyId = text(decision.body_id, "automated body id", 256);
+    const bodyName = text(decision.body_name, "automated body name", 512);
+    const title = text(decision.title, "automated title", 1024);
+    const action = text(decision.action, "automated action", 128);
+    const outcome = text(decision.outcome, "automated outcome", 128);
+    const scope = text(decision.vote_scope, "automated vote scope", 64);
+    if (!["item", "consent_block", "consent_designated_item", "aggregate_only", "not_established"].includes(scope)) throw new Error("Invalid automated vote scope");
+    const evidence = decision.evidence;
+    if (!evidence || !digestPattern.test(`sha256:${evidence.sha256}`) || typeof evidence.locator !== "string" || !evidence.locator.length || evidence.locator.length > 512) throw new Error("Invalid automated evidence");
+    publicUrl(evidence.source_url);
+    const gaps = list(decision.gaps ?? [], "automated gaps", 64).map((gap) => text(gap, "automated gap", 512));
+    const url = `${origin}/automated.html?decision=${encodeURIComponent(id)}`;
+    items.push({
+      id: url, url, title: `Automated check: ${bodyName}: ${title}`,
+      content_text: `Automated checks passed; no human reviewer approved or attested to this record. ${bodyName}: ${title}. Recorded action: ${action}. Recorded outcome: ${outcome}.${gaps.length ? ` Not established: ${gaps.join(" ")}` : ""}`,
+      date_published: automated.generated_at, date_modified: automated.generated_at,
+      _panopticon: {
+        kind: "automated_decision", record_kind: automatedReview, decision_id: id, body_id: bodyId,
+        review_state: automatedReview, source_url: evidence.source_url, source_sha256: evidence.sha256,
+        locator: evidence.locator, vote_scope: scope, human_reviewed: false,
+      },
+    });
+  }
+  return items;
+}
+
+export function buildAlertApi(snapshot, siteUrl, { previous = null, now = new Date().toISOString(), automated = null } = {}) {
   validateSnapshot(snapshot);
   if (!Array.isArray(snapshot.case_releases)) throw new Error("Alerts require per-case release records");
   const origin = originOf(siteUrl);
@@ -156,13 +195,14 @@ export function buildAlertApi(snapshot, siteUrl, { previous = null, now = new Da
       change: unchanged ? old.change : payload.state === "withdrawn" ? "withdrawn" : !old ? "published" : old.state === "withdrawn" ? "reinstated" : "updated",
       first_published_at: old?.first_published_at ?? now, changed_at: unchanged ? old.changed_at : now };
   }).sort((a, b) => b.changed_at.localeCompare(a.changed_at) || a.case_id.localeCompare(b.case_id));
-  const api = { schema_version: schema, site_url: origin, generated_at: now, notice, coverage_url: `${origin}/api/v1/coverage.json`, health_url: `${origin}/api/v1/health.json`, records };
-  const feed = { version: "https://jsonfeed.org/version/1.1", title: "Panopticon Colorado public records", home_page_url: origin, feed_url: `${origin}/api/v1/feed.json`, description: notice,
-    items: records.map((record) => {
+  const api = { schema_version: schema, site_url: origin, generated_at: now, notice, coverage_url: `${origin}/api/v1/coverage.json`, health_url: `${origin}/api/v1/health.json`, automated_coverage_url: `${origin}/api/v1/automated-coverage.json`, records };
+  const automatedItems = automatedFeedItems(automated, origin, now);
+  const feed = { version: "https://jsonfeed.org/version/1.1", title: "Panopticon Colorado public records", home_page_url: origin, feed_url: `${origin}/api/v1/feed.json`, description: `${notice} Automated records, when present, are labelled automated and are not human-reviewed released decisions.`,
+    items: [...automatedItems, ...records.map((record) => {
       const unresolved = record.unknowns.filter((item) => item.state === "not_established");
       return { id: record.url, url: record.url, title: record.title, content_text: `${record.summary}${unresolved.length ? `\nUnresolved: ${unresolved.map((item) => item.detail).join(" ")}` : ""}`, date_published: record.first_published_at, date_modified: record.changed_at,
         _panopticon: { case_id: record.case_id, revision_id: record.revision_id, revision: record.revision, state: record.state, change: record.change, decision_date: record.decision_date, source_last_checked_at: null } };
-    }) };
+    })] };
   serializeApi(api); serializeApi(feed);
   return { api, feed };
 }
@@ -216,10 +256,13 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   if (!stage || !siteUrl || extra.length) throw new Error("Usage: build-alert-api.mjs STAGE SITE_ORIGIN [PREVIOUS_ALERTS_JSON]");
   const snapshot = await readBounded(join(stage, "public/public-snapshot.json"));
   const previous = previousPath ? await readBounded(previousPath) : null;
-  const { api, feed } = buildAlertApi(snapshot, siteUrl, { previous });
+  let automated = null;
+  try { automated = await readBounded(join(stage, "public/automated-coverage.v1.json")); }
+  catch (error) { if (error.code !== "ENOENT") throw error; }
+  const { api, feed } = buildAlertApi(snapshot, siteUrl, { previous, automated });
   for (const path of [stage, join(stage, "api"), join(stage, "api/v1")]) await realDirectory(path);
   await writeFile(join(stage, "api/v1/alerts.json"), serializeApi(api), { flag: "wx" });
   await writeFile(join(stage, "api/v1/feed.json"), serializeApi(feed), { flag: "wx" });
   await writeRetainedWithdrawalPages(stage, api);
-  console.log(`generated alerts API with ${api.records.length} current records/withdrawals`);
+  console.log(`generated alerts API with ${api.records.length} current records/withdrawals and ${feed.items.length - api.records.length} automated feed items`);
 }

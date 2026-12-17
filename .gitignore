@@ -13,3 +13,5 @@
 /web/panopticon-terminal/preview-snapshot.json
 __pycache__/
 *.pyc
+/.coverage-private/
+/.cargo-home/

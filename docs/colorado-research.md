@@ -1,5 +1,7 @@
 # Colorado public-record research pipeline
 
+> **Unattended successor (2026-12-16):** the separate [automated coverage pipeline](colorado-automated-coverage.md) now performs per-source technical policy checks, official-index enumeration, document capture, extraction, conservative action/vote screening, privacy checks, and publication without per-source human approval. The research pipeline below remains the exploratory lead discovery and Legistar/AgendaSuite cross-check path; neither pipeline's output is a complete-statewide-coverage claim.
+
 This pipeline works toward statewide discovery while keeping preliminary
 references distinct from the five released, evidence-reviewed decisions. The
 checked-in `web/panopticon-terminal/public/research-signals.json` is a dated

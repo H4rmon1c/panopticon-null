@@ -12,6 +12,8 @@ const snapshot = read("public/public-snapshot.json");
 const coverage = read("api/v1/coverage.json");
 const alerts = read("api/v1/alerts.json");
 const research = read("api/v1/research.json");
+const feed = read("api/v1/feed.json");
+const automated = read("api/v1/automated-coverage.json");
 const geography = read("geography/colorado-jurisdictions.json");
 const failures = [];
 const check = (label, values, note = "") => {
@@ -39,6 +41,11 @@ check("consent-block vote rows", [consentVoteRows, coverage.totals.consent_motio
 check("geography entries", [geographyEntries, geographySum, coverage.totals.geography_entries], "roster / roster counts / coverage");
 check("preliminary references", [researchActive.length, (research.coverage.matter_references ?? 0) + (research.coverage.document_references ?? 0) + (research.coverage.agenda_portal_references ?? 0) + (research.coverage.official_page_references ?? 0)], "research records / research coverage");
 check("decision share pages", [decisionPages], "decisions + withdrawals");
+check("automated decisions", [automated.counts?.decisions_evidence_backed, automated.decisions?.length], "report count / records");
+const automatedFeed = feed.items.filter((item) => item._panopticon?.kind === "automated_decision");
+check("automated feed items", [automatedFeed.length, automated.decisions?.length], "feed / report");
+if (automatedFeed.some((item) => item._panopticon?.record_kind !== "automated_checks_passed_not_human_reviewed" || item._panopticon?.human_reviewed !== false)) failures.push("automated feed label mismatch");
+if (JSON.stringify(automated) !== JSON.stringify(read("public/automated-coverage.v1.json"))) failures.push("api/v1/automated-coverage.json differs from public/automated-coverage.v1.json");
 
 // Every released decision must have a case-specific share page and an alert record.
 const alertIds = new Set(alerts.records.map((record) => record.case_id));
